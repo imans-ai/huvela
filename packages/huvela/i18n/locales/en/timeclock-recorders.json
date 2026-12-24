@@ -1,0 +1,89 @@
+{
+  "huvela": {
+    "timeclock": {
+      "recorders": {
+        "port": "Time recorder rules",
+        "nav": "Time recorders",
+        "nav_description": "Recorders of the workplaces, their chains and the raw marks export.",
+        "unknown_classification": "Unknown classification",
+        "records_only": "Records only",
+        "title": "Recorders",
+        "description": "Every recorder of the organisation with its classification and its own hash chain.",
+        "empty": {
+          "title": "No recorders yet",
+          "description": "A recorder is created with the first punch at each workplace."
+        },
+        "fields": {
+          "name": "Recorder",
+          "classification": "Classification",
+          "state": "State",
+          "last_sequence": "Last sequence"
+        },
+        "kinds": {
+          "builtin": "Built into Huvela",
+          "external_device": "External time clock",
+          "external_program": "External program"
+        },
+        "states": {
+          "active": "Active",
+          "suspended": "Suspended",
+          "suspended_claim": "Recording, claim suspended",
+          "closed": "Closed"
+        },
+        "chain": {
+          "verify": "Check chain",
+          "checking": "Checking…",
+          "failed": "The check could not run",
+          "valid": "Chain intact ({count} records)",
+          "problems": {
+            "gap": "Sequence number {sequence} is missing",
+            "broken_link": "The chain breaks at number {sequence}",
+            "altered": "Record {sequence} no longer matches its hash"
+          }
+        },
+        "export": {
+          "button": "Raw marks",
+          "from": "From",
+          "to": "To",
+          "not_afd": "The raw marks file is in Huvela's own layout. It is not an AFD and has no statutory effect.",
+          "withheld": "No mark was left out | 1 mark of someone outside your access was left out | {n} marks of people outside your access were left out"
+        },
+        "errors": {
+          "name_required": "Give the recorder a name of up to 120 characters.",
+          "legal_entity_required": "Choose the legal entity the recorder belongs to.",
+          "kind_required": "Choose whether it is an external time clock or an external program.",
+          "establishment_of_another_legal_entity": "That establishment belongs to another legal entity.",
+          "no_classification_here": "Recorders have no classification in this country.",
+          "classification_required": "Choose one of the classifications this country offers.",
+          "classification_needs_backing": "This classification needs a complete program registration or a confirmed collective agreement clause, which Huvela does not ship.",
+          "recorder_closed": "This recorder is closed.",
+          "backing_required": "Choose the collective agreement clause that authorises this alternative system.",
+          "backing_not_confirmed": "That clause could not be confirmed: it must be approved and in force, in an agreement that covers this legal entity."
+        },
+        "form": {
+          "button": "Add an external recorder",
+          "title": "Add an external recorder",
+          "submit": "Add",
+          "intro": "A time clock or a program whose files are imported into Huvela. Its kind and classification never change afterwards: a different claim is a new recorder.",
+          "legal_entity": "Legal entity",
+          "establishment": "Establishment",
+          "no_establishment": "Not tied to one establishment",
+          "kind": "Kind",
+          "name_help": "How people know it, such as \"Clock at the main gate\".",
+          "classification_help": "What the country says this recorder is. A registered program is not offered: Huvela ships no registration.",
+          "clause": "Collective agreement clause",
+          "clause_help": "An approved clause in force that authorises the alternative system here.",
+          "no_clause": "No approved clause in force covers this legal entity. Record the agreement and approve its clause first.",
+          "maker": "Maker",
+          "model": "Model",
+          "serial": "Serial number",
+          "serial_help": "When given, a file from another clock is refused.",
+          "optional": "Optional"
+        }
+      },
+      "profiles": {
+        "time_administrator": "Time recorder administrator"
+      }
+    }
+  }
+}

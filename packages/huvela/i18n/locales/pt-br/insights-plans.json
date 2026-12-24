@@ -1,0 +1,14 @@
+{
+  "huvela": { "insights": { "plans": {
+    "origin": "Achado de métrica", "open": "Abrir plano de ação", "source": "Link ou ID do resultado de referência",
+    "sourceHelp": "No Explorador, congele uma métrica para todo o escopo, com um único total do período, sem dimensões nem filtros. Cole aqui o link do resultado.",
+    "finding": "Achado", "hypothesis": "Hipótese", "target": "Valor esperado da métrica", "reviewDate": "Data da revisão",
+    "baseline": "Referência: {metric}, definição {version}", "followUp": "Valor na revisão", "change": "Variação observada: {value}",
+    "noCausality": "A variação observada não demonstra causalidade.", "provisional": "Pelo menos um valor é provisório.",
+    "definitionChanged": "Há uma definição mais recente. Os dois valores usam a definição de referência.", "populationChanged": "O quadro de pessoal variou mais de 20%.",
+    "recordReview": "Registrar revisão", "observation": "Observação", "judgement": "Avaliação",
+    "judgements": { "effective": "Eficaz", "insufficient": "Insuficiente", "unknown": "Inconclusiva" },
+    "privacy": "Achados de métricas e revisões dos planos de ação de Insights",
+    "errors": { "baseline": "Escolha um resultado de referência acessível com uma única célula da métrica para todo o escopo.", "date": "Informe uma data de revisão posterior ao período de referência. Não é possível registrar uma revisão futura.", "text": "Informe de 1 a 2.000 caracteres.", "target": "Informe um valor numérico finito para a meta.", "judgement": "Escolha uma avaliação.", "active": "Ative o plano antes de registrar uma revisão.", "duplicate": "Já existe uma revisão nessa data." }
+  } } }
+}

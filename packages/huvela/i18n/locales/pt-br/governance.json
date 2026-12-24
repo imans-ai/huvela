@@ -1,0 +1,714 @@
+{
+  "huvela": {
+    "governance": {
+      "permissions": {
+        "view": "Ver Governança: requisições de titulares, consentimentos e incidentes",
+        "requests_manage": "Registrar, exportar e encerrar requisições de titulares; registrar e revogar consentimentos",
+        "incidents_manage": "Registrar, avaliar e encerrar registros de incidentes",
+        "audit_view": "Ler a trilha de auditoria e o registro de acessos, verificar a cadeia de evidências",
+        "ethics_handle": "Atender o canal de denúncias: configurá-lo, ler os encaminhamentos de outras áreas e assumi-los"
+      },
+      "nav": {
+        "overview": "Visão geral da governança",
+        "overview_description": "O que pede atenção: prazos, bloqueios legais e descartes aguardando aprovação.",
+        "requests": "Requisições de titulares",
+        "requests_description": "Pedidos com base nos direitos do titular, com protocolo, prazo e resposta.",
+        "incidents": "Registros de incidentes",
+        "incidents_description": "Incidentes de segurança com dados pessoais e as comunicações que exigem.",
+        "ethics": "Canal de denúncias",
+        "ethics_description": "O que outras áreas encaminharam ao canal, e onde as pessoas denunciam.",
+        "consents": "Consentimentos",
+        "consents_description": "Consentimento para tratamentos opcionais, comprovado por um aceite, até a revogação.",
+        "registry": "Registro das operações de tratamento",
+        "registry_description": "Que dados pessoais cada área trata, para quê, com que base legal e por quanto tempo.",
+        "holds": "Bloqueios legais",
+        "holds_description": "Registros preservados do descarte enquanto durar um processo ou fiscalização.",
+        "disposal": "Descarte",
+        "disposal_description": "Registros com guarda vencida, propostos em lotes para aprovação.",
+        "audit": "Trilha de auditoria",
+        "audit_description": "Quem fez o quê em qual registro, quando e por quê.",
+        "access_log": "Registro de acessos",
+        "access_log_description": "Quem leu dados sensíveis de quem, com que autorização e por quê.",
+        "health": "Integridade e saúde",
+        "health_description": "A cadeia de evidências e as entregas internas que falharam.",
+        "break_glass": "Acesso emergencial",
+        "break_glass_description": "Episódios de acesso emergencial e sua revisão."
+      },
+      "nothing": {
+        "title": "Ainda não há nada da Governança para você",
+        "description": "A Governança mostra requisições de titulares, incidentes, guarda e auditoria às pessoas responsáveis por eles. Peça a um proprietário a permissão de que precisa."
+      },
+      "overview": {
+        "intro": "Privacidade e auditoria num só lugar: requisições e incidentes diante dos prazos, bloqueios legais, descarte e a integridade dos registros.",
+        "attention": "O que pede atenção",
+        "requests": "Requisições de titulares em aberto",
+        "incidents": "Incidentes em aberto",
+        "holds": "Bloqueios legais em vigor",
+        "disposal": "Lotes de descarte aguardando aprovação",
+        "deliveries": "Entregas internas com falha",
+        "overdue": "{count} com prazo vencido | {count} com prazo vencido"
+      },
+      "privacy": {
+        "data_subject_requests": "Requisições de titulares: responder a quem exerce um direito previsto na LGPD e comprovar a resposta.",
+        "consents": "Registros de consentimento: prova do consentimento a tratamentos opcionais e de sua revogação.",
+        "incident_records": "Registros de incidentes: incidentes de segurança com dados pessoais, mantidos como a lei exige.",
+        "ethics_referrals": "Canal de denúncias: encaminhamentos de condutas indevidas vindos de outras áreas e, só com consentimento, quem relatou, guardado à parte."
+      },
+      "rights": {
+        "confirmation": "Confirmação da existência de tratamento",
+        "access": "Acesso aos dados",
+        "correction": "Correção",
+        "anonymisation": "Anonimização, bloqueio ou eliminação de dados desnecessários",
+        "portability": "Portabilidade",
+        "erasure": "Eliminação de dados tratados com consentimento",
+        "sharing_information": "Informação sobre compartilhamento",
+        "consent_information": "Informação sobre a possibilidade de não consentir",
+        "consent_revocation": "Revogação do consentimento",
+        "opposition": "Oposição",
+        "automated_review": "Revisão de decisão automatizada"
+      },
+      "channels": {
+        "in_person": "Presencial",
+        "email": "E-mail",
+        "letter": "Carta",
+        "phone": "Telefone",
+        "app": "No aplicativo",
+        "other": "Outro"
+      },
+      "outcomes": {
+        "fulfilled": "Atendida",
+        "partially_fulfilled": "Atendida em parte",
+        "refused": "Negada",
+        "withdrawn": "Desistência do titular"
+      },
+      "request_states": {
+        "open": "Aberta",
+        "in_progress": "Em andamento",
+        "closed": "Encerrada"
+      },
+      "standings": {
+        "closed": "Encerrada",
+        "overdue": "Prazo vencido",
+        "due_soon": "Vence em breve",
+        "on_time": "No prazo",
+        "no_deadline": "Sem prazo legal"
+      },
+      "incident_states": {
+        "open": "Aguardando avaliação",
+        "assessed": "Avaliado",
+        "closed": "Encerrado"
+      },
+      "duties": {
+        "authority": "Autoridade (ANPD)",
+        "subjects": "Titulares afetados"
+      },
+      "duty_standings": {
+        "done": "Comunicado",
+        "overdue": "Prazo vencido",
+        "due": "Pendente",
+        "awaiting_assessment": "Aguardando avaliação"
+      },
+      "consent_states": {
+        "given": "Dado",
+        "withdrawn": "Revogado",
+        "expired": "Expirado"
+      },
+      "access_kinds": {
+        "read": "Leitura",
+        "download": "Download",
+        "export": "Exportação",
+        "link_issued": "Link de download",
+        "aggregate": "Agregado"
+      },
+      "fields": {
+        "person": "Pessoa",
+        "person_help": "Digite um nome para buscar.",
+        "right": "Direito",
+        "channel": "Canal",
+        "received_on": "Recebida em",
+        "legal_entity": "Empresa",
+        "legal_entity_help": "A empresa que recebeu a requisição é quem responde.",
+        "legal_entities": "Empresas",
+        "other_legal_entities": "Outras empresas envolvidas",
+        "details": "O que o titular pediu",
+        "optional": "Opcional",
+        "protocol": "Protocolo",
+        "due_on": "Prazo",
+        "standing": "Situação do prazo",
+        "state": "Situação",
+        "outcome": "Resultado",
+        "answer": "Resposta dada",
+        "answer_help": "O que foi respondido e, quando algo é mantido, com base em qual obrigação.",
+        "purpose": "Finalidade",
+        "purpose_help": "Somente tratamentos opcionais: o que a lei exige nunca depende de consentimento.",
+        "proof": "Comprovação",
+        "proof_help": "O aceite que a pessoa deu ao texto do consentimento.",
+        "title": "Título",
+        "description": "O que aconteceu",
+        "description_help": "Descreva o incidente sem nomear as pessoas afetadas.",
+        "detected_at": "Detectado em",
+        "aware_on": "Ciência do controlador em",
+        "aware_on_help": "Os prazos de comunicação contam a partir deste dia.",
+        "data_classes": "Dados afetados",
+        "subjects_affected": "Pessoas afetadas (aproximadamente)",
+        "relevant_risk": "Risco aos titulares",
+        "assessment": "Avaliação e medidas",
+        "assessment_help": "Por que o risco é ou não relevante e o que foi feito para contê-lo.",
+        "communicated_on": "Comunicado em",
+        "activity": "Operação de tratamento",
+        "reason": "Motivo",
+        "effective_from": "Em vigor a partir de",
+        "controller": "Controlador",
+        "controller_help": "Deixe em branco quando a própria empresa decide sobre o tratamento.",
+        "privacy_officer": "Contato do encarregado",
+        "recipients": "Destinatários",
+        "recipients_help": "Um por linha: escritório de folha, operadora de benefícios e assim por diante.",
+        "legal_basis_notes": "Observações sobre a base legal",
+        "legal_basis": "Base legal",
+        "retention_months": "Guarda em meses"
+      },
+      "unknown_person": "Pessoa sem nome",
+      "hidden": "Oculto pelo seu acesso",
+      "deadline": {
+        "source": "Prazo legal: {source} ({entity}).",
+        "awaiting_validation": "Esta regra aguarda validação de especialista."
+      },
+      "requests": {
+        "intro": "Pedidos com base nos direitos do titular, com protocolo e prazo legal. As abertas vêm primeiro, o prazo mais próximo no topo.",
+        "new": "Registrar requisição",
+        "no_deadline": "Sem prazo legal",
+        "protocol_line": "Protocolo {protocol}",
+        "empty": {
+          "title": "Nenhuma requisição",
+          "description": "Os pedidos que as pessoas fazem com base nos direitos do titular aparecem aqui, com seus prazos. Registre cada um quando chegar, por qualquer canal."
+        },
+        "form": {
+          "title": "Registrar requisição de titular",
+          "submit": "Registrar",
+          "intro": "Registre o pedido como foi recebido. Ele recebe um número de protocolo e, quando a lei fixa, o seu prazo."
+        },
+        "close": {
+          "title": "Encerrar requisição {protocol}",
+          "submit": "Encerrar requisição",
+          "intro": "Registre o resultado e a resposta dada ao titular. Uma requisição encerrada não é reaberta; um novo pedido recebe novo protocolo."
+        },
+        "detail": {
+          "breadcrumb": "Requisição",
+          "title": "Requisição {protocol}",
+          "request": "Pedido",
+          "deadline": "Prazo",
+          "no_deadline": "A lei não fixa prazo para este direito aqui; siga a política da organização.",
+          "answer": "Resposta",
+          "export": "Reunir e baixar os dados",
+          "exported": "Os dados foram reunidos e baixados. A exportação consta do registro de acessos.",
+          "exported_at": "Dados reunidos em {at}.",
+          "not_exported": "Os dados do titular ainda não foram reunidos.",
+          "close": "Encerrar",
+          "closed_by": "Encerrada em {at} por {name}.",
+          "not_found": {
+            "title": "Requisição não encontrada",
+            "description": "Ela não existe ou diz respeito a alguém que você não pode ver."
+          }
+        },
+        "search": "Buscar por protocolo ou pessoa",
+        "menu": "Ações do pedido {protocol}"
+      },
+      "consents": {
+        "intro": "Consentimento somente para tratamentos opcionais, cada um comprovado por um aceite da pessoa. A revogação não se desfaz; um novo consentimento é um novo registro.",
+        "new": "Registrar consentimento",
+        "purpose_kind": "Finalidades de tratamento opcional",
+        "purposes": {
+          "internal_communication_image": "Uso de imagem na comunicação interna",
+          "internal_community": "Participação na comunidade interna",
+          "partner_offers": "Ofertas de empresas parceiras",
+          "talent_pool": "Manter o currículo no banco de talentos"
+        },
+        "columns": {
+          "given_at": "Dado em"
+        },
+        "empty": {
+          "title": "Nenhum consentimento",
+          "description": "Os consentimentos a tratamentos opcionais aparecem aqui. Registre cada um com o aceite que o comprova."
+        },
+        "form": {
+          "title": "Registrar consentimento",
+          "submit": "Registrar",
+          "intro": "O consentimento só é registrado para tratamentos opcionais, e só com o aceite que a pessoa deu ao texto do consentimento.",
+          "proof": "{title}, aceito em {date}",
+          "untitled": "Documento",
+          "no_proof": "Esta pessoa não aceitou nenhum documento que comprove um consentimento. Peça o aceite antes."
+        },
+        "withdraw": {
+          "action": "Revogar",
+          "named": "Revogar o consentimento de {name}",
+          "title": "Revogar o consentimento de {name}",
+          "intro": "A revogação é gratuita e vale a partir de agora. Registre como a pessoa a pediu.",
+          "submit": "Revogar",
+          "done": "Consentimento revogado."
+        },
+        "search": "Buscar por pessoa ou finalidade",
+        "menu": "Ações do consentimento de {name}",
+        "open_named": "Abrir o consentimento de {name}: {purpose}",
+        "detail": {
+          "by_guardian": "Dado pelo responsável legal {name}",
+          "means": "Como foi dado",
+          "expires_on": "Expira em",
+          "withdrawn_at": "Revogado em"
+        },
+        "means": {
+          "acceptance": "Aceite do texto de consentimento",
+          "recorded_by_staff": "Registrado pela equipe",
+          "guest_link": "Link de convidado",
+          "public_form": "Formulário público"
+        }
+      },
+      "incidents": {
+        "intro": "Todo incidente de segurança com dados pessoais, comunicado ou não, com a avaliação do risco e as comunicações que exige.",
+        "new": "Registrar incidente",
+        "none_owed": "Nenhuma comunicação exigida",
+        "columns": {
+          "communications": "Comunicações",
+          "nearest": "Prazo mais próximo"
+        },
+        "empty": {
+          "title": "Nenhum incidente",
+          "description": "Registre todo incidente com dados pessoais, mesmo o que não exige comunicação."
+        },
+        "form": {
+          "title": "Registrar incidente",
+          "submit": "Registrar",
+          "intro": "Registre o que se sabe agora; a avaliação vem depois. Os prazos de comunicação contam do dia em que o controlador teve ciência."
+        },
+        "assess": {
+          "action": "Avaliar",
+          "again": "Avaliar de novo",
+          "title": "Avaliar o incidente {protocol}",
+          "submit": "Salvar avaliação",
+          "intro": "Havendo risco ou dano relevante aos titulares, a ANPD e os titulares devem ser comunicados no prazo. Não havendo, o registro guarda o porquê.",
+          "relevant": "Pode causar risco ou dano relevante",
+          "not_relevant": "Sem risco ou dano relevante"
+        },
+        "communication": {
+          "title_authority": "Comunicação à ANPD",
+          "title_subjects": "Comunicação aos titulares afetados",
+          "action_authority": "Registrar a comunicação à ANPD",
+          "action_subjects": "Registrar a comunicação aos titulares",
+          "submit": "Salvar",
+          "intro": "O dia em que a comunicação foi feita."
+        },
+        "close": {
+          "action": "Encerrar incidente",
+          "title": "Encerrar o incidente {protocol}?",
+          "description": "O registro é mantido pelo prazo que a lei exige. Um incidente encerrado não pode ser alterado.",
+          "confirm": "Encerrar",
+          "done": "Incidente encerrado."
+        },
+        "detail": {
+          "breadcrumb": "Incidente",
+          "subtitle": "{protocol} · {state}",
+          "what": "O que aconteceu",
+          "assessment": "Avaliação",
+          "not_assessed": "Ainda não avaliado. Os prazos de comunicação já estão correndo.",
+          "assessed_by": "Avaliado em {at} por {name}.",
+          "communications": "Comunicações",
+          "notified_on": "Comunicado em {date}.",
+          "due_on": "Prazo até {date}.",
+          "no_deadline": "Nenhum prazo legal é conhecido para esta empresa.",
+          "not_found": {
+            "title": "Incidente não encontrado",
+            "description": "Ele não existe nesta organização."
+          }
+        },
+        "search": "Buscar por protocolo, título ou descrição",
+        "menu": "Ações do incidente {protocol}"
+      },
+      "ethics": {
+        "intro": "Onde se denunciam condutas indevidas, assédio e discriminação. Outras áreas encaminham casos para cá; só quem atende o canal os lê.",
+        "channel": {
+          "heading": "O canal",
+          "title": "Configurar o canal de denúncias",
+          "submit": "Salvar o canal",
+          "form_intro": "Um só canal atende todas as empresas da Organização. Toda área que orienta uma pessoa a procurar o canal mostra este endereço.",
+          "address": "Onde as pessoas denunciam",
+          "address_help": "Um link, um e-mail ou um telefone, como as pessoas devem ler.",
+          "receiving": "Recebendo encaminhamentos de outras áreas",
+          "receiving_help": "Desligado, as áreas mostram o endereço em vez de encaminhar o caso para cá.",
+          "configure": "Configurar",
+          "change": "Alterar",
+          "not_configured": "O canal ainda não foi configurado. Até lá, nenhuma área pode encaminhar casos para cá.",
+          "state": "Encaminhamentos",
+          "receiving_on": "Recebendo",
+          "receiving_off": "Não está recebendo",
+          "updated": "Alterado pela última vez em {date} por {name}"
+        },
+        "worklist": {
+          "heading": "Encaminhamentos",
+          "description": "Os ainda não assumidos aparecem primeiro. O texto abre na página de cada encaminhamento; quem relatou e concordou em se identificar fica guardado à parte e nunca aparece aqui."
+        },
+        "fields": {
+          "received_at": "Recebido",
+          "source": "Encaminhado por",
+          "carries": "Contém",
+          "record": "Registro de origem",
+          "reporter": "Quem relatou",
+          "text": "O que foi relatado",
+          "taken_up": "Assumido"
+        },
+        "carries": {
+          "record": "Registro",
+          "text": "Texto",
+          "reporter_shared": "Com identificação",
+          "reporter_not_shared": "Sem identificação"
+        },
+        "sources": {
+          "services": "Atendimento de RH",
+          "intranet": "Moderação da intranet",
+          "climate": "Revisão de comentários de pesquisa",
+          "safety": "Ocorrências de segurança"
+        },
+        "states": {
+          "received": "Recebido",
+          "taken_up": "Assumido"
+        },
+        "empty": {
+          "title": "Nenhum encaminhamento ainda",
+          "description": "Quando o atendimento de RH, a moderação da intranet, a revisão de comentários de pesquisa ou a segurança encaminharem um caso ao canal, ele aparece aqui."
+        },
+        "take_up": {
+          "action": "Assumir",
+          "title": "Assumir o encaminhamento {protocol}?",
+          "description": "Ele sai da lista de encaminhamentos aguardando e passa a ser tratado pelo procedimento próprio do canal. Não é possível desfazer.",
+          "confirm": "Assumir",
+          "done": "Encaminhamento assumido."
+        },
+        "detail": {
+          "breadcrumb": "Encaminhamento",
+          "title": "Encaminhamento {protocol}",
+          "subtitle": "{source} · {state}",
+          "where": "De onde veio",
+          "record_kept": "A área de origem mantém o registro.",
+          "no_record": "Sem registro: só o texto foi encaminhado.",
+          "reporter_shared": "Concordou em se identificar. A identidade fica guardada à parte e só é revelada pelo procedimento próprio do canal.",
+          "reporter_not_shared": "Não se identificou.",
+          "taken_up_by": "Em {date}, por {name}",
+          "no_text": "Nenhum texto foi encaminhado. Consulte o registro de origem na área que o mantém.",
+          "not_found": {
+            "title": "Encaminhamento não encontrado",
+            "description": "Ele não existe nesta Organização."
+          }
+        }
+      },
+      "registry": {
+        "intro": "Toda operação de tratamento que o sistema declara, com finalidade, dados, base legal e guarda, e o que cada empresa registrou sobre ela.",
+        "code": "Código: {code}",
+        "handlers": "Ferramentas do titular",
+        "exportable": "Exportada nos pedidos de acesso",
+        "not_exportable": "Não exportável por pessoa",
+        "erasable": "Descartada quando vence",
+        "not_erasable": "Nunca descartada",
+        "no_article": "Sem artigo no pacote deste país",
+        "minimum": "Mínimo legal: {count} mês | Mínimo legal: {count} meses",
+        "organization_retention": "Guarda de {count} mês | Guarda de {count} meses",
+        "no_minimum": "Sem mínimo legal: mantida",
+        "default_retention": "Guarda de {count} mês (padrão do pacote) | Guarda de {count} meses (padrão do pacote)",
+        "awaiting_confirmation": "O prazo de guarda padrão ainda não foi confirmado para esta empresa.",
+        "overlay_line": "Controlador: {controller} · Encarregado: {officer} · Destinatários: {recipients}",
+        "edit": "Editar",
+        "edit_named": "Editar o registro de {entity}",
+        "empty": {
+          "title": "Nenhuma operação de tratamento",
+          "description": "O registro lista o que cada módulo declara; nada foi declarado."
+        },
+        "form": {
+          "title": "{activity} · {entity}",
+          "submit": "Salvar",
+          "intro": "O que esta empresa registra sobre a operação a partir de uma data. A guarda não pode ser menor que o mínimo legal."
+        },
+        "search": "Buscar por finalidade, código, módulo ou base legal",
+        "columns": {
+          "entities": "Empresas"
+        },
+        "entity_count": "{count} empresa | {count} empresas",
+        "awaiting_short": "Aguarda validação ou confirmação",
+        "open_named": "Abrir {purpose}",
+        "filters": {
+          "module": "Módulo",
+          "awaiting": "Só o que aguarda validação ou confirmação"
+        }
+      },
+      "holds": {
+        "intro": "Um bloqueio legal impede o descarte do que cobre enquanto durar um processo ou uma fiscalização. É levantado com motivo, nunca editado nem excluído.",
+        "new": "Aplicar bloqueio legal",
+        "everything": "Todos os registros da organização",
+        "in_force": "Em vigor",
+        "lifted": "Levantado",
+        "columns": {
+          "scope": "Abrange",
+          "placed": "Aplicado"
+        },
+        "empty": {
+          "title": "Nenhum bloqueio legal em vigor",
+          "description": "Aplique um quando um processo ou uma fiscalização exigir manter registros além da guarda."
+        },
+        "form": {
+          "title": "Aplicar bloqueio legal",
+          "submit": "Aplicar bloqueio",
+          "intro": "Indique uma pessoa, uma empresa, uma operação de tratamento, ou qualquer combinação. Sem indicar nada, todos os registros da organização ficam bloqueados.",
+          "reason_help": "O processo ou a fiscalização, com sua referência."
+        },
+        "lift": {
+          "action": "Levantar",
+          "named": "Levantar o bloqueio: {scope}",
+          "title": "Levantar bloqueio legal",
+          "intro": "O que ele cobria poderá ser descartado quando a guarda vencer. Diga por que ele deixou de valer.",
+          "submit": "Levantar bloqueio",
+          "done": "Bloqueio legal levantado.",
+          "title_named": "Levantar o bloqueio: {scope}"
+        },
+        "search": "Buscar por pessoa, empresa ou motivo",
+        "menu": "Ações do bloqueio: {scope}",
+        "open_named": "Abrir o bloqueio: {scope}",
+        "filters": {
+          "legal_entity": "Empresa"
+        }
+      },
+      "disposal": {
+        "intro": "Registros com guarda vencida que nenhum bloqueio legal cobre, propostos em lotes. Um lote aprovado é executado na hora; bloqueios e prazos são verificados de novo registro a registro.",
+        "propose": "Propor o que vence agora",
+        "proposed": "Um lote foi proposto.",
+        "nothing_due": "Nada a descartar agora.",
+        "batch_title": "Lote de {date}",
+        "by_sweep": "Proposto pela verificação diária",
+        "by_person": "Proposto por {name}",
+        "awaiting_validation": "Alguns registros dependem de um mínimo legal que aguarda validação de especialista.",
+        "approved_by": "Aprovado em {at} por {name}. Motivo: {reason}",
+        "due_since": "Vencido desde {date}",
+        "empty": {
+          "title": "Nenhum lote de descarte",
+          "description": "Quando registros chegam ao fim da guarda, o sistema os propõe aqui para aprovação."
+        },
+        "approve": {
+          "action": "Aprovar",
+          "title": "Aprovar o descarte",
+          "intro": "{count} registro será excluído definitivamente. | {count} registros serão excluídos definitivamente.",
+          "submit": "Aprovar e descartar",
+          "done": "Lote aprovado; o descarte está em andamento."
+        },
+        "search": "Buscar por pessoa ou empresa",
+        "columns": {
+          "proposed": "Proposto",
+          "records": "Registros"
+        },
+        "open_named": "Abrir {title}",
+        "menu": "Ações de {title}",
+        "record_count": "{count} registro | {count} registros",
+        "awaiting_short": "Aguarda validação"
+      },
+      "audit": {
+        "intro": "Quem fez o quê em qual registro, quando e por quê. Os campos alterados são nomeados; valores de dados sensíveis nunca foram guardados.",
+        "machine": "Sistema",
+        "no_person": "Sem pessoa",
+        "reason": "Motivo: {reason}",
+        "subject_kind": "Registro: {kind}",
+        "columns": {
+          "when": "Quando",
+          "actor": "Quem",
+          "action": "Ação",
+          "subject": "Sobre",
+          "changes": "Campos alterados"
+        },
+        "filters": {
+          "person": "Sobre a pessoa",
+          "actor": "Por",
+          "action": "Ação",
+          "action_help": "Marque um módulo para todas as ações dele."
+        },
+        "empty": {
+          "title": "Nenhum evento",
+          "description": "Nenhum evento de auditoria corresponde a estes filtros."
+        },
+        "search": "Buscar ações e motivos",
+        "open_named": "Abrir {action}, {when}",
+        "field_count": "Nenhum campo | {count} campo | {count} campos",
+        "detail": {
+          "acting_as": "Agindo como outro usuário",
+          "technical": "Para o suporte",
+          "operation": "Operação: {operation}",
+          "correlation": "Id de correlação: {id}"
+        }
+      },
+      "access_log": {
+        "intro": "Quem leu, baixou ou exportou dados sensíveis de quem, com qual concessão ou regra, e por quê. A leitura deste registro também fica registrada nele.",
+        "reason": "Por que você está lendo o registro de acessos?",
+        "reason_help": "Obrigatório. Fica guardado no registro de acessos com a sua leitura.",
+        "reader": "Por quem leu",
+        "read": "Ler o registro",
+        "ask": {
+          "title": "Informe o motivo primeiro",
+          "description": "O registro de acessos mostra quem viu os dados de quem. Informe o motivo para lê-lo."
+        },
+        "columns": {
+          "when": "Quando",
+          "reader": "Quem leu",
+          "persons": "Sobre",
+          "data": "O quê",
+          "allowed_by": "Autorizado por",
+          "reason": "Motivo"
+        },
+        "subjects": "{count} registro | {count} registros",
+        "by_grant": "Uma concessão",
+        "by_rule": "Regra {rule}",
+        "entry_point": "Por {entry}",
+        "empty": {
+          "title": "Nenhum acesso",
+          "description": "Nenhum acesso corresponde a estes filtros."
+        },
+        "search": "Buscar pontos de entrada, regras e motivos",
+        "change_reason": "Mudar o motivo",
+        "reading_because": "Lendo porque: {reason}",
+        "open_named": "Abrir a leitura de {name}, {when}",
+        "filters": {
+          "access": "Tipo de acesso"
+        }
+      },
+      "health": {
+        "intro": "Se os registros estão íntegros, e as entregas internas que o sistema abandonou.",
+        "attempts": "{count} tentativa | {count} tentativas",
+        "chain": {
+          "title": "Cadeia de evidências",
+          "verify": "Verificar de novo",
+          "valid": "A cadeia de evidências está íntegra.",
+          "valid_detail": "{count} elo verificado; topo {head}. | {count} elos verificados; topo {head}.",
+          "broken": "A cadeia de evidências está quebrada.",
+          "problems": {
+            "entry_missing": "Falta um elo na posição {sequence}.",
+            "link_broken": "O elo na posição {sequence} não segue o anterior.",
+            "head_mismatch": "O topo não corresponde ao último elo ({sequence}).",
+            "content_changed": "O evento de auditoria encadeado na posição {sequence} foi alterado."
+          }
+        },
+        "deliveries": {
+          "title": "Entregas internas com falha",
+          "description": "Eventos que um módulo não conseguiu processar depois de todas as tentativas. Seus efeitos não aconteceram.",
+          "empty": {
+            "title": "Nenhuma entrega com falha",
+            "description": "Todos os eventos internos foram entregues."
+          }
+        },
+        "columns": {
+          "event": "Evento",
+          "subscriber": "Destinatário",
+          "attempts": "Tentativas",
+          "failed_at": "Abandonada em",
+          "error": "Último erro"
+        }
+      },
+      "errors": {
+        "received_in_future": "O dia do recebimento não pode estar no futuro.",
+        "unknown_person": "Escolha uma pessoa conhecida pelo sistema.",
+        "answer_required": "Escreva a resposta dada ao titular.",
+        "export_required": "Reúna os dados do titular antes de responder esta requisição com eles.",
+        "request_closed": "Esta requisição está encerrada.",
+        "reason_required": "Informe um motivo.",
+        "purpose_required": "Escolha uma finalidade.",
+        "consent_not_the_basis": "Este tratamento tem outra base legal; não se registra consentimento para ele.",
+        "unknown_purpose": "Escolha uma finalidade da lista da organização.",
+        "acceptance_not_of_person": "A comprovação deve ser um aceite dado por esta pessoa.",
+        "consent_already_given": "Esta pessoa já consentiu com esta finalidade nesta empresa.",
+        "consent_already_withdrawn": "Este consentimento já foi revogado.",
+        "title_required": "Dê um título ao incidente.",
+        "legal_entity_required": "Escolha pelo menos uma empresa.",
+        "detected_in_future": "A detecção não pode estar no futuro.",
+        "aware_in_future": "O dia da ciência do controlador não pode estar no futuro.",
+        "aware_before_detection": "O controlador não pode ter tido ciência antes da detecção.",
+        "subjects_affected_invalid": "Informe um número inteiro de pessoas.",
+        "incident_closed": "Este incidente está encerrado.",
+        "assessment_required": "Avalie o incidente primeiro.",
+        "communication_in_future": "A comunicação não pode estar no futuro.",
+        "communication_before_awareness": "A comunicação não pode ser anterior à ciência do controlador.",
+        "communication_already_noted": "Esta comunicação já foi registrada.",
+        "communications_pending": "Registre as comunicações exigidas antes de encerrar.",
+        "no_communication_owed": "Nenhuma comunicação é exigida: o incidente foi avaliado sem risco relevante.",
+        "means_not_available": "Esta forma de dar o consentimento ainda não está disponível.",
+        "acceptance_required": "Escolha o aceite que comprova o consentimento.",
+        "evidence_required": "Anexe o documento que mostra que o consentimento foi dado.",
+        "text_version_required": "Escolha a versão do texto com a qual a pessoa concordou.",
+        "acceptance_given_by_subject": "Um aceite é sempre dado pela própria pessoa, nunca pelo responsável legal.",
+        "guardian_required": "Informe o nome do responsável legal que consentiu.",
+        "expiry_not_in_future": "O vencimento deve ser depois de hoje.",
+        "text_version_not_accepted": "A versão do texto deve ser a que a pessoa aceitou.",
+        "evidence_not_of_person": "A evidência deve ser um documento sobre esta pessoa.",
+        "evidence_not_issued": "Emita o documento de evidência antes de registrar o consentimento.",
+        "given_in_future": "O consentimento não pode ter sido dado no futuro.",
+        "consent_expired": "Este consentimento venceu.",
+        "contact_required": "Informe um e-mail ou um telefone.",
+        "ethics_unknown_source": "Esta área não pode encaminhar ao canal de denúncias.",
+        "ethics_source_record_invalid": "O registro de origem não é uma referência válida.",
+        "ethics_text_too_long": "O texto é longo demais para um encaminhamento.",
+        "ethics_record_or_text_required": "Um encaminhamento precisa do registro de origem ou de um texto.",
+        "ethics_reporter_required": "Indique quem relatou e concordou em se identificar.",
+        "ethics_reporter_without_consent": "Quem relatou só pode ser identificado com o próprio consentimento.",
+        "ethics_channel_not_receiving": "O canal de denúncias não está recebendo encaminhamentos. Indique o endereço do canal à pessoa.",
+        "ethics_already_taken_up": "Este encaminhamento já foi assumido.",
+        "ethics_address_required": "Informe onde as pessoas denunciam: um link, um e-mail ou um telefone.",
+        "ethics_address_too_long": "O endereço é longo demais."
+      },
+      "list": {
+        "clear_filters": "Limpar filtros",
+        "filters_title": "Filtros",
+        "period": "Período",
+        "open": "Abrir",
+        "details": "Detalhes"
+      },
+      "countdown": {
+        "left": "Falta {count} dia | Faltam {count} dias",
+        "due_soon": "Vence em breve · falta {count} dia | Vence em breve · faltam {count} dias",
+        "today": "Vence hoje",
+        "overdue": "Prazo vencido · {count} dia de atraso | Prazo vencido · {count} dias de atraso",
+        "on": "Prazo: {date}"
+      },
+      "chain_status": {
+        "intact": "Cadeia de Evidências íntegra",
+        "broken": "Cadeia de Evidências rompida",
+        "verified_at": "Última verificação: {at}.",
+        "see": "Ver a verificação"
+      },
+      "timeline": {
+        "count": "{count} evento | {count} eventos",
+        "view_label": "Visualização",
+        "table": "Tabela",
+        "timeline": "Linha do tempo",
+        "audit": "Trilha de auditoria por dia",
+        "access_log": "Registro de acessos por dia"
+      },
+      "track": {
+        "request_title": "Onde a requisição está",
+        "incident_title": "Onde o incidente está",
+        "request": {
+          "received": "Recebida",
+          "in_progress": "Em andamento",
+          "answered": "Respondida",
+          "closed": "Encerrada",
+          "gathered": "Dados reunidos",
+          "not_gathered": "Encerrada sem reunir os dados"
+        },
+        "incident": {
+          "recorded": "Registrado",
+          "assessed": "Avaliado",
+          "communicated": "Comunicado",
+          "closed": "Encerrado",
+          "made": "{made} de {of} feitas"
+        },
+        "help": {
+          "received": "A requisição é registrada com seu protocolo. O prazo legal corre a partir do dia do recebimento.",
+          "in_progress": "O que o Huvela guarda sobre a pessoa é reunido e entregue. A extração fica no registro de acessos.",
+          "answered": "A requisição é encerrada com o resultado e a resposta dada à pessoa. Uma requisição encerrada nunca é reaberta.",
+          "recorded": "O incidente é registrado com o que se sabe. Os prazos de comunicação correm a partir do dia em que o controlador tomou conhecimento.",
+          "assessed": "Se o incidente pode acarretar risco ou dano relevante às pessoas afetadas, e por quê.",
+          "communicated": "Com risco relevante, a autoridade e as pessoas afetadas são comunicadas dentro dos prazos.",
+          "closed": "Encerrado depois de feitas todas as comunicações devidas. O registro é mantido pelo prazo que a lei exige."
+        }
+      }
+    }
+  }
+}

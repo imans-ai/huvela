@@ -1,0 +1,20 @@
+{
+  "huvela": { "climate": { "journeys": {
+    "series": "Série por marcos",
+    "trigger": "Evento do ciclo de trabalho",
+    "releases": "Resultados das pesquisas de integração e desligamento",
+    "triggers": { "onboarding": "Nova contratação", "exit": "Desligamento", "job_change": "Mudança de cargo", "returned": "Retorno de afastamento", "training": "Treinamento concluído" },
+    "templates": {
+      "onboarding": { "name": "Pesquisa de integração", "description": "Opiniões anônimas aos 30, 60 e 90 dias." },
+      "exit": { "name": "Pesquisa anônima de desligamento", "description": "Resultados de toda a organização publicados por período, separados da conversa de desligamento." }
+    },
+    "privacy": "Registros de convite e elegibilidade para pesquisas por marcos"
+  }, "errors": {
+    "journey_window_automatic": "Os períodos da série por marcos são encerrados automaticamente.",
+    "journey_trigger_locked": "O evento disparador não pode ser alterado após a criação da série.",
+    "series_kind": "Os eventos abrem os períodos da série por marcos.",
+    "journey_trigger_unknown": "Escolha um evento disparador registrado.",
+    "journey_survey_required": "Escolha uma pesquisa por marcos publicada.",
+    "journey_occurrence_key": "Informe uma referência de evento válida."
+  } } }
+}

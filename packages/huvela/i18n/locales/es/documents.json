@@ -1,0 +1,162 @@
+{
+  "huvela": {
+    "documents": {
+      "permissions": {
+        "view": "Ver documentos de personas",
+        "manage": "Gestionar documentos (guardar, revisar, solicitar)"
+      },
+      "nav": {
+        "mine": "Mis documentos"
+      },
+      "catalog": {
+        "document_type": "Tipos de documento"
+      },
+      "entity": "Documento",
+      "types": {
+        "payslip": "Recibo de nómina (holerite)",
+        "assets_responsibility_term": "Acuerdo de responsabilidad por equipos",
+        "employment_contract": "Contrato de trabajo",
+        "contract_amendment": "Adenda al contrato",
+        "proof_of_address": "Comprobante de domicilio",
+        "education_certificate": "Certificado de estudios",
+        "training_certificate": "Certificado de formación",
+        "medical_certificate": "Certificado de salud laboral (atestado de saúde ocupacional, ASO)",
+        "policy": "Política documental",
+        "generated_letter": "Documento generado",
+        "other": "Otro documento",
+        "identity_document": "Documento de identidad",
+        "work_permit": "Permiso de trabajo",
+        "internship_agreement": "Convenio de prácticas",
+        "service_contract": "Contrato de prestación de servicios",
+        "signed_copy": "Copia firmada (escaneada)",
+        "intranet_attachment": "Adjunto de la intranet",
+        "profile_photo": "Foto de perfil",
+        "sick_note": "Certificado médico (atestado médico)",
+        "library_item": "Elemento de la biblioteca"
+      },
+      "privacy": {
+        "document": "Conservación de los documentos de la relación laboral: contratos, certificados y comprobantes que entregan las personas, con sus versiones y solicitudes"
+      },
+      "notifications": {
+        "requested": {
+          "label": "Se te solicitó un documento",
+          "description": "Cuando se te solicita un documento, con la fecha de entrega.",
+          "title": "Se te solicitó un documento",
+          "body": "Súbelo antes del {dueOn} en Mis documentos."
+        }
+      },
+      "states": {
+        "draft": "Pendiente de revisión",
+        "issued": "Emitido"
+      },
+      "version_states": {
+        "draft": "Borrador",
+        "issued": "Emitida",
+        "rejected": "Rechazada"
+      },
+      "request_states": {
+        "open": "Te espera",
+        "submitted": "En revisión",
+        "fulfilled": "Recibido",
+        "cancelled": "Cancelada",
+        "overdue": "Atrasada"
+      },
+      "expiry": {
+        "none": "Sin vencimiento",
+        "valid": "Válido hasta el {date}",
+        "expiring": "Vence el {date}",
+        "expired": "Venció el {date}"
+      },
+      "errors": {
+        "file_empty": "El archivo {file} está vacío.",
+        "file_too_large": "El archivo {file} pesa más de 5 MB.",
+        "file_unsupported_type": "El archivo {file} no es PDF, PNG, JPEG ni WebP.",
+        "file_not_base64": "No se pudo leer el archivo {file}. Vuelve a elegirlo.",
+        "draft_pending": "Este documento ya tiene una versión pendiente de revisión. Emítela o recházala antes.",
+        "reason_required": "Indica por qué esta versión sustituye a la emitida.",
+        "reason_not_expected": "La primera versión no sustituye a ninguna, así que no lleva motivo.",
+        "version_not_draft": "Esta versión ya fue emitida o rechazada.",
+        "request_closed": "Esta solicitud ya no espera ningún documento.",
+        "subject_required": "Elige de quién son los documentos que se muestran.",
+        "unknown_relationship": "Esa relación laboral no existe.",
+        "relationship_of_another_person": "Esa relación laboral es de otra persona.",
+        "relationship_of_another_entity": "Esa relación laboral es de otra entidad legal.",
+        "legal_entity_required": "Elige la entidad legal del documento.",
+        "person_required": "Elige la persona a quien pedir el documento.",
+        "due_not_covered": "El calendario no se conoce después del {coverageUntil}, así que no se puede calcular el plazo.",
+        "not_linked": "Su cuenta no está vinculada a una persona, así que no se puede guardar el documento a su nombre.",
+        "no_employment": "No tiene un vínculo laboral vigente para guardar el documento.",
+        "write_only": "Este archivo se envió sin acceso de lectura para quien lo envió, por eso esa persona no puede abrirlo.",
+        "clinical_review_pending": "Antes de emitir este documento, confirme que el archivo no tiene contenido clínico o márquelo como clínico.",
+        "clinical_review_not_pending": "Este documento no está esperando una revisión de contenido clínico.",
+        "already_clinical": "Este documento ya está clasificado como dato de salud clínico.",
+        "delegated_subject": "Este documento pertenece a un registro cuya área decide quién lo lee, por eso no se puede marcar aquí.",
+        "file_rendition_not_image": "La vista previa {file} debe ser una imagen PNG, JPEG o WebP.",
+        "type_class_mismatch": "Un documento de este tipo solo guarda la clase de datos de su tipo.",
+        "subject_not_delegated": "Este registro no acepta adjuntos guardados aparte.",
+        "type_class_required": "Este tipo de documento no tiene una clase de datos propia.",
+        "too_many_links": "Pide como máximo {limit} archivos a la vez."
+      },
+      "upload": {
+        "title_request": "Enviar el documento solicitado",
+        "title_version": "Nueva versión",
+        "intro_request": "RR. HH. revisa tu archivo antes de darlo por recibido.",
+        "intro_version": "Una nueva versión conserva las anteriores. Cuando ya se emitió una versión, indica por qué esta la sustituye.",
+        "submit": "Subir",
+        "file": "Archivo",
+        "file_help": "PDF, PNG, JPEG o WebP, hasta 5 MB.",
+        "drop": "Suelta el archivo aquí o elígelo",
+        "drop_help": "Un archivo",
+        "document_title": "Título (opcional)",
+        "reason": "Motivo",
+        "reason_help": "Obligatorio cuando esta versión sustituye a una emitida.",
+        "expires_on": "Vencimiento (opcional)",
+        "expires_on_help": "Cuándo deja de valer el documento, si deja de valer.",
+        "no_file": "Elige un archivo para subir.",
+        "too_large": "El archivo pesa más de 5 MB.",
+        "title_own": "Enviar un documento",
+        "intro_own": "RR. HH. revisa su archivo antes de guardarlo como documento suyo.",
+        "type": "Tipo de documento"
+      },
+      "viewer": {
+        "crumb": "Documento",
+        "versions": "Versiones",
+        "version": "Versión {number}",
+        "reason": "Por qué sustituyó a la versión anterior: {reason}",
+        "rejected": "Rechazada: {reason}",
+        "download": "Descargar",
+        "view": "Abrir",
+        "not_found": {
+          "title": "Documento no encontrado",
+          "description": "No existe o no es tuyo."
+        },
+        "back": "Volver a mis documentos"
+      },
+      "list": {
+        "empty": {
+          "title": "Todavía no hay documentos",
+          "description": "Aquí aparecen los documentos guardados sobre esta persona."
+        },
+        "version": "Versión {number}"
+      },
+      "mine": {
+        "empty": {
+          "title": "Todavía no hay documentos",
+          "description": "Aquí aparecen los documentos que RR. HH. guarda sobre ti y los que te pide."
+        },
+        "unlinked": {
+          "title": "Tu cuenta no está vinculada a una persona",
+          "description": "Tus documentos aparecen aquí cuando RR. HH. vincule tu cuenta a tu ficha."
+        },
+        "requests": "Solicitados a ti",
+        "due": "Plazo: {date}",
+        "upload": "Subir",
+        "documents": "Tus documentos",
+        "no_documents": "Todavía no hay documentos guardados sobre ti.",
+        "in_review": "una nueva versión está en revisión",
+        "upload_own": "Enviar documento",
+        "sent": "Documento enviado. Aparece aquí hasta que RR. HH. lo revise."
+      }
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "huvela": {
+    "intranet": {
+      "publications": {
+        "catalogs": {
+          "category": "Announcement category"
+        },
+        "categories": {
+          "general": "General",
+          "people": "People",
+          "benefits": "Benefits",
+          "safety": "Safety",
+          "operations": "Operations",
+          "event": "Event"
+        },
+        "profiles": {
+          "communicator": "Communicator"
+        },
+        "privacy": {
+          "official_communication": "Official communication: announcements, their versions and languages, and who wrote them"
+        },
+        "review": {
+          "request_type": "Announcement review",
+          "stage": "Communication team"
+        },
+        "notifications": {
+          "important": {
+            "label": "Important announcements",
+            "title": "Important: {title}",
+            "body": "Published by {issuer}."
+          }
+        },
+        "byline": {
+          "colleague": "a colleague"
+        },
+        "locales": {
+          "en": "English",
+          "pt-br": "Brazilian Portuguese",
+          "es": "Spanish"
+        },
+        "priorities": {
+          "normal": "Normal",
+          "normal_help": "Appears in the feed and on the Official list.",
+          "important": "Important",
+          "important_help": "A notice that cannot be muted, the Home banner and a possible pin. It passes review by another communicator."
+        },
+        "lifecycles": {
+          "draft": "Draft",
+          "in_review": "In review",
+          "scheduled": "Scheduled",
+          "published": "Published",
+          "archived": "Withdrawn"
+        },
+        "issuer_kinds": {
+          "organization": "The whole group",
+          "legal_entity": "Company",
+          "establishment": "Site",
+          "unit": "Unit"
+        },
+        "change_kinds": {
+          "material": "Material change",
+          "material_help": "Readers are told it changed.",
+          "minor": "Correction",
+          "minor_help": "A small fix: readers see that versions exist."
+        },
+        "warnings": {
+          "audience_size": "It reaches {count} people today. Check the audience before publishing.",
+          "outside_working_hours": "It publishes outside working hours (before 8:00, after 18:00 or at a weekend).",
+          "collision": "{count} other announcements for the same audience publish that day.",
+          "outside_space": "{count} people its audience reaches are outside this Space and will not see it (such as agency staff outside the Company Space).",
+          "missing_variant": "It reaches people in {countries} countries and is written in one language only.",
+          "fewer_than_three": "It asks for a read confirmation and addresses fewer than three people: it cannot be published. Use a Document with an acceptance instead.",
+          "needs_policy_document": "It asks for a read confirmation about safety or people. Does it need a legal acknowledgement? Then link a Policy Document.",
+          "missing_alternative_text": "Images without a description: {count}. Say what each image shows, for readers who cannot see it."
+        },
+        "fields": {
+          "space": "Space",
+          "issuer": "In the name of",
+          "issuer_kind": "Speaks for",
+          "issuer_name": "Name shown",
+          "review_all": "Every announcement passes review",
+          "category": "Category",
+          "priority": "Priority",
+          "title": "Title",
+          "body": "Text",
+          "authoritative": "Language that prevails",
+          "expires_at": "Expires",
+          "publish_at": "Publish at",
+          "pinned_until": "Pinned until",
+          "reason": "Reason",
+          "change_kind": "What changed",
+          "change_note": "Note on the change"
+        },
+        "editor": {
+          "description": "Write an official announcement. Saving keeps a draft; you publish it from its page.",
+          "where": "Where and in whose name",
+          "what": "What it says",
+          "who": "Who it is for",
+          "when": "Until when",
+          "space_help": "An announcement stays in its Space; it never moves.",
+          "allow_comments": "Allow comments",
+          "allow_comments_help": "Readers can comment and attach images or PDF files. Closing comments keeps existing comments visible.",
+          "in_space": "Space: {space}",
+          "issuer_help": "The byline shows it with your name. You speak only for those your access covers.",
+          "unit_issuer": "As the owner of this Space, you speak in the name of its unit.",
+          "remove_language": "Remove this language",
+          "add_language": "Add {language}",
+          "authoritative_help": "Readers whose language has no text get this one, with a note.",
+          "expires_help": "After this it leaves the feed and stays on the Official list for 24 months.",
+          "save": "Save",
+          "create": "Save draft",
+          "open_reader": "See as a reader"
+        },
+        "audience": {
+          "keep": "Keep the current audience",
+          "default": "The default of who it speaks for (a company: its people)",
+          "everyone": "Everyone in the Space",
+          "custom": "Choose by criteria",
+          "change": "Change the audience",
+          "empty": "Choose at least one criterion or person.",
+          "never_authorises": "An audience only addresses people; it never opens a Space to someone outside it."
+        },
+        "issuer_form": {
+          "title": "New name to speak for",
+          "create": "Create",
+          "intro": "Choose the group, a company, a site or a unit your access covers.",
+          "name_help": "As readers will see it in the byline.",
+          "review_all_help": "Important announcements always pass review; this extends it to all of them."
+        },
+        "actions": {
+          "state": "State",
+          "approved": "Approved",
+          "in_review": "In review",
+          "review_required": "Needs review",
+          "version_line": "Version {current}; readers see version {published}.",
+          "scheduled_for": "Scheduled for {date}.",
+          "withdrawn_because": "Withdrawn: {reason}",
+          "before": "Before publishing",
+          "addressed": "It addresses nobody today. | It addresses {count} person today. | It addresses {count} people today.",
+          "acknowledge": "Mark each warning you read:",
+          "no_warnings": "No warnings.",
+          "publish_at_help": "Empty: now. A scheduled announcement that still needs review waits.",
+          "submit": "Send to review",
+          "publish_now": "Publish now",
+          "schedule": "Schedule",
+          "pin": "Pin",
+          "pin_help": "Up to 30 days, and no later than the expiry. Three pins per Space at most.",
+          "pin_save": "Pin",
+          "unpin": "Unpin",
+          "withdraw": "Withdraw",
+          "withdraw_intro": "A withdrawn announcement leaves every list. Say why, for the record."
+        },
+        "reader": {
+          "questions": "Questions about this announcement?",
+          "byline": "Published by {issuer}",
+          "fallback": "Shown in {language}: there is no text in your language.",
+          "expires_on": "Expires on {date}.",
+          "expired_on": "Expired on {date}; kept on the Official list.",
+          "versions": "Versions",
+          "version_line": "Version {number}, {date}",
+          "edit": "Edit",
+          "not_found_title": "Announcement not found",
+          "not_found_description": "It was withdrawn, expired, or is not addressed to you.",
+          "opening": "Opening the announcement…"
+        },
+        "planning": {
+          "when": "When",
+          "state": "State",
+          "collision": "Same audience that day",
+          "empty_title": "Nothing planned",
+          "empty_description": "Announcements you speak for appear here when they are in review, scheduled, published or expiring."
+        },
+        "errors": {
+          "child_image_authorization_required": "Record the guardian authorization reference or link its Document.",
+          "image_authorization_required": "Confirm that authorization is on file for the people shown.",
+          "image_authorization_reference_too_long": "Use at most 500 characters for the authorization reference.",
+          "remove_child_images_first": "Remove the previously flagged images before clearing the children flag.",
+          "issuer_not_covered": "Your access does not cover this company, site or unit, so you cannot speak in its name.",
+          "not_space_owner": "Only the owner of this Space, or the communication team, announces here.",
+          "not_author": "Only its author may do this.",
+          "already_approved": "This version is already approved.",
+          "already_published": "This version is already published.",
+          "audience_required": "Choose who belongs: a unit or an audience.",
+          "authoritative_variant_missing": "The language that prevails must be one of the texts.",
+          "body_required": "Write the text.",
+          "body_too_long": "The text is too long (at most {max} characters).",
+          "duplicate_locale": "This language is there twice.",
+          "expiry_in_past": "The expiry must be in the future.",
+          "expiry_before_publication": "It would expire before it publishes.",
+          "schedule_in_past": "Choose a time from now on.",
+          "invalid_cursor": "This page of the feed is no longer valid. Reload it.",
+          "issuer_ended": "No one speaks in this name any more.",
+          "issuer_exists": "This name to speak for already exists.",
+          "issuer_fixed_once_published": "A published announcement keeps the name it speaks in.",
+          "issuer_reference_fixed": "What an Issuer speaks for cannot change.",
+          "issuer_required": "Choose in whose name it speaks.",
+          "name_required": "Write a name.",
+          "name_too_long": "The name is too long.",
+          "description_too_long": "The description is too long.",
+          "no_reviewer": "Nobody can review this announcement.",
+          "organization_has_no_reference": "The whole group needs no company, site or unit.",
+          "publication_withdrawn": "This announcement was withdrawn.",
+          "reason_required": "Say why.",
+          "reference_required": "Choose the company, site or unit.",
+          "review_pending": "It needs an approved review before it publishes. Send it to review or schedule it.",
+          "space_archived": "This Space is archived.",
+          "space_built_in": "The Company Space cannot be edited.",
+          "space_fixed": "An announcement never moves to another Space.",
+          "space_not_supported": "Announcements go to the Company Space or a Space bound to a unit or site.",
+          "title_required": "Write a title.",
+          "title_too_long": "The title is too long (at most {max} characters).",
+          "too_many_pins": "This Space already has {max} pins.",
+          "pin_not_important": "Only important announcements may be pinned.",
+          "pin_not_published": "Only a published announcement may be pinned.",
+          "pin_in_past": "Choose an end in the future.",
+          "pin_too_long": "A pin lasts 30 days at most, and ends by the expiry.",
+          "unacknowledged_warnings": "Mark the warnings you read before publishing: {codes}.",
+          "unknown_category": "Choose a category of the list.",
+          "unknown_locale": "This language is not offered.",
+          "unknown_unit": "This unit does not exist.",
+          "unknown_legal_entity": "This company does not exist.",
+          "unknown_establishment": "This site does not exist.",
+          "variant_required": "Write the text in at least one language.",
+          "too_many_attachments": "Attach at most {max} files.",
+          "attachment_unknown": "This attachment is not part of this publication.",
+          "attachment_unsupported_file": "The file {file} cannot be attached: use JPEG, PNG or WebP images, or PDF.",
+          "attachment_image_unreadable": "The image {file} could not be read.",
+          "attachment_image_too_large": "The image {file} is too large. Make it smaller and send it again.",
+          "attachment_location_metadata": "The image {file} still holds the place where it was taken. Send it through the form, which removes it.",
+          "attachment_renditions_required": "The image {file} arrived without its display versions. Send it through the form.",
+          "attachment_renditions_for_images": "Only images have display versions.",
+          "attachment_rendition_too_large": "A display version of the image {file} is too large.",
+          "attachment_alt_text_too_long": "Describe the image in at most {max} characters.",
+          "alt_text_too_long": "Describe the image in at most {max} characters.",
+          "attachment_no_legal_entity": "The attachments could not be kept: whoever publishes has no relationship with any company.",
+          "too_many_links": "Ask for at most {max} files at a time."
+        },
+        "image_policy": {
+          "identifiable": "Images show identifiable people",
+          "children": "Images show identifiable children",
+          "children_help": "Requires guardian authorization and editorial review. This announcement is excluded from Notice Screens and printable notices. Its images are retained for 12 months, subject to legal hold.",
+          "authorized": "I confirm that authorization for this official use is on file",
+          "reference": "Authorization reference",
+          "document_id": "Authorization Document ID (optional)",
+          "object": "Object to the use of my image",
+          "object_named": "Object to the use of my image: {name}",
+          "object_help": "Tell moderators which image or personal data you object to. Your name is not shared with the author.",
+          "sensitive_text": "This text may disclose someone's health information. Do they agree to share it?"
+        },
+        "attachments": {
+          "title": "Images and files",
+          "editor_help": "Images show as a gallery below the text. Say what each one shows, for readers who cannot see it.",
+          "add": "Add images or files",
+          "kinds_help": "JPEG, PNG or WebP images and PDF files, up to {max} at a time. Photos are prepared on your device, without the place where they were taken.",
+          "colleagues_notice": "Post photos of colleagues only with their agreement. Do not post images of identifiable children.",
+          "alt_text": "What the image shows",
+          "alt_text_help": "Optional. It helps readers who cannot see the image.",
+          "alt_text_required": "Required on official announcements, for readers who cannot see the image.",
+          "move_up": "Move up",
+          "move_down": "Move down",
+          "remove": "Remove",
+          "too_many": "At most {max} attachments fit.",
+          "refused": {
+            "unsupported": "The file {file} cannot be attached: use JPEG, PNG or WebP images, or PDF.",
+            "too_large": "The file {file} is over 5 MB.",
+            "unreadable": "The image {file} could not be read."
+          },
+          "gallery": "Images",
+          "open_image": "Open image: {name}",
+          "image_position": "Image {current} of {total}",
+          "previous_image": "Previous image",
+          "next_image": "Next image",
+          "unavailable": "This image is no longer available to you.",
+          "more_images": "One more image | {count} more images",
+          "files_count": "No files | One file attached | {count} files attached",
+          "download": "Download",
+          "download_failed": "The file could not be downloaded. Try again."
+        }
+      }
+    }
+  }
+}

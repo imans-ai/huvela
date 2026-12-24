@@ -1,0 +1,159 @@
+{
+  "huvela": {
+    "pay": {
+      "authorisations": {
+        "privacy": {
+          "authorisations": "Deduction authorisations, their legal basis and payees",
+          "oppositions": "Oppositions to contributions set by a collective clause"
+        },
+        "bases": {
+          "law": "By law",
+          "court_order": "Court order",
+          "individual_authorisation": "Worker's authorisation",
+          "plan_adhesion": "Plan adhesion",
+          "collective_clause": "Collective clause",
+          "proven_advance": "Proven advance",
+          "government_instruction": "Government instruction"
+        },
+        "basis_help": {
+          "law": "A deduction the law imposes; no document to keep.",
+          "court_order": "The court letter and the case number; the beneficiary receives the money.",
+          "individual_authorisation": "The authorisation the worker signed, with the limit they agreed to.",
+          "plan_adhesion": "The adhesion form of a plan (health, pension).",
+          "collective_clause": "The approved clause of the collective agreement.",
+          "proven_advance": "The proof of the advance, with the limit to deduct.",
+          "government_instruction": "The government's instruction (payroll-deducted credit) and the contract number."
+        },
+        "limits": {
+          "none": "No limit",
+          "amount": "Maximum amount",
+          "rate": "Maximum percentage",
+          "set_off_cap": "Set-off cap"
+        },
+        "states": {
+          "active": "Active",
+          "revoked": "Revoked",
+          "opposed": "Opposed",
+          "expired": "Expired",
+          "not_yet": "Not yet in force"
+        },
+        "channels": {
+          "in_person": "In person",
+          "letter": "Letter",
+          "email": "Email",
+          "union": "Through the union",
+          "huvela": "In Huvela",
+          "other": "Other"
+        },
+        "list": {
+          "intro": "The legal basis of each deduction, with its state today, its validity, its limit and who receives the money.",
+          "person": "Person",
+          "basis": "Legal basis",
+          "validity": "Validity",
+          "limit": "Limit",
+          "limit_amount": "Up to {amount}",
+          "limit_rate": "Up to {percent}%",
+          "payee": "Payee",
+          "payee_missing": "Payee missing: deductions held",
+          "state": "State",
+          "from": "Since {date}",
+          "valid_between": "{from} to {to}",
+          "empty_title": "No deduction authorisations",
+          "empty_description": "Record the legal basis before starting a recurring deduction."
+        },
+        "form": {
+          "open": "Record an authorisation",
+          "title": "Record a deduction authorisation",
+          "intro": "No deduction without a legal basis: the form asks for what the chosen basis needs.",
+          "person": "Person",
+          "person_first": "Choose the person first.",
+          "basis": "Legal basis",
+          "evidence": "Evidence document",
+          "evidence_help": "A document of the person already stored in Huvela; upload it from the person's record if it is not there yet.",
+          "pick_document": "Choose a document",
+          "no_documents": "No documents of the person",
+          "agreement": "Collective agreement",
+          "clause": "Clause",
+          "pick_clause": "Choose an approved clause",
+          "reference": "Case or contract number",
+          "reference_help": "As it appears on the letter or instruction.",
+          "limit": "Limit",
+          "limit_required": "This basis needs a limit.",
+          "limit_amount": "Maximum amount",
+          "limit_percent": "Maximum percentage",
+          "valid_from": "Valid from",
+          "valid_until": "Valid until",
+          "note": "Note",
+          "submit": "Record"
+        },
+        "revoke": {
+          "open": "Revoke",
+          "open_named": "Revoke the authorisation of {name}",
+          "title": "Revoke the authorisation",
+          "intro": "{basis}. The deductions resting on it stop on the day chosen.",
+          "from": "From",
+          "reason": "Reason",
+          "submit": "Revoke"
+        },
+        "payee": {
+          "open": "Payee",
+          "open_named": "Payee of the authorisation of {name}",
+          "title": "Payee of the deduction",
+          "intro": "{basis}. Until there is a payee, the deductions are held.",
+          "name": "Name",
+          "identifier": "Tax identifier",
+          "identifier_help": "Optional.",
+          "submit": "Save the payee"
+        },
+        "opposition": {
+          "open": "Record an opposition",
+          "title": "Record an opposition",
+          "intro": "One step, no approval: the clause's deductions stop on the day the opposition was received.",
+          "list_intro": "Who opposed a collective clause's contribution, when and how. Protected data.",
+          "received_on": "Received on",
+          "channel": "Channel",
+          "submit": "Record",
+          "in_force": "In force",
+          "withdrawn_on": "Withdrawn on {date}",
+          "withdraw_open": "Record its withdrawal",
+          "withdraw_named": "Record the withdrawal of the opposition of {name}",
+          "withdraw_title": "Withdrawal of the opposition",
+          "withdraw_intro": "A withdrawal is a second record; nothing is charged back.",
+          "withdraw_submit": "Record the withdrawal",
+          "empty_title": "No oppositions",
+          "empty_description": "Oppositions HR received or the worker recorded appear here."
+        },
+        "mine": {
+          "title": "Authorised deductions",
+          "description": "The legal basis of each deduction from your pay.",
+          "paid_to": "Paid to: {name}",
+          "oppositions": "My oppositions",
+          "opposed_on": "Opposition received on {date}"
+        },
+        "errors": {
+          "agreement_required": "Choose the collective agreement.",
+          "already_opposed": "There is already an opposition in force to this clause.",
+          "already_withdrawn": "This opposition was already withdrawn.",
+          "before_opposition": "The withdrawal cannot be before the opposition.",
+          "before_start": "The date is before the authorisation starts.",
+          "clause_not_approved": "The clause has no approved version.",
+          "not_active": "The authorisation is not active.",
+          "opposed": "There is an opposition in force to this clause: no new deduction.",
+          "payee_name": "Enter the payee's name.",
+          "payee_not_for_basis": "This legal basis pays nobody else.",
+          "reason_required": "Enter the reason.",
+          "basis_required": "Choose the legal basis.",
+          "evidence_required": "This basis needs its evidence document.",
+          "clause_required": "Choose the clause.",
+          "clause_not_for_basis": "Only the collective clause basis takes a clause.",
+          "reference_required": "Enter the case or contract number.",
+          "limit_kind": "Choose the kind of limit.",
+          "limit_required": "This basis needs a limit.",
+          "limit_amount": "Enter a maximum amount greater than zero.",
+          "limit_rate": "Enter a maximum percentage between 0 and 100.",
+          "validity": "The end of validity must be after its start."
+        }
+      }
+    }
+  }
+}

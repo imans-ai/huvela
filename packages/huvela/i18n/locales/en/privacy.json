@@ -1,0 +1,65 @@
+{
+  "huvela": {
+    "privacy": {
+      "permissions": {
+        "view": "View the processing record, Legal Holds and disposal batches",
+        "manage": "Manage the processing record and export a person's data",
+        "disposal_approve": "Approve the disposal of personal data",
+        "holds_manage": "Place and lift Legal Holds",
+        "restricted_view": "Read retained-restricted records, with a reason"
+      },
+      "privacy": {
+        "governance": "Privacy governance: retention, Legal Holds and disposal of personal data, kept to prove what was disposed of, when and why."
+      },
+      "retention_states": {
+        "active": "Active",
+        "retained_restricted": "Retained, restricted",
+        "disposed": "Disposed of"
+      },
+      "disposal_batch_states": {
+        "proposed": "Proposed",
+        "approved": "Approved",
+        "executed": "Executed"
+      },
+      "disposal_outcomes": {
+        "pending": "Pending",
+        "disposed": "Disposed of",
+        "held": "Kept by a Legal Hold",
+        "deferred": "No longer due",
+        "no_handler": "Nothing can erase it"
+      },
+      "legal_bases": {
+        "consent": "Consent",
+        "contract": "Performance of a contract",
+        "legal_obligation": "Legal or regulatory obligation",
+        "legitimate_interest": "Legitimate interest",
+        "exercise_of_rights": "Exercise of rights in proceedings",
+        "vital_interest": "Protection of life",
+        "health_protection": "Protection of health",
+        "credit_protection": "Protection of credit",
+        "fraud_prevention": "Fraud prevention and security",
+        "public_interest": "Public administration",
+        "research": "Research"
+      },
+      "errors": {
+        "reason_required": "Give a reason.",
+        "unknown_activity": "No module declares this processing activity.",
+        "below_minimum": "The retention period cannot be shorter than the legal minimum of {minimum} months.",
+        "not_whole_months": "Give the retention period in whole months.",
+        "already_disposed": "This record has already been disposed of.",
+        "hold_already_lifted": "This Legal Hold has already been lifted.",
+        "batch_not_proposed": "Only a proposed batch can be approved.",
+        "batch_not_approved": "Only an approved batch can be executed.",
+        "unknown_instance_kind": "No module registered this kind of record instance.",
+        "nothing_to_confirm": "This activity has no retention period to confirm: its records are retained without end.",
+        "not_counted_in_statistics": "This activity does not count its records in statistics.",
+        "objected_to_statistics": "This Person objected to being counted in statistics.",
+        "unknown_item_clock": "No module registered this retention clock.",
+        "wrong_item_kind": "This retention clock is for another kind of item.",
+        "unknown_trigger": "This retention clock has no such trigger.",
+        "item_not_tracked": "This item has no retention clock yet.",
+        "item_clock_ended": "The retention of this item has already ended."
+      }
+    }
+  }
+}

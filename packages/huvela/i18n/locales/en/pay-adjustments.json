@@ -1,0 +1,232 @@
+{
+  "huvela": {
+    "pay": {
+      "adjustments": {
+        "parameters": {
+          "readjustment_rate": "Pay readjustment (rate)",
+          "readjustment_fixed_amount": "Pay readjustment (fixed amount)",
+          "readjustment_ceiling": "Readjustment ceiling",
+          "readjustment_proportionality": "Proportionality for hires after the data-base (data-base)",
+          "readjustment_offsets_prior_raises": "Offsets earlier raises"
+        },
+        "ports": {
+          "adjustment": "Collective adjustment"
+        },
+        "request_type": "Collective adjustment",
+        "stages": {
+          "hr": "HR",
+          "payroll_approver": "Payroll approver"
+        },
+        "privacy": {
+          "collective_adjustments": "Collective adjustments of base pay a collective agreement requires"
+        },
+        "errors": {
+          "clause_not_approved": "This clause version is not approved yet.",
+          "clause_not_readjustment": "This clause does not set a pay readjustment.",
+          "clause_narrative": "The clause is text only: record its rate or amount before planning.",
+          "outside_scope": "The agreement does not cover this legal entity.",
+          "already_planned": "An adjustment of this clause already exists for this legal entity.",
+          "not_editable": "This adjustment can no longer be changed.",
+          "note_required": "Write why you revise the row.",
+          "not_covered": "The agreement does not apply to this person: that is decided on applicability, not here.",
+          "amount_required": "Enter the new amount.",
+          "amount_invalid": "Enter the amount as a number, such as 3150.00.",
+          "below_current": "A readjustment never lowers the base pay in force.",
+          "not_previewed": "Preview the adjustment before you submit it.",
+          "rows_need_review": "Some rows still need review.",
+          "nothing_to_apply": "There is no row to apply.",
+          "rows_stale": "The base pay of {count} person(s) changed since planning: preview again.",
+          "not_coverable": "Nobody can approve this adjustment for the whole legal entity: check the HR and payroll grants.",
+          "not_withdrawable": "An applied or withdrawn adjustment cannot be withdrawn.",
+          "reason_required": "Write the reason.",
+          "no_base_pay": "Someone has no base pay on the data-base.",
+          "from_required": "Enter from when.",
+          "from_before_lapse": "The date cannot be before the agreement ended.",
+          "review_required": "Enter when to review it.",
+          "review_before_lapse": "The review cannot be before the agreement ended."
+        },
+        "explanation": {
+          "base": "Base pay of {amount} in force since {date}.",
+          "rate": "Readjustment of {rate}% from the clause.",
+          "band": "Band up to {upTo}: readjustment of {rate}%.",
+          "band_above": "Band above {above}: readjustment of {rate}%.",
+          "fixed": "Fixed increase of {amount}.",
+          "fixed_minimum": "Least increase of {amount}.",
+          "proportional": "Hired in {month}, after the previous data-base: {share}% of the readjustment.",
+          "ceiling": "Capped at the ceiling of {amount}.",
+          "offset": "{amount} of raises since the previous data-base offset.",
+          "increase": "Increase applied: {amount}.",
+          "absorbed": "A compensable raise of {amount} on {date} absorbs part of the readjustment.",
+          "leaver": "Left on {date}: the differences go to payroll, with no movement."
+        },
+        "reasons": {
+          "not_covered": "The agreement does not apply to this person (applicability decision).",
+          "no_base_pay": "No base pay on the data-base.",
+          "no_amount": "Pay with no base amount (variable only).",
+          "rate_unreadable": "The clause's rate could not be read.",
+          "band_needs_monthly": "Salary bands apply to monthly pay; this is paid in another unit.",
+          "bands_overlap": "The clause's bands overlap.",
+          "no_band": "No band of the clause covers this salary.",
+          "proportionality_missing": "Hired after the previous data-base and the agreement states no share.",
+          "proportionality_row_missing": "The agreement states no share for the month of hire.",
+          "proportionality_overlap": "The agreement states two shares for the month of hire.",
+          "fixed_needs_monthly": "The fixed amount applies to monthly pay; this is paid in another unit.",
+          "ceiling_needs_monthly": "The ceiling applies to monthly pay; this is paid in another unit.",
+          "currency_mismatch": "The clause's amount is in another currency.",
+          "no_increase_term": "The clause states neither a rate nor an amount.",
+          "unit_changed": "The pay unit changed after the data-base.",
+          "stale": "Base pay changed since planning: revise the row.",
+          "refused_at_apply": "This row's movement was refused when applying: revise the row.",
+          "excluded_on_revision": "Excluded on revision.",
+          "returned": "The approval returned the adjustment for changes.",
+          "below_floor": "The new amount is below the floor that applies.",
+          "decrease_needs_reason": "The new amount would lower base pay.",
+          "pay_schedule_inactive": "The pay schedule is not in use on the data-base.",
+          "pay_unit_not_allowed": "The pay unit is not allowed on the data-base.",
+          "amount_format": "The new amount is not a valid number.",
+          "currency": "The amount is not in the legal entity's currency.",
+          "refused": "This row's movement would be refused."
+        },
+        "states": {
+          "draft": "Draft",
+          "previewed": "Previewed",
+          "pending": "Being approved",
+          "applied": "Applied",
+          "withdrawn": "Withdrawn"
+        },
+        "row_states": {
+          "resolved": "Settled",
+          "needs_review": "Needs review",
+          "excluded": "Excluded"
+        },
+        "plan": {
+          "open": "Plan an adjustment",
+          "title": "Plan a collective adjustment",
+          "intro": "Choose the approved readjustment clause and the legal entity. One row is proposed per person; nothing applies before it is previewed, submitted and approved.",
+          "submit": "Plan",
+          "clause": "Readjustment clause",
+          "clause_help": "Only approved clauses with a rate or an amount are listed.",
+          "clause_option": "{agreement} — {clause} (from {date})",
+          "legal_entity": "Legal entity",
+          "all_planned": "Every legal entity of this clause has an adjustment already.",
+          "no_clauses": "No approved readjustment clause yet. Record it on the collective agreement."
+        },
+        "list": {
+          "intro": "Readjustments of collective agreements applied to base pay row by row, and the lapsed clauses waiting for a decision.",
+          "title": "Adjustment",
+          "effect_date": "Data-base",
+          "state": "State",
+          "rows": "Rows",
+          "counts": "{resolved} settled · {review} to review · {excluded} excluded",
+          "retroactive": "Retroactive",
+          "open": "Open",
+          "open_named": "Open {name}",
+          "empty_title": "No collective adjustments yet",
+          "empty_description": "Plan one from an approved readjustment clause of a collective agreement."
+        },
+        "lapsed": {
+          "title": "Lapsed clauses",
+          "description": "Typed clauses of agreements that ended with no successor. Base pay does not change; decide for each legal entity whether the clause continues as a policy, stops on a date or stays provisional until the next agreement.",
+          "clause": "Clause",
+          "legal_entity": "Legal entity",
+          "lapsed_on": "Lapsed on",
+          "decision": "Decision",
+          "waiting": "Waiting for a decision",
+          "decided_from": "{decision} from {date}",
+          "decided_review": "{decision}, review on {date}",
+          "decide": "Decide",
+          "change": "Change the decision",
+          "decide_named": "Decide {name}",
+          "empty_title": "No lapsed clauses",
+          "empty_description": "When an agreement ends with no successor, its floor clauses appear here for a decision.",
+          "decisions": {
+            "continue_as_policy": "Continue as a company policy",
+            "stop_from": "Stop from a date",
+            "provisional_pending_successor": "Keep provisionally until the next agreement"
+          },
+          "decision_help": {
+            "continue_as_policy": "Records the last value as a company policy from the date.",
+            "stop_from": "The clause stops holding from the date.",
+            "provisional_pending_successor": "The last value stays marked provisional until the review date."
+          },
+          "form_title": "Decide a lapsed clause",
+          "form_intro": "{agreement} — {clause}, at {entity}, lapsed on {date}.",
+          "submit": "Record the decision",
+          "from": "From",
+          "review_on": "Review on",
+          "note": "Note",
+          "contractual_warning": "A benefit continued as a policy may become part of the employment contract."
+        },
+        "row": {
+          "title": "Adjustment row",
+          "on_data_base": "On the data-base",
+          "interval_from": "From {date}",
+          "amount": "Base pay",
+          "hidden": "This row's amounts are outside your access.",
+          "hidden_short": "Hidden",
+          "how": "How it was worked out",
+          "before": "Before",
+          "after": "After",
+          "offsets": "Raises offset",
+          "offset_line": "{amount} on {date}",
+          "closed_periods": "No closed period | Touches one closed period | Touches {count} closed periods",
+          "note": "Note: {note}",
+          "leaver_title": "Left after the data-base",
+          "leaver_description": "The relationship ended on {date}. Applying records an impact on the closed periods and creates no movement."
+        },
+        "revise": {
+          "submit": "Save the revision",
+          "intro": "Set the amount on the data-base or exclude the row, always with the reason. Later intervals carry the same increase.",
+          "state": "Outcome",
+          "states": {
+            "resolved": "Apply with the amount below",
+            "excluded": "Exclude from the adjustment"
+          },
+          "amount": "New base pay on the data-base",
+          "amount_help": "In the legal entity's currency, never below the pay in force.",
+          "note": "Reason",
+          "note_help": "Kept with the row."
+        },
+        "withdraw": {
+          "title": "Withdraw the adjustment",
+          "submit": "Withdraw",
+          "intro": "{title} will not be applied; an approval in progress is cancelled.",
+          "reason": "Reason"
+        },
+        "detail": {
+          "lifecycle": "Where the adjustment stands",
+          "stages": {
+            "draft": "Planned",
+            "previewed": "Previewed",
+            "pending": "HR and payroll approve",
+            "applied": "Applied"
+          },
+          "person": "Person",
+          "row_state": "State",
+          "later": "After the data-base",
+          "preview": "Preview",
+          "submit": "Submit for approval",
+          "withdraw": "Withdraw",
+          "not_found": "This adjustment does not exist.",
+          "intro": "{entity} · data-base {date} (previous: {previous})",
+          "retroactive_title": "Retroactive adjustment",
+          "retroactive_description": "It holds from {date}: every interval of base pay since then is rebuilt and the periods already closed receive impacts for payroll.",
+          "review_first": "Nothing to review | Review one row before submitting | Review {count} rows before submitting",
+          "returned": "Returned for changes",
+          "applied": "Applied on {at}. | Applied on {at}; one leaver got an impact with no movement. | Applied on {at}; {leavers} leavers got an impact with no movement.",
+          "by_state": "Rows by state",
+          "hidden_rows": "No hidden rows | One row is outside your access | {count} rows are outside your access",
+          "rows": "Adjustment rows",
+          "leaver": "Left",
+          "revised": "Revised",
+          "later_count": "No later interval | Rebuilds one later interval | Rebuilds {count} later intervals",
+          "warnings": "No warnings | One warning | {count} warnings",
+          "revise": "Revise",
+          "explain": "See how",
+          "open_row": "Open the row of {name}",
+          "before_after": "Before {before} · after {after}"
+        }
+      }
+    }
+  }
+}

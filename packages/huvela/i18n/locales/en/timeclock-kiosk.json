@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "device_capabilities": { "punch": "Clock in and out" },
+      "capture": { "errors": { "invalid_zones": "Use distinct zone names and choose active work locations at this establishment." } },
+      "kiosk": {
+        "statement_purpose": "Make issued time statements available for acknowledgement at a kiosk.",
+        "errors": {
+          "kiosk_not_found": "No active kiosk with time-clock access was found.",
+          "kiosk_not_bound": "Ask your administrator to connect this kiosk to a time recorder.",
+          "invalid_tap_key": "This punch reference is invalid or belongs to a different mark.",
+          "relationship_unavailable": "This employment relationship is unavailable for punching. Try the browser or contact HR.",
+          "unsupported_headers": "Kiosk requests require a fresh PIN check. Retry using the kiosk controls."
+        }
+      }
+    }
+  }
+}

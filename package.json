@@ -1,0 +1,54 @@
+{
+  "name": "huvela",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@10.18.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter huvela-standalone dev",
+    "build": "pnpm --filter huvela-standalone build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "i18n:check": "node scripts/i18n-parity.mjs",
+    "shell:doctor": "imans-shell doctor --root node_modules/@imans/host",
+    "vendor:verify": "node scripts/verify-vendor.mjs",
+    "db:generate": "pnpm --filter @imans/huvela db:generate"
+  },
+  "pnpm": {
+    "overrides": {
+      "@imans/app-kit": "file:vendor/imans-app-kit-0.0.1.tgz",
+      "@imans/eslint-plugin-design": "file:vendor/imans-eslint-plugin-design-0.1.0.tgz",
+      "@imans/host": "file:vendor/imans-host-0.0.1.tgz",
+      "@imans/shell": "file:vendor/imans-shell-0.1.0.tgz",
+      "@imans/tokens": "file:vendor/imans-tokens-0.3.0.tgz",
+      "@internationalized/date": "^3.12.4",
+      "@intlify/core": "^11.4.22",
+      "@intlify/core-base": "^11.4.22",
+      "@intlify/shared": "^11.4.22",
+      "cross-spawn": "^7.1.1",
+      "drizzle-orm": "^0.45.2",
+      "node-forge": "^1.4.4",
+      "tar": "^8.0.2",
+      "terser": "^5.51.3",
+      "vue-i18n": "^11.4.22"
+    }
+  },
+  "devDependencies": {
+    "@imans/eslint-plugin-design": "0.1.0",
+    "@imans/host": "0.0.1",
+    "@imans/shell": "0.1.0",
+    "@nuxt/eslint-config": "catalog:",
+    "@types/node": "^22.20.1",
+    "@types/pg": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "vue-tsc": "catalog:"
+  },
+  "version": "0.1.0"
+}

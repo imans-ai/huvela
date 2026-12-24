@@ -1,0 +1,17 @@
+{
+  "huvela": { "services": {
+    "team": {
+      "title": "Serviços para a equipe", "status": "Chamados da sua equipe", "no_status": "Não há chamados com situação disponível para você.",
+      "count": "{count} chamado da equipe | {count} chamados da equipe", "away": "Enquanto eu estiver ausente",
+      "contacts": "Quem avisar", "contacts_help": "Peça a estas pessoas que procurem o RH.",
+      "preference": "Preferência de contato", "edit_contact": "Alterar preferência de contato", "method": "Como prefere o retorno", "note": "Observação opcional", "save": "Salvar",
+      "contact_help": "Diga ao RH como prefere receber o retorno. Se escolher sua liderança, o RH pode pedir que ela encaminhe você ao RH sem compartilhar o chamado.",
+      "agent_help": "Registre só o que a pessoa pediu. Não inclua informações sobre o chamado.",
+      "contact_purpose": "Lembrar como a pessoa prefere que o RH entre em contato.",
+      "methods": { "in_app": "Pelo Huvela", "in_person": "Pessoalmente", "phone": "Por telefone", "via_supervisor": "Pela liderança" },
+      "bulletin": { "info": "Informe do atendimento", "disruption": "Interrupção no atendimento", "title": "Informes do atendimento", "add": "Adicionar informe", "surface": "Onde aparece", "catalog": "Catálogo de serviços", "desk": "Central de atendimento", "service": "Um serviço", "key": "Código da central ou do serviço", "kind": "Tipo", "from": "Primeiro dia", "until": "Último dia", "text_pt-br": "Texto em português", "text_en": "Texto em inglês", "text_es": "Texto em espanhol", "audience_needed": "Escolha o público do informe." }
+    },
+    "offer": { "errors": { "bulletin_surface": "Escolha onde exibir o informe.", "bulletin_kind": "Escolha um tipo de informe.", "bulletin_period": "A data final deve ser igual ou posterior à data inicial.", "bulletin_text": "Escreva um informe de até 200 caracteres por idioma." } },
+    "desk": { "errors": { "contact_method": "Escolha uma forma de contato.", "contact_note": "Use até 200 caracteres na observação." } }
+  } }
+}

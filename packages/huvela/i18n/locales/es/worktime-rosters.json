@@ -1,0 +1,243 @@
+{
+  "huvela": {
+    "worktime": {
+      "rosters": {
+        "nav": {
+          "planning": "Planificación",
+          "planning_description": "Cuadrantes del equipo y horas extra pedidas con antelación.",
+          "rosters": "Cuadrantes",
+          "rosters_description": "Planifica y publica los cuadrantes de cada establecimiento y sus equipos."
+        },
+        "ports": {
+          "rosters": "Verificaciones de cuadrantes"
+        },
+        "privacy": {
+          "rosters": "Cuadrantes y sus versiones publicadas: los turnos planificados para cada persona."
+        },
+        "notifications": {
+          "roster_published": {
+            "label": "Mi cuadrante publicado o cambiado",
+            "description": "Cuando un cuadrante publicado añade, cambia o quita uno de tus días planificados.",
+            "title": "Tu cuadrante cambió",
+            "body": "Los días del {fromOn} al {toOn} cambiaron. Cambios dentro del plazo de aviso: {lateDays}."
+          }
+        },
+        "kinds": {
+          "work": "Trabajo",
+          "standby": "Guardia",
+          "rest": "Descanso",
+          "work_short": "T",
+          "standby_short": "G",
+          "rest_short": "D"
+        },
+        "limits": {
+          "night_work": "trabajo nocturno",
+          "overtime": "horas extra",
+          "standby": "guardias",
+          "long_shift": "jornadas largas",
+          "minor": "trabajo de un menor de edad"
+        },
+        "changes": {
+          "added": "añadido",
+          "changed": "cambiado",
+          "removed": "quitado"
+        },
+        "severity": {
+          "block": "Bloquea",
+          "warn": "Aviso",
+          "info": "Nota"
+        },
+        "findings": {
+          "overlapping_shifts": "Este turno se superpone al turno del {other}.",
+          "relationship_not_active": "La relación laboral no está activa este día.",
+          "no_arrangement": "Sin régimen de jornada este día.",
+          "rest_between_shifts_short": "El descanso entre jornadas es de {restSeconds}; el mínimo es {minSeconds}.",
+          "weekly_rest_missing": "El descanso semanal más largo es de {restSeconds}; el mínimo es {minSeconds}.",
+          "consecutive_days": "{days} días seguidos; el máximo es {maxDays}.",
+          "weekly_hours_over": "{seconds} planificadas en la semana; el máximo es {maxSeconds}.",
+          "daily_hours_over": "{seconds} planificadas en el día; el máximo es {maxSeconds}.",
+          "approved_absence": "Una ausencia aprobada cubre este día.",
+          "restriction_conflict": "Una restricción limita {limit} este día.",
+          "minor_night_work": "{nightSeconds} de trabajo nocturno para un menor de edad.",
+          "minor_overtime": "{seconds} planificadas para un menor de edad, más allá de la jornada normal.",
+          "relationship_in_another_roster": "Ya está en el cuadrante publicado «{roster}» este día.",
+          "late_roster_change": "Día {change} dentro del plazo de aviso."
+        },
+        "grid": {
+          "palette": "Pincel",
+          "brush_standby": "Guardia 19:00–07:00",
+          "brush_rest": "Descanso",
+          "brush_clear": "Borrar",
+          "keyboard_help": "Haz clic o arrastra sobre las celdas para pintar. Las flechas mueven, un número elige un turno, R descanso, S guardia, Supr borra.",
+          "caption": "Semana del cuadrante",
+          "person": "Persona",
+          "unnamed": "Sin nombre",
+          "empty_cell": "Nada planificado",
+          "not_member": "Fuera del equipo",
+          "copy_week": "Copiar la semana anterior de {name}"
+        },
+        "table": {
+          "caption": "Turnos planificados de la semana",
+          "date": "Fecha",
+          "draft": "Borrador",
+          "in_force": "Publicado",
+          "findings": "Verificaciones"
+        },
+        "editor": {
+          "week": "Semana {index} de {total}: del {from} al {to}",
+          "previous_week": "Semana anterior",
+          "next_week": "Semana siguiente",
+          "as_grid": "Cuadrícula",
+          "as_table": "Tabla",
+          "in_force": "Versión {number} publicada",
+          "unpublished": "Cambios sin publicar",
+          "unsaved": "Pintura sin guardar",
+          "save": "Guardar borrador",
+          "saved": "Borrador guardado",
+          "discard": "Descartar cambios",
+          "hidden_members": "{count} miembro del equipo que no planificas no se muestra. | {count} miembros del equipo que no planificas no se muestran.",
+          "no_members_title": "Nadie a quien planificar aquí",
+          "no_members_description": "Las personas entran en un equipo por su régimen de jornada. Cuando alguien que planificas esté en uno de estos equipos, su fila aparece."
+        },
+        "publish": {
+          "open": "Publicar",
+          "title": "Publicar la versión {number}",
+          "intro": "Publicar avisa a cada persona afectada y pasa a ser su día planificado. Revisa antes los cambios y las verificaciones.",
+          "submit": "Publicar",
+          "checking": "Verificando el cuadrante…",
+          "blocked": "Una verificación impide esta publicación. Cambia el borrador e inténtalo de nuevo.",
+          "blocks": "{count} bloqueo | {count} bloqueos",
+          "warnings": "{count} aviso | {count} avisos",
+          "late_title": "{count} día cambia dentro del plazo de aviso | {count} días cambian dentro del plazo de aviso",
+          "late_description": "Las personas afectadas reciben el aviso enseguida; sus días muestran el cambio tardío.",
+          "changes": "{count} día cambiado | {count} días cambiados",
+          "no_changes": "El borrador es igual a la versión publicada.",
+          "before": "Publicado",
+          "after": "Borrador",
+          "late": "tardío",
+          "findings": "Verificaciones",
+          "override_reason": "Motivo para publicar de todos modos",
+          "override_help": "Un bloqueo que puede superarse exige un motivo; se guarda con la versión.",
+          "done": "Versión {number} publicada"
+        },
+        "history": {
+          "open": "Versiones",
+          "title": "Versiones publicadas",
+          "empty_title": "Nada publicado todavía",
+          "empty_description": "Cada publicación se convierte en una versión que ya no cambia.",
+          "version": "Versión {number}",
+          "changes": "{count} día cambiado | {count} días cambiados",
+          "late": "{count} tardío | {count} tardíos",
+          "override": "Publicada pese a un bloqueo"
+        },
+        "list": {
+          "caption": "Cuadrantes",
+          "empty_title": "Ningún cuadrante todavía",
+          "empty_description": "Crea un cuadrante para un establecimiento y sus equipos y pinta los turnos semana a semana.",
+          "never_published": "Nunca publicado"
+        },
+        "form": {
+          "create_title": "Nuevo cuadrante",
+          "create": "Crear cuadrante",
+          "intro": "Un cuadrante cubre un establecimiento, algunos de sus equipos y hasta 62 días. Empieza vacío.",
+          "establishment": "Establecimiento",
+          "crews": "Equipos",
+          "crews_help": "Los equipos del establecimiento que planifica este cuadrante.",
+          "name": "Nombre",
+          "from": "Primer día",
+          "to": "Último día",
+          "range_help": "Como máximo 62 días."
+        },
+        "planning": {
+          "rosters": "Cuadrantes",
+          "overtime": "Autorizaciones de horas extra"
+        },
+        "overtime": {
+          "title": "Autorizaciones de horas extra",
+          "ask": "Pedir horas extra",
+          "form_title": "Pedir horas extra",
+          "intro": "Las horas extra se piden antes y las decide el responsable directo. Nunca retienen el tiempo trabajado.",
+          "submit": "Enviar solicitud",
+          "person": "Persona",
+          "myself": "Yo",
+          "from": "Primer día",
+          "to": "Último día",
+          "hours": "Máximo de horas extra al día (horas)",
+          "hours_help": "Hasta 12 horas al día, en hasta 31 días.",
+          "reason": "Motivo",
+          "summary": "{dates} · hasta {hours} al día",
+          "empty_title": "Ninguna autorización de horas extra",
+          "empty_me": "Cuando necesites trabajar más allá de tu jornada, pide antes aquí.",
+          "empty_team": "Las solicitudes de tus colaboradores, y las que haces por ellos, aparecen aquí.",
+          "empty_time": "Las solicitudes de las personas que sigues aparecen aquí.",
+          "team_description": "Pide horas extra con antelación para alguien del equipo; sus propias solicitudes las decides en la Bandeja de entrada.",
+          "withdraw": "Retirar",
+          "withdraw_title": "¿Retirar esta solicitud?",
+          "withdraw_description": "La solicitud de {dates} se retira y su aprobación se detiene.",
+          "withdrawn": "Solicitud retirada",
+          "states": {
+            "requested": "Pendiente",
+            "approved": "Aprobada",
+            "rejected": "Rechazada",
+            "withdrawn": "Retirada"
+          }
+        },
+        "mine": {
+          "days": "Mis días",
+          "previous": "Cuatro semanas anteriores",
+          "next": "Cuatro semanas siguientes",
+          "today": "Desde hoy",
+          "empty_title": "Ningún día planificado",
+          "empty_description": "Tus días planificados aparecen aquí cuando se controle tu jornada.",
+          "late": "Cambió a última hora",
+          "from_roster": "Del turno",
+          "crew_title": "Cuadrante del equipo {crew}",
+          "crew_description": "El cuadrante publicado de tu equipo: solo nombres y turnos.",
+          "unavailable": "No disponible",
+          "you": "{name} (tú)",
+          "kinds": {
+            "work": "Trabajo",
+            "rest": "Descanso",
+            "holiday": "Festivo",
+            "open": "Flexible",
+            "standby": "Guardia",
+            "unknown": "Aún no definido"
+          }
+        },
+        "errors": {
+          "roster_not_found": "Cuadrante no encontrado.",
+          "establishment_not_found": "Establecimiento no encontrado.",
+          "establishment_fixed": "Un cuadrante mantiene su establecimiento.",
+          "name_required": "Da al cuadrante un nombre de hasta 120 caracteres.",
+          "range_order": "El último día es anterior al primero.",
+          "range_too_long": "Elige como máximo {max} días.",
+          "crews_required": "Elige al menos un equipo.",
+          "crew_not_found": "Equipo no encontrado.",
+          "crew_other_establishment": "Este equipo es de otro establecimiento.",
+          "not_crew_member": "Esta persona no está en los equipos del cuadrante este día.",
+          "shift_outside_range": "Este turno está fuera de los días del cuadrante.",
+          "shift_twice": "Esta persona tiene dos turnos el mismo día.",
+          "shift_needs_template": "Un turno de trabajo necesita una plantilla de turno o sus propios horarios.",
+          "template_or_segments": "Usa una plantilla de turno u horarios propios, no ambos.",
+          "template_not_found": "Plantilla de turno no encontrada.",
+          "standby_needs_segments": "Una guardia necesita sus horarios.",
+          "rest_has_no_segments": "Un descanso no tiene horarios.",
+          "segment_time": "Indica la hora como HH:MM.",
+          "segment_order": "Cada periodo termina después de empezar, en orden.",
+          "segment_overlap": "Dos periodos se superponen.",
+          "segment_too_long": "Un turno abarca como máximo dos días.",
+          "template_needs_work": "Un turno de trabajo necesita al menos un periodo de trabajo.",
+          "template_starts_next_day": "Un turno empieza en su propio día.",
+          "break_duration": "Una pausa necesita una duración positiva.",
+          "break_longer_than_work": "Las pausas son más largas que el trabajo.",
+          "break_outside_work": "Una pausa va dentro del trabajo.",
+          "break_window_incomplete": "Indica el inicio y el fin de la pausa.",
+          "punch_window": "La ventana de fichaje no es válida.",
+          "nothing_to_publish": "El borrador es igual a la versión publicada.",
+          "roster_blocked": "Una verificación impide esta publicación. Cambia el borrador e inténtalo de nuevo.",
+          "roster_needs_override": "Una verificación impide esta publicación; indica un motivo para publicar de todos modos."
+        }
+      }
+    }
+  }
+}

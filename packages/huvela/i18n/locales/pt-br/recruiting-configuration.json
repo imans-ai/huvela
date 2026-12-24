@@ -1,0 +1,122 @@
+{
+  "huvela": {
+    "recruiting": {
+      "configuration": {
+        "profiles": {
+          "lead": "Liderança de recrutamento"
+        },
+        "stage_kinds": {
+          "sourcing": "Prospecção",
+          "application": "Inscrição",
+          "screening": "Triagem",
+          "assessment": "Avaliação",
+          "interview": "Entrevista",
+          "decision": "Decisão",
+          "offer": "Proposta"
+        },
+        "outcomes": {
+          "hired": "Contratado(a)",
+          "rejected": "Não selecionado(a)",
+          "withdrawn": "Desistiu"
+        },
+        "reason_classes": {
+          "person": "Sobre a pessoa e os requisitos",
+          "process": "Sobre o processo",
+          "candidate": "Escolha da própria pessoa candidata"
+        },
+        "close_reasons": {
+          "requirements_not_met": "Não atende aos requisitos",
+          "other_candidate_chosen": "Outra pessoa foi escolhida",
+          "opening_filled": "Vaga preenchida",
+          "opening_cancelled": "Vaga cancelada",
+          "hired": "Contratado(a)",
+          "offer_declined": "Recusou a proposta",
+          "accepted_other_job": "Aceitou outra oportunidade",
+          "no_reply": "Não respondeu",
+          "withdrew": "Desistiu do processo"
+        },
+        "settings": {
+          "description": "Se a requisição de pessoal precisa de aprovação, os modelos de etapas das vagas e os motivos de encerramento das candidaturas.",
+          "approval_title": "Aprovação das requisições",
+          "approval_description": "Com aprovação, toda requisição vai para a Caixa de entrada da liderança de recrutamento. Sem aprovação, quem recruta autoriza diretamente e a requisição registra quem autorizou.",
+          "approval_required": "As requisições precisam de aprovação",
+          "approval_not_required": "Quem recruta autoriza as requisições diretamente",
+          "saved": "Configurações salvas"
+        },
+        "templates": {
+          "title": "Modelos de etapas",
+          "description": "A vaga copia as etapas do modelo ao ser aberta; mudar o modelo não muda uma vaga em andamento.",
+          "add": "Novo modelo",
+          "inactive": "Fora de uso",
+          "empty_title": "Nenhum modelo de etapas ainda",
+          "empty_description": "Crie um modelo antes de abrir a primeira vaga: ele tem uma etapa de inscrição e termina na proposta."
+        },
+        "reasons": {
+          "title": "Motivos de encerramento",
+          "description": "Por que uma candidatura é encerrada. O resultado e o tipo não mudam depois de criados; desative o motivo em vez de alterá-lo.",
+          "add": "Novo motivo",
+          "inactive": "Desativado"
+        },
+        "stages": {
+          "add": "Adicionar etapa",
+          "move_up": "Subir a etapa",
+          "move_down": "Descer a etapa",
+          "remove": "Remover a etapa"
+        },
+        "template_form": {
+          "create_title": "Novo modelo de etapas",
+          "edit_title": "Editar o modelo de etapas",
+          "intro": "Uma etapa de inscrição, onde chegam as candidaturas, e uma etapa de proposta, a última. A prospecção, quando usada, vem primeiro.",
+          "stages": "Etapas"
+        },
+        "reason_form": {
+          "create_title": "Novo motivo de encerramento",
+          "edit_title": "Editar o motivo de encerramento",
+          "intro": "Um motivo sobre a pessoa reprova; um motivo da própria pessoa candidata registra a desistência; um motivo do processo pode encerrar dos dois modos.",
+          "code_help": "Letras minúsculas, dígitos e sublinhado; o código não muda depois."
+        },
+        "form": {
+          "create": "Criar",
+          "save": "Salvar"
+        },
+        "fields": {
+          "template_name": "Nome",
+          "description": "Descrição",
+          "template_active": "Disponível para novas vagas",
+          "stage_kind": "Tipo",
+          "stage_name": "Nome",
+          "expected_days": "Dias úteis previstos",
+          "code": "Código",
+          "reason_name": "Nome",
+          "outcome": "Resultado",
+          "reason_class": "Sobre",
+          "requires_note": "Pedir uma observação",
+          "reason_active": "Disponível"
+        },
+        "errors": {
+          "requisition_approval_invalid": "Escolha se as requisições precisam de aprovação.",
+          "stage_kind_unknown": "Escolha o tipo da etapa.",
+          "expected_days_invalid": "Os dias previstos são um número inteiro de 1 a 365.",
+          "stages_too_few": "O fluxo tem pelo menos duas etapas.",
+          "stages_too_many": "O fluxo tem no máximo vinte etapas.",
+          "stage_name_required": "Dê um nome a cada etapa.",
+          "stage_name_repeated": "Duas etapas têm o mesmo nome.",
+          "application_stage_count": "O fluxo tem exatamente uma etapa de inscrição.",
+          "offer_stage_count": "O fluxo tem exatamente uma etapa de proposta.",
+          "offer_not_last": "A etapa de proposta é a última.",
+          "sourcing_not_first": "A etapa de prospecção vem primeiro.",
+          "template_name_required": "Dê um nome ao modelo.",
+          "reason_name_too_long": "O nome está longo demais.",
+          "reason_fixed_once_created": "O código, o resultado e o tipo de um motivo não mudam; desative-o e crie outro.",
+          "reason_name_required": "Dê um nome ao motivo.",
+          "reason_code_invalid": "O código usa letras minúsculas, dígitos e sublinhado.",
+          "reason_outcome_required": "Escolha o resultado.",
+          "reason_class_required": "Escolha sobre o que é o motivo.",
+          "outcome_class_mismatch": "Um motivo sobre a pessoa reprova; um motivo da própria pessoa candidata registra a desistência.",
+          "reason_code_taken": "Outro motivo já tem este código.",
+          "nothing_to_confirm": "Nenhuma atividade de recrutamento tem ainda um prazo de guarda a confirmar nesta empresa."
+        }
+      }
+    }
+  }
+}

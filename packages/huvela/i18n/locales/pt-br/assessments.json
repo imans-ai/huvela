@@ -1,0 +1,389 @@
+{
+  "huvela": {
+    "assessments": {
+      "permissions": {
+        "use": "Fazer avaliações de autoconhecimento e compartilhar meus resultados",
+        "manage": "Gerenciar instrumentos de avaliação e campanhas",
+        "apply": "Aplicar avaliações e fazer devolutivas como profissional"
+      },
+      "nav": {
+        "my_assessments": "Autoconhecimento",
+        "my_assessments_description": "Avaliações que posso fazer, meus resultados e o que compartilhei.",
+        "group": "Avaliações de autoconhecimento",
+        "instruments": "Instrumentos",
+        "instruments_description": "Instrumentos com direitos, tradução e classificação.",
+        "campaigns": "Campanhas",
+        "campaigns_description": "Ofertas de um instrumento a um grupo, só com totais.",
+        "professional": "Fila do profissional",
+        "professional_description": "Aplicações, devolutivas e classificações.",
+        "shared": "Compartilhados comigo"
+      },
+      "breadcrumbs": {
+        "result": "Resultado",
+        "shared": "Compartilhados comigo"
+      },
+      "profiles": {
+        "professional": "Profissional de avaliação"
+      },
+      "privacy": {
+        "results": "Avaliações de autoconhecimento que a pessoa escolheu fazer: aplicações, resultados, compartilhamentos e reflexões, guardados até ela excluí-los.",
+        "professionals": "O registro em conselho dos profissionais de avaliação e as devolutivas que registraram, sem o conteúdo.",
+        "catalogue_history": "Quem salvou cada versão de instrumento, registrou cada revisão de tradução e classificação e ofereceu cada campanha."
+      },
+      "pack": {
+        "application_rules": "Regras de aplicação de avaliações",
+        "br_notes": "Brasil: um instrumento precisa de classificação registrada por profissional cadastrado; um teste psicológico precisa de psicólogo identificado (CRP), modo autorizado e devolutiva. Aguarda validação de especialista."
+      },
+      "statements": {
+        "label": "O que é este resultado",
+        "that_day": "É como você se descreveu no dia em que respondeu.",
+        "that_day_not_a_test": "É como você se descreveu no dia em que respondeu. Não é um teste psicológico nem um diagnóstico.",
+        "people_change": "As pessoas mudam: outro dia, outra resposta.",
+        "not_for_decisions": "Não diz nada sobre como você faz o seu trabalho e não pode ser usado para decidir contratação, promoção, salário ou desligamento.",
+        "only_you": "Só você vê, a não ser que compartilhe, e você pode excluí-lo.",
+        "only_you_and_professional": "Só você e o profissional que aplicou veem, a não ser que você compartilhe, e você pode excluí-lo."
+      },
+      "locales": {
+        "pt-br": "Português (Brasil)",
+        "en": "Inglês",
+        "es": "Espanhol"
+      },
+      "origins": {
+        "shipped": "Incluído no Huvela",
+        "organization": "Da sua organização",
+        "external_result": "Resultados obtidos fora"
+      },
+      "instrument_states": {
+        "draft": "Rascunho",
+        "available": "Disponível",
+        "suspended": "Suspenso",
+        "retired": "Encerrado"
+      },
+      "application_states": {
+        "offered": "Oferecida",
+        "accepted": "Aceita",
+        "declined": "Recusada",
+        "expired": "Expirada",
+        "in_progress": "Em andamento",
+        "completed": "Concluída",
+        "deleted": "Excluída"
+      },
+      "result_states": {
+        "awaiting_feedback": "Aguardando a devolutiva",
+        "available": "Disponível",
+        "deleted": "Excluído"
+      },
+      "share_states": {
+        "active": "Ativo",
+        "expired": "Expirado",
+        "revoked": "Revogado",
+        "result_deleted": "Encerrado: resultado excluído",
+        "manager_changed": "Encerrado: gestor mudou"
+      },
+      "classifications": {
+        "psychological_test": "Teste psicológico",
+        "not_psychological_test": "Não é teste psicológico",
+        "unclassified": "Sem classificação"
+      },
+      "uses": {
+        "development": "desenvolvimento"
+      },
+      "modes": {
+        "in_person": "Presencial",
+        "remote": "Remota"
+      },
+      "administration": {
+        "self_administered": "Autoaplicado",
+        "supervised": "Supervisionado"
+      },
+      "completion": {
+        "under_25": "menos de 25% concluíram",
+        "25_to_50": "de 25% a 50% concluíram",
+        "50_to_75": "de 50% a 75% concluíram",
+        "75_or_more": "75% ou mais concluíram"
+      },
+      "refusals": {
+        "unclassified": "Ainda não disponível para você: não foi classificado no seu país.",
+        "reference_required": "Ainda não disponível para você: a classificação não tem referência.",
+        "professional_required": "Somente com um profissional que o aplique.",
+        "mode_not_authorised": "Não disponível neste modo.",
+        "feedback_required": "Não disponível: precisa de devolutiva.",
+        "rights_missing": "Não disponível: os direitos de aplicação não foram registrados.",
+        "licence_expired": "Não disponível: a licença terminou.",
+        "locale_not_offered": "Ainda não disponível no seu idioma.",
+        "rules_unsupported": "Não disponível no seu país.",
+        "supervised": "Aplicado por um profissional: você receberá uma oferta.",
+        "application_open": "Você já tem uma em aberto.",
+        "retake_too_soon": "Você pode refazer a partir de {date}."
+      },
+      "mine": {
+        "offers": "Ofertas",
+        "offers_help": "Fazer é voluntário. Recusar não muda nada, e ninguém é avisado.",
+        "open_until": "Aberta até {date}",
+        "accept": "Ler e aceitar",
+        "decline": "Recusar",
+        "decline_title": "Recusar {name}?",
+        "decline_description": "Ninguém é avisado, e nada muda para você.",
+        "under_way": "Em andamento",
+        "continue": "Continuar",
+        "results": "Meus resultados",
+        "results_help": "Só você os vê, a não ser que os compartilhe.",
+        "no_results": "Você ainda não tem resultados.",
+        "catalogue": "O que você pode fazer",
+        "catalogue_help": "Autodescrições para o seu desenvolvimento.",
+        "minutes": "Cerca de {count} minutos | Cerca de um minuto | Cerca de {count} minutos",
+        "start": "Começar",
+        "empty_title": "Nada para fazer ainda",
+        "empty_description": "Os instrumentos aparecem aqui quando a sua organização os oferece no seu idioma."
+      },
+      "notice": {
+        "title": "Antes de começar",
+        "intro": "Leia o que é e quem pode ver o resultado.",
+        "locale": "Idioma",
+        "confirm": "Li este texto e quero fazer",
+        "confirm_first": "Leia o texto e marque a caixa para continuar.",
+        "start": "Começar",
+        "accept": "Aceitar e começar",
+        "load_failed": "Não foi possível carregar o texto. Tente de novo."
+      },
+      "answer": {
+        "progress": "{answered} de {total} respondidas",
+        "statement": "{number}. {text}",
+        "save": "Salvar e terminar depois",
+        "saved": "Suas respostas foram salvas",
+        "send": "Enviar minhas respostas",
+        "answer_all": "Responda a todas as afirmações antes: nenhuma falta | Responda a todas as afirmações antes: falta uma | Responda a todas as afirmações antes: faltam {count}"
+      },
+      "application": {
+        "not_found_title": "Esta avaliação não foi encontrada",
+        "not_found_description": "Ela pode ter sido removida, ou não é sua.",
+        "closed_description": "Não há nada para responder aqui."
+      },
+      "result": {
+        "completed_on": "Respondida em {date}",
+        "old": "Resultado antigo",
+        "deleted": "Você excluiu este resultado. Só a data em que fez a avaliação é guardada.",
+        "awaiting_feedback": "O seu resultado fica disponível depois da devolutiva com o profissional.",
+        "line_label": "{factor}: {score} de 5, entre {low} e {high}",
+        "summary": "Resumo",
+        "report_kept": "O relatório fica guardado com este resultado.",
+        "my_answers": "Minhas respostas | Minha resposta | Minhas {count} respostas",
+        "sessions": "Devolutivas",
+        "session_line": "{date}, {mode}",
+        "shares": "Compartilhado com",
+        "shares_help": "Um compartilhamento permite que uma pessoa leia este resultado até o dia em que termina. Você vê cada vez que ela o abre.",
+        "share": "Compartilhar",
+        "no_shares": "Você não o compartilhou.",
+        "share_manager": "{name} (meu gestor)",
+        "share_until": "Até {date}",
+        "not_viewed": "Ainda não aberto",
+        "viewed": "Ainda não aberto | Aberto uma vez, em {last} | Aberto {count} vezes, a última em {last}",
+        "revoke": "Revogar",
+        "revoke_title": "Parar de compartilhar com {name}?",
+        "revoke_description": "A pessoa não poderá mais abrir o seu resultado.",
+        "shares_end": "Um compartilhamento também termina se você excluir o resultado ou, no caso do gestor, quando o seu gestor mudar.",
+        "reflection": "Minha reflexão",
+        "reflection_help": "Uma nota para você sobre o que quer desenvolver. Só você a lê.",
+        "save_reflection": "Salvar reflexão",
+        "reflection_saved": "Sua reflexão foi salva",
+        "delete": "Excluir resultado",
+        "delete_title": "Excluir o seu resultado? ({name})",
+        "delete_description": "Suas respostas e pontuações são excluídas e todos os compartilhamentos terminam. Não é possível desfazer.",
+        "delete_help": "Você pode excluir o seu resultado a qualquer momento. Só a data em que fez a avaliação é guardada, para o intervalo até refazer."
+      },
+      "share": {
+        "title": "Compartilhar meu resultado",
+        "intro": "Escolha uma pessoa. Ela vê as linhas e as afirmações, nunca as suas respostas.",
+        "with": "Compartilhar com",
+        "to_manager": "Meu gestor",
+        "to_person": "Um colega",
+        "person": "Colega",
+        "days": "Dias",
+        "days_help": "90 dias por padrão, no máximo 365, nunca além da validade do resultado.",
+        "submit": "Compartilhar"
+      },
+      "shared": {
+        "empty_title": "Nada compartilhado com você",
+        "empty_description": "Quando um colega compartilha um resultado com você, ele aparece aqui até o compartilhamento terminar.",
+        "row": "{name}: {instrument}",
+        "until": "Aberto até {date}",
+        "by": "Compartilhado por {name}. Respondido em {date}, aberto até {until}.",
+        "view_recorded": "{name} vê que você o abriu.",
+        "back": "Todos os resultados compartilhados",
+        "ended_title": "Este compartilhamento terminou",
+        "ended_description": "Foi revogado, expirou ou o resultado foi excluído."
+      },
+      "instruments": {
+        "empty_title": "Nenhum instrumento",
+        "empty_description": "O instrumento incluído aparece aqui quando os padrões de referência são aplicados.",
+        "line": "{origin} · versão {number} · {items} afirmações",
+        "uses": "Uso permitido: {uses}",
+        "gates": "Requisitos",
+        "record_review": "Registrar revisão de tradução",
+        "make_available": "Disponibilizar",
+        "suspend": "Suspender",
+        "suspend_title": "Suspender {name}?",
+        "suspend_description": "Ninguém pode começar nem receber oferta até você disponibilizar de novo. Aplicações já aceitas podem ser concluídas.",
+        "suspend_reason": "Suspenso por um administrador"
+      },
+      "gates": {
+        "rights_recorded": "Direitos de aplicação registrados",
+        "rights_missing": "Direitos de aplicação não registrados",
+        "rights_licence_expired": "Licença terminada",
+        "offered_in": "Oferecido em: {locales}",
+        "offered_nowhere": "Não oferecido em nenhum idioma: registre antes uma revisão de tradução",
+        "review": "{locale}: revisado em {date}",
+        "review_demo": "{locale}: revisão fictícia da demonstração, em {date}",
+        "classification": "{country}: {status}",
+        "demo": "(fictícia, demonstração)"
+      },
+      "review": {
+        "title": "Registrar revisão de tradução",
+        "intro": "Um idioma só é oferecido depois que a tradução foi revisada por duas pessoas, com tradução e retrotradução.",
+        "locale": "Idioma",
+        "first": "Primeiro revisor",
+        "second": "Segundo revisor",
+        "reviewed_on": "Revisado em",
+        "submit": "Registrar revisão"
+      },
+      "professionals": {
+        "heading": "Profissionais",
+        "help": "Só um profissional cadastrado classifica um instrumento, aplica um supervisionado e faz devolutivas.",
+        "add": "Cadastrar profissional",
+        "title": "Cadastrar profissional",
+        "intro": "Registre o número no conselho que você verificou. A pessoa também precisa de um acesso com o perfil de profissional de avaliação.",
+        "person": "Colega",
+        "council": "Conselho",
+        "region": "Região",
+        "number": "Número de registro",
+        "verified_on": "Verificado em",
+        "submit": "Cadastrar",
+        "line": "{council} {region}/{number}, verificado em {date}",
+        "empty_title": "Nenhum profissional",
+        "empty_description": "Cadastre os psicólogos ou outros profissionais que aplicam instrumentos."
+      },
+      "campaigns": {
+        "new": "Nova campanha",
+        "offered_on": "Oferecida em {date}",
+        "totals": "{invited} convidados, {completion}",
+        "too_small": "Os totais aparecem a partir de {minimum} convidados.",
+        "empty_title": "Nenhuma campanha",
+        "empty_description": "Ofereça um instrumento disponível a um grupo. Você verá só os totais."
+      },
+      "offer": {
+        "title": "Nova campanha",
+        "intro": "Cada pessoa decide por si. Você verá só os totais, nunca quem respondeu ou recusou.",
+        "instrument": "Instrumento",
+        "professional": "Profissional que aplica",
+        "people": "Pessoas",
+        "people_help": "Adicione as pessoas uma a uma.",
+        "remove": "Remover {name}",
+        "count": "Ninguém adicionado | Uma pessoa adicionada | {count} pessoas adicionadas",
+        "incomplete": "Escolha um instrumento e pelo menos uma pessoa.",
+        "submit": "Oferecer"
+      },
+      "professional": {
+        "classify": "Classificar um instrumento",
+        "empty_title": "Nenhuma aplicação",
+        "empty_description": "As aplicações que você aplica como profissional aparecem aqui.",
+        "sessions": "nenhuma devolutiva | uma devolutiva | {count} devolutivas",
+        "record_session": "Registrar devolutiva",
+        "release": "Liberar o resultado",
+        "released": "O resultado foi liberado para {name}"
+      },
+      "session": {
+        "title": "Devolutiva: {name}",
+        "intro": "Registre que aconteceu. O que foi dito nunca é registrado.",
+        "held_on": "Realizada em",
+        "mode": "Como",
+        "submit": "Registrar"
+      },
+      "classify": {
+        "title": "Classificar um instrumento",
+        "intro": "Registre a classificação num país. Até lá, ele é recusado para quem trabalha nesse país.",
+        "instrument": "Instrumento",
+        "country": "País",
+        "country_help": "Duas letras, como BR.",
+        "status": "Classificação",
+        "reference": "Referência",
+        "reference_help": "O parecer do SATEPSI para um teste psicológico, ou a referência da sua organização.",
+        "modes": "Modos autorizados",
+        "submit": "Registrar"
+      },
+      "errors": {
+        "already_available": "Esta versão já está disponível.",
+        "already_registered": "Esta pessoa já está cadastrada.",
+        "already_shared": "Você já compartilha este resultado com esta pessoa.",
+        "application_open": "Você já tem uma avaliação deste instrumento em aberto.",
+        "campaign_size": "Uma campanha é oferecida a entre 1 e {limit} pessoas.",
+        "classification_not_asked": "Este país não pede classificação.",
+        "classification_status": "Escolha uma classificação que este país reconhece.",
+        "code_format": "Um código tem letras minúsculas, números e sublinhados.",
+        "code_taken": "Outro instrumento usa este código.",
+        "confirmation_required": "Marque a caixa para confirmar que leu o texto.",
+        "council_format": "Um conselho é escrito em maiúsculas, como CRP.",
+        "country_format": "Um país tem duas letras, como BR.",
+        "date_in_future": "A data não pode ser no futuro.",
+        "demo_only": "Só a demonstração registra dados fictícios.",
+        "disclaimer_required": "Escreva o aviso fixo.",
+        "external_has_no_items": "Um instrumento de resultados externos não tem afirmações.",
+        "external_not_applied": "Os resultados deste instrumento são registrados, não respondidos aqui.",
+        "factor_items_required": "Cada fator precisa das suas afirmações.",
+        "factor_item_unknown": "Um fator cita uma afirmação que não existe ou que outro fator usa.",
+        "factors_required": "Indique os fatores calculados a partir das afirmações.",
+        "feedback_required": "Um teste psicológico precisa de devolutiva.",
+        "feedback_session_first": "Registre a devolutiva antes.",
+        "five_point_scale": "A escala tem cinco pontos.",
+        "identity_fixed": "O código e o tipo de um instrumento não mudam.",
+        "instrument_not_available": "Este instrumento não está disponível.",
+        "instrument_retired": "Este instrumento foi encerrado.",
+        "items_required": "Adicione as afirmações.",
+        "item_twice": "Duas afirmações têm o mesmo identificador.",
+        "licence_expired": "A licença terminou.",
+        "locale_not_offered": "Este instrumento não é oferecido neste idioma.",
+        "locale_twice": "Um idioma aparece duas vezes.",
+        "locale_unknown": "Este instrumento não tem texto neste idioma.",
+        "locales_required": "Indique pelo menos um idioma.",
+        "manager_cannot_record": "Um gestor nunca registra um resultado de alguém da sua equipe.",
+        "minimum_age": "A idade mínima é 18 anos ou mais.",
+        "mode": "Escolha presencial ou remota.",
+        "mode_not_authorised": "A classificação não autoriza este modo.",
+        "no_locale_offered": "Nenhum idioma é oferecido ainda: registre antes uma revisão de tradução.",
+        "no_manager": "Você não tem gestor hoje.",
+        "nobody_to_offer": "Todos já têm esta avaliação em aberto.",
+        "not_answerable": "Não há nada para responder aqui.",
+        "not_awaiting_feedback": "Este resultado não aguarda devolutiva.",
+        "not_completed": "A aplicação não foi concluída.",
+        "not_external": "Este instrumento é respondido aqui, não registrado.",
+        "not_linked": "O seu usuário não está vinculado a uma pessoa.",
+        "not_offered": "Esta oferta não está mais aberta.",
+        "notice_changed": "O texto mudou. Leia de novo.",
+        "origin_shipped": "Só o Huvela inclui instrumentos.",
+        "person_unknown": "Esta pessoa não foi encontrada.",
+        "professional_only": "Só um profissional cadastrado pode fazer isto.",
+        "professional_required": "Um teste psicológico precisa de um profissional identificado com registro.",
+        "professional_unknown": "Este profissional não está cadastrado ou não está ativo.",
+        "reason_required": "Informe um motivo.",
+        "recipient_refused": "Um resultado só é compartilhado com uma pessoa identificada ou com o seu gestor.",
+        "recipient_required": "Escolha o colega.",
+        "reference_required": "Esta classificação precisa de uma referência.",
+        "required": "Preencha este campo.",
+        "result_awaiting_feedback": "Este resultado aguarda a devolutiva.",
+        "result_deleted": "Este resultado foi excluído.",
+        "result_old": "Este resultado passou da validade.",
+        "retake_too_soon": "Você pode refazer a partir de {opensOn}.",
+        "rights_missing": "Os direitos de aplicação deste instrumento não foram registrados.",
+        "rules_unsupported": "As regras de avaliação do seu país não estão disponíveis.",
+        "share_days": "Um compartilhamento dura de 1 a 365 dias.",
+        "share_not_active": "Este compartilhamento já terminou.",
+        "share_with_self": "Você não pode compartilhar com você mesmo.",
+        "shipped_read_only": "O instrumento incluído não pode ser editado.",
+        "source_needs_no_review": "O idioma original não precisa de revisão.",
+        "supervised": "Este instrumento é aplicado por um profissional.",
+        "text_length": "Escreva entre 1 e {max} caracteres.",
+        "two_reviewers": "Indique dois revisores diferentes.",
+        "unclassified": "Este instrumento não foi classificado no seu país."
+      }
+    }
+  }
+}

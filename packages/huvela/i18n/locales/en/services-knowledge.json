@@ -1,0 +1,23 @@
+{
+  "huvela": { "services": { "knowledge": {
+    "title": "Help articles", "article": "Article", "editor": "Edit article", "new": "New article",
+    "review": "Article reviews", "review_count": "No review items | One review item | {count} review items", "open_review": "Open review queue", "no_review": "No articles to review",
+    "empty": "No articles to show", "unavailable": "Article not available", "suggested": "Articles that may help", "first_page": "First page", "next_page": "Next page",
+    "reviewed_on": "Version {version} · Last reviewed on {date}", "fallback": "This article is shown in {locale}.", "policy_changed": "The policy this article explains changed on {date}.", "policy": "Read the policy",
+    "answered": "This answered my question", "helpful": "Was this helpful?", "comment": "Comment (optional)", "yes": "Yes", "no": "No", "thanks": "Thank you for your feedback.",
+    "key": "Article key", "desk": "Owner Desk key", "language": "Language", "heading": "Title", "summary": "Summary", "body": "Article text", "body_hint": "Use Markdown headings, lists and descriptive links. Do not include personal information or copy policy text.",
+    "keywords": "Keywords (comma-separated)", "change_note": "Change note", "review_by": "Review by", "valid_until": "Valid until (optional)", "save": "Save draft", "submit": "Submit for review", "publish": "Publish edition",
+    "settings": "Article settings", "save_settings": "Save settings", "retire": "Retire article", "retire_confirm": "Retire this article and remove all editions from the Library?", "cancel": "Cancel",
+    "category": "Article category", "service_keys": "Service keys (comma-separated)", "policy_ids": "Policy references (comma-separated)", "audience": "Audience", "audience_hint": "Use an Audience definition in JSON. Leave blank to keep it or enter null to remove it.", "featured": "Featured",
+    "email_warning": "The article contains an email address. Check that it is a public team address, not a personal one.",
+    "readers": { "label": "Readers", "everyone": "Everyone", "managers": "Managers", "desk": "Owner Desk only" },
+    "stages": { "label": "Employment stages", "worker": "Worker", "pre_hire": "Before starting", "former": "Former worker" },
+    "states": { "draft": "Draft", "in_review": "In review", "published": "Published", "expired": "Expired", "retired": "Retired" },
+    "reasons": { "review_due": "Review overdue", "policy_changed": "Policy changed", "feedback": "Reader feedback" },
+    "categories": { "general": "General", "pay": "Pay", "time_off": "Time off" },
+    "privacy": { "guidance": "Authoring and reviewing official guidance", "feedback": "Feedback on official guidance" },
+    "errors": {
+      "key": "Use a valid article key.", "key_taken": "An article already uses this key.", "desk": "Choose an existing Desk.", "locale": "Choose a valid language code.", "length": "Check the title and text limits.", "personal_data": "Remove personal identifiers from the article.", "link": "Use a supported link with descriptive text.", "image": "Images are not supported in this editor.", "markup": "Remove raw HTML.", "heading": "Use level-two headings before level-three headings.", "retired": "This article has been retired.", "draft_required": "Save a nonempty draft first.", "review_required": "Submit the draft for review first.", "second_person": "Another agent of this Desk must publish this edition.", "validity": "Expiry must be on or after the review date.", "readers": "Choose who can read this article.", "stages": "Select at least one employment stage.", "services": "Check the Service keys.", "policies": "Check the Policy references.", "category": "Check the category.", "steward": "Choose a known steward.", "comment": "Shorten your comment.", "feedback_exists": "You have already given feedback on this version.", "audience": "Enter a valid Audience definition."
+    }
+  } } }
+}

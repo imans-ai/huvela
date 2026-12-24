@@ -1,0 +1,24 @@
+{
+  "huvela": { "performance": {
+    "calibration": {
+      "none": "Ninguna", "optional": "Opcional", "required": "Obligatoria", "items": { "agility": "Agilidad de aprendizaje", "scope": "Ampliación del alcance asumido", "drive": "Iniciativa" },
+      "title": "Calibración", "talent_partner": "Especialista de talento", "finished": "Calibración finalizada", "changed_count": "Ninguna de tus evaluaciones cambió. | Cambió 1 de tus evaluaciones. | Cambiaron {count} de tus evaluaciones.",
+      "privacy": "Calificaciones de potencial, decisiones de calibración y posiciones en la matriz", "stale": "Desactualizada", "unplaced": "Sin posición", "no_placements": "No hay posiciones disponibles",
+      "cycle": "Ciclo de evaluación", "all_cycles": "Todos los ciclos", "new_session": "Nueva sesión de calibración", "no_sessions": "No hay sesiones de calibración disponibles", "session_name": "Nombre de la sesión",
+      "open_session": "Abrir sesión", "conclude": "Concluir sesión", "notes": "Notas de la sesión", "notes_hint": "Escribe notas generales. No menciones a nadie por su nombre.",
+      "own_hidden": "Tu propia evaluación no se muestra.", "distribution": "Distribución de calificaciones", "actual": "Proporción real", "guideline": "Referencia", "guideline_advisory": "La referencia orienta la conversación; no establece cuotas.",
+      "reviews": "Evaluaciones", "overall": "Calificación general", "potential": "Calificación de potencial", "potential_value": "Potencial: {value}", "potential_notice": "Esta plantilla registra el potencial. No se incluye en tu resultado.",
+      "suggested": "Sugerida: {value}", "decided": "Decidida: {value}", "current": "Calibrada: {value}", "change_overall": "Cambiar calificación general", "change_potential": "Cambiar potencial",
+      "open_change": "Abrir cambio de calibración", "confirm": "Confirmar sin cambios", "return": "Devolver", "waive": "Eximir de calibración", "save": "Guardar", "new_rating": "Nueva calificación", "proposer": "Propuesta por", "justification": "Justificación",
+      "states": { "draft": "Borrador", "open": "Abierta", "concluded": "Concluida" },
+      "actions": { "overall": "Calificación general modificada", "potential": "Potencial modificado", "confirmed": "Confirmada sin cambios", "sent_back": "Devuelta", "waived": "Exenta de calibración", "return": "Devolver", "notes": "Notas de la sesión" }
+    },
+    "errors": {
+      "potential_invalid": "Completa las calificaciones de potencial y la justificación, o revisa la configuración de la plantilla.", "matrix_invalid": "La matriz debe asignar cada calificación a un eje y nombrar todas las celdas.",
+      "calibration_text_required": "Introduce el texto requerido.", "calibration_state": "La sesión no está en el estado requerido.", "calibration_review_state": "Esta evaluación no admite esta acción de calibración.",
+      "calibration_ids": "Selecciona al menos una evaluación elegible.", "calibration_facilitator": "La persona facilitadora debe tener un registro de persona vinculado.", "calibration_conflict": "Nadie puede participar en una sesión que incluya su propia evaluación.",
+      "calibration_guideline": "Indica una proporción por calificación. La suma debe ser del 100%.", "calibration_already_covered": "Esta evaluación ya tiene sesión o un resultado registrado.",
+      "calibration_rating": "Elige otra calificación de la escala fijada.", "calibration_incomplete": "Resuelve todas las evaluaciones incluidas antes de concluir.", "calibration_not_opened": "El responsable de la evaluación debe abrir el cambio de calibración antes de publicar."
+    }
+  } }
+}

@@ -1,0 +1,189 @@
+{
+  "huvela": {
+    "goals": {
+      "updates": {
+        "title": "Atualizações",
+        "post": "Registrar atualização",
+        "posted": "Atualização registrada",
+        "corrected": "Atualização corrigida",
+        "correct": "Corrigir",
+        "none": "Nenhuma atualização ainda. O progresso e a situação aparecem com a primeira.",
+        "owed": "Uma atualização é esperada no período de {from} a {to}.",
+        "stale_title": "Sem atualização recente",
+        "stale_description": "Nenhuma situação foi declarada no último período esperado, e os dias de tolerância já passaram.",
+        "stale_badge": "Sem atualização recente",
+        "history": {
+          "label": "Atualizações, da mais recente para a mais antiga",
+          "recorded_by": "Registrada por {author}",
+          "recorded_for": "Registrada por {author} em nome de {owner}",
+          "corrected": "Corrigida depois",
+          "correction": "Correção",
+          "reason": "Motivo da correção: {reason}",
+          "milestones_done": "Marcos concluídos: {count} de {total}"
+        },
+        "handover": {
+          "title": "Notas de passagem",
+          "description": "Deixadas pela gestão anterior depois da troca de gestor.",
+          "by": "Autoria: {author}",
+          "saved": "Nota de passagem salva",
+          "write": "Escrever nota de passagem",
+          "form_title": "Nota de passagem",
+          "submit": "Salvar a nota",
+          "intro": "Até pouco tempo, você era gestor de {owner}. Deixe uma nota sobre a meta \"{title}\" para a pessoa e para a nova gestão, sobre o trabalho: o que foi combinado e o que está em andamento. Prazo para escrever: {until}.",
+          "text": "Nota"
+        },
+        "form": {
+          "title": "Registrar atualização",
+          "correct_title": "Corrigir atualização",
+          "submit": "Registrar",
+          "correct_submit": "Salvar a correção",
+          "intro": "Conte como está a meta \"{title}\": a situação, os valores medidos e, se quiser, uma nota. Atualizações não passam por aprovação.",
+          "intro_on_behalf": "Você está registrando uma atualização da meta \"{title}\" em nome da pessoa responsável, que será avisada. Ela aparecerá como registrada por você.",
+          "reason": "Por que você está corrigindo?",
+          "as_of": "Data da atualização",
+          "as_of_help": "O dia em que os valores foram medidos. Não pode ser no futuro.",
+          "status": "Situação",
+          "status_help": "A sua leitura da meta, seja qual for o número.",
+          "no_status": "Não declarar situação agora",
+          "no_change": "Sem mudança: {status}",
+          "readings": "Valores",
+          "readings_help": "Preencha só o que você mediu. Um campo vazio não registra nada.",
+          "last_value": "Último valor: {value}",
+          "no_value_yet": "Nenhum valor ainda.",
+          "preview_progress": "Com este valor, o progresso desta linha ficaria em {percent} %.",
+          "preview_complies": "Este valor está dentro do limite.",
+          "preview_not_complies": "Este valor está fora do limite.",
+          "series_saved": "Valores registrados",
+          "series_preview": "Novo valor (não salvo)",
+          "series_empty": "Nenhum valor registrado ainda",
+          "sparkline": "Valores de {title}",
+          "info": {
+            "measures": "Os valores registrados nas atualizações, um por dia; uma atualização corrigida conta pela correção.",
+            "period": "Da primeira atualização da meta até a data desta atualização.",
+            "excludes": "Atualizações corrigidas depois e dias sem valor."
+          },
+          "milestones_help": "Marque os marcos concluídos.",
+          "binary_unanswered": "Não responder agora",
+          "binary_done": "Concluído",
+          "binary_not_done": "Ainda não concluído",
+          "note": "Nota",
+          "note_help": "Escreva sobre o trabalho. Não escreva sobre saúde, família ou outros assuntos pessoais.",
+          "progress": "Progresso",
+          "obstacles": "Obstáculos no trabalho",
+          "next_steps": "Próximos passos",
+          "link": "Link de evidência",
+          "link_help": "Um link para um relatório ou documento. O Huvela guarda o endereço e nunca o abre.",
+          "link_label": "Nome do link"
+        },
+        "quick": {
+          "title": "Atualizações pendentes",
+          "description": "Metas que aguardam atualização neste período. Escolha a situação e registre, ou abra a meta para o formulário completo.",
+          "stale": "Sem atualização recente",
+          "due": "Pendente neste período",
+          "status_of": "Situação da meta {title}",
+          "post": "Registrar",
+          "more": "Atualização completa",
+          "post_readings": "Registrar seus valores"
+        },
+        "attention": {
+          "title": "Pendências",
+          "description": "O que pede a sua atenção nas metas, calculado a partir das equipes e unidades de hoje.",
+          "until": "Prazo: {date}",
+          "open": "Abrir a meta",
+          "kinds": {
+            "update_due": "Atualização pendente",
+            "stale": "Sem atualização recente",
+            "handover_note": "Deixar nota de passagem",
+            "review_after_change": "Revisar esta meta depois da troca de gestor",
+            "accountable_vacant": "Escolher nova pessoa responsável",
+            "unit_closed": "A unidade dona foi encerrada: transfira, encerre ou cancele a meta",
+            "reporter_gone": "Um Resultado-chave ficou sem quem mede"
+          }
+        },
+        "team": {
+          "nothing": {
+            "title": "Nenhum liderado hoje",
+            "description": "Metas da equipe mostra as metas das pessoas que respondem a você hoje e as metas de unidade pelas quais você é responsável."
+          },
+          "reports": "Meus liderados",
+          "reports_help": "O que pede ação vem primeiro. A lista nunca é ordenada por progresso.",
+          "last_update": "Última atualização: {date}",
+          "no_update": "Nenhuma atualização ainda",
+          "counts": "Ativas: {active} · Rascunhos: {drafts}",
+          "flags": {
+            "manager_changed": "Nova gestão: revisar as metas",
+            "stale": "Sem atualização recente",
+            "at_risk": "Em risco ou fora do rumo",
+            "no_plan": "Nenhuma meta ainda",
+            "not_reported": "Nenhuma situação declarada ainda"
+          },
+          "no_goals": "Nenhuma meta em ciclo aberto.",
+          "accountable": "Metas pelas quais sou responsável",
+          "accountable_help": "Metas da Organização e de unidades que estão sob a sua responsabilidade."
+        },
+        "home": {
+          "mine_title": "Minhas metas",
+          "mine_open": "Abrir minhas metas",
+          "updates_due": "{count} atualização pendente | {count} atualizações pendentes",
+          "stale": "{count} meta sem atualização recente | {count} metas sem atualização recente",
+          "team_title": "Metas da equipe",
+          "team_open": "Abrir metas da equipe",
+          "to_review": "{count} liderado com nova gestão: revise as metas | {count} liderados com nova gestão: revise as metas",
+          "team_stale": "{count} meta sem atualização recente | {count} metas sem atualização recente",
+          "at_risk": "{count} meta em risco ou fora do rumo | {count} metas em risco ou fora do rumo"
+        },
+        "notifications": {
+          "updates_due": {
+            "label": "Atualizações de metas pendentes",
+            "title": "Atualizações de metas pendentes",
+            "body": "Algumas das suas metas aguardam atualização neste período.",
+            "description": "Uma vez por período, enquanto alguma meta sua aguardar atualização."
+          },
+          "update_recorded_for_you": {
+            "label": "Uma atualização foi registrada em seu nome",
+            "title": "Uma atualização foi registrada em uma das suas metas",
+            "body": "A sua gestão ou alguém responsável pelo programa de metas registrou em seu nome uma atualização com data de {dateOn}.",
+            "description": "Quando outra pessoa registra uma atualização de uma das suas metas."
+          }
+        },
+        "inbox": {
+          "handover_note": "A gestão anterior deixou uma nota de passagem em uma meta"
+        }
+      },
+      "privacy": {
+        "goal_updates": "Atualizações de metas, seus valores e notas, e notas de passagem"
+      },
+      "errors": {
+        "as_of_in_future": "A data de uma atualização não pode ser no futuro.",
+        "as_of_outside_cycle": "A data precisa estar dentro do ciclo.",
+        "empty_update": "Declare uma situação, informe um valor ou escreva uma nota.",
+        "unknown_status": "Escolha uma situação.",
+        "status_not_yours": "Você não pode declarar a situação desta meta.",
+        "note_too_long": "A nota está longa demais.",
+        "note_not_yours": "Quem mede registra só valores.",
+        "duplicate_reading": "Informe um valor por Resultado-chave.",
+        "key_result_not_open": "Este Resultado-chave não recebe valores em atualizações.",
+        "not_your_key_result": "Você mede outros Resultados-chave desta meta.",
+        "reading_done_required": "Diga se está concluído.",
+        "reading_milestones_required": "Marque os marcos concluídos.",
+        "unknown_milestone": "Este marco não pertence ao Resultado-chave.",
+        "reading_value": "Informe um número, com ponto para as casas decimais.",
+        "too_many_links": "Informe no máximo cinco links.",
+        "evidence_not_yours": "Quem mede registra só valores.",
+        "evidence_link": "Informe um endereço web que comece com http:// ou https://.",
+        "evidence_label": "O nome do link está longo demais.",
+        "goal_not_active": "Só uma meta ativa recebe atualizações.",
+        "not_your_update": "Só quem registrou pode corrigir uma atualização.",
+        "update_superseded": "Esta atualização já foi corrigida.",
+        "not_previous_manager": "Só a gestão anterior pode deixar uma nota de passagem, em até 30 dias da troca.",
+        "handover_text": "Escreva a nota.",
+        "handover_note_exists": "Você já deixou uma nota de passagem nesta meta."
+      }
+    },
+    "notifications": {
+      "categories": {
+        "goals": "Metas"
+      }
+    }
+  }
+}

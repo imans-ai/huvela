@@ -1,0 +1,88 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "pay": {
+          "datasets": {
+            "element_natures": "Naturezas das rubricas (eSocial, Tabela 03)",
+            "social_security_incidences": "Códigos de incidência da rubrica para a Previdência Social (eSocial S-1010, codIncCP)",
+            "income_tax_incidences": "Códigos de incidência da rubrica para o IRRF (eSocial, Tabela 21)",
+            "fgts_incidences": "Códigos de incidência da rubrica para o FGTS (eSocial S-1010, codIncFGTS)",
+            "minimum_wage": "Salário mínimo nacional, por mês da semana de 44 horas (decretos anuais)"
+          },
+          "elements": {
+            "errors": {
+              "incidence": "Este código não está na tabela do eSocial vigente nessa data.",
+              "nature": "Esta natureza não está na Tabela 03 do eSocial nessa data.",
+              "rubric_table": "O identificador da tabela de rubricas tem no máximo 8 caracteres.",
+              "insured_only": "Os códigos previdenciários 15 e 16 só se aplicam a naturezas que admitem a incidência exclusiva do segurado (Tabela 03 do eSocial)."
+            },
+            "fields": {
+              "fgts": "Incidência FGTS",
+              "income_tax": "Incidência IRRF",
+              "nature": "Natureza eSocial",
+              "social_security": "Incidência CP"
+            },
+            "starter": {
+              "alimony": "Pensão alimentícia",
+              "assistential_contribution": "Contribuição assistencial",
+              "award": "Prêmio",
+              "daily_allowance": "Diárias de viagem",
+              "danger_premium": "Adicional de periculosidade",
+              "fgts_informative": "FGTS (informativo)",
+              "function_premium": "Gratificação de função",
+              "health_plan_contribution": "Coparticipação/mensalidade de plano de saúde",
+              "hour_bank_payout": "Pagamento de banco de horas",
+              "income_tax_withheld": "IRRF",
+              "internship_stipend": "Bolsa-estágio",
+              "maternity_pay": "Salário-maternidade",
+              "night_premium": "Adicional noturno",
+              "notice_in_lieu": "Aviso prévio indenizado",
+              "officer_fee": "Pró-labore",
+              "overtime_100": "Horas extras 100%",
+              "profit_sharing": "Participação nos lucros (PLR)",
+              "rest_day_on_absences": "DSR sobre faltas",
+              "rest_day_on_overtime": "DSR sobre horas extras",
+              "salary_in_kind": "Salário in natura",
+              "seniority_premium": "Adicional por tempo de serviço",
+              "social_security_employee": "INSS do segurado",
+              "thirteenth_salary": "13º salário",
+              "transfer_allowance": "Adicional de transferência",
+              "transport_voucher_share": "Desconto de vale-transporte",
+              "unhealthiness_premium": "Adicional de insalubridade",
+              "union_dues": "Mensalidade sindical",
+              "vacation_days_sold": "Abono pecuniário de férias",
+              "vacation_one_third": "Terço constitucional de férias",
+              "vacation_pay": "Férias",
+              "worker_credit_instalment": "Crédito do Trabalhador (consignado)"
+            },
+            "validate_with_processor": "As classificações iniciais são propostas: valide-as com quem processa a sua folha."
+          },
+          "schemes": {
+            "br_bank": "Conta bancária",
+            "br_pix": "Chave Pix"
+          },
+          "records": {
+            "tax_profile": "Perfil tributário",
+            "concurrent_employment": "Tem outros vínculos (múltiplos vínculos)",
+            "contribution_indicator": "Indicador de desconto da contribuição (indMV)",
+            "other_employers_remuneration": "Remuneração em outros empregadores",
+            "employer_tax_id": "CNPJ do outro empregador",
+            "category": "Categoria do trabalhador",
+            "remuneration": "Remuneração",
+            "employer_legal_entity": "Dados do empregador",
+            "tax_classification": "Classificação tributária (Tabela 08)",
+            "employer_establishment": "Dados do estabelecimento",
+            "cnae": "CNAE",
+            "fpas": "FPAS",
+            "third_party_code": "Código de terceiros",
+            "rat": "RAT",
+            "fap": "FAP",
+            "fap_year": "Ano do FAP",
+            "tax_allocation": "Lotação tributária"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "safety": {
+      "filing_facts": {
+        "incomplete": "Facts incomplete",
+        "purpose": "Exam purpose",
+        "certificate_date": "Certificate date",
+        "conclusion": "Occupational fitness conclusion",
+        "physician": "Physician",
+        "registration": "Professional registration",
+        "jurisdiction": "Registration jurisdiction",
+        "procedure": "Procedure",
+        "procedure_date": "Procedure date",
+        "start_date": "Exposure start date",
+        "classification": "Social-security classification",
+        "establishment": "Establishment",
+        "environments": "Work environments",
+        "activities": "Activities",
+        "agents": "Transcribed exposure agents",
+        "technical_source": "Technical source",
+        "source_versions": "Source versions"
+      }
+    },
+    "pack": { "br": { "obligations": { "definitions": { "health_monitoring_filing": "Occupational health monitoring (S-2220)", "work_exposure_filing": "Work exposure (S-2240)" } } } }
+  }
+}

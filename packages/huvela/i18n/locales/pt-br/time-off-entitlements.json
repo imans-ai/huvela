@@ -1,0 +1,129 @@
+{
+  "huvela": {
+    "time_off_entitlements": {
+      "units": {
+        "calendar_days": "{n} dias | {n} dia | {n} dias",
+        "working_days": "{n} dias úteis | {n} dia útil | {n} dias úteis",
+        "hours": "{n} horas | {n} hora | {n} horas"
+      },
+      "balance": {
+        "unnamed": "Ausência",
+        "unsupported": "Este saldo não é calculado aqui: as regras do país para ele não estão disponíveis. Seus registros e pedidos continuam funcionando.",
+        "unknown": "Seu saldo ainda não é conhecido: ele aparece quando o saldo inicial for carregado.",
+        "to_take": "Você tem {quantity} para usar.",
+        "use_by": "Use {quantity} até {date}.",
+        "reserved": "{quantity} reservados por pedidos aguardando decisão.",
+        "scheduled": "{quantity} já programados.",
+        "estimate": "Cerca de {quantity} a mais estão sendo adquiridos e ainda não podem ser marcados.",
+        "details": "Detalhes",
+        "lot_period": "Adquirido de {from} a {to}"
+      },
+      "figures": {
+        "earned": "Adquirido",
+        "taken": "Usado",
+        "scheduled": "Programado",
+        "reserved": "Reservado",
+        "available": "Disponível",
+        "deadline": "Usar até"
+      },
+      "lot_sources": {
+        "policy": "Política da empresa",
+        "regime": "Legal",
+        "opening": "Saldo inicial",
+        "manual": "Manual"
+      },
+      "lot_states": {
+        "accruing": "Em aquisição",
+        "vested": "Disponível",
+        "forfeited": "Perdido",
+        "expired": "Expirado",
+        "closed": "Encerrado",
+        "needs_review": "Requer revisão"
+      },
+      "basis": {
+        "policy": "Política da empresa, versão {version}",
+        "carry_over": "Transferido do período de {from} a {to}",
+        "opening": "Saldo inicial de uma importação"
+      },
+      "reasons": {
+        "policy_version": "Ajustado por uma nova versão da política",
+        "remap_needed": "Dias já usados não cabem mais neste período; o RH precisa revisar.",
+        "period_gone": "O cálculo legal não retorna mais este período; o RH precisa revisar.",
+        "import_undone": "A importação que o criou foi desfeita."
+      },
+      "notifications": {
+        "balance_changed": {
+          "label": "Saldo de ausências alterado",
+          "description": "Quando seu saldo de ausências muda, por exemplo após uma aquisição ou um ajuste.",
+          "title": "Uma atualização sobre suas ausências",
+          "body": "Seu saldo mudou em {effectiveOn}."
+        }
+      },
+      "parameters": {
+        "workday_nominal_duration": "Jornada nominal diária"
+      },
+      "ports": {
+        "regimes": "Direito legal a férias e descansos"
+      },
+      "privacy": {
+        "entitlement_accounting": "Controle do direito a ausências: saldos, seu histórico e as políticas atribuídas"
+      },
+      "import": {
+        "sheet": "Saldos iniciais de ausências",
+        "columns": {
+          "legal_entity_country": "País da empresa",
+          "legal_entity_tax_id": "CNPJ ou identificação fiscal da empresa",
+          "registration_number": "Matrícula",
+          "absence_type_code": "Código do tipo de ausência",
+          "quantity": "Quantidade",
+          "earned_from": "Adquirido de",
+          "earned_to": "Adquirido até",
+          "use_by": "Usar até",
+          "expires_on": "Expira em"
+        },
+        "issues": {
+          "legal_entity_unknown": "Nenhuma empresa com este país e identificação fiscal.",
+          "relationship_unknown": "Nenhum vínculo desta pessoa jurídica tem esta matrícula.",
+          "type_unknown": "Nenhum tipo de ausência com o código {code}.",
+          "type_not_policy": "O tipo {code} não tira seu saldo de uma política da empresa.",
+          "quantity_invalid": "A quantidade deve ser um número com até quatro casas decimais.",
+          "earning_period": "O período de aquisição termina antes de começar.",
+          "relationship_not_in_force": "Este vínculo não está vigente na data de corte ({cutover})."
+        }
+      },
+      "errors": {
+        "earning_period": "O período de aquisição termina antes de começar.",
+        "insufficient_balance": "Saldo insuficiente: faltam {missing} (disponível: {available}).",
+        "name_required": "Dê um nome à política.",
+        "opening_in_use": "Algo já usou este saldo inicial; ele não pode ser desfeito.",
+        "policy_not_for_type": "Esta política não é uma política ativa deste tipo.",
+        "quantity_invalid": "A quantidade deve ser um número com até quatro casas decimais.",
+        "reason_required": "Informe o motivo.",
+        "type_is_fixed": "Uma política mantém seu tipo de ausência; crie outra política para outro tipo.",
+        "type_not_policy": "Este tipo de ausência não tira seu saldo de uma política da empresa.",
+        "unit_mismatch": "A política deve contar na unidade do tipo.",
+        "unknown_legal_entity": "Uma das empresas não existe.",
+        "unknown_type": "Este tipo de ausência não existe.",
+        "version_before_previous": "Uma nova versão não pode começar antes da anterior ({previous}).",
+        "carry_over_cap": "O limite de transferência não pode ser negativo.",
+        "carry_over_expiry": "Os dias transferidos expiram após 1 a 60 meses.",
+        "cycle_anchor": "Escolha como o ciclo começa.",
+        "cycle_date": "O ciclo começa em um dia de 1 a 28 de um mês.",
+        "frequency_required": "Escolha a frequência de aquisição.",
+        "negative_limit": "O limite negativo não pode ser menor que zero.",
+        "quantity_required": "Informe a quantidade de um ciclo inteiro.",
+        "rate_required": "Informe a quantidade adquirida por hora trabalhada.",
+        "rounding_mode": "Escolha como arredondar.",
+        "rounding_step": "O passo de arredondamento deve ser maior que zero.",
+        "seniority_extra": "Cada faixa de tempo de casa acrescenta mais que zero.",
+        "seniority_tiers": "As faixas de tempo de casa começam após anos inteiros, uma vez cada.",
+        "unknown_method": "Escolha um dos métodos de política.",
+        "unknown_unit": "Escolha uma unidade.",
+        "waiting_days": "O período de carência é de 0 a 730 dias."
+      },
+      "profiles": {
+        "leave_administrator": "Administrador de ausências"
+      }
+    }
+  }
+}

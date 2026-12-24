@@ -1,0 +1,23 @@
+{
+  "huvela": { "services": { "knowledge": {
+    "title": "Artículos de ayuda", "article": "Artículo", "editor": "Editar artículo", "new": "Nuevo artículo",
+    "review": "Revisión de artículos", "review_count": "Ningún elemento por revisar | Un elemento por revisar | {count} elementos por revisar", "open_review": "Abrir lista de revisión", "no_review": "No hay artículos para revisar",
+    "empty": "No hay artículos para mostrar", "unavailable": "Artículo no disponible", "suggested": "Artículos que pueden ayudar", "first_page": "Primera página", "next_page": "Página siguiente",
+    "reviewed_on": "Versión {version} · Última revisión: {date}", "fallback": "Este artículo se muestra en {locale}.", "policy_changed": "La política que explica este artículo cambió el {date}.", "policy": "Leer la política",
+    "answered": "Esto respondió a mi pregunta", "helpful": "¿Te ha resultado útil?", "comment": "Comentario (opcional)", "yes": "Sí", "no": "No", "thanks": "Gracias por tu opinión.",
+    "key": "Clave del artículo", "desk": "Clave de la central responsable", "language": "Idioma", "heading": "Título", "summary": "Resumen", "body": "Texto del artículo", "body_hint": "Usa encabezados, listas y enlaces descriptivos en Markdown. No incluyas datos personales ni copies texto de políticas.",
+    "keywords": "Palabras clave (separadas por comas)", "change_note": "Nota del cambio", "review_by": "Revisar antes del", "valid_until": "Válido hasta (opcional)", "save": "Guardar borrador", "submit": "Enviar a revisión", "publish": "Publicar edición",
+    "settings": "Configuración del artículo", "save_settings": "Guardar configuración", "retire": "Retirar artículo", "retire_confirm": "¿Retirar este artículo y quitar todas las ediciones de la biblioteca?", "cancel": "Cancelar",
+    "category": "Categoría de artículo", "service_keys": "Claves de servicios (separadas por comas)", "policy_ids": "Referencias de políticas (separadas por comas)", "audience": "Público", "audience_hint": "Usa una definición de público en JSON. Déjala vacía para conservarla o escribe null para quitarla.", "featured": "Destacado",
+    "email_warning": "El artículo contiene una dirección de correo. Comprueba que sea pública y del equipo, no personal.",
+    "readers": { "label": "Lectores", "everyone": "Todas las personas", "managers": "Responsables", "desk": "Solo la central responsable" },
+    "stages": { "label": "Etapas de la relación laboral", "worker": "Relación activa", "pre_hire": "Antes de empezar", "former": "Relación finalizada" },
+    "states": { "draft": "Borrador", "in_review": "En revisión", "published": "Publicado", "expired": "Vencido", "retired": "Retirado" },
+    "reasons": { "review_due": "Revisión atrasada", "policy_changed": "Política modificada", "feedback": "Opinión de lectores" },
+    "categories": { "general": "General", "pay": "Nómina", "time_off": "Vacaciones y ausencias" },
+    "privacy": { "guidance": "Creación y revisión de orientaciones oficiales", "feedback": "Opiniones sobre orientaciones oficiales" },
+    "errors": {
+      "key": "Usa una clave de artículo válida.", "key_taken": "Ya hay un artículo con esa clave.", "desk": "Elige una central existente.", "locale": "Elige un código de idioma válido.", "length": "Comprueba los límites de título y texto.", "personal_data": "Quita los identificadores personales del artículo.", "link": "Usa un enlace admitido con texto descriptivo.", "image": "Este editor no admite imágenes.", "markup": "Quita el HTML.", "heading": "Usa encabezados de nivel dos antes de los de nivel tres.", "retired": "Este artículo se ha retirado.", "draft_required": "Guarda primero un borrador con contenido.", "review_required": "Envía primero el borrador a revisión.", "second_person": "Otro agente de la central debe publicar esta edición.", "validity": "El vencimiento no puede ser anterior a la revisión.", "readers": "Elige quién puede leer este artículo.", "stages": "Selecciona al menos una etapa de la relación laboral.", "services": "Comprueba las claves de los servicios.", "policies": "Comprueba las referencias de las políticas.", "category": "Comprueba la categoría.", "steward": "Elige a una persona responsable registrada.", "comment": "Acorta el comentario.", "feedback_exists": "Ya has dado tu opinión sobre esta versión.", "audience": "Introduce una definición de público válida."
+    }
+  } } }
+}

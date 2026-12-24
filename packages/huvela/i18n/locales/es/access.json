@@ -1,0 +1,487 @@
+{
+  "huvela": {
+    "access": {
+      "permissions": {
+        "view": "Ver perfiles de acceso, concesiones y vínculos",
+        "manage": "Gestionar perfiles de acceso, concesiones y vínculos",
+        "break_glass": "Abrir acceso de emergencia (break-glass)",
+        "compensation_read": "Leer datos de remuneración",
+        "payroll_financial_read": "Leer datos financieros de nómina (recibos, banco, impuestos)",
+        "disciplinary_read": "Leer registros disciplinarios",
+        "health_occupational_read": "Leer datos de salud ocupacional (aptitud, restricciones, fechas)",
+        "health_clinical_read": "Leer datos clínicos de salud",
+        "whistleblowing_identity_read": "Leer la identidad de denunciantes",
+        "payroll_restricted_read": "Leer datos restringidos de nómina (órdenes judiciales, beneficiarios, préstamos, anticipos)",
+        "payroll_restricted_manage": "Cambiar datos restringidos de nómina (órdenes judiciales, beneficiarios, préstamos, anticipos)",
+        "compensation_planning_read": "Leer la planificación de compensación (propuestas, presupuestos, notas de planificación)",
+        "candidate_pay_read": "Leer la remuneración de candidatos (pretensión salarial y ofertas)",
+        "talent_read": "Leer datos de talento (potencial, ubicaciones, sucesión)",
+        "talent_manage": "Cambiar datos de talento (potencial, ubicaciones, sucesión)"
+      },
+      "nav": {
+        "profiles": "Perfiles de acceso",
+        "profiles_description": "Los conjuntos de permisos y clases de dato que dan las concesiones.",
+        "grants": "Concesiones",
+        "grants_description": "Quién puede actuar sobre los datos de quién, en qué población, hasta cuándo.",
+        "users": "Usuarios y vínculos",
+        "users_description": "Los usuarios que entraron y la persona que es cada uno.",
+        "break_glass": "Acceso de emergencia",
+        "break_glass_description": "Acceso breve de emergencia para usted, con un motivo que ven los revisores."
+      },
+      "privacy": {
+        "control": "Controlar quién puede ver y cambiar datos personales y probar quién pudo ver qué."
+      },
+      "classes": {
+        "directory": "Directorio",
+        "employment": "Relación laboral",
+        "personal_identity": "Identificación personal",
+        "compensation": "Remuneración",
+        "payroll_financial": "Financiero de nómina",
+        "time": "Jornada",
+        "performance": "Desempeño",
+        "recruitment": "Reclutamiento",
+        "disciplinary": "Disciplinario",
+        "health_occupational": "Salud ocupacional",
+        "health_clinical": "Salud clínica",
+        "protected": "Datos sensibles",
+        "whistleblowing_identity": "Identidad del denunciante",
+        "payroll_restricted": "Nómina restringida",
+        "compensation_planning": "Planificación de compensación",
+        "candidate_pay": "Remuneración de candidatos",
+        "talent": "Talento",
+        "development": "Desarrollo",
+        "internal_content": "Contenido interno",
+        "intranet_activity": "Actividad en la intranet"
+      },
+      "kinds": {
+        "standard": "Estándar",
+        "temporary": "Temporal",
+        "break_glass": "Emergencia"
+      },
+      "fields": {
+        "user": "Usuario",
+        "user_help": "Solo aparecen usuarios que entraron en Huvela al menos una vez.",
+        "profile": "Perfil de acceso",
+        "kind": "Tipo",
+        "every_legal_entity": "Todas las empresas",
+        "every_legal_entity_help": "Si no, elija las empresas que cubre la concesión.",
+        "legal_entities": "Empresas",
+        "justification": "Justificación",
+        "justification_help": "Por qué esta concesión abarca más de una empresa.",
+        "from": "Desde",
+        "from_hint": "Hoy, si está vacío",
+        "until": "Hasta",
+        "reason": "Motivo",
+        "note": "Nota",
+        "optional": "Opcional",
+        "capabilities": "Permisos",
+        "data_classes": "Clases de dato",
+        "data_classes_help": "Los tipos de dato personal que pueden leer quienes tienen este perfil.",
+        "person": "Persona",
+        "person_help": "Escriba al menos dos letras del nombre.",
+        "population": "Población",
+        "period": "Período",
+        "state": "Estado",
+        "linked_at": "Vinculado el",
+        "grants": "Concesiones",
+        "last_seen": "Visto por última vez",
+        "break_glass_reason": "¿Cuál es la emergencia?",
+        "break_glass_reason_help": "Los revisores lo leen enseguida. Cite el incidente o la solicitud.",
+        "hours": "Horas",
+        "hours_help": "El acceso de emergencia termina solo tras estas horas (ocho como máximo)."
+      },
+      "profiles": {
+        "defaults": {
+          "employee": "Empleado",
+          "manager": "Responsable",
+          "hr_generalist": "Generalista de RR. HH.",
+          "payroll_analyst": "Analista de nómina",
+          "recruiter": "Reclutador",
+          "health_professional": "Profesional de salud",
+          "privacy_officer": "Encargado de protección de datos",
+          "administrator": "Administrador",
+          "employee_description": "Lo que toda persona usa sobre sí misma: sus registros, solicitudes y el directorio.",
+          "manager_description": "Las páginas de equipo de un responsable, solicitudes de movimiento y el directorio.",
+          "hr_generalist_description": "Registros, movimientos y la estructura de las personas de la población.",
+          "payroll_analyst_description": "Compensación, nómina y datos protegidos de las personas de la población, con exportación.",
+          "recruiter_description": "Registros de contratación y la identificación personal de candidatos.",
+          "health_professional_description": "Registros de salud ocupacional y clínica, para el médico del trabajo.",
+          "privacy_officer_description": "Registros restringidos y conservados, y la atención a titulares.",
+          "administrator_description": "Todo, salvo la salud clínica y la identidad de denunciantes."
+        },
+        "version": "Versión {number}",
+        "default": "Predeterminado",
+        "custom": "Propio",
+        "grants_in_force": "Concesiones vigentes",
+        "capability_count": "{count} permiso | {count} permisos",
+        "new_version": "Nueva versión",
+        "empty": {
+          "title": "Aún no hay perfiles de acceso",
+          "description": "Los perfiles predeterminados aparecen aquí tras el primer acceso de la organización."
+        },
+        "search": "Buscar perfiles",
+        "new": "Nuevo perfil",
+        "clear_search": "Borrar búsqueda",
+        "open": "Abrir",
+        "menu": "Acciones: {name}",
+        "grant_count": "Ninguna concesión vigente | {count} concesión vigente | {count} concesiones vigentes",
+        "class_count": "{count} clase de dato | {count} clases de dato",
+        "states": {
+          "in_force": "Vigente",
+          "retired": "Desactivado"
+        },
+        "duplicate": {
+          "action": "Duplicar como nuevo perfil",
+          "copy_name": "{name} (copia)",
+          "copy_name_numbered": "{name} (copia {n})",
+          "done": "Perfil creado: {name}. Ábrelo para ajustar los permisos."
+        },
+        "retire": {
+          "action": "Desactivar",
+          "title": "¿Desactivar el perfil {name}?",
+          "description": "Un perfil desactivado no da nuevas concesiones ni recibe nuevas versiones. Solo se puede desactivar cuando ninguna de sus concesiones está vigente o programada.",
+          "confirm": "Desactivar perfil",
+          "done": "Perfil desactivado: {name}."
+        }
+      },
+      "grants": {
+        "new": "Nueva concesión",
+        "end": "Terminar",
+        "every_legal_entity": "Todas las empresas",
+        "legal_entity_count": "{count} empresa | {count} empresas",
+        "filters": {
+          "current": "Vigentes y programadas",
+          "in_force": "Vigentes",
+          "scheduled": "Programadas",
+          "ended": "Terminadas",
+          "expired": "Vencidas",
+          "all": "Todas",
+          "title": "Filtrar concesiones",
+          "any": "Cualquiera",
+          "legal_entity": "La población alcanza",
+          "legal_entity_help": "Concesiones sobre esta empresa y concesiones sobre todas las empresas."
+        },
+        "states": {
+          "scheduled": "Programada",
+          "in_force": "Vigente",
+          "expired": "Vencida",
+          "ended": "Terminada"
+        },
+        "empty": {
+          "title": "No hay concesiones aquí",
+          "description": "Dé a un usuario un perfil de acceso sobre las personas con las que trabaja.",
+          "description_view": "Las concesiones que da un administrador aparecen aquí."
+        },
+        "form": {
+          "title": "Nueva concesión",
+          "submit": "Dar acceso",
+          "unnamed_user": "Nombre de usuario no disponible",
+          "intro": "Una concesión da a un usuario un perfil de acceso sobre una población, por un período y un motivo. Nadie puede darse una concesión a sí mismo."
+        },
+        "search": "Buscar por usuario o perfil",
+        "clear_filters": "Borrar búsqueda y filtros",
+        "details": "Detalles",
+        "menu": "Acciones de la concesión de {name}: {profile}",
+        "open_named": "Detalles de la concesión de {name}: {profile}",
+        "detail_title": "Concesión de {name}",
+        "period": "{from} a {until}",
+        "period_open": "Desde {from}, sin fin",
+        "period_hours": "{from} a {until}",
+        "unit_count": "{count} unidad organizativa | {count} unidades organizativas",
+        "unknown_legal_entity": "Empresa que ya no está en la lista",
+        "justification": "Justificación: {text}",
+        "granted": "Concedida",
+        "granted_by": "Por {name} el {date}",
+        "ended": "Finalizada",
+        "ended_by": "Por {name} el {date}",
+        "user_id": "Id de usuario: {id}",
+        "issued_by": "Emitida por un área",
+        "issued_bound": "Vinculada a un registro del área y terminada con él. Si la termina aquí, se avisa al área.",
+        "issued_record": "Registro {kind} · {id}",
+        "area_population": "Personas que asigna el área {area}"
+      },
+      "links": {
+        "title": "Vínculos",
+        "description": "Cada vínculo dice qué persona es un usuario. Se hace a mano, nunca por el correo.",
+        "new": "Vincular usuario",
+        "end": "Desvincular",
+        "end_named": "Desvincular a {name}",
+        "unnamed_person": "Persona sin nombre",
+        "empty": {
+          "title": "Aún no hay vínculos",
+          "description": "Vincule un usuario a su persona para que vea sus propios registros y su equipo."
+        },
+        "form": {
+          "title": "Vincular un usuario a una persona",
+          "submit": "Vincular",
+          "intro": "El usuario verá sus propios registros y, si la persona dirige a alguien, su equipo. Nadie puede vincularse a sí mismo."
+        }
+      },
+      "users": {
+        "title": "Usuarios que entraron",
+        "description": "Huvela conoce a un usuario cuando entra. Solo esos pueden vincularse o recibir una concesión.",
+        "not_linked": "Sin vínculo",
+        "empty": {
+          "title": "Aún no ha entrado nadie",
+          "description": "Los usuarios aparecen aquí tras su primera visita a Huvela."
+        },
+        "search": "Buscar por nombre, correo o persona",
+        "clear_filters": "Borrar filtros",
+        "details": "Detalles",
+        "menu": "Acciones de {name}",
+        "open_named": "Abrir {name}",
+        "grant_count": "Ninguna concesión | {count} concesión | {count} concesiones",
+        "filters": {
+          "title": "Filtrar usuarios",
+          "linked": "Vinculado a una persona",
+          "not_linked": "Sin vínculo",
+          "with_grants": "Con concesiones",
+          "without_grants": "Sin concesiones"
+        },
+        "detail": {
+          "last_seen": "Visto por última vez el {date}",
+          "linked_on": "Vinculado el {date}",
+          "no_grants": "Ninguna concesión",
+          "no_grants_description": "Este usuario no tiene ningún perfil de acceso ahora.",
+          "open_grants": "Ver en la página de concesiones"
+        }
+      },
+      "end": {
+        "grants": {
+          "title": "¿Finalizar la concesión de {name}?",
+          "description": "El acceso de {name} por el perfil {profile} se detiene ahora. La concesión queda en el historial.",
+          "confirm": "Terminar concesión",
+          "done": "La concesión de {name} fue finalizada."
+        },
+        "break-glass": {
+          "title": "¿Cerrar el acceso de emergencia abierto el {name}?",
+          "description": "Su acceso de emergencia se detiene ahora.",
+          "confirm": "Cerrar",
+          "done": "El acceso de emergencia se cerró."
+        },
+        "links": {
+          "title": "¿Desvincular a {name}?",
+          "description": "El usuario deja de ver sus propios registros y su equipo hasta que se vincule de nuevo.",
+          "confirm": "Desvincular",
+          "done": "{name} fue desvinculado."
+        }
+      },
+      "break_glass": {
+        "warning_title": "Solo en emergencias",
+        "warning": "El acceso de emergencia le da el perfil de administrador sobre todos durante unas horas. Los revisores reciben aviso enseguida y se abre una revisión. Nunca alcanza la salud clínica ni la identidad de denunciantes.",
+        "open_title": "Su acceso de emergencia abierto",
+        "until": "Abierto hasta {time}",
+        "close": "Cerrar ahora",
+        "request_title": "Abrir acceso de emergencia",
+        "request_description": "Diga cuál es la emergencia y por cuánto tiempo necesita acceso.",
+        "submit": "Abrir acceso de emergencia"
+      },
+      "personas": {
+        "title": "Personas de la demostración",
+        "description": "Esta es una organización de demostración. Actúe como una de sus personas para ver Huvela con sus ojos.",
+        "done": "Ahora actúa como {name}.",
+        "keys": {
+          "administrator": "Administrador: {name}",
+          "hr_generalist": "Generalista de RR. HH.: {name}",
+          "payroll_analyst": "Analista de nómina: {name}",
+          "payroll_approver": "Aprobador de nómina: {name}",
+          "manager": "Responsable: {name}",
+          "employee": "Empleado: {name}",
+          "processor": "Procesador externo de nómina: {name}"
+        },
+        "left": "Vuelve a actuar como usted mismo.",
+        "leave": "Volver a mí mismo"
+      },
+      "home": {
+        "claim": {
+          "title": "Conviértase en el primer administrador",
+          "description": "Nadie tiene acceso a datos de personas todavía. Asuma el perfil de administrador para empezar a dar acceso a otros.",
+          "action": "Asumir acceso de administrador",
+          "done": "Usted es el administrador. Dé acceso a otros en Configuración."
+        },
+        "personas": {
+          "title": "Vea la demostración con los ojos de una persona",
+          "description": "Esta es una organización de demostración: usted ve los datos de las personas actuando como una de ellas (colaborador, responsable, RR. HH. y otras) o vuelve a ser usted mismo."
+        }
+      },
+      "errors": {
+        "self_grant": "No puede darse una concesión a sí mismo. Pida a otro administrador o use el acceso de emergencia.",
+        "self_link": "No puede vincularse a sí mismo a una persona. Pida a otro administrador.",
+        "unknown_user": "Este usuario aún no entró en Huvela.",
+        "unknown_person": "No se encontró esta persona.",
+        "unknown_profile": "No se encontró este perfil de acceso.",
+        "unknown_legal_entity": "Elija al menos una empresa de esta organización.",
+        "unknown_unit": "Elija al menos una unidad organizativa.",
+        "required": "Complete este campo.",
+        "justification_required": "Diga por qué esta concesión abarca más de una empresa.",
+        "until_required": "Una concesión temporal necesita fecha de fin.",
+        "until_before_from": "La fecha de fin es anterior a la de inicio.",
+        "already_ended": "Esta concesión ya terminó.",
+        "already_claimed": "El perfil de administrador ya se asumió en esta organización.",
+        "break_glass_reason": "Describa la emergencia con al menos diez caracteres.",
+        "break_glass_hours": "El acceso de emergencia dura de una a {max} horas.",
+        "no_capability": "Dé al perfil al menos un permiso.",
+        "capability_code": "Escriba cada permiso como un código, por ejemplo huvela.people.view.",
+        "administrator_classes": "El perfil de administrador nunca incluye la salud clínica ni la identidad del denunciante.",
+        "nothing_changed": "No se cambió nada.",
+        "user_already_linked": "Este usuario ya está vinculado a una persona. Desvincúlelo primero.",
+        "person_already_linked": "Esta persona ya está vinculada a un usuario. Desvincule a ese usuario primero.",
+        "reason_required": "Indique un motivo para leer este registro.",
+        "export_not_covered": "Su acceso no cubre todos los tipos de dato de esta exportación.",
+        "no_self_write": "No puede cambiar sus propios datos mediante una concesión de acceso.",
+        "outside_population": "Esta persona está fuera de las personas a las que tiene acceso.",
+        "classes_not_covered": "Su acceso no cubre este tipo de dato de esta persona.",
+        "max_duration_months": "La duración máxima es un número entero de meses, de 1 a 12.",
+        "acceptance_policy_required": "Elija la política de confidencialidad que la persona debe aceptar antes de que la concesión tenga efecto.",
+        "acceptance_policy_conflict": "Este perfil ya indica otra política de confidencialidad.",
+        "max_duration_until_required": "Esta concesión necesita una fecha de fin.",
+        "grant_too_long": "Esta concesión puede durar como máximo {months} meses.",
+        "stage": "Antes del inicio de su vínculo laboral, o después de su fin, Huvela muestra solo lo que le concierne en esta etapa.",
+        "entitlement_code": "Escriba cada derecho a agregados como un código, por ejemplo huvela.people_cost.view.",
+        "aggregate_not_covered": "Su acceso no cubre estas cifras para esta población.",
+        "not_own_relationship": "Solo ve las salidas de su propio equipo.",
+        "exit_window": "Elija un período que empiece antes de terminar y no termine después de hoy.",
+        "reference_basics": "El nombre y la descripción de un perfil predeterminado no se pueden cambiar. Duplícalo para crear uno propio.",
+        "reference_retire": "Un perfil predeterminado no se puede desactivar.",
+        "profile_retired": "Este perfil de acceso está desactivado. No da nuevas concesiones ni recibe nuevas versiones.",
+        "profile_in_use": "Concesiones de este perfil todavía vigentes o programadas: {count}. Finalízalas antes de desactivarlo.",
+        "unknown_population_kind": "Esta población no fue registrada por ninguna área.",
+        "population_ref": "La población se indica con identificadores escritos como texto.",
+        "unknown_resource": "No se reconoció el registro al que está vinculado este acceso.",
+        "holder_not_linked": "Esta persona aún no puede entrar en Huvela: vincúlela primero a un usuario.",
+        "area_profile": "Un área concede solo sus propios perfiles de acceso.",
+        "not_area_grant": "Esta concesión se dio en Configuración, no la dio un área."
+      },
+      "editor": {
+        "new": "Nuevo perfil de acceso",
+        "detail": "Perfil de acceso",
+        "create": "Crear perfil",
+        "save": "Guardar nueva versión",
+        "discard": "Descartar cambios",
+        "created": "Perfil creado: {name}.",
+        "saved": "Versión {number} guardada: {name}. Las concesiones dadas a partir de ahora reciben esta versión.",
+        "not_found": {
+          "title": "Perfil de acceso no encontrado",
+          "description": "Puede ser de otra organización, o el enlace es incorrecto.",
+          "action": "Volver a los perfiles de acceso"
+        },
+        "retired": {
+          "title": "Este perfil está desactivado",
+          "description": "Desactivado el {date}. No da nuevas concesiones ni recibe nuevas versiones. Todavía puedes duplicarlo."
+        },
+        "read_only": {
+          "title": "Puedes ver este perfil",
+          "description": "Cambiar perfiles de acceso requiere el permiso de gestionar accesos."
+        },
+        "basics": {
+          "title": "Datos básicos",
+          "description": "Cómo se llama el perfil y para qué sirve.",
+          "description_default": "Huvela proporciona este perfil. El nombre y la descripción son fijos; duplícalo para crear uno propio."
+        },
+        "fields": {
+          "name": "Nombre",
+          "name_placeholder": "Analista de beneficios",
+          "description": "Descripción",
+          "description_placeholder": "Quién lo recibe y por qué",
+          "no_description": "Sin descripción.",
+          "note": "Motivo del cambio",
+          "note_help": "Se guarda con la versión, para quien lea el historial.",
+          "version": "Versión actual",
+          "kind": "Tipo"
+        },
+        "capabilities": {
+          "title": "Permisos",
+          "description": "Lo que quienes tienen el perfil pueden hacer sobre las personas de su concesión. Guardar crea una nueva versión; las concesiones ya dadas mantienen la suya."
+        },
+        "classes": {
+          "title": "Clases de dato",
+          "description": "Los tipos de dato personal que quienes tienen el perfil pueden leer. Un permiso solo alcanza los campos de las clases indicadas aquí."
+        }
+      },
+      "presets": {
+        "title": "Empezar desde un perfil predeterminado",
+        "description": "Rellena los permisos y las clases de dato con uno de los perfiles que proporciona Huvela y luego ajústalos.",
+        "browse": "Ver perfiles predeterminados",
+        "slideover_title": "Perfiles predeterminados",
+        "slideover_description": "Elegir uno rellena solo los permisos y las clases de dato. El nombre y la descripción no cambian.",
+        "search": "Buscar perfiles predeterminados",
+        "apply": "Empezar desde el perfil: {name}",
+        "applied": "Permisos y clases de dato rellenados desde el perfil: {name}. Revísalos antes de guardar.",
+        "replace": {
+          "title": "¿Sustituir tu selección?",
+          "description": "Los permisos y las clases de dato que elegiste se sustituirán por los del perfil: {name}.",
+          "confirm": "Sustituir"
+        }
+      },
+      "picker": {
+        "search": "Buscar por nombre o código",
+        "clear_search": "Borrar búsqueda",
+        "counter": "{selected} de {total} seleccionados",
+        "only_selected": "Solo los seleccionados",
+        "select_all": "Seleccionar todos",
+        "clear": "Borrar",
+        "select_all_group": "Seleccionar todos en: {group}",
+        "clear_group": "Borrar: {group}",
+        "select_group": "Todos los permisos en: {group}",
+        "group_count": "{selected} de {total} seleccionados",
+        "code": "Código: {code}",
+        "grant_only": "Solo por concesión",
+        "show_all": "Mostrar todos",
+        "no_results": {
+          "title": "Ningún permiso coincide",
+          "description": "Prueba otro nombre o parte de un código.",
+          "none_selected": "Todavía no hay nada seleccionado."
+        }
+      },
+      "coherence": {
+        "title": "{count} elección puede no funcionar | {count} elecciones pueden no funcionar",
+        "description": "Aún puedes guardar: Huvela comprueba cada lectura. Cada corrección añade lo que falta.",
+        "needs_read": "{capability} sin {read}",
+        "needs_class": "{capability} sin la clase de dato: {dataClass}",
+        "add": "Añadir: {item}",
+        "fix_all": "Añadir todo lo que falta"
+      },
+      "catalogue": {
+        "groups": {
+          "questionnaire": "Cuestionarios",
+          "self": "Para mí",
+          "team": "Mi equipo",
+          "people": "Personas",
+          "org": "Organización",
+          "administration": "Administración de personal",
+          "time": "Tiempo",
+          "pay": "Pago",
+          "payroll": "Nómina",
+          "compensation": "Compensación",
+          "benefits": "Beneficios",
+          "documents": "Documentos",
+          "issuance": "Emisión de documentos",
+          "obligations": "Obligaciones",
+          "journeys": "Recorridos",
+          "recruiting": "Reclutamiento",
+          "performance": "Desempeño",
+          "goals": "Objetivos",
+          "competencies": "Competencias",
+          "learning": "Aprendizaje",
+          "career": "Carrera",
+          "succession": "Sucesión",
+          "assessments": "Evaluaciones",
+          "climate": "Clima",
+          "recognition": "Reconocimiento",
+          "intranet": "Intranet",
+          "services": "Servicios",
+          "safety": "Seguridad laboral",
+          "occupational-health": "Salud ocupacional",
+          "wellbeing": "Bienestar",
+          "assets": "Activos",
+          "audience": "Audiencias",
+          "insights": "Indicadores",
+          "governance": "Gobernanza",
+          "import": "Importación",
+          "settings": "Configuración",
+          "other": "Otros"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "huvela": { "insights": { "diversity": {
+    "intro": "Consulta la composición de la plantilla publicada para toda la organización. Las publicaciones se programan para cinco días después del cierre del trimestre.",
+    "period": "Trimestre",
+    "steward": "Responsable de diversidad",
+    "latest": "Último trimestre elegible",
+    "dimension": "Desglose",
+    "dimensions": { "race": "Raza o color", "gender_identity": "Identidad de género", "sexual_orientation": "Orientación sexual", "disability": "Discapacidad" },
+    "category": "Categoría",
+    "count": "Personas",
+    "total": "Total",
+    "declined": "Prefiere no responder",
+    "not_asked": "Sin respuesta registrada",
+    "minimum": "Una categoría necesita al menos {minimum} personas para mostrarse. También pueden ocultarse otras cifras para proteger la privacidad.",
+    "not_published": "No se ha publicado ningún informe para este trimestre.",
+    "withdrawn": "Las cifras se retiraron tras la revocación del consentimiento.",
+    "withheld": "Esta publicación se retuvo para proteger la privacidad.",
+    "insufficient": "No hay suficientes personas para mostrar el desglose.",
+    "stands_small_change": "Sigue vigente la publicación de {period}. La población cambió demasiado poco para publicar nuevos datos.",
+    "stands_unchanged": "Sigue vigente la publicación de {period}. La población no cambió.",
+    "below_minimum": "— Por debajo del mínimo",
+    "complementary": "— Oculto para proteger otra categoría",
+    "membership_change": "— Pocos cambios desde la última publicación"
+  } } }
+}

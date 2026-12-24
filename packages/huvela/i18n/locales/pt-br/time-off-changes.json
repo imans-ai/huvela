@@ -1,0 +1,224 @@
+{
+  "huvela": {
+    "time_off_changes": {
+      "request_types": {
+        "amendment": "Alteração de ausência aprovada",
+        "cancellation": "Cancelamento de ausência aprovada",
+        "balance_adjustment": "Ajuste de saldo"
+      },
+      "stages": {
+        "leave_administrator": "Administração de ausências"
+      },
+      "end_reasons": {
+        "amended": "Substituída por uma alteração de datas",
+        "cancelled_by_request": "Cancelada por um cancelamento aprovado",
+        "terminated": "Encerrada pelo desligamento",
+        "termination_undone": "O desligamento não vale mais",
+        "restored": "Restaurada depois que o desligamento foi desfeito"
+      },
+      "reasons": {
+        "absence_changed": "A ausência mudou"
+      },
+      "basis": {
+        "restored": "{quantity} restaurados do saldo adquirido a partir de {from}"
+      },
+      "privacy": {
+        "balance_adjustments": "Correções e restaurações de saldos de ausência, com os motivos",
+        "termination_effects": "O que um desligamento mudou nas ausências de uma pessoa, para poder restaurar"
+      },
+      "lot_states": {
+        "accruing": "Em aquisição",
+        "vested": "Disponível",
+        "forfeited": "Perdido",
+        "expired": "Vencido",
+        "closed": "Encerrado",
+        "needs_review": "Precisa de revisão"
+      },
+      "errors": {
+        "not_changeable": "Só uma ausência aprovada pode ser alterada assim.",
+        "already_started": "Esta ausência já começou. O RH pode alterar a própria ausência.",
+        "change_waiting": "Já há uma alteração desta ausência aguardando. Retire-a primeiro.",
+        "type_not_requestable": "Este tipo de ausência não pode ser pedido.",
+        "retroactive": "As novas datas não podem estar no passado.",
+        "nothing_changed": "As novas datas são iguais às aprovadas.",
+        "reason_required": "Informe um motivo.",
+        "no_approver": "Ainda não há quem possa decidir. Fale com o RH.",
+        "not_a_change": "Isto não é uma alteração de ausência aprovada.",
+        "original_moved": "A ausência aprovada mudou nesse meio-tempo. Abra-a de novo.",
+        "quantity_invalid": "Escreva um número, como 2 ou -1,5.",
+        "quantity_zero": "A quantidade não pode ser zero.",
+        "quantity_positive": "A quantidade precisa ser maior que zero.",
+        "lot_gone": "Este saldo não existe mais.",
+        "adjustment_closed": "Este ajuste já foi decidido ou retirado.",
+        "lot_not_expired": "Só um saldo vencido pode ser restaurado.",
+        "use_by_in_future": "O último dia de uso precisa ser depois de hoje.",
+        "more_than_returned": "Só é possível restaurar {available} deste saldo.",
+        "request_not_restorable": "Um pedido retirado não é restaurado. A pessoa pode pedir de novo.",
+        "termination_still_stands": "O desligamento continua valendo.",
+        "effect_closed": "Este item já foi tratado."
+      },
+      "amend": {
+        "title": "Alterar as datas",
+        "intro": "As datas aprovadas continuam valendo até a alteração ser decidida. Os dias são contados e conferidos de novo no envio.",
+        "submit": "Enviar a alteração",
+        "starts_on": "Primeiro dia",
+        "ends_on": "Último dia",
+        "comparison": "Datas atuais e datas pedidas",
+        "now": "Aprovado hoje",
+        "asked": "Pedido",
+        "choose_dates": "Escolha as novas datas.",
+        "balance_note": "Se as novas datas usarem mais dias, só os dias a mais ficam reservados até a decisão.",
+        "note": "Observação",
+        "note_help": "Opcional. Não escreva informações de saúde aqui.",
+        "range": "{from} a {to}"
+      },
+      "cancel": {
+        "title": "Cancelar esta ausência",
+        "intro": "Se a ausência é sua e nada dela foi concluído ainda, ela é cancelada na hora. Caso contrário, o cancelamento vai para aprovação.",
+        "submit": "Cancelar a ausência",
+        "reason": "Motivo",
+        "reason_help": "Não escreva informações de saúde aqui."
+      },
+      "panel": {
+        "title": "Alterações",
+        "amend": "Alterar datas",
+        "cancel": "Cancelar",
+        "waiting": "Uma alteração aguarda decisão.",
+        "kinds": {
+          "amendment": "Alteração de datas",
+          "cancellation": "Cancelamento"
+        },
+        "from_to": "De {before} para {after}",
+        "withdraw": {
+          "title": "Retirar esta alteração?",
+          "description": "A ausência aprovada continua como está.",
+          "confirm": "Retirar",
+          "action": "Retirar"
+        },
+        "toasts": {
+          "amendment_sent": "Alteração enviada para aprovação",
+          "cancellation_sent": "Cancelamento enviado para aprovação",
+          "cancelled": "Ausência cancelada",
+          "withdrawn": "Alteração retirada"
+        }
+      },
+      "adjustments": {
+        "title": "Ajustes de saldo",
+        "intro": "Corrija um saldo com um motivo. Outra pessoa da administração de ausências aprova cada ajuste antes de ele contar. Dias devolvidos a um saldo vencido podem ser restaurados com um novo prazo.",
+        "list_title": "Ajustes pedidos",
+        "filter": "Mostrar",
+        "states": {
+          "pending": "Aguardando aprovação",
+          "posted": "Lançado",
+          "rejected": "Não aprovado",
+          "withdrawn": "Retirado",
+          "all": "Todos"
+        },
+        "columns": {
+          "person": "Pessoa",
+          "what": "Ajuste",
+          "reason": "Motivo",
+          "state": "Situação",
+          "actions": "Ações"
+        },
+        "kinds": {
+          "adjustment": "{quantity} a partir de {on}",
+          "restoration": "{quantity} restaurados, para usar até {until}"
+        },
+        "empty": {
+          "title": "Nenhum ajuste",
+          "description": "Os ajustes e as restaurações pedidos aparecem aqui."
+        },
+        "withdraw": {
+          "title": "Retirar este ajuste?",
+          "description": "O saldo continua como está e a aprovação é cancelada.",
+          "confirm": "Retirar",
+          "action": "Retirar",
+          "named": "Retirar o ajuste de {name}"
+        },
+        "toasts": {
+          "requested": "Ajuste enviado para aprovação",
+          "restored": "Dias restaurados",
+          "withdrawn": "Ajuste retirado"
+        },
+        "lots": {
+          "title": "Saldos de uma pessoa",
+          "person": "Pessoa",
+          "line": "Adquirido de {from} a {to}: saldo {balance}, disponível {available}",
+          "adjust": "Ajustar",
+          "adjust_named": "Ajustar o saldo: {type}",
+          "restore": "Restaurar",
+          "restore_named": "Restaurar dias devolvidos: {type}",
+          "empty": {
+            "title": "Nenhum saldo",
+            "description": "Esta pessoa não tem saldo de ausência para ajustar."
+          }
+        },
+        "form": {
+          "lot": "{type}, adquirido de {from} a {to}: saldo {balance}, disponível {available}.",
+          "quantity": "Quantidade",
+          "effective_on": "Conta a partir de",
+          "effective_on_help": "Deixe em branco para contar a partir de hoje.",
+          "use_by": "Pode ser usado até",
+          "reason": "Motivo",
+          "adjustment": {
+            "title": "Ajustar um saldo",
+            "submit": "Enviar para aprovação",
+            "intro": "Outra pessoa da administração de ausências aprova o ajuste. Ele só conta depois disso.",
+            "quantity_help": "Positivo para somar, negativo para tirar, na unidade do saldo."
+          },
+          "restoration": {
+            "title": "Restaurar dias devolvidos",
+            "submit": "Restaurar",
+            "intro": "Os dias devolvidos a este saldo vencido passam para um novo saldo, que pode ser usado até a data informada.",
+            "quantity_help": "No máximo o que este saldo ainda tem."
+          }
+        }
+      },
+      "terminations": {
+        "title": "Depois de desligamentos",
+        "intro": "O que um desligamento mudou nas ausências e não vale mais, ou não conseguiu mudar. Cancelar um desligamento não restaura nada sozinho: restaure cada item aqui ou deixe como está.",
+        "subjects": {
+          "request": "Um pedido",
+          "absence": "Uma ausência"
+        },
+        "actions": {
+          "cancelled": "{what} de {from} a {to}, depois do último dia ({last})",
+          "truncated": "{what} de {from} a {to}, passando do último dia ({last})",
+          "withdrawn": "{what} de {from} a {to}, aguardando além do último dia ({last})"
+        },
+        "states": {
+          "applied": "Mudado pelo desligamento",
+          "blocked": "Não mudado: alcança um período fechado",
+          "restorable": "Desligamento desfeito: pode ser restaurado",
+          "restored": "Restaurado",
+          "dismissed": "Deixado como está"
+        },
+        "columns": {
+          "person": "Pessoa",
+          "what": "O quê",
+          "state": "Situação",
+          "actions": "Ações"
+        },
+        "empty": {
+          "title": "Nada a tratar",
+          "description": "Os itens aparecem aqui quando um desligamento é cancelado ou quando um desligamento não conseguiu mudar uma ausência."
+        },
+        "restore": "Restaurar",
+        "restore_named": "Restaurar para {name}",
+        "leave": "Deixar como está",
+        "leave_named": "Deixar como está para {name}",
+        "toasts": {
+          "restored": "Restaurado",
+          "dismissed": "Deixado como está"
+        },
+        "dismiss": {
+          "title": "Deixar como está: {name}",
+          "intro": "O item sai da lista de trabalho. Diga o motivo, para o registro.",
+          "submit": "Deixar como está",
+          "reason": "Motivo"
+        }
+      }
+    }
+  }
+}

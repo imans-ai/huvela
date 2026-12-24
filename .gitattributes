@@ -1,0 +1,4 @@
+# Vendored @imans/* packages: gzip blobs. Never diff or merge them.
+vendor/*.tgz binary -diff -merge linguist-vendored
+
+pnpm-lock.yaml -diff linguist-generated

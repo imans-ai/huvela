@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "climatePlans": {
+      "title": "Planes de acción de clima",
+      "create": "Crear plan de acción",
+      "save": "Guardar borrador",
+      "source": "Resultado publicado",
+      "warning": "Resume el resultado. No copies comentarios de la encuesta ni describas a personas.",
+      "finding": "Qué escuchamos y qué haremos",
+      "risk": "Este plan no forma parte del inventario de riesgos laborales.",
+      "published": "Qué estamos haciendo después de la encuesta",
+      "listening": "Abrir Escucha",
+      "ownerLeft": "La persona responsable ya no lidera este grupo.",
+      "observed": "Cambio observado: {before} → {after} ({points} puntos). Esto no demuestra el efecto del plan.",
+      "small": "Cambio pequeño",
+      "noComparison": "Todavía no hay un resultado comparable.",
+      "outcome": "Evaluación de la persona responsable",
+      "record": "Registrar evaluación",
+      "invitation": "Desde la última encuesta — acciones completadas: {completed}; planes que no siguieron adelante: {notPursued}.",
+      "privacy": "Dar seguimiento a los resultados publicados de la encuesta y registrar las acciones tomadas.",
+      "fields": { "title": "Título del plan", "heard": "Qué escuchamos", "objective": "Objetivo", "willDo": "Qué haremos", "visibility": "Quién puede verlo" },
+      "visibility": { "owners": "Solo quienes gestionan el plan", "group": "Grupo de publicación", "organization": "Público de la ronda" },
+      "outcomes": { "improved": "Mejoró", "no_change": "Sin cambio", "worse": "Empeoró", "not_measurable": "No medible" },
+      "errors": { "plan_scope": "No puedes gestionar este plan de acción.", "finding_unavailable": "Elige un resultado publicado que puedas leer." }
+    }
+  }
+}

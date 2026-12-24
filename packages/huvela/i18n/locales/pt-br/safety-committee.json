@@ -1,0 +1,11 @@
+{
+  "huvela": { "safetyCommittee": {
+    "profile": "Integrante da comissão de prevenção",
+    "election": "Calendário eleitoral",
+    "unavailable": "Este registro não está disponível.",
+    "acknowledgements": "Ciências registradas: {count}",
+    "kinds": { "committee": "Comissão de prevenção", "representative": "Representante designado" },
+    "steps": { "call": "Convocar a eleição", "nominationsOpen": "Abrir as inscrições", "nominationsClose": "Encerrar as inscrições", "vote": "Votar fora do Huvela", "takesOffice": "Tomar posse" },
+    "topics": { "prevention": "Prevenção de acidentes", "harassment_prevention": "Prevenção do assédio", "emergency_drill": "Simulado de emergência" }
+  } }
+}

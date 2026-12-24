@@ -1,0 +1,149 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_placement": {
+        "title": "Dónde trabaja",
+        "description": "Lugar de trabajo, unidad y puesto, reparto de costes y línea de reporte de este vínculo.",
+        "groups": {
+          "work_setting": "Lugar de trabajo",
+          "assignment": "Unidad y puesto",
+          "cost_allocation": "Reparto de costes",
+          "reporting_line": "Línea de reporte"
+        },
+        "titles": {
+          "work_setting": "Dónde trabaja",
+          "assignment": "Unidad, puesto y función",
+          "cost_allocation": "Reparto de costes",
+          "reporting_line": "Reporta a"
+        },
+        "arrangements": {
+          "on_site": "Presencial",
+          "hybrid": "Híbrido",
+          "remote": "Remoto"
+        },
+        "modes": {
+          "default": "El predeterminado de la organización",
+          "unit_head": "La jefatura de la unidad",
+          "explicit": "Un responsable designado"
+        },
+        "fields": {
+          "establishment": "Establecimiento",
+          "work_location": "Lugar de trabajo",
+          "no_work_location": "Sin lugar de trabajo específico",
+          "arrangement": "Modalidad de trabajo",
+          "unit": "Unidad",
+          "job": "Puesto",
+          "function": "Función",
+          "function_help": "Un segundo puesto ejercido a la vez, como líder de turno.",
+          "no_function": "Sin función",
+          "mode": "Reporta a",
+          "mode_help": "La jefatura de la unidad sigue a la unidad; un responsable designado se mantiene hasta que se cambie.",
+          "manager": "Responsable",
+          "manager_search": "Escribe un nombre",
+          "manager_unknown": "Alguien que no puedes ver",
+          "dotted_lines": "Responsables funcionales",
+          "dotted_lines_help": "Aparecen en el organigrama, sin acceso ni derecho de aprobación."
+        },
+        "form": {
+          "optional": "Opcional"
+        },
+        "allocation": {
+          "choice": "Centro de coste",
+          "unit_default": "El centro de coste de la unidad",
+          "split": "Repartir entre centros de coste",
+          "shares": "Porcentajes"
+        },
+        "gone": "Ya no existe",
+        "lines": {
+          "unit": "Unidad: {unit}",
+          "job": "Puesto: {job}",
+          "function": "Función: {job}",
+          "share": "{centre}: {share}",
+          "manager": "Responsable: {name}",
+          "unit_head": "La jefatura de la unidad",
+          "dotted": "Línea funcional: {names}"
+        },
+        "period": {
+          "between": "{from} – {to}",
+          "since": "Desde {from}"
+        },
+        "from": "A partir del {date}",
+        "row_kinds": {
+          "change": "Cambio",
+          "correction": "Corrección"
+        },
+        "draft_note": "Propuesto en el borrador. Se registra cuando se confirme la contratación.",
+        "not_proposed": "Aún no completado",
+        "not_recorded": "No registrado",
+        "upcoming": "Programado",
+        "history": "Historial ({count})",
+        "nothing_visible": "No puedes ver la ubicación de este vínculo.",
+        "list": {
+          "unit_head": "Jefatura de la unidad",
+          "any_unit": "Cualquier unidad",
+          "any_job": "Cualquier puesto",
+          "any_cost_centre": "Cualquier centro de coste",
+          "any_establishment": "Cualquier establecimiento",
+          "unit_filter": "Unidad",
+          "job_filter": "Puesto",
+          "establishment_filter": "Establecimiento",
+          "cost_centre_filter": "Centro de coste",
+          "unit_column": "Unidad",
+          "job_column": "Puesto",
+          "establishment_column": "Establecimiento",
+          "manager_column": "Reporta a",
+          "unit_itself": "{name} (la propia unidad)"
+        },
+        "usage": {
+          "assignments": "una persona asignada | {count} personas asignadas",
+          "cost_allocations": "una persona con coste repartido aquí | {count} personas con coste repartido aquí"
+        },
+        "errors": {
+          "arrangement_unknown": "Elige la modalidad de trabajo.",
+          "establishment_required": "Elige el establecimiento donde trabaja la persona.",
+          "establishment_unknown": "Ese establecimiento no existe.",
+          "work_location_unknown": "Ese lugar de trabajo no existe.",
+          "establishment_ends_during": "El establecimiento cierra mientras esto seguiría vigente. Elige otro.",
+          "work_location_ends_during": "El lugar de trabajo deja de usarse mientras esto seguiría vigente. Elige otro.",
+          "unit_required": "Elige la unidad.",
+          "job_required": "Elige el puesto.",
+          "positions_off": "Las posiciones no están en uso en esta organización.",
+          "function_same_as_job": "La función debe ser un puesto distinto del principal.",
+          "unit_unknown": "Esa unidad no existe.",
+          "unit_not_valid": "La unidad no está abierta en la fecha de efecto.",
+          "unit_other_legal_entity": "La unidad pertenece a otra entidad legal.",
+          "unit_ends_during": "La unidad cierra mientras esto seguiría vigente. Elige otra.",
+          "job_unknown": "Ese puesto no existe.",
+          "job_not_valid": "El puesto no se ofrece en la fecha de efecto.",
+          "job_other_legal_entity": "El puesto pertenece a otra entidad legal.",
+          "job_ends_during": "El puesto deja de ofrecerse mientras esto seguiría vigente. Elige otro.",
+          "function_unknown": "Esa función no existe.",
+          "function_not_valid": "La función no se ofrece en la fecha de efecto.",
+          "function_other_legal_entity": "La función pertenece a otra entidad legal.",
+          "function_ends_during": "La función deja de ofrecerse mientras esto seguiría vigente. Elige otra.",
+          "function_not_usable_as_function": "Ese puesto no puede usarse como función.",
+          "cost_centre_unknown": "Ese centro de coste no existe.",
+          "cost_centre_not_valid": "El centro de coste no está activo en la fecha de efecto.",
+          "cost_centre_other_legal_entity": "El centro de coste pertenece a otra entidad legal.",
+          "cost_centre_ends_during": "El centro de coste deja de estar activo mientras esto seguiría vigente. Elige otro.",
+          "allocation_no_default": "La unidad no tiene centro de coste propio: reparte el coste entre centros de coste.",
+          "allocation_empty": "Añade al menos un centro de coste.",
+          "allocation_share_format": "Escribe cada porcentaje como decimal, por ejemplo 0,6.",
+          "allocation_share_range": "Cada porcentaje debe ser mayor que 0 % y como máximo 100 %.",
+          "allocation_duplicate_centre": "Cada centro de coste puede aparecer solo una vez.",
+          "allocation_sum_not_one": "Los porcentajes deben sumar 100 %.",
+          "mode_unknown": "Elige a quién reporta la persona.",
+          "manager_required": "Elige el responsable.",
+          "manager_not_allowed": "Solo se designa un responsable cuando la persona no reporta a la jefatura de la unidad.",
+          "manager_unknown": "Ese responsable no existe.",
+          "manager_is_self": "Una persona no puede ser su propio responsable.",
+          "manager_may_not_manage": "Ese vínculo no permite gestionar personas.",
+          "manager_not_in_force": "El responsable no está activo en la fecha de efecto.",
+          "dotted_line_unknown": "Ese responsable funcional no existe.",
+          "dotted_line_is_self": "Una persona no puede ser su propio responsable funcional.",
+          "dotted_line_repeated": "Cada responsable funcional puede aparecer solo una vez."
+        }
+      }
+    }
+  }
+}

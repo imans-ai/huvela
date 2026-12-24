@@ -1,0 +1,8 @@
+{
+  "huvela": { "learningEffectiveness": {
+    "title": "Efetividade do treinamento", "choose": "Escolher um treinamento", "empty": "Ainda não há dados do treinamento", "enrolled": "Inscrições", "completed": "Conclusões", "noShow": "Ausências", "minutes": "Minutos de treinamento",
+    "reaction": "Avaliações anônimas", "usefulness": "Utilidade", "close": "Encerrar coleta de avaliações", "confirmClose": "Esta versão não aceitará novas respostas. Os resultados só serão divulgados se houver respostas suficientes.",
+    "application": "Acompanhamento da aplicação", "upcoming": "Futuros", "due": "A iniciar", "opened": "Iniciados", "result": "Resultado esperado e nota da pessoa responsável", "interpretation": "A conclusão e as avaliações do treinamento não medem a competência no trabalho nem comprovam impacto nos resultados do negócio.",
+    "state": { "hidden": "Apenas a pessoa responsável pelo programa e os instrutores podem ver as avaliações", "not_opened": "Não iniciada", "collecting": "Em coleta", "suppressed": "Respostas insuficientes para exibir resultados", "released": "Divulgada" }
+  } }
+}

@@ -1,0 +1,579 @@
+{
+  "huvela": {
+    "compensation": {
+      "ports": {
+        "pay_basis": "Base de pago y divisor mensual"
+      },
+      "overview": {
+        "no_ranges": {
+          "title": "Las bandas no están configuradas",
+          "description": "Los ciclos, los mínimos, la retribución variable y el coste siguen funcionando. Crea grados, encuadra los puestos y publica una estructura salarial para comparar salarios con bandas."
+        },
+        "pay_unsupported": {
+          "title": "El salario aún no se registra aquí",
+          "description": "El salario base viene de la nómina. Mientras no esté registrado en Huvela, la posición en la banda y las listas de trabajo no se pueden calcular."
+        },
+        "setup": {
+          "title": "Arquitectura de puestos y referencias salariales",
+          "description": "Cada paso es opcional; las funciones de banda aparecen cuando existen grados, encuadres y una estructura."
+        },
+        "steps": {
+          "families": "Ninguna familia de puestos | 1 familia de puestos | {count} familias de puestos",
+          "levels": "Ningún nivel de puesto | 1 nivel de puesto | {count} niveles de puesto",
+          "grades": "Ningún grado salarial | 1 grado salarial | {count} grados salariales",
+          "mappings": "{mapped} de {jobs} puestos encuadrados en un grado",
+          "structures": "Ninguna estructura vigente | 1 estructura vigente | {count} estructuras vigentes"
+        }
+      },
+      "structures": {
+        "privacy": {
+          "history": "Historial de encuadres y estructuras salariales",
+          "placement": "Encuadre salarial de cada relación laboral (escalón y grado excepcional)",
+          "off_cycle": "Propuestas de cambio salarial fuera de ciclo, con su justificación y revisión"
+        },
+        "form": {
+          "create": "Crear",
+          "save": "Guardar"
+        },
+        "fields": {
+          "code": "Código",
+          "name": "Nombre",
+          "active_from": "Activo desde",
+          "active_until": "Deja de estar activo el",
+          "optional": "Opcional",
+          "status": "Estado",
+          "reason": "Motivo"
+        },
+        "active": "Activo",
+        "inactive": "Inactivo",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "open": "Abrir",
+        "open_named": "Abrir {name}",
+        "code_line": "Código: {code}",
+        "not_set": "Sin definir",
+        "as_of": "A fecha",
+        "range": {
+          "aria": "Banda de {min} a {max}, punto medio {midpoint}"
+        },
+        "ranges": {
+          "title": "Bandas",
+          "none_on": "Ninguna versión está vigente el {date}.",
+          "grade": "Grado",
+          "min": "Mínimo",
+          "midpoint": "Punto medio",
+          "max": "Máximo",
+          "steps": "Escalones",
+          "steps_placeholder": "Uno por línea: S1=2500.00",
+          "add": "Añadir banda",
+          "remove": "Quitar la banda"
+        },
+        "bases": {
+          "monthly": "Mensual",
+          "hourly": "Por hora",
+          "annual": "Anual"
+        },
+        "measures": {
+          "base_only": "Solo el salario base",
+          "base_plus_fixed": "Salario base y conceptos fijos"
+        },
+        "enforcements": {
+          "exact": "El salario es igual al escalón",
+          "envelope": "Salario dentro de la banda, escalón como referencia"
+        },
+        "kinds": {
+          "employee": "Empleados",
+          "intern": "Becarios",
+          "officer": "Consejeros y directivos estatutarios"
+        },
+        "audiences": {
+          "title": "Quién ve las bandas de {name}",
+          "intro": "Los especialistas de compensación siempre las ven. Añade a quien más deba verlas.",
+          "legend": "Públicos",
+          "edit": "Quién ve las bandas",
+          "specialists": "Especialistas de compensación",
+          "specialists_help": "Siempre.",
+          "managers_for_reports": "Responsables, para sus colaboradores",
+          "managers_for_reports_help": "El responsable ve la banda de cada colaborador directo, no su salario.",
+          "own_range": "Cada persona, su propia banda",
+          "own_range_help": "Aparece en Mi retribución. Propuesto para entidades en la Unión Europea.",
+          "candidates": "Candidatos, en la oferta",
+          "candidates_help": "La banda del puesto ofrecido, para la selección.",
+          "everyone": "Todos",
+          "everyone_help": "Cualquier empleado puede ver todas las bandas de esta estructura."
+        },
+        "versions": {
+          "change": "Cambio",
+          "change_help": "La realidad cambió desde esta fecha.",
+          "correction": "Corrección",
+          "correction_help": "Lo registrado era erróneo; lo sustituye.",
+          "kind": "Tipo de cambio",
+          "valid_from": "Vigente desde",
+          "title": "Versiones",
+          "description": "Las versiones publicadas nunca se editan; una corrección sustituye una, con motivo.",
+          "between": "Del {from} al {to}",
+          "since": "Desde el {from}",
+          "scheduled": "Programada",
+          "grade_count": "Ninguna banda | 1 banda | {count} bandas"
+        },
+        "grades": {
+          "title": "Grados salariales",
+          "description": "Los grados agrupan puestos de valor similar; las bandas se asignan a los grados dentro de una estructura.",
+          "new": "Nuevo grado",
+          "create_title": "Nuevo grado salarial",
+          "edit_title": "Editar {name}",
+          "intro": "Un grado es el mismo en toda la organización. El orden va del más bajo al más alto.",
+          "sort": "Orden",
+          "sort_help": "Del menor al mayor; único.",
+          "jobs": "Puestos",
+          "job_count": "Ningún puesto | 1 puesto | {count} puestos",
+          "empty": {
+            "title": "Aún no hay grados salariales",
+            "description": "Crea grados o usa un atajo más abajo para crear un grado por nivel o por puesto."
+          }
+        },
+        "mappings": {
+          "title": "Puestos y sus grados",
+          "description": "Un puesto sin grado no tiene banda. La fila de una entidad legal prevalece sobre la de la organización en esa entidad.",
+          "job": "Puesto",
+          "level": "Nivel",
+          "whole_organization": "Toda la organización",
+          "by_entity": "Por entidad legal",
+          "legal_entity": "Se aplica a",
+          "grade": "Grado",
+          "no_grade": "Sin grado",
+          "unmapped": "Sin encuadrar",
+          "entity_count": "Ninguna fila por entidad | 1 fila por entidad | {count} filas por entidad",
+          "map": "Encuadrar",
+          "map_named": "Encuadrar {job}",
+          "form_title": "Grado del puesto: {job}",
+          "intro": "Cambiar un encuadre cambia las comparaciones y las listas de trabajo desde la fecha, nunca el salario de nadie.",
+          "evidence": "Valoración del puesto",
+          "method": "Método",
+          "methods": {
+            "none": "Sin valorar",
+            "ranking": "Ordenación",
+            "classification": "Clasificación",
+            "point_factor": "Puntos por factores",
+            "market_pricing": "Estudio de mercado"
+          },
+          "result": "Resultado",
+          "result_help": "Puntos o clase, según el método.",
+          "evaluated_on": "Valorado el",
+          "note": "Nota",
+          "shortcut_per_level": "Un grado por nivel",
+          "shortcut_per_job": "Un grado por puesto",
+          "empty": {
+            "title": "Aún no hay puestos",
+            "description": "Los puestos se crean en Estructura › Puestos."
+          }
+        },
+        "pay_plans": {
+          "title": "Planes de puestos y salarios",
+          "description": "El registro del plan de puestos y salarios adoptado por la organización. Es evidencia, nunca una protección para diferencias salariales.",
+          "new": "Registrar un plan",
+          "create_title": "Nuevo registro de plan",
+          "edit_title": "Editar {name}",
+          "intro": "Registra cómo se adoptó el plan, qué cubre y cómo se promociona a las personas.",
+          "instrument": "Adoptado por",
+          "instruments": {
+            "internal_rule": "Reglamento interno",
+            "collective_agreement": "Cláusula de convenio colectivo"
+          },
+          "clause": "Cláusula",
+          "clause_help": "La cláusula del convenio colectivo que adopta el plan.",
+          "adopted_on": "Adoptado el",
+          "adopted_line": "adoptado el {date}",
+          "promotion_criteria": "Criterios de promoción",
+          "criteria": {
+            "merit": "Mérito",
+            "seniority": "Antigüedad",
+            "both": "Mérito y antigüedad",
+            "either": "Mérito o antigüedad"
+          },
+          "structures": "Estructuras cubiertas",
+          "visible": "Los empleados pueden leerlo",
+          "visible_help": "Aparece en Mi retribución para las personas cubiertas.",
+          "visible_badge": "Visible para empleados",
+          "note": "Nota",
+          "evidence_note": "Evidencia de un plan; por sí sola no resuelve ninguna cuestión de igualdad retributiva.",
+          "empty": {
+            "title": "Ningún plan registrado",
+            "description": "Registra aquí tu plan de puestos y salarios, si lo tienes. Es opcional."
+          }
+        },
+        "structures": {
+          "new": "Nueva estructura",
+          "create_title": "Nueva estructura salarial",
+          "edit_title": "Editar {name}",
+          "intro": "Una estructura reúne las bandas de una moneda para un ámbito. Donde dos puedan aplicarse, se aplica la más específica.",
+          "currency": "Moneda",
+          "currency_help": "Fija una vez creada la estructura.",
+          "scope": "Ámbito",
+          "legal_entities": "Entidades legales",
+          "establishments": "Centros de trabajo",
+          "work_locations": "Ubicaciones",
+          "any_when_empty": "Déjalo vacío para todos.",
+          "kinds": "A quién cubre",
+          "kinds_help": "Empleados, si está vacío. Contratistas y trabajadores externos nunca tienen banda.",
+          "basis_section": "Base",
+          "basis": "Base de pago",
+          "weekly_hours": "Horas semanales a tiempo completo",
+          "monthly_divisor": "Divisor mensual",
+          "monthly_divisor_help": "Horas en un mes. Si está vacío, el paquete del país propone uno cuando puede.",
+          "payments_per_year": "Pagas al año",
+          "payments_per_year_help": "Si está vacío, el número del paquete del país.",
+          "measure": "Comparar el salario como",
+          "measure_help": "Lo que se compara con la banda, a tiempo completo equivalente.",
+          "step_enforcement": "Escalones",
+          "step_enforcement_help": "Solo importa para bandas con escalones.",
+          "show_retired": "Mostrar dadas de baja",
+          "version": "Versión vigente",
+          "audiences": "Quién ve las bandas",
+          "in_force_since": "Desde el {date}, ninguna banda | Desde el {date}, 1 banda | Desde el {date}, {count} bandas",
+          "no_version": "Ninguna versión vigente",
+          "next_from": "Próxima versión desde el {date}",
+          "retire": "Dar de baja",
+          "empty": {
+            "title": "Aún no hay estructuras salariales",
+            "description": "Una estructura reúne las bandas salariales de una moneda para un lugar y tipo de trabajo. Los ciclos, los mínimos y el coste funcionan sin ella."
+          },
+          "not_found": {
+            "title": "Estructura no encontrada",
+            "description": "Puede haberse eliminado, o el enlace es erróneo."
+          },
+          "retire_confirm": {
+            "title": "¿Retirar {name}?",
+            "description": "Desde hoy la estructura no se aplica a nadie. Sus versiones quedan en el historial."
+          }
+        },
+        "drafts": {
+          "new": "Nuevo borrador",
+          "new_title": "Nuevo borrador: {name}",
+          "new_intro": "Un borrador es un escenario: nada se aplica hasta que se publica.",
+          "mode": "Empezar desde",
+          "mode_copy": "La versión vigente",
+          "mode_copy_help": "Una copia de las bandas vigentes en la fecha del borrador.",
+          "mode_derive": "Otra estructura × un factor",
+          "mode_derive_help": "Los valores se copian, así que los cambios posteriores en el origen no los mueven.",
+          "valid_from": "Vigente desde",
+          "valid_from_help": "La fecha en que empieza la versión, al publicarse.",
+          "choose_source": "Elige una estructura",
+          "source": "Estructura de origen",
+          "source_on": "Versión a fecha",
+          "factor": "Factor",
+          "factor_help": "Por ejemplo 0,88 para un 12% menos.",
+          "title": "Borradores abiertos",
+          "empty": {
+            "title": "Ningún borrador abierto",
+            "description": "Empieza un borrador para revisar las bandas."
+          },
+          "takes_effect": "Estaría vigente desde el {date}",
+          "not_found": {
+            "title": "Borrador no encontrado",
+            "description": "Puede haberse descartado, o el enlace es erróneo."
+          },
+          "header": "{structure} · desde el {date}",
+          "save": "Guardar borrador",
+          "simulate": "Simular",
+          "publish": "Publicar",
+          "discard": "Descartar",
+          "closed_published": "Este borrador se publicó.",
+          "closed_discarded": "Este borrador se descartó.",
+          "publish_note": "Publicar no cambia el salario de nadie. Cambia las comparaciones y las listas de trabajo desde su fecha.",
+          "settings": "Borrador",
+          "ranges_help": "Mínimo, punto medio y máximo por grado; los escalones son opcionales, el primero igual al mínimo y el último al máximo.",
+          "choose_grade": "Elige un grado",
+          "uplift_title": "Subir todas las bandas",
+          "uplift_help": "Un porcentaje, con otro por grado si hace falta; los valores se redondean una vez al final.",
+          "percent": "Porcentaje",
+          "places": "Redondeo",
+          "places_cents": "A céntimos",
+          "places_units": "A unidades enteras",
+          "multiple": "Redondear a múltiplo de",
+          "apply_uplift": "Aplicar",
+          "overrides": "Porcentaje distinto por grado",
+          "comparison": "Comparado con la versión vigente antes",
+          "delta": "Mínimo {min} · punto medio {midpoint} · máximo {max}",
+          "change_changed": "Cambiada",
+          "change_unchanged": "Sin cambios",
+          "change_added": "Banda nueva",
+          "change_removed": "Banda eliminada",
+          "minimum_falls": "El mínimo baja",
+          "discard_confirm": {
+            "title": "¿Descartar {name}?",
+            "description": "El borrador queda en el historial y ya no se puede publicar."
+          }
+        },
+        "simulation": {
+          "title": "Simulación de impacto",
+          "unsupported": "El salario todavía no se registra en Huvela: se cuentan las personas a las que se aplicaría la estructura, pero nadie pudo compararse con las bandas.",
+          "no_establishment": "Sin establecimiento",
+          "people": "Ninguna persona | 1 persona | {count} personas",
+          "below": "nadie por debajo del mínimo | 1 por debajo del mínimo | {count} por debajo del mínimo",
+          "above": "nadie por encima del máximo | 1 por encima del máximo | {count} por encima del máximo",
+          "missing": "ningún dato faltante | 1 sin grado, banda o salario | {count} sin grado, banda o salario",
+          "cost": "{monthly} al mes para llevar a todos al mínimo ({annual} al año)"
+        },
+        "errors": {
+          "required": "Rellena este campo.",
+          "code_format": "Solo letras, dígitos, punto, guion y guion bajo, hasta 32.",
+          "active_dates": "El final debe ser posterior al inicio.",
+          "grade_sort": "El orden es un número entero de 1 a 999.",
+          "duplicate_grade_code": "Otro grado ya usa el código {code}.",
+          "duplicate_grade_sort": "Otro grado ya tiene este orden.",
+          "grade_in_use": "1 puesto sigue asociado a este grado ese día. | {count} puestos siguen asociados a este grado ese día.",
+          "grade_unknown": "Este grado no existe.",
+          "grade_inactive": "Este grado no está activo el {on}.",
+          "evaluation_method": "Elige un método.",
+          "reason_required": "Una corrección necesita un motivo.",
+          "instrument_unknown": "Elige cómo se adoptó el plan.",
+          "criteria_unknown": "Elige los criterios de promoción.",
+          "clause_required": "Indica la cláusula del convenio.",
+          "structure_unknown": "Una de las estructuras no existe.",
+          "scope_needs_legal_entity": "Elige al menos una entidad legal.",
+          "scope_kind": "Contratistas y trabajadores externos nunca tienen banda.",
+          "scope_currency": "{entity} paga en {currency}: una estructura tiene una sola moneda.",
+          "scope_establishment_entity": "Un centro de trabajo pertenece a otra entidad legal.",
+          "scope_work_location_establishment": "Una ubicación pertenece a otro centro de trabajo.",
+          "amount_positive": "Un importe mayor que cero.",
+          "currency_unknown": "No es un código de moneda.",
+          "currency_immutable": "La moneda de una estructura nunca cambia.",
+          "basis_unknown": "Elige una base de pago.",
+          "measure_unknown": "Elige cómo se compara el salario.",
+          "step_enforcement_unknown": "Elige cómo se aplican los escalones.",
+          "divisor_required": "Una estructura por hora necesita el divisor mensual.",
+          "payments_per_year": "Pagas al año: de 1 a 16.",
+          "duplicate_structure_code": "Otra estructura ya usa el código {code}.",
+          "scope_ambiguous": "Este ámbito se solapa con \"{other}\" y ninguno contiene al otro: alguien tendría dos bandas.",
+          "audience_unknown": "Público desconocido.",
+          "structure_retired": "Esta estructura está dada de baja.",
+          "draft_closed": "Este borrador ya se publicó o se descartó.",
+          "draft_structure": "Este borrador pertenece a otra estructura.",
+          "rounding_places": "Redondea de 0 a 4 decimales.",
+          "rounding_multiple": "El múltiplo es un importe mayor que cero.",
+          "percent_format": "Un porcentaje como 4.5.",
+          "derive_currency": "La estructura de origen tiene otra moneda.",
+          "factor_format": "Un factor mayor que cero, como 0.88.",
+          "source_has_no_version": "La estructura de origen no tiene versión el {on}.",
+          "no_version_from": "Ninguna versión empieza el {on}.",
+          "grade_twice": "Un grado tiene dos bandas.",
+          "range_order": "El punto medio debe estar entre el mínimo y el máximo.",
+          "steps_at_least_two": "Una banda con escalones tiene al menos dos.",
+          "step_code": "El código de un escalón tiene hasta 16 letras o dígitos.",
+          "step_code_twice": "Dos escalones tienen el mismo código.",
+          "steps_ascending": "Cada escalón es mayor que el anterior.",
+          "first_step_minimum": "El primer escalón es igual al mínimo.",
+          "last_step_maximum": "El último escalón es igual al máximo.",
+          "shortcut_nothing_to_do": "Todos los puestos ya tienen grado: el atajo no tiene nada que hacer.",
+          "amount_required": "Indique el nuevo salario base como un importe.",
+          "off_cycle_not_draft": "Este cambio salarial ya no es un borrador.",
+          "off_cycle_other_relationship": "Un borrador no puede pasar a otra relación laboral.",
+          "justification_required": "Indique una justificación.",
+          "justification_long": "La justificación es demasiado larga (2.000 caracteres como máximo).",
+          "off_cycle_not_coverable": "Nadie puede aprobar este cambio salarial: la ruta de aprobación no tiene aprobador para él.",
+          "off_cycle_closed": "Este cambio salarial ya fue decidido o retirado.",
+          "step_without_range": "Ninguna banda se aplica, así que no hay escalón que elegir.",
+          "step_unknown": "El escalón {step} no es un escalón del grado {grade}.",
+          "placement_shape": "El encuadre salarial no es válido.",
+          "step_code_format": "Use letras, dígitos, puntos o guiones en el escalón (16 como máximo).",
+          "override_reason_required": "Indique por qué la persona está en un grado excepcional.",
+          "override_reason_long": "El motivo es demasiado largo (500 caracteres como máximo)."
+        },
+        "nav": {
+          "pay_changes": "Cambios salariales fuera de ciclo",
+          "pay_changes_description": "Cambios salariales propuestos fuera de una revisión salarial, con su propia ruta de aprobación"
+        },
+        "profiles": {
+          "compensation_specialist": "Especialista en compensación"
+        },
+        "placement": {
+          "group": "Encuadre salarial",
+          "intro": "Déjelo vacío para tomar el grado del puesto, sin escalón.",
+          "step": "Escalón",
+          "step_help": "El código de un escalón de la banda que se aplica, como A o 3.",
+          "grade": "Grado excepcional",
+          "grade_help": "Solo cuando la persona cobra en otro grado que el de su puesto.",
+          "grade_from_job": "El grado del puesto",
+          "reason": "Motivo del grado excepcional"
+        },
+        "review": {
+          "title": "Salario frente a la banda",
+          "hidden": "Las cifras están ocultas: su acceso no cubre la remuneración de esta persona.",
+          "unavailable": "No se pudo leer la revisión salarial.",
+          "loading": "Leyendo la banda…",
+          "no_value": "Ningún salario que situar",
+          "value_step": "{pay}, escalón {step}",
+          "position_line": "{pay} · posición {position} · compa-ratio {compa}",
+          "bar_label": "Banda del grado {grade}",
+          "range": "Banda",
+          "range_line": "{grade}, {structure}, {basis}",
+          "grade_overridden": "(grado excepcional)",
+          "before": "Ahora",
+          "after": "Propuesto",
+          "increase": "Aumento",
+          "range_changed": "La banda cambia: la persona estaba en el grado {grade}.",
+          "range_new": "Ninguna banda se aplicaba antes de este cambio.",
+          "fte_note": "Importes a tiempo completo equivalente, en la moneda y la base de la estructura.",
+          "warnings_label": "Avisos de la revisión salarial",
+          "no_warnings": "Dentro de la banda y de las políticas salariales.",
+          "never_blocks": "Estos avisos nunca detienen el cambio; los aprobadores los ven.",
+          "status": {
+            "no_range": "Ninguna banda se aplica a esta propuesta.",
+            "no_pay": "No hay salario base propuesto ni registrado.",
+            "pay_unsupported": "El salario aún no se registra, así que no hay nada que situar en la banda.",
+            "commission_only": "Una remuneración solo variable no tiene posición en una banda.",
+            "not_comparable": "Esta unidad de pago no se puede comparar con la banda."
+          },
+          "warnings": {
+            "below_minimum": "El salario propuesto ({currency} {pay} a tiempo completo) está por debajo del mínimo del grado {grade} ({currency} {min}).",
+            "above_maximum": "El salario propuesto ({currency} {pay} a tiempo completo) está por encima del máximo del grado {grade} ({currency} {max}).",
+            "step_not_in_range": "El escalón {step} no es uno de los escalones del grado {grade}.",
+            "step_value_mismatch": "El salario propuesto ({currency} {pay}) difiere del valor del escalón {step} ({currency} {value}).",
+            "pay_not_on_step": "El grado {grade} paga por escalones y el salario propuesto ({currency} {pay}) no coincide con ninguno.",
+            "hire_above_policy": "La contratación queda en el {position}% de la banda, por encima del límite de la política, del {limit}%.",
+            "promotion_increase_below_policy": "El aumento de la promoción, del {increase}%, está por debajo del mínimo de la política, del {limit}%.",
+            "promotion_increase_above_policy": "El aumento de la promoción, del {increase}%, está por encima del máximo de la política, del {limit}%.",
+            "promotion_below_new_minimum": "La promoción queda por debajo del mínimo del nuevo grado ({currency} {min}); la política pide al menos el mínimo.",
+            "increase_above_threshold": "El aumento del {increase}% supera el umbral de excepción, del {limit}%; la autoridad de presupuesto también decide.",
+            "grade_changed_without_pay": "El grado cambia de {before} a {grade} y la propuesta no cambia el salario base."
+          },
+          "no_range": {
+            "not_configured": "Ninguna banda salarial se aplica.",
+            "no_mapping": "El puesto no tiene grado, así que ninguna banda se aplica.",
+            "currency_mismatch": "El salario y la banda están en monedas distintas.",
+            "kind_not_covered": "Las bandas no cubren este tipo de contrato."
+          }
+        },
+        "off_cycle": {
+          "request_type": "Cambio salarial fuera de ciclo",
+          "stages": {
+            "specialist": "Especialista en compensación",
+            "budget_authority": "Autoridad de presupuesto"
+          },
+          "no_reason": "Sin motivo",
+          "create_title": "Proponer cambio salarial: {name}",
+          "edit_title": "Cambio salarial: {name}",
+          "save_draft": "Guardar borrador",
+          "intro": "Un cambio salarial fuera de una revisión salarial. El borrador se compara con la banda; envíelo a aprobación desde la lista.",
+          "amount": "Nuevo salario base",
+          "amount_help": "El importe nuevo completo, en la unidad de pago de la persona, no el aumento.",
+          "effective_date": "Fecha de efecto",
+          "reason": "Motivo",
+          "justification": "Justificación",
+          "justification_help": "Por qué este cambio, para los aprobadores. No registre datos de salud ni otros datos sensibles.",
+          "withdraw_title": "Retirar cambio salarial: {name}",
+          "withdraw": "Retirar",
+          "withdraw_intro": "Un cambio pendiente sale de su ruta de aprobación; no se aplica nada.",
+          "withdraw_reason": "Motivo de la retirada",
+          "filter_open": "Abiertos",
+          "filter_all": "Todos",
+          "hidden": "Oculto",
+          "no_warnings": "Sin avisos",
+          "warnings": "Sin avisos | 1 aviso | {count} avisos",
+          "state": "Estado",
+          "review": "Revisión",
+          "detail_label": "Cambio salarial: {name}",
+          "states": {
+            "draft": "Borrador",
+            "pending": "Pendiente de aprobación",
+            "approved": "Aprobado y aplicado",
+            "rejected": "Rechazado",
+            "withdrawn": "Retirado"
+          },
+          "open_record": "Abrir la ficha de la persona",
+          "submit": "Enviar a aprobación",
+          "empty": {
+            "title": "No hay cambios salariales fuera de ciclo",
+            "description": "Proponga uno desde las listas de trabajo de la vista general de Compensación."
+          }
+        },
+        "worklists": {
+          "title": "Salarios fuera de las bandas",
+          "description": "Calculado hoy a partir del salario registrado a tiempo completo equivalente. Solo aparecen las personas cuya remuneración puede ver.",
+          "below_minimum": {
+            "title": "Por debajo del mínimo",
+            "empty": {
+              "title": "Nadie por debajo del mínimo",
+              "description": "Todas las personas que puede ver cobran al menos el mínimo de su banda."
+            }
+          },
+          "outside_range": {
+            "title": "Fuera de la banda",
+            "empty": {
+              "title": "Nadie fuera de la banda",
+              "description": "Todas las personas que puede ver cobran dentro de su banda."
+            }
+          },
+          "side": {
+            "below": "por debajo del mínimo",
+            "above": "por encima del máximo"
+          },
+          "person": "Persona",
+          "grade": "Grado",
+          "range": "Banda",
+          "pay": "Salario a tiempo completo",
+          "position": "Posición",
+          "gap": "Hasta el mínimo",
+          "propose": "Proponer cambio salarial",
+          "propose_named": "Proponer cambio salarial: {name}",
+          "card_line": "{pay} · posición {position}, {side}"
+        }
+      },
+      "policies": {
+        "parameters": {
+          "hire_max_range_position": "Posición máxima en la banda al contratar",
+          "promotion_min_increase": "Subida mínima en una promoción",
+          "promotion_max_increase": "Subida máxima en una promoción sin excepción",
+          "promotion_lands_at_range_minimum": "La promoción llega al menos al nuevo mínimo",
+          "red_circle_treatment": "Salario por encima del máximo",
+          "exception_increase_threshold": "Subida que requiere la autoridad presupuestaria"
+        },
+        "help": {
+          "hire_max_range_position": "0% es el mínimo, 50% el punto medio, 100% el máximo.",
+          "promotion_min_increase": "Una promoción por debajo se señala, no se bloquea.",
+          "promotion_max_increase": "Por encima, el cambio necesita una etapa de excepción.",
+          "promotion_lands_at_range_minimum": "Si está activo, el salario propuesto sube hasta el mínimo de la nueva banda.",
+          "red_circle_treatment": "Lo que un ciclo propone para quien está por encima del máximo.",
+          "exception_increase_threshold": "Un cambio fuera de ciclo por encima añade la autoridad presupuestaria al circuito."
+        },
+        "not_set": "Sin definir: no se aplica",
+        "yes": "Sí",
+        "no": "No",
+        "red_circle": {
+          "allow": "Subidas permitidas",
+          "freeze": "Congelado hasta que la banda lo alcance",
+          "lump_sum": "Pagado como importe único"
+        },
+        "where_set": "Estos valores son políticas de la empresa definidas por entidad legal en Configuración › Políticas, donde se guardan su historial y su origen. Una cláusula de convenio colectivo también puede fijarlos.",
+        "open_settings": "Abrir políticas",
+        "since": "desde el {date}"
+      },
+      "me": {
+        "range_line": "Grado {grade} · {structure}",
+        "not_shared": "Tu organización no comparte las bandas salariales con los empleados.",
+        "no_range": {
+          "not_configured": "No se te aplica ninguna banda salarial.",
+          "no_mapping": "Tu puesto no tiene grado, así que no se aplica ninguna banda.",
+          "currency_mismatch": "Tu salario y la banda están en monedas distintas.",
+          "kind_not_covered": "Las bandas no cubren tu tipo de contrato."
+        },
+        "empty": {
+          "title": "Ningún contrato vigente",
+          "description": "Tu retribución aparece aquí mientras tengas un contrato con la organización."
+        },
+        "no_job": "Ningún puesto registrado",
+        "title": "Mi banda salarial",
+        "description": "La banda de tu grado, cuando la organización la comparte contigo."
+      },
+      "team": {
+        "nothing": {
+          "title": "Nadie depende de ti",
+          "description": "Las bandas de tus colaboradores aparecen aquí cuando haya personas que dependan de ti."
+        },
+        "pay_needs_grant": "El salario solo se muestra a los responsables cuando la organización lo concede.",
+        "pay_not_recorded": "El salario aún no se registra en Huvela; las bandas aparecen donde la organización las comparte con los responsables."
+      }
+    }
+  }
+}

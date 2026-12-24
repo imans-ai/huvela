@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "performance": {
+      "results": {
+        "contest": "Contest the result",
+        "amend": "Amend the result",
+        "decide": "Decide the contest",
+        "outcome": "Decision",
+        "files": "Supporting files (optional)",
+        "file_limit": "Choose up to three files, each no larger than 2 MB.",
+        "download_error": "The file could not be opened.",
+        "deadline": "You can contest this result through {date}. This deadline does not limit your legal rights.",
+        "submit": "Submit",
+        "reason": "Reason",
+        "summary": "Replacement conclusion (optional)",
+        "rating": "Replacement rating (optional)",
+        "current": "Current version: {number}.",
+        "note": "Explanation",
+        "notice": "Keep the explanation factual. Do not include health, religious or union information.",
+        "states": { "open": "Contest open", "changed": "Result amended", "upheld": "Original result upheld", "reassess": "Reassessment ordered", "closed": "Closed without a decision" },
+        "reasons": { "factual_error": "Factual error", "missing_evidence": "Missing evidence", "procedure_not_followed": "Procedure not followed", "other": "Other", "data_error": "Data error", "rater_set": "Rater set", "redaction": "Redaction" }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "huvela": {
+    "nav": {
+      "sections": {
+        "me": "Para mim",
+        "team": "Minha equipe",
+        "people": "Pessoas",
+        "administration": "Departamento pessoal",
+        "compensation": "Remuneração e benefícios",
+        "talent": "Talentos e cultura",
+        "insights": "Indicadores",
+        "settings": "Configurações",
+        "governance": "Governança"
+      },
+      "items": {
+        "home": "Início",
+        "me": "Meu resumo",
+        "team": "Resumo da equipe",
+        "settings": "Visão geral das configurações"
+      },
+      "groups": {
+        "personal": "Meus dados e documentos",
+        "time_attendance": "Jornada e frequência",
+        "development": "Carreira e desenvolvimento",
+        "workplace": "Ambiente de trabalho e suporte",
+        "time_tools": "Ferramentas de ponto",
+        "organization": "Organização e estrutura",
+        "access_workflows": "Acesso e fluxos de trabalho",
+        "documents": "Documentos e políticas"
+      },
+      "permissions": {
+        "self_use": "Usar o autoatendimento (Para mim)",
+        "team_use": "Usar a visão de gestor (Minha equipe)"
+      },
+      "home": {
+        "empty": {
+          "title": "Ainda não há nada no seu Início",
+          "description": "Os cartões aparecem aqui à medida que as áreas do Huvela são configuradas para você."
+        },
+        "welcome": {
+          "title": "Boas-vindas: {name}",
+          "greeting": "Olá, {name}. O seu Início reúne o que espera por você e os lugares que você mais usa.",
+          "greeting_anonymous": "O seu Início reúne o que espera por você e os lugares que você mais usa.",
+          "demo_notice": "Esta é uma Organização de demonstração. Todas as pessoas, empresas e números nela são fictícios, e nada é enviado a sistemas do governo.",
+          "open_me": "Abrir Para mim",
+          "open_team": "Abrir Minha equipe"
+        },
+        "more": "Mais"
+      },
+      "me": {
+        "nothing": {
+          "title": "Ainda não há nada para você aqui",
+          "description": "Seus dados, jornada, férias e ausências, holerites, documentos e solicitações aparecem aqui à medida que forem configurados para você."
+        }
+      },
+      "team": {
+        "nothing": {
+          "title": "Ainda não há páginas de equipe para você",
+          "description": "Esta seção é para gestores. Você pode abri-la, mas ela só mostra algo para quem gere uma equipe, e só depois que as páginas de equipe forem configuradas."
+        }
+      },
+      "states": {
+        "nothing_for_you": {
+          "title": "Nada aqui para você",
+          "description": "Você pode abrir esta seção, mas nenhuma de suas páginas se aplica a você ainda."
+        },
+        "no_access": {
+          "title": "Você não tem acesso a isto",
+          "description": "Peça a um administrador da sua empresa se precisar ver estas informações."
+        },
+        "unreachable": "Não foi possível falar com o Huvela. Verifique sua conexão e tente de novo."
+      },
+      "landing": {
+        "coming_soon": "Em breve"
+      },
+      "search": {
+        "page": "Busca",
+        "title": "Buscar no Huvela",
+        "description": "Procure pessoas, artigos, políticas e páginas. Cada resultado mostra só o que você pode ver.",
+        "placeholder": "Buscar",
+        "label": "Buscar no Huvela",
+        "submit": "Buscar",
+        "hint": "Digite pelo menos duas letras para buscar. Cada parte do Huvela responde por si e mostra só o que você pode ver.",
+        "empty": {
+          "title": "Nada encontrado",
+          "description": "Confira a grafia ou tente outra palavra. Acentos e maiúsculas não fazem diferença."
+        },
+        "groups": "Nenhum resultado | Resultados de 1 fonte | Resultados de {count} fontes",
+        "unavailable": {
+          "title": "Faltam alguns resultados",
+          "description": "Não foi possível buscar agora em: {sources}. Tente de novo em instantes."
+        },
+        "all_results": "Todos os resultados",
+        "more_results": "Mais resultados"
+      },
+      "for_you": {
+        "title": "Para você agora",
+        "description": "Esperando por você | 1 coisa precisa de você agora | {count} coisas precisam de você agora",
+        "nothing": "Nada precisa de você agora.",
+        "due": "Prazo: {date}",
+        "incomplete": "Alguns itens não puderam ser carregados agora, então esta lista pode estar incompleta."
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "huvela": { "payroll": {
+    "ports": { "quantities": "Quantidades legais da folha" },
+    "run_windows": { "thirteenth": "A primeira parcela abre de fevereiro a novembro; a segunda abre em dezembro." },
+    "privacy": { "individual_runs": "Insumos de folhas individuais", "late_inputs": "Decisões sobre insumos tardios da folha" },
+    "individual": { "vacation": "Quantidades de férias", "termination": "Quantidades de rescisão", "thirteenth": "Avos propostos do 13º salário", "base_reference": "Referência de salário contratual" },
+    "errors": { "individual_trigger_required": "Abra a folha a partir da concessão de férias aprovada ou do registro de desligamento.", "individual_fact_missing": "O registro de origem aprovado não está disponível.", "individual_schedule_missing": "Não foi encontrado um calendário de folha para este vínculo.", "late_disposition": "Esta decisão não está disponível na etapa atual da folha.", "late_already_decided": "Esta mudança já tem uma decisão.", "late_target": "Escolha uma folha regular aberta de um período posterior no mesmo calendário." },
+    "late": {
+      "title": "Insumos tardios", "description": "Confira as mudanças que chegaram depois da aprovação. Registre o motivo e o tratamento de cada mudança.",
+      "select_run": "Selecione uma folha aprovada", "empty": "Não há mudanças para revisar nesta folha", "person": "Vínculo de emprego",
+      "pending": "Aguardando decisão", "target_run": "Folha de correção", "decide": "Decidir o tratamento", "save": "Registrar decisão",
+      "disposition": "Tratamento", "reason": "Motivo", "processor_notice": "Correção para o processador",
+      "dispositions": { "no_effect": "Sem efeito", "difference_on": "Levar para uma folha posterior", "supplementary_run": "Abrir uma folha complementar", "revised_package": "Preparar um pacote revisado", "new_result_requested": "Solicitar um novo resultado", "reopened": "Folha reaberta" }
+    }
+  } }
+}

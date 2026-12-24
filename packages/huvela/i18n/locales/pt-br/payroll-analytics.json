@@ -1,0 +1,12 @@
+{
+  "huvela": { "payroll": { "analytics": {
+    "label": "Custo real da folha",
+    "formula": "Soma de proventos e encargos patronais das linhas de resultado aceitas, por período de pagamento e moeda.",
+    "initial": "Definição inicial do custo real da folha.",
+    "component": "Classe da rubrica",
+    "currency": "Moeda",
+    "coverage": "Cobre apenas linhas de resultado com valores aceitas do processador da folha. Períodos com apenas documentos, quantidades ou resultados não aceitos não são cobertos.",
+    "exclusions": "Exclui descontos, linhas informativas, adiantamentos, registros restritos e valores ausentes no retorno do processador.",
+    "noCoverage": "Não há linhas de resultado com valores aceitas para esta seleção de custo da folha."
+  } } }
+}

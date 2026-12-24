@@ -1,0 +1,124 @@
+{
+  "huvela": {
+    "services": {
+      "offer": {
+        "permissions": {
+          "for_me": "Usar el catálogo de servicios y ver mis solicitudes"
+        },
+        "search": {
+          "catalog": "Servicios"
+        },
+        "ask_hr": "¿Dudas? Pregunta a RR. HH.",
+        "categories": {
+          "my_data": "Mis datos",
+          "time_off": "Vacaciones y ausencias",
+          "pay": "Remuneración",
+          "documents": "Documentos",
+          "equipment": "Equipos",
+          "learning": "Aprendizaje",
+          "health_safety": "Salud y seguridad",
+          "team": "Mi equipo",
+          "other": "Otros servicios"
+        },
+        "catalog": {
+          "featured": "Más usados",
+          "empty": {
+            "title": "Ningún servicio para ti ahora",
+            "description": "Los servicios que se aplican a ti aparecen aquí en cuanto RR. HH. o las áreas los ofrezcan."
+          },
+          "unlinked": {
+            "title": "Tu acceso no está vinculado a una persona",
+            "description": "El catálogo muestra lo que cada persona puede pedir. Pide a RR. HH. que vincule tu acceso a tu ficha."
+          }
+        },
+        "service": {
+          "opening": "Abriendo el servicio…",
+          "not_found": {
+            "title": "Servicio no disponible",
+            "description": "Este servicio no existe o no se aplica a ti. Mira en el catálogo lo que puedes pedir."
+          }
+        },
+        "states": {
+          "waiting_for_you": "Esperando por ti",
+          "in_progress": "En curso",
+          "done": "Terminada",
+          "cancelled": "Cancelada"
+        },
+        "my_requests": {
+          "confidential": "Solicitud confidencial",
+          "confidential_reference": "Solicitud confidencial · {reference}",
+          "reference": "Protocolo {reference}",
+          "updated": "actualizada el {date}",
+          "scopes": {
+            "open": "Abiertas",
+            "closed": "Cerradas"
+          },
+          "empty": {
+            "open": {
+              "title": "Ninguna solicitud abierta",
+              "description": "Lo que pidas en cualquier área, como vacaciones, un cambio de datos o un equipo, aparece aquí hasta que se termine."
+            },
+            "closed": {
+              "title": "Ninguna solicitud cerrada",
+              "description": "Tus solicitudes terminadas o canceladas aparecen aquí."
+            }
+          },
+          "unlinked": {
+            "title": "Tu acceso no está vinculado a una persona",
+            "description": "Tus solicitudes aparecen aquí cuando RR. HH. vincule tu acceso a tu ficha."
+          },
+          "unavailable": "No se pudo leer ahora: {sources}. La lista puede estar incompleta.",
+          "none_here": "Nada que mostrar en esta página.",
+          "newest": "Volver a las más recientes",
+          "older": "Solicitudes más antiguas"
+        },
+        "errors": {
+          "unknown_category": "Elige una de las categorías del catálogo.",
+          "order_out_of_range": "La posición va de 0 a {max}.",
+          "unknown_locale": "Este idioma no se acepta para el nombre del servicio.",
+          "label_too_long": "El nombre del servicio tiene como máximo 120 caracteres.",
+          "label_not_text": "El nombre del servicio debe ser un texto.",
+          "unknown_scope": "Elige solicitudes abiertas o cerradas.",
+          "bad_cursor": "Esta página de la lista ya no existe. Vuelve a las más recientes."
+        },
+        "linked": {
+          "personal_data_change": {
+            "label": "Actualizar mis datos personales",
+            "summary": "Dirección, teléfono, estado civil y otros datos; algunos cambian al momento, otros pasan por RR. HH."
+          },
+          "directory_privacy": {
+            "label": "Elegir lo que ven los compañeros",
+            "summary": "Lo que el directorio de personas muestra sobre ti."
+          },
+          "time_off_request": {
+            "label": "Pedir vacaciones o un día libre",
+            "summary": "Mira tu saldo y pide un periodo de ausencia."
+          },
+          "learning_requests": { "label": "Solicitar formación", "summary": "Abre Mi formación para consultar los cursos disponibles y tus solicitudes." },
+          "benefit_enrolment": { "label": "Gestionar mis beneficios", "summary": "Consulta tus beneficios y solicita la inscripción cuando esté disponible." },
+          "my_journey": { "label": "Mi recorrido", "summary": "Abre tu recorrido laboral actual y consulta qué necesita tu atención." },
+          "my_pay": {
+            "label": "Ver mi salario",
+            "summary": "Tu salario actual, lo programado y los valores anteriores."
+          },
+          "my_documents": {
+            "label": "Mis documentos",
+            "summary": "Tus documentos, los que pide la empresa y el envío de uno propio."
+          },
+          "policies": {
+            "label": "Políticas y acuerdos para aceptar",
+            "summary": "Lee y acepta lo que pide la empresa, y mira lo que ya aceptaste."
+          },
+          "equipment_request": {
+            "label": "Pedir equipo",
+            "summary": "Pide un equipo de trabajo y sigue lo que tienes."
+          },
+          "movement_request": {
+            "label": "Pedir un cambio para mi equipo",
+            "summary": "Una promoción, un traslado o un cambio de puesto de quien te reporta."
+          }
+        }
+      }
+    }
+  }
+}

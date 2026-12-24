@@ -1,0 +1,132 @@
+{
+  "huvela": {
+    "assets": {
+      "work_access": {
+        "profiles": { "access_custodian": "Responsable de accesos" },
+        "resources": { "title": "Recursos de trabajo", "empty": "No hay recursos de trabajo" },
+        "catalogs": {
+          "resource_kind": "Tipo de recurso de trabajo"
+        },
+        "resource_kinds": {
+          "email": "Correo",
+          "application": "Aplicación",
+          "vpn": "VPN",
+          "drive": "Unidad compartida",
+          "door_group": "Grupo de puertas",
+          "card": "Tarjeta",
+          "other": "Otro"
+        },
+        "approvals": {
+          "none": "Sin aprobación",
+          "line_manager": "Aprueba el responsable",
+          "resource_owner": "Aprueba el responsable del recurso",
+          "both": "Responsable y dueño del recurso"
+        },
+        "states": {
+          "requested": "Pedido",
+          "approved": "Aprobado, por otorgar",
+          "active": "Activo",
+          "removal_requested": "Retirada pedida",
+          "removed": "Retirada confirmada",
+          "removal_failed": "Retirada fallida",
+          "rejected": "No aprobado",
+          "cancelled": "Cancelado"
+        },
+        "request_type": "Pedido de acceso",
+        "stages": {
+          "manager": "Responsable directo"
+        },
+        "privacy": {
+          "work_access": "Registrar a qué sistemas y lugares tuvo acceso cada persona y cuándo se retiró. Nunca se guarda una contraseña."
+        },
+        "notifications": {
+          "queue_item": {
+            "label": "Cola de accesos",
+            "title": "Novedad en su cola de accesos",
+            "body": "Abra la cola para otorgar, retirar o dar seguimiento."
+          },
+          "review_due": {
+            "label": "Revisiones de acceso",
+            "title": "Una revisión de acceso lo espera (plazo {dueOn})"
+          },
+          "owner_approval": {
+            "label": "Aprobaciones de acceso",
+            "title": "Un pedido de acceso espera su aprobación"
+          },
+          "active": {
+            "label": "Acceso otorgado",
+            "title": "Uno de sus accesos está activo"
+          }
+        },
+        "fields": {
+          "owner": "Responsable del recurso",
+          "custodian": "Responsable de accesos designado",
+          "account_identifier": "Identificador de la cuenta",
+          "approval": "Quién aprueba",
+          "kind": "Tipo",
+          "level": "Nivel",
+          "levels": "Niveles",
+          "remove_at": "Retirar el",
+          "resource": "Recurso",
+          "review_interval": "Revisar cada (días)"
+        },
+        "form": {
+          "hourly_precision": "Las retiradas se siguen cada hora; la cola muestra lo atrasado.",
+          "no_credentials": "Solo un usuario o dirección. Nunca escriba una contraseña, token o número de tarjeta.",
+          "standard_level": "Estándar"
+        },
+        "list": {
+          "level": "Nivel: {level}",
+          "account": "Cuenta: {account}",
+          "remove_at": "Retirada pedida para el {at}",
+          "shared_account": "Esta cuenta también sirve a otra relación; solo se retira este derecho."
+        },
+        "empty": {
+          "title": "Ningún acceso registrado",
+          "description": "Los accesos a sistemas y lugares aparecen aquí una vez otorgados."
+        },
+        "queue": {
+          "description": "Accesos por otorgar, retiradas por confirmar o seguir y revisiones atrasadas. Nada se retira hasta que alguien lo confirme.",
+          "empty_title": "Nada en espera",
+          "empty_description": "Pedidos y retiradas aparecen aquí.",
+          "confirm_removal": "Confirmar retirada",
+          "toGrant": "Por otorgar | Por otorgar (1) | Por otorgar ({count})",
+          "awaitingApproval": "Esperando aprobación | Esperando aprobación (1) | Esperando aprobación ({count})",
+          "removalsDue": "Retiradas pendientes | Retiradas pendientes (1) | Retiradas pendientes ({count})",
+          "removalsScheduled": "Retiradas programadas | Retiradas programadas (1) | Retiradas programadas ({count})",
+          "removalsFailed": "Retiradas fallidas | Retiradas fallidas (1) | Retiradas fallidas ({count})",
+          "reviewsOverdue": "Revisiones atrasadas | Revisiones atrasadas (1) | Revisiones atrasadas ({count})"
+        },
+        "reviews": {
+          "empty": "No hay nada que decidir por ahora.",
+          "approve": "Aprobar",
+          "reject": "Rechazar",
+          "title": "Revisiones de acceso que lo esperan",
+          "keep": "Mantener",
+          "remove": "Retirar",
+          "overdue_since": "Pendiente desde el {date}"
+        },
+        "resource_form": {
+          "create_title": "Nuevo recurso de trabajo",
+          "edit_title": "Editar recurso de trabajo",
+          "intro": "Un sistema o lugar al que una persona puede tener acceso. Huvela lo registra; no lo otorga.",
+          "levels_help": "Uno por línea, del menor al mayor."
+        },
+        "actions": {
+          "request_title": "Pedir acceso",
+          "request_submit": "Enviar pedido",
+          "request_intro": "Algunos recursos necesitan antes una aprobación.",
+          "activate_title": "Confirmar otorgamiento",
+          "activate_submit": "Confirmar",
+          "activate_intro": "Confirme que el acceso existe. No puede activarse antes de que la persona esté habilitada para empezar.",
+          "remove_title": "Pedir retirada",
+          "remove_submit": "Pedir retirada",
+          "remove_intro": "El acceso sigue hasta que alguien confirme su retirada.",
+          "failed_title": "Retirada fallida",
+          "failed_submit": "Registrar falla",
+          "failed_intro": "La línea sigue abierta y visible hasta resolverse."
+        }
+      }
+    }
+  }
+}

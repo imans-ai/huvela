@@ -1,0 +1,60 @@
+{
+  "huvela": {
+    "performance": {
+      "settings": { "review": "Review and 1:1 defaults", "reviewDescription": "Review deadlines and reminders are set for new cycles. Rater rules apply to new nominations.", "edit": "Edit performance settings", "save": "Save", "reminder": "Reminder preset", "standard": "Standard", "light": "Light", "off": "Off", "cutoffDays": "Days from due date to cutoff", "acknowledgementDays": "Acknowledgement window (days)", "contestDays": "Contest window (days)", "raterLimit": "Open forms per rater", "crossEntityRaters": "Allow raters from other legal entities", "withWarning": "Allowed with a warning", "disabled": "Not allowed", "cadence": "Default 1:1 cadence", "frameworks": "Feedback frameworks", "agenda": "1:1 agenda templates", "noAgendas": "No agenda templates yet", "actionKinds": "Development action kinds", "agendaTitle": "Template name", "topic": "Topic {number}", "topicCount": "{count} topic | {count} topics", "addTopic": "Add a topic", "removeTopic": "Remove topic {number}", "addAgenda": "Add an agenda template", "removeAgenda": "Remove template", "noTemplate": "Start with a blank agenda" },
+      "analytics": {
+        "label": "Performance distributions",
+        "rule": "Released final bands, participation and feedback counts use Performance’s granted groups and its minimum of five people.",
+        "scope": "Performance distributions are available for the organization, legal entity or unit only."
+      },
+      "permissions": {
+        "view": "View review cycles, reviews and their progress",
+        "manage": "Launch and run review cycles",
+        "calibrate": "Facilitate calibration",
+        "moderate": "Moderate feedback",
+        "contest_decide": "Decide on contested reviews",
+        "export": "Export review results",
+        "results_read": "Read released review results",
+        "configure": "Configure review templates, scales and defaults",
+        "results_amend": "Amend a released review result"
+      },
+      "nav": {
+        "my_performance": "Performance",
+        "my_performance_description": "Forms to write, my reviews with their stage, results and history.",
+        "my_growth": "Growth",
+        "my_growth_description": "Feedback, 1:1s and my Development Plan.",
+        "team_performance": "Team performance",
+        "team_performance_description": "Reviews I conduct, Conclusions to write and results to release.",
+        "team_growth": "Team growth",
+        "team_growth_description": "1:1s with my reports, their Development Plans and feedback requests.",
+        "group": "Performance",
+        "overview": "Performance overview",
+        "overview_description": "Running cycles and what needs attention.",
+        "cycles": "Review cycles",
+        "cycles_description": "Cycles and programmes, and the launch wizard.",
+        "calibration": "Calibration",
+        "calibration_description": "Calibration Sessions and their boards.",
+        "talent": "Talent Matrix",
+        "talent_description": "Placements by cycle and unit.",
+        "templates": "Review templates",
+        "templates_description": "Templates, Rating Scales and the Talent Matrix definition.",
+        "settings": "Performance",
+        "settings_description": "Review defaults, feedback frameworks and the 1:1 cadence."
+      },
+      "breadcrumbs": {
+        "form": "Review form",
+        "review": "Review",
+        "series": "1:1 series",
+        "plan": "Development Plan",
+        "calibration_session": "Calibration Session",
+        "new_cycle": "New review cycle",
+        "cycle": "Review cycle",
+        "template": "Review template"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Reviews and growth will appear here as soon as it is ready."
+      }
+    }
+  }
+}

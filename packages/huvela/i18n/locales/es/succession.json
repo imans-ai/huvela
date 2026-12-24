@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "succession": {
+      "settings": { "readinessDescription": "Los niveles retirados se conservan en las nominaciones existentes y no se pueden seleccionar en nuevas nominaciones.", "inactive": "Inactivo", "noLevels": "No se han añadido niveles de preparación.", "openCatalog": "Gestionar la preparación en Catálogos", "periods": "Plazos de revisión predeterminados", "periodsDescription": "Estos plazos se aplican cuando no se indica una fecha de revisión.", "plan": "Plan de sucesión", "nomination": "Nominación de sucesor", "exitRisk": "Evaluación del riesgo de salida", "months": "{count} mes | {count} meses" },
+      "permissions": {
+        "propose": "Proponer sucesores y planes de sucesión",
+        "read": "Ver planes de sucesión, grupos y revisiones",
+        "manage": "Gestionar planes de sucesión, nominaciones y grupos",
+        "export": "Exportar datos de sucesión",
+        "configure": "Configurar la sucesión"
+      },
+      "nav": {
+        "team_succession": "Propuestas de sucesión",
+        "team_succession_description": "Mis propuestas y el estado de cada una.",
+        "group": "Sucesión",
+        "overview": "Resumen de la sucesión",
+        "overview_description": "La cobertura por unidad y los planes que requieren atención.",
+        "plans": "Planes de sucesión",
+        "plans_description": "Planes para puestos y personas críticos, con sus sucesores.",
+        "pools": "Grupos de sucesión",
+        "pools_description": "Grupos de personas preparadas para una familia de funciones.",
+        "reviews": "Revisiones de sucesión",
+        "reviews_description": "Revisiones planificadas y cerradas de la cobertura.",
+        "settings": "Sucesión",
+        "settings_description": "Niveles de preparación y periodicidad de las revisiones."
+      },
+      "breadcrumbs": {
+        "plan": "Plan de sucesión",
+        "talent_card": "Ficha de talento"
+      },
+      "profile": "Planificador de sucesión",
+      "profile_description": "Planifica la sucesión de puestos críticos y consulta registros confidenciales dentro del alcance concedido.",
+      "privacy": { "planning": "Planificación y revisiones confidenciales de sucesión", "risk": "Evaluaciones humanas del riesgo de salida" },
+      "errors": { "denied": "No tienes acceso a este registro de sucesión.", "missing": "No se encontró este registro de sucesión.", "refused": "Este cambio no está permitido en el estado actual." },
+      "notice": "No registres información de salud, embarazo, licencias, edad, familia ni características protegidas.",
+      "empty": "No hay registros de sucesión para mostrar",
+      "hidden": "Nombre no disponible para ti",
+      "stale": "Necesita revisión",
+      "incumbent": "Titulares",
+      "vacant": "Puesto vacante",
+      "successors": "Posibles sucesores",
+      "gap": "Vacante para sucesor",
+      "submit": "Guardar",
+      "placement": "Posición publicada en la matriz de talento",
+      "reminder": "Hay un registro confidencial de sucesión pendiente de revisión.",
+      "intake": { "title": "Revisar propuestas de responsables", "acceptProposal": "Aceptar propuesta", "declineProposal": "Rechazar propuesta", "soleAuthority": "Confirmar como único planificador", "export": "Exportar planes", "print": "Imprimir planes", "reason": "Motivo de la divulgación", "planId": "ID del plan existente", "poolId": "ID del grupo existente" },
+      "bench": { "noConfirmed": "Sin sucesor confirmado", "nobodyReady": "Sin sucesor listo ahora", "singleSuccessor": "Un sucesor confirmado", "pastReview": "Fecha de revisión vencida" },
+      "proposal": { "plan": "Plan", "successor": "Sucesor", "exit_risk": "Evaluación del riesgo de salida", "membership": "Participación en el grupo" },
+      "states": { "proposed": "Propuesta", "accepted": "Aceptada", "declined": "Rechazada", "confirmed": "Confirmada", "withdrawn": "Retirada", "lapsed": "Vencida", "realised": "Puesto asumido", "active": "Activo", "ended": "Finalizada", "planned": "Planificada", "held": "Realizada", "closed": "Cerrada", "retired": "Retirado" },
+      "actions": { "declare": "Añadir plan", "successor": "Proponer sucesor", "nominate": "Nominar sucesor", "confirm": "Confirmar", "withdraw": "Retirar", "retire": "Retirar plan", "exitRisk": "Añadir evaluación del riesgo de salida", "membership": "Proponer participación", "proposeMembership": "Proponer participación", "pool": "Añadir grupo", "review": "Planificar revisión", "closeReview": "Cerrar revisión" },
+      "fields": { "post": "Tipo de puesto", "unitId": "ID de unidad", "jobId": "ID de cargo", "positionId": "ID de posición", "criteria": "Códigos de criticidad", "rationale": "Motivo", "relationshipId": "ID de vínculo laboral", "readiness": "Preparación", "justification": "Justificación", "level": "Riesgo de salida", "impact": "Impacto de la salida", "reasons": "Códigos de motivos", "note": "Evaluación", "poolName": "Nombre del grupo", "name": "Nombre", "ownerRelationshipId": "ID del vínculo de la persona responsable", "purpose": "Finalidad", "reviewBy": "Revisar antes de", "date": "Fecha" },
+      "catalog": { "criticality": "Criterios de criticidad", "readiness": "Preparación", "reasons": "Motivos de riesgo de salida", "impact": "Impacto", "hard_to_replace": "Difícil de sustituir", "vacancy_risk": "Riesgo de vacancia", "named_to_authority": "Designación ante autoridad", "single_holder_of_knowledge": "Única persona con el conocimiento", "ready_now": "Disponible ahora", "ready_1_2_years": "Disponible en uno o dos años", "ready_3_plus_years": "Disponible en tres años o más", "growth": "Crecimiento", "pay": "Remuneración", "manager_relationship": "Relación con la dirección", "workload": "Carga de trabajo", "external_offer": "Oferta externa", "relocation": "Traslado", "other": "Otro", "job_in_unit": "Cargo en la unidad", "position": "Posición", "low": "Bajo", "medium": "Medio", "high": "Alto" },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. La sucesión aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "recruiting": {
+      "requisitions": {
+        "request_type": "Hiring requisition",
+        "stages": {
+          "recruiting_lead": "Recruiting lead"
+        },
+        "privacy": {
+          "requisitions": "Planning hires: who asked for a hire, who leads it and whom a replacement replaces."
+        },
+        "states": {
+          "draft": "Draft",
+          "pending_approval": "Awaiting approval",
+          "returned": "Returned",
+          "authorised": "Authorised",
+          "rejected": "Rejected",
+          "cancelled": "Cancelled"
+        },
+        "kinds": {
+          "new": "New position",
+          "replacement": "Replacement"
+        },
+        "pay_periods": {
+          "hour": "per hour",
+          "month": "per month",
+          "year": "per year"
+        },
+        "means": {
+          "approval": "Approved",
+          "direct": "Authorised directly"
+        },
+        "slot_states": {
+          "pending": "Waiting for authorisation",
+          "authorised": "Free",
+          "reserved": "Held by an offer",
+          "consumed": "Filled",
+          "withdrawn": "Withdrawn"
+        },
+        "material": {
+          "slots_added": "more Slots",
+          "legal_entity": "another company",
+          "establishment": "another establishment",
+          "unit": "another unit",
+          "job": "another Job",
+          "kind": "another kind",
+          "cost_centre": "another cost centre",
+          "budget_ceiling": "a higher budget ceiling",
+          "validity": "a later end of validity",
+          "standing": "the standing flag"
+        },
+        "frozen": "Frozen",
+        "standing": "Standing requisition",
+        "amendment_pending": "Amendment awaiting approval",
+        "fields": {
+          "number": "Number",
+          "title": "Title",
+          "state": "State",
+          "legal_entity": "Company",
+          "establishment": "Establishment",
+          "unit": "Unit",
+          "job": "Job",
+          "kind": "Kind",
+          "cost_centre": "Cost centre",
+          "slots": "Slots",
+          "budget": "Budget",
+          "budget_min": "Budget from",
+          "budget_max": "Budget up to",
+          "currency": "Currency",
+          "pay_period": "Pay period",
+          "standing": "Standing requisition",
+          "valid_until": "Valid until",
+          "justification": "Justification",
+          "amendment_reason": "Why it changes",
+          "reason": "Reason",
+          "requester": "Asked for by",
+          "hiring_manager": "Hiring manager",
+          "authorisation": "Authorisation",
+          "range": "Pay range"
+        },
+        "list": {
+          "description": "The requisitions of the companies and units you work for: what was asked for, its approval and its Slots.",
+          "search": "Search by number or title",
+          "all_states": "Every state",
+          "add": "New requisition",
+          "slots": "{free} free of {live}",
+          "empty_title": "No requisition yet",
+          "empty_description": "Requisitions managers ask for, or that you draft, appear here."
+        },
+        "form": {
+          "create_title": "Ask for a hire",
+          "edit_title": "Edit the requisition",
+          "amend_title": "Amend the requisition",
+          "intro": "Say where and for which Job you need people, how many, and the budget. It goes for approval when you submit it.",
+          "amend_intro": "More Slots, another place, Job, kind or cost centre, a higher budget ceiling or a later validity go back to approval; the authorised terms stay in force meanwhile.",
+          "unit_help": "Only the units you may ask for.",
+          "slots_help": "One Slot is one person hired.",
+          "standing_help": "For continuous hiring, valid until a date.",
+          "material_help": "Whoever approves reads this reason.",
+          "budget": "Budget",
+          "create": "Save the draft",
+          "save": "Save",
+          "amend": "Amend"
+        },
+        "actions": {
+          "submit": "Submit for approval",
+          "authorise": "Authorise",
+          "open_opening": "Open an Opening",
+          "edit": "Edit",
+          "amend": "Amend",
+          "freeze": "Freeze",
+          "unfreeze": "Lift the freeze",
+          "cancel": "Cancel the requisition"
+        },
+        "detail": {
+          "waiting_title": "Waiting in the approvers’ Inbox",
+          "waiting_description": "The recruiting lead decides; you are told when it is approved, returned or rejected.",
+          "frozen_title": "Frozen: no new offers",
+          "amendment_title": "Revision {revision} waits for approval",
+          "amendment_description": "It brings {changes}. Asked for: {slots} Slots, budget {budget}. The authorised terms stay in force until it is approved.",
+          "budget": "{min} to {max} {currency} {period}",
+          "no_range": "No pay range applies",
+          "slots_title": "Slots",
+          "slots_summary": "{free} free, {pending} waiting for authorisation, {reserved} held by an offer, {consumed} filled",
+          "slot": "Slot {ordinal}",
+          "replacement": "Replacement",
+          "replaces": "Replaces {name}",
+          "revisions_title": "Revisions",
+          "no_revisions": "Not submitted yet.",
+          "revision": "Revision {revision}",
+          "revision_terms": "{slots} Slots · budget {budget}",
+          "cancel_intro": "Every free Slot is withdrawn. An offer already sent holds its Slot: withdraw the offer first.",
+          "freeze_intro": "No new offer is sent while the requisition is frozen; the selection goes on.",
+          "submitted": "Requisition submitted",
+          "authorised": "Requisition authorised",
+          "unfrozen": "Freeze lifted"
+        },
+        "hiring": {
+          "description": "What you asked for, what waits for your decision and the Openings you take part in.",
+          "ask": "Ask for a hire",
+          "awaiting_title": "Waiting for your decision",
+          "awaiting_description": "Decide them in the Inbox.",
+          "requested_title": "Your requisitions",
+          "requested_empty": "You have not asked for a hire yet.",
+          "openings_title": "Openings you take part in",
+          "openings_empty_title": "No Opening yet",
+          "openings_empty_description": "When a recruiter adds you to a hiring team, the Opening appears here.",
+          "slots": "{count} Slot | {count} Slots",
+          "nothing_title": "No hiring for you yet",
+          "nothing_description": "This page shows the hires you ask for as a unit head or manager and the selections you take part in."
+        },
+        "errors": {
+          "outside_your_grants": "Your access does not cover this place.",
+          "outside_your_units": "You may ask for a hire only for the units you head or manage people in.",
+          "title_required": "Give the requisition a title.",
+          "kind_invalid": "Choose the kind.",
+          "relationship_kind_invalid": "Choose the kind of relationship.",
+          "slots_invalid": "The Slots are a whole number from 1 to 200.",
+          "establishment_unknown": "Choose an establishment of this company.",
+          "establishment_inactive": "The establishment is closed.",
+          "cost_centre_unknown": "Choose a cost centre.",
+          "cost_centre_inactive": "The cost centre is not active.",
+          "cost_centre_of_another_legal_entity": "The cost centre belongs to another company.",
+          "budget_invalid": "The budget is an amount above zero.",
+          "budget_incomplete": "A budget needs its currency, its period and at least one amount.",
+          "budget_inverted": "The budget’s minimum is above its maximum.",
+          "valid_until_required": "A standing requisition has an end of validity.",
+          "valid_until_past": "The end of validity is in the past.",
+          "hiring_manager_unknown": "The hiring manager no longer works here.",
+          "replacement_only": "Only a replacement names whom it replaces.",
+          "more_replaced_than_slots": "More people replaced than Slots.",
+          "replaced_relationship_unknown": "The relationship replaced was not found.",
+          "slots_in_use": "Slots held by an offer or filled cannot be withdrawn.",
+          "not_a_draft": "Only a draft or a returned requisition is edited or submitted.",
+          "no_decider": "Nobody can decide this requisition: ask an administrator to name a recruiting lead.",
+          "reason_required": "Say why.",
+          "not_amendable": "Only a submitted or authorised requisition is amended.",
+          "approval_required": "Requisitions need approval here: submit it instead.",
+          "nothing_to_authorise": "Nothing waits for authorisation.",
+          "requisition_closed": "The requisition is closed.",
+          "slot_reserved": "An offer holds a Slot: withdraw the offer first.",
+          "cancel_needs_recruiting": "Ask recruiting to cancel an authorised requisition.",
+          "not_authorised": "The requisition is not authorised.",
+          "already_frozen": "The requisition is already frozen.",
+          "not_frozen": "The requisition is not frozen.",
+          "requisition_frozen": "The requisition is frozen.",
+          "requisition_expired": "The requisition is no longer valid.",
+          "no_slot": "No Slot is free.",
+          "slot_not_reserved_by_offer": "That Slot is not held by this offer."
+        }
+      }
+    }
+  }
+}

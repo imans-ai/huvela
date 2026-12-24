@@ -1,0 +1,60 @@
+{
+  "huvela": {
+    "performance": {
+      "settings": { "review": "Valores predeterminados de evaluaciones y reuniones 1:1", "reviewDescription": "Los plazos y recordatorios se aplican a los ciclos nuevos. Las reglas para evaluadores se aplican a nuevas nominaciones.", "edit": "Editar ajustes de desempeño", "save": "Guardar", "reminder": "Configuración de recordatorios", "standard": "Estándar", "light": "Reducida", "off": "Desactivada", "cutoffDays": "Días desde el vencimiento hasta el cierre", "acknowledgementDays": "Plazo para confirmar la recepción (días)", "contestDays": "Plazo de impugnación (días)", "raterLimit": "Formularios abiertos por evaluador", "crossEntityRaters": "Permitir evaluadores de otras entidades legales", "withWarning": "Permitido con aviso", "disabled": "No permitido", "cadence": "Frecuencia predeterminada de reuniones 1:1", "frameworks": "Estructuras de retroalimentación", "agenda": "Plantillas de agenda 1:1", "noAgendas": "Todavía no hay plantillas de agenda", "actionKinds": "Tipos de acciones de desarrollo", "agendaTitle": "Nombre de la plantilla", "topic": "Tema {number}", "topicCount": "{count} tema | {count} temas", "addTopic": "Añadir tema", "removeTopic": "Quitar tema {number}", "addAgenda": "Añadir plantilla de agenda", "removeAgenda": "Quitar plantilla", "noTemplate": "Empezar con una agenda vacía" },
+      "analytics": {
+        "label": "Distribuciones de desempeño",
+        "rule": "Los tramos finales publicados, la participación y los recuentos de comentarios se limitan a los grupos autorizados de Desempeño y al mínimo de cinco personas.",
+        "scope": "Las distribuciones de desempeño solo están disponibles por organización, entidad legal o unidad."
+      },
+      "permissions": {
+        "view": "Ver ciclos de evaluación, evaluaciones y su avance",
+        "manage": "Lanzar y conducir ciclos de evaluación",
+        "calibrate": "Conducir la calibración",
+        "moderate": "Moderar comentarios",
+        "contest_decide": "Decidir sobre evaluaciones impugnadas",
+        "export": "Exportar resultados de evaluación",
+        "results_read": "Leer resultados de evaluación publicados",
+        "configure": "Configurar plantillas, escalas y valores predeterminados de evaluación",
+        "results_amend": "Corregir un resultado de evaluación publicado"
+      },
+      "nav": {
+        "my_performance": "Desempeño",
+        "my_performance_description": "Formularios por completar, mis evaluaciones con su etapa, resultados e historial.",
+        "my_growth": "Desarrollo",
+        "my_growth_description": "Comentarios, reuniones 1:1 y mi Plan de Desarrollo.",
+        "team_performance": "Desempeño del equipo",
+        "team_performance_description": "Evaluaciones que conduzco, conclusiones por escribir y resultados por publicar.",
+        "team_growth": "Desarrollo del equipo",
+        "team_growth_description": "Reuniones 1:1 con mis colaboradores, sus Planes de Desarrollo y solicitudes de comentarios.",
+        "group": "Desempeño",
+        "overview": "Resumen del desempeño",
+        "overview_description": "Ciclos en curso y lo que requiere atención.",
+        "cycles": "Ciclos de evaluación",
+        "cycles_description": "Ciclos y programas, y el asistente de lanzamiento.",
+        "calibration": "Calibración",
+        "calibration_description": "Sesiones de calibración y sus tableros.",
+        "talent": "Matriz de talento",
+        "talent_description": "Ubicaciones por ciclo y unidad.",
+        "templates": "Plantillas de evaluación",
+        "templates_description": "Plantillas, escalas de calificación y la definición de la matriz de talento.",
+        "settings": "Desempeño",
+        "settings_description": "Valores predeterminados de evaluación, marcos de comentarios y la cadencia de las reuniones 1:1."
+      },
+      "breadcrumbs": {
+        "form": "Formulario de evaluación",
+        "review": "Evaluación",
+        "series": "Serie de 1:1",
+        "plan": "Plan de Desarrollo",
+        "calibration_session": "Sesión de calibración",
+        "new_cycle": "Nuevo ciclo de evaluación",
+        "cycle": "Ciclo de evaluación",
+        "template": "Plantilla de evaluación"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. Las evaluaciones y el desarrollo aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

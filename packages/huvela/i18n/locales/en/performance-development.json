@@ -1,0 +1,46 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": { "development_plans": "Development Plans, their objectives, actions and evidence." },
+      "errors": {
+        "development": {
+          "unknown_competency": "Choose an available competency.", "target_level": "Choose a target level up to {max}.", "unknown_source": "This result version is unavailable.",
+          "unknown_reference_kind": "This objective type is unavailable.", "unknown_reference": "This reference is unavailable.", "draft_of_manager": "Only the current manager can edit this draft.", "plan_not_editable": "This plan cannot be edited.", "state_derived": "The linked record determines this objective’s status.",
+          "unknown_objective": "Choose an objective from this plan.", "mentor_required": "Choose a mentor.", "mentor_is_person": "The mentor must be someone else.", "mentor_not_in_force": "This mentor has no active employment relationship.",
+          "unknown_kind": "Choose an available action type.", "unknown_ref": "This reference is unavailable.", "ref_not_expected": "This type does not take a reference.", "kind_fixed": "An existing action’s type cannot change.", "ref_fixed": "An existing action’s reference cannot change.",
+          "plan_not_active": "The plan must be active.", "action_cancelled": "This action is cancelled.", "status_derived": "The linked record determines this action’s status.", "person_or_manager": "Only the person or their current manager can do this.", "result_not_released": "This result has not been released.",
+          "no_relationship_in_force": "The person has no active employment relationship.", "not_manager": "Only the current manager can do this.", "not_linked": "Your account is not linked to a person.", "active_plan_exists": "There is already an active plan.", "draft_exists": "There is already a draft plan.",
+          "target_in_past": "Choose today or a later date.", "person_accepts": "The person must accept the plan.", "not_a_draft": "This plan is no longer a draft.", "manager_activates": "The current manager must activate this plan.", "plan_closed": "This plan is already closed.",
+          "text_too_long": "Use at most {max} characters.", "text_required": "Enter text.", "link_invalid": "Enter a valid HTTPS link.", "unknown_documentId": "This document is unavailable."
+        }
+      },
+      "development": {
+        "tab": "Development",
+        "past": "{count} past plan | {count} past plans",
+        "sensitive_warning": "Do not include sensitive personal information.",
+        "lens": { "mentor": "You see only the actions assigned to you and the objectives they support." },
+        "section": { "heading": "Development Plan", "empty": "You don’t have an active Development Plan yet.", "awaiting_you": "Proposed by {name} · awaiting your acceptance" },
+        "empty": { "title": "No Development Plan yet", "description": "There are no plans to show.", "description_can": "Start a plan or use a released review to choose your first objectives." },
+        "not_found": { "title": "Development Plan unavailable", "description": "There is no plan available for this person." },
+        "draft": { "title": "Start a Development Plan", "title_for": "Draft a Development Plan: {name}", "start": "Start a plan", "submit": "Start plan", "submit_for": "Draft a plan", "intro_person": "Your plan starts when you save it. Your manager will be notified.", "intro_manager": "The person accepts the plan before it starts. If they have no account, you can activate it for them.", "name": "Plan title", "name_help": "Use a short title that captures what you want to develop.", "target": "Target date", "with_objectives": "Starts with {count} objective | Starts with {count} objectives" },
+        "plan": { "progress": "{done} of {total} action done | {done} of {total} actions done", "overdue": "{count} overdue", "target": "Target: {date}", "drafted_by": "Drafted by {name}", "not_seen": "Not seen by {name}", "relationship_ended": "Cancelled because the last employment relationship ended.", "accept": "Accept plan", "activate": "Activate plan", "add_objective": "Add objective", "add_action": "Add action", "complete": "Complete plan", "cancel": "Cancel plan", "empty": "No objectives or actions yet.", "other_actions": "Actions without an objective" },
+        "objective": { "add_title": "Add objective", "edit_title": "Edit objective", "submit": "Save objective", "intro": "Describe what you want to achieve. Actions can support this objective.", "kind": "Objective type", "competency": "Competency", "target_level": "Target level", "target_level_help": "Choose the level you want to reach.", "reference_kind": "Reference type", "text": "Objective", "note": "Note", "state": "Status", "competency_required": "Choose a competency and a target level.", "text_required": "Describe the objective.", "unknown_competency": "Competency unavailable", "unavailable": "Reference unavailable", "target": "Target level: {level}", "current": "Current level: {level}", "not_assessed": "Current level unavailable", "from_result": "From a released review" },
+        "action": { "add_title": "Add action", "edit_title": "Edit action", "submit": "Save action", "intro": "Choose a concrete next step and who will do it.", "kind": "Action type", "title": "Action title", "objective": "Objective", "no_objective": "No objective", "tag": "Learning approach", "tag_help": "Optional 70–20–10 category; it does not affect progress.", "no_tag": "No category", "owner": "Owner", "owner_help": { "person": "The person owns this action.", "manager": "The current manager owns this action, even if the manager changes.", "mentor": "The named mentor sees this action and its objective." }, "mentor": "Mentor", "due": "Due date", "link": "Link", "note": "Note", "ref_required": "Choose a record for this action.", "mentor_required": "Choose a mentor.", "due_on": "Due {date}", "derived": "Status comes from the linked record", "open_link": "Open link", "overdue": "Overdue", "record": "Record progress" },
+        "progress": { "title": "Progress: {title}", "submit": "Save progress", "intro": "Update the status and add evidence if needed.", "intro_derived": "The linked record determines progress. You can cancel this action.", "state": "Status", "note": "Evidence note", "link": "Evidence link" },
+        "proposal": { "open": "Add to my plan", "title": "Objectives from a review", "intro": "Choose which competency gaps to work on. Nothing is saved until you confirm.", "submit": "Confirm objectives", "review": "Released review", "no_reviews": "No released reviews to choose from.", "new_plan": "These objectives will start a new plan.", "choose_one": "Choose at least one objective.", "title_required": "Enter a title for the new plan.", "none": "No competency gaps were found in this result.", "gap": "Assessed level: {assessed} · target: {target}" },
+        "team": { "heading": "Development Plans", "no_plan": "No active plan", "awaiting": "Awaiting acceptance: {name}", "not_seen": "Not seen", "panel_title": "Development Plan: {name}", "empty_title": "No reports", "empty_description": "There are no current reports to show." },
+        "states": { "draft": "Draft", "active": "Active", "completed": "Completed", "cancelled": "Cancelled" },
+        "objective_kinds": { "text": "Text", "competency": "Competency", "reference": "Linked record" },
+        "objective_states": { "open": "Open", "met": "Met", "dropped": "Dropped" },
+        "action_kinds": { "practice": "Practice", "mentoring": "Mentoring", "reading": "Reading", "project": "Project", "certification": "Certification", "course": "Course", "other": "Other" },
+        "action_states": { "not_started": "Not started", "in_progress": "In progress", "done": "Done", "cancelled": "Cancelled" },
+        "owners": { "person": "Person", "manager": "Current manager", "mentor": "Mentor", "manager_named": "Manager: {name}", "mentor_named": "Mentor: {name}", "nobody": "Unassigned" },
+        "tags": { "experience": "Experience", "social": "Learning with others", "formal": "Formal learning" },
+        "confirm": { "accept": { "title": "Accept this plan?", "description": "“{title}” becomes your active plan.", "label": "Accept" }, "activate": { "title": "Activate this plan?", "description": "“{title}” starts and is marked as not seen by the person.", "label": "Activate" }, "complete": { "title": "Complete this plan?", "description": "“{title}” moves to past plans.", "label": "Complete" }, "cancel": { "title": "Cancel this plan?", "description": "“{title}” closes and its unfinished actions are cancelled.", "label": "Cancel plan" } },
+        "toasts": { "accept": "Plan accepted", "activate": "Plan activated", "complete": "Plan completed", "cancel": "Plan cancelled" },
+        "inbox": { "to_accept": "Development Plan to accept: {title}" },
+        "notifications": { "category": "Development Plans", "to_accept": { "label": "Plan awaiting acceptance", "title": "Review your Development Plan", "body": "{manager} drafted a plan for you to review and accept." }, "started": { "label": "Plan started", "title": "A Development Plan has started", "body": "{person} has an active Development Plan." } }
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "huvela": {
+    "catalog": {
+      "nav": {
+        "catalogs": "Catalogs",
+        "catalogs_description": "The coded lists forms use: official items from the country packs and the items your organization adds."
+      },
+      "permissions": {
+        "view": "View catalogs",
+        "manage": "Manage catalog items"
+      },
+      "kinds": {
+        "education_level": "Education level"
+      },
+      "errors": {
+        "unknown_kind": "This catalog does not exist.",
+        "unknown_item": "This item is not in the catalog on that date.",
+        "stale_table": "The official table only covers dates up to {coverageUntil}. Update Huvela to use this date.",
+        "mapping_required": "This item has no official code for the {pack} country pack, which requires one. Map it first.",
+        "invalid_code": "Use lowercase letters, digits, hyphens or underscores, starting with a letter or digit.",
+        "official_code": "{code} is an official code of this catalog. Choose a code of your own.",
+        "code_taken": "This catalog already has an item with the code {code}.",
+        "label_required": "Write the name in at least one language.",
+        "label_locale": "A label needs a language code, such as en.",
+        "label_length": "A name has at most 200 characters.",
+        "unknown_pack": "No legal entity of your organization uses the {pack} country pack.",
+        "no_official_table": "The {pack} country pack has no official table for this catalog on that date.",
+        "unknown_official_code": "{code} is not in the official table.",
+        "deactivate_before_start": "The item only starts on {activeFrom}. Choose a later date.",
+        "already_inactive": "The item is already inactive from {activeUntil}."
+      },
+      "list": {
+        "intro": "Each list keeps its official items, which come from the country packs and cannot be changed, apart from the items your organization adds.",
+        "kind": "Catalog",
+        "official": "Official items",
+        "organization_items": "Your items",
+        "example": "Example",
+        "official_yes": "From the country packs",
+        "official_no": "None",
+        "open": "Open",
+        "open_named": "Open {name}",
+        "empty": {
+          "title": "No catalogs yet",
+          "description": "Catalogs appear here as the areas that use them are installed."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Catalog",
+        "organization_items": "Your organization's items",
+        "organization_items_help": "Items you add, rename, map to an official code and deactivate. They are never deleted.",
+        "add": "Add item",
+        "no_items": "Your organization has not added items to this catalog.",
+        "mapped": "{pack} {code} (table {version})",
+        "unmapped": "No official code",
+        "needs_mapping": "Needs a {pack} code",
+        "active": "Active",
+        "inactive": "Inactive",
+        "until": "Until {date}",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "deactivate": "Deactivate",
+        "deactivate_named": "Deactivate {name}",
+        "official_items": "Official items: {pack}",
+        "mapping_required": "This country pack requires every item of your own to be mapped to one of these codes before it is offered to its legal entities.",
+        "table_version": "Table version {version}. Official items cannot be renamed, changed or reused.",
+        "table_stale": "The official table only covers dates up to {date}. Update Huvela.",
+        "table_none": "The country pack has no official table on this date.",
+        "not_found": {
+          "title": "Catalog not found",
+          "description": "This catalog does not exist or is no longer installed."
+        },
+        "back": "Back to catalogs"
+      },
+      "fields": {
+        "code": "Code",
+        "label": "Name",
+        "labels": "Name",
+        "mapping": "Official code",
+        "active": "Active",
+        "active_from": "Active from",
+        "optional": "Optional"
+      },
+      "form": {
+        "create_title": "Add an item",
+        "edit_title": "Edit item",
+        "save": "Save",
+        "intro": "Your items sit beside the official ones. Their codes are your own and are never an official code.",
+        "code_help": "A short code that never changes, such as technical_course.",
+        "labels_help": "Write the name in each language people use; one is enough.",
+        "active_from_help": "Leave empty to make it active from today.",
+        "mapping_help": "The official code this item stands for in a country pack, for government files.",
+        "no_mapping": "No official code"
+      },
+      "locales": {
+        "pt_br": "Name in Portuguese",
+        "en": "Name in English",
+        "es": "Name in Spanish"
+      },
+      "deactivate": {
+        "title": "Deactivate {name}?",
+        "description": "From today it is no longer offered in forms. Records that already use it keep it.",
+        "confirm": "Deactivate",
+        "done": "{name} was deactivated."
+      }
+    }
+  }
+}

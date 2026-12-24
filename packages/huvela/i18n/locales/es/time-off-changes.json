@@ -1,0 +1,224 @@
+{
+  "huvela": {
+    "time_off_changes": {
+      "request_types": {
+        "amendment": "Cambio de una ausencia aprobada",
+        "cancellation": "Cancelación de una ausencia aprobada",
+        "balance_adjustment": "Ajuste de saldo"
+      },
+      "stages": {
+        "leave_administrator": "Administración de ausencias"
+      },
+      "end_reasons": {
+        "amended": "Sustituida por un cambio de fechas",
+        "cancelled_by_request": "Cancelada por una cancelación aprobada",
+        "terminated": "Terminada por la baja",
+        "termination_undone": "La baja ya no vale",
+        "restored": "Restaurada después de que se deshiciera la baja"
+      },
+      "reasons": {
+        "absence_changed": "La ausencia cambió"
+      },
+      "basis": {
+        "restored": "{quantity} restaurados del saldo generado desde {from}"
+      },
+      "privacy": {
+        "balance_adjustments": "Correcciones y restauraciones de saldos de ausencia, con sus motivos",
+        "termination_effects": "Lo que una baja cambió en las ausencias de una persona, para poder restaurarlo"
+      },
+      "lot_states": {
+        "accruing": "En generación",
+        "vested": "Disponible",
+        "forfeited": "Perdido",
+        "expired": "Vencido",
+        "closed": "Cerrado",
+        "needs_review": "Necesita revisión"
+      },
+      "errors": {
+        "not_changeable": "Solo una ausencia aprobada puede cambiarse así.",
+        "already_started": "Esta ausencia ya empezó. RR. HH. puede cambiar la ausencia misma.",
+        "change_waiting": "Ya hay un cambio de esta ausencia esperando. Retíralo primero.",
+        "type_not_requestable": "Este tipo de ausencia no se puede pedir.",
+        "retroactive": "Las nuevas fechas no pueden estar en el pasado.",
+        "nothing_changed": "Las nuevas fechas son iguales a las aprobadas.",
+        "reason_required": "Indica un motivo.",
+        "no_approver": "Todavía nadie puede decidirlo. Consulta a RR. HH.",
+        "not_a_change": "Esto no es un cambio de una ausencia aprobada.",
+        "original_moved": "La ausencia aprobada cambió mientras tanto. Ábrelo de nuevo.",
+        "quantity_invalid": "Escribe un número, como 2 o -1,5.",
+        "quantity_zero": "La cantidad no puede ser cero.",
+        "quantity_positive": "La cantidad tiene que ser mayor que cero.",
+        "lot_gone": "Este saldo ya no existe.",
+        "adjustment_closed": "Este ajuste ya se decidió o se retiró.",
+        "lot_not_expired": "Solo se puede restaurar un saldo vencido.",
+        "use_by_in_future": "El último día de uso tiene que ser posterior a hoy.",
+        "more_than_returned": "Solo se puede restaurar {available} de este saldo.",
+        "request_not_restorable": "Una solicitud retirada no se restaura. La persona puede pedirla de nuevo.",
+        "termination_still_stands": "La baja sigue valiendo.",
+        "effect_closed": "Este elemento ya se trató."
+      },
+      "amend": {
+        "title": "Cambiar las fechas",
+        "intro": "Las fechas aprobadas siguen valiendo hasta que se decida el cambio. Los días se cuentan y se comprueban de nuevo al enviarlo.",
+        "submit": "Enviar el cambio",
+        "starts_on": "Primer día",
+        "ends_on": "Último día",
+        "comparison": "Fechas actuales y fechas pedidas",
+        "now": "Aprobado ahora",
+        "asked": "Pedido",
+        "choose_dates": "Elige las nuevas fechas.",
+        "balance_note": "Si las nuevas fechas usan más días, solo los días de más quedan reservados hasta la decisión.",
+        "note": "Nota",
+        "note_help": "Opcional. No escribas información de salud aquí.",
+        "range": "{from} a {to}"
+      },
+      "cancel": {
+        "title": "Cancelar esta ausencia",
+        "intro": "Si la ausencia es tuya y no se completó nada todavía, se cancela en el acto. Si no, la cancelación va a aprobación.",
+        "submit": "Cancelar la ausencia",
+        "reason": "Motivo",
+        "reason_help": "No escribas información de salud aquí."
+      },
+      "panel": {
+        "title": "Cambios",
+        "amend": "Cambiar fechas",
+        "cancel": "Cancelar",
+        "waiting": "Un cambio espera una decisión.",
+        "kinds": {
+          "amendment": "Cambio de fechas",
+          "cancellation": "Cancelación"
+        },
+        "from_to": "De {before} a {after}",
+        "withdraw": {
+          "title": "¿Retirar este cambio?",
+          "description": "La ausencia aprobada sigue como está.",
+          "confirm": "Retirar",
+          "action": "Retirar"
+        },
+        "toasts": {
+          "amendment_sent": "Cambio enviado a aprobación",
+          "cancellation_sent": "Cancelación enviada a aprobación",
+          "cancelled": "Ausencia cancelada",
+          "withdrawn": "Cambio retirado"
+        }
+      },
+      "adjustments": {
+        "title": "Ajustes de saldo",
+        "intro": "Corrige un saldo con un motivo. Otra persona de la administración de ausencias aprueba cada ajuste antes de que cuente. Los días devueltos a un saldo vencido se pueden restaurar con un nuevo plazo.",
+        "list_title": "Ajustes pedidos",
+        "filter": "Mostrar",
+        "states": {
+          "pending": "Esperando aprobación",
+          "posted": "Contabilizado",
+          "rejected": "No aprobado",
+          "withdrawn": "Retirado",
+          "all": "Todos"
+        },
+        "columns": {
+          "person": "Persona",
+          "what": "Ajuste",
+          "reason": "Motivo",
+          "state": "Estado",
+          "actions": "Acciones"
+        },
+        "kinds": {
+          "adjustment": "{quantity} desde {on}",
+          "restoration": "{quantity} restaurados, para usar hasta {until}"
+        },
+        "empty": {
+          "title": "Ningún ajuste",
+          "description": "Los ajustes y las restauraciones pedidos aparecen aquí."
+        },
+        "withdraw": {
+          "title": "¿Retirar este ajuste?",
+          "description": "El saldo sigue como está y se cancela la aprobación.",
+          "confirm": "Retirar",
+          "action": "Retirar",
+          "named": "Retirar el ajuste de {name}"
+        },
+        "toasts": {
+          "requested": "Ajuste enviado a aprobación",
+          "restored": "Días restaurados",
+          "withdrawn": "Ajuste retirado"
+        },
+        "lots": {
+          "title": "Saldos de una persona",
+          "person": "Persona",
+          "line": "Generado de {from} a {to}: saldo {balance}, disponible {available}",
+          "adjust": "Ajustar",
+          "adjust_named": "Ajustar el saldo: {type}",
+          "restore": "Restaurar",
+          "restore_named": "Restaurar días devueltos: {type}",
+          "empty": {
+            "title": "Ningún saldo",
+            "description": "Esta persona no tiene saldo de ausencia que ajustar."
+          }
+        },
+        "form": {
+          "lot": "{type}, generado de {from} a {to}: saldo {balance}, disponible {available}.",
+          "quantity": "Cantidad",
+          "effective_on": "Cuenta desde",
+          "effective_on_help": "Déjalo en blanco para contar desde hoy.",
+          "use_by": "Se puede usar hasta",
+          "reason": "Motivo",
+          "adjustment": {
+            "title": "Ajustar un saldo",
+            "submit": "Enviar a aprobación",
+            "intro": "Otra persona de la administración de ausencias aprueba el ajuste. Solo cuenta después.",
+            "quantity_help": "Positivo para sumar, negativo para quitar, en la unidad del saldo."
+          },
+          "restoration": {
+            "title": "Restaurar días devueltos",
+            "submit": "Restaurar",
+            "intro": "Los días devueltos a este saldo vencido pasan a un saldo nuevo, que se puede usar hasta la fecha indicada.",
+            "quantity_help": "Como máximo lo que este saldo todavía tiene."
+          }
+        }
+      },
+      "terminations": {
+        "title": "Después de las bajas",
+        "intro": "Lo que una baja cambió en las ausencias y ya no vale, o no pudo cambiar. Cancelar una baja no restaura nada por sí solo: restaura cada elemento aquí o déjalo como está.",
+        "subjects": {
+          "request": "Una solicitud",
+          "absence": "Una ausencia"
+        },
+        "actions": {
+          "cancelled": "{what} de {from} a {to}, después del último día ({last})",
+          "truncated": "{what} de {from} a {to}, pasando del último día ({last})",
+          "withdrawn": "{what} de {from} a {to}, esperando más allá del último día ({last})"
+        },
+        "states": {
+          "applied": "Cambiado por la baja",
+          "blocked": "Sin cambiar: alcanza un período cerrado",
+          "restorable": "Baja deshecha: se puede restaurar",
+          "restored": "Restaurado",
+          "dismissed": "Dejado como está"
+        },
+        "columns": {
+          "person": "Persona",
+          "what": "Qué",
+          "state": "Estado",
+          "actions": "Acciones"
+        },
+        "empty": {
+          "title": "Nada que tratar",
+          "description": "Los elementos aparecen aquí cuando se cancela una baja o cuando una baja no pudo cambiar una ausencia."
+        },
+        "restore": "Restaurar",
+        "restore_named": "Restaurar para {name}",
+        "leave": "Dejar como está",
+        "leave_named": "Dejar como está para {name}",
+        "toasts": {
+          "restored": "Restaurado",
+          "dismissed": "Dejado como está"
+        },
+        "dismiss": {
+          "title": "Dejar como está: {name}",
+          "intro": "El elemento sale de la lista de trabajo. Indica el motivo, para el registro.",
+          "submit": "Dejar como está",
+          "reason": "Motivo"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "huvela": {
+    "time_off": {
+      "handoffs": {
+        "compensatory_released": "The hour-bank reservation was released",
+        "compensatory_type": "Time off in lieu",
+        "use_hours": "Use these hours",
+        "available_hours": "Available in your hour bank: {hours} h.",
+        "payroll_time": "Time tracking",
+        "payroll_time_off": "Time off",
+        "time_reopened": "A time sheet was reopened after the hand-off.",
+        "obligations": "Obligations register",
+        "privacy": {
+          "purpose": "Classifying days without attendance and days off from the hour bank"
+        },
+        "gaps": {
+          "title": "Days without attendance",
+          "intro": "Days time tracking expected someone and recorded nothing. Each one waits for a person to say what it was.",
+          "classify": "Classify",
+          "classify_title": "What was this day?",
+          "classify_intro": "{name}, {date}.",
+          "hours": "{hours} h expected",
+          "decisions": {
+            "justified": "A justified absence",
+            "unjustified": "An unjustified absence",
+            "no_absence": "No absence: back to time tracking"
+          },
+          "fields": {
+            "person": "Person",
+            "date": "Day",
+            "expected": "Expected",
+            "decision": "Decision",
+            "type": "Type",
+            "note": "Note"
+          },
+          "source": {
+            "connected": "Connected to time tracking",
+            "not_connected": "Time tracking is not connected yet: no day is listed.",
+            "unavailable": "Time tracking did not answer. Try again later."
+          },
+          "empty": {
+            "title": "Nothing to classify",
+            "description": "Days without attendance appear here once time tracking settles them."
+          }
+        },
+        "errors": {
+          "bank_ref_required": "The hour-bank reference is missing.",
+          "bank_not_connected": "The hour bank is not connected.",
+          "work_pattern_unknown": "A work schedule is needed to reserve these hours.",
+          "gap_changed": "This day has changed. Refresh the list and try again.",
+          "gap_already_classified": "This day was already classified.",
+          "gaps_not_connected": "Time tracking is not connected.",
+          "intervals_required": "Give at least one day.",
+          "no_compensatory_type": "This company has no type for days off from the hour bank.",
+          "no_unjustified_type": "This company has no type for unjustified absences.",
+          "range_too_long": "Ask for at most {days} days at a time.",
+          "relationship_not_found": "This employment was not found.",
+          "type_not_justified": "Choose a justified type.",
+          "type_required": "Choose the type."
+        }
+      }
+    }
+  }
+}

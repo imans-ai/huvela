@@ -1,0 +1,243 @@
+{
+  "huvela": {
+    "worktime": {
+      "rosters": {
+        "nav": {
+          "planning": "Planning",
+          "planning_description": "Rosters of your team and overtime asked ahead.",
+          "rosters": "Rosters",
+          "rosters_description": "Plan and publish the rosters of each Establishment and its crews."
+        },
+        "ports": {
+          "rosters": "Roster checks"
+        },
+        "privacy": {
+          "rosters": "Rosters and their published versions: the shifts planned for each person."
+        },
+        "notifications": {
+          "roster_published": {
+            "label": "My roster published or changed",
+            "description": "When a published roster adds, changes or removes one of your planned days.",
+            "title": "Your roster changed",
+            "body": "Days from {fromOn} to {toOn} changed. Changes inside the notice period: {lateDays}."
+          }
+        },
+        "kinds": {
+          "work": "Work",
+          "standby": "Standby",
+          "rest": "Rest",
+          "work_short": "W",
+          "standby_short": "SB",
+          "rest_short": "Off"
+        },
+        "limits": {
+          "night_work": "night work",
+          "overtime": "overtime",
+          "standby": "standby",
+          "long_shift": "long shifts",
+          "minor": "work by a minor"
+        },
+        "changes": {
+          "added": "added",
+          "changed": "changed",
+          "removed": "removed"
+        },
+        "severity": {
+          "block": "Blocks",
+          "warn": "Warning",
+          "info": "Note"
+        },
+        "findings": {
+          "overlapping_shifts": "This shift overlaps the shift of {other}.",
+          "relationship_not_active": "The employment is not active on this day.",
+          "no_arrangement": "No working-time arrangement on this day.",
+          "rest_between_shifts_short": "Rest between shifts is {restSeconds}; the minimum is {minSeconds}.",
+          "weekly_rest_missing": "The longest weekly rest is {restSeconds}; the minimum is {minSeconds}.",
+          "consecutive_days": "{days} days in a row; the most is {maxDays}.",
+          "weekly_hours_over": "{seconds} planned in the week; the most is {maxSeconds}.",
+          "daily_hours_over": "{seconds} planned on the day; the most is {maxSeconds}.",
+          "approved_absence": "An approved absence covers this day.",
+          "restriction_conflict": "A restriction limits {limit} on this day.",
+          "minor_night_work": "{nightSeconds} of night work for a minor.",
+          "minor_overtime": "{seconds} planned for a minor, beyond the normal day.",
+          "relationship_in_another_roster": "Already in the published roster “{roster}” on this day.",
+          "late_roster_change": "Day {change} inside the notice period."
+        },
+        "grid": {
+          "palette": "Brush",
+          "brush_standby": "Standby 19:00–07:00",
+          "brush_rest": "Rest",
+          "brush_clear": "Clear",
+          "keyboard_help": "Click or drag across cells to paint. Arrows move, a number picks a shift, R rest, S standby, Del clears.",
+          "caption": "Roster week",
+          "person": "Person",
+          "unnamed": "No name",
+          "empty_cell": "Nothing planned",
+          "not_member": "Not in the crew",
+          "copy_week": "Copy the previous week for {name}"
+        },
+        "table": {
+          "caption": "Planned shifts of the week",
+          "date": "Date",
+          "draft": "Draft",
+          "in_force": "Published",
+          "findings": "Checks"
+        },
+        "editor": {
+          "week": "Week {index} of {total}: {from} to {to}",
+          "previous_week": "Previous week",
+          "next_week": "Next week",
+          "as_grid": "Grid",
+          "as_table": "Table",
+          "in_force": "Version {number} published",
+          "unpublished": "Unpublished changes",
+          "unsaved": "Unsaved painting",
+          "save": "Save draft",
+          "saved": "Draft saved",
+          "discard": "Discard changes",
+          "hidden_members": "{count} crew member you do not plan is not shown. | {count} crew members you do not plan are not shown.",
+          "no_members_title": "Nobody to plan here",
+          "no_members_description": "People join a crew through their working-time arrangement. Once someone you plan is in one of these crews, their row appears."
+        },
+        "publish": {
+          "open": "Publish",
+          "title": "Publish version {number}",
+          "intro": "Publishing tells each affected person and becomes their planned day. Check the changes and the findings first.",
+          "submit": "Publish",
+          "checking": "Checking the roster…",
+          "blocked": "A check blocks this publication. Change the draft and try again.",
+          "blocks": "{count} block | {count} blocks",
+          "warnings": "{count} warning | {count} warnings",
+          "late_title": "{count} day changes inside the notice period | {count} days change inside the notice period",
+          "late_description": "The people affected are told at once; their days show the late change.",
+          "changes": "{count} changed day | {count} changed days",
+          "no_changes": "The draft is the same as the published version.",
+          "before": "Published",
+          "after": "Draft",
+          "late": "late",
+          "findings": "Checks",
+          "override_reason": "Reason to publish anyway",
+          "override_help": "A block that may be overridden needs a reason; it is kept with the version.",
+          "done": "Version {number} published"
+        },
+        "history": {
+          "open": "Versions",
+          "title": "Published versions",
+          "empty_title": "Nothing published yet",
+          "empty_description": "Each publication becomes a version that cannot change.",
+          "version": "Version {number}",
+          "changes": "{count} changed day | {count} changed days",
+          "late": "{count} late | {count} late",
+          "override": "Published despite a block"
+        },
+        "list": {
+          "caption": "Rosters",
+          "empty_title": "No rosters yet",
+          "empty_description": "Create a roster for an Establishment and its crews, then paint the shifts week by week.",
+          "never_published": "Never published"
+        },
+        "form": {
+          "create_title": "New roster",
+          "create": "Create roster",
+          "intro": "A roster covers one Establishment, some of its crews and up to 62 days. It starts empty.",
+          "establishment": "Establishment",
+          "crews": "Crews",
+          "crews_help": "The crews of the Establishment this roster plans.",
+          "name": "Name",
+          "from": "First day",
+          "to": "Last day",
+          "range_help": "At most 62 days."
+        },
+        "planning": {
+          "rosters": "Rosters",
+          "overtime": "Overtime authorisations"
+        },
+        "overtime": {
+          "title": "Overtime authorisations",
+          "ask": "Ask for overtime",
+          "form_title": "Ask for overtime",
+          "intro": "Overtime is asked ahead and decided by the line manager. It never holds back the time worked.",
+          "submit": "Send request",
+          "person": "Person",
+          "myself": "Me",
+          "from": "First day",
+          "to": "Last day",
+          "hours": "Most overtime a day (hours)",
+          "hours_help": "Up to 12 hours a day, over at most 31 days.",
+          "reason": "Reason",
+          "summary": "{dates} · up to {hours} a day",
+          "empty_title": "No overtime authorisations",
+          "empty_me": "When you need to work beyond your day, ask ahead here.",
+          "empty_team": "Requests from your reports, and those you ask for them, appear here.",
+          "empty_time": "Requests of the people you follow appear here.",
+          "team_description": "Ask overtime for a report ahead; you decide their own requests in the Inbox.",
+          "withdraw": "Withdraw",
+          "withdraw_title": "Withdraw this request?",
+          "withdraw_description": "The request for {dates} is withdrawn and its approval stops.",
+          "withdrawn": "Request withdrawn",
+          "states": {
+            "requested": "Waiting",
+            "approved": "Approved",
+            "rejected": "Rejected",
+            "withdrawn": "Withdrawn"
+          }
+        },
+        "mine": {
+          "days": "My days",
+          "previous": "Previous four weeks",
+          "next": "Next four weeks",
+          "today": "From today",
+          "empty_title": "No planned days",
+          "empty_description": "Your planned days appear here once your working time is tracked.",
+          "late": "Changed late",
+          "from_roster": "From the roster",
+          "crew_title": "Roster of {crew}",
+          "crew_description": "The published roster of your crew: names and shifts only.",
+          "unavailable": "Unavailable",
+          "you": "{name} (you)",
+          "kinds": {
+            "work": "Work",
+            "rest": "Rest",
+            "holiday": "Holiday",
+            "open": "Flexible",
+            "standby": "Standby",
+            "unknown": "Not known yet"
+          }
+        },
+        "errors": {
+          "roster_not_found": "Roster not found.",
+          "establishment_not_found": "Establishment not found.",
+          "establishment_fixed": "A roster keeps its Establishment.",
+          "name_required": "Give the roster a name of up to 120 characters.",
+          "range_order": "The last day is before the first.",
+          "range_too_long": "Choose at most {max} days.",
+          "crews_required": "Choose at least one crew.",
+          "crew_not_found": "Crew not found.",
+          "crew_other_establishment": "This crew belongs to another Establishment.",
+          "not_crew_member": "This person is not in the roster’s crews on this day.",
+          "shift_outside_range": "This shift is outside the roster’s days.",
+          "shift_twice": "This person has two shifts on one day.",
+          "shift_needs_template": "A work shift needs a shift template or its own times.",
+          "template_or_segments": "Use a shift template or times of its own, not both.",
+          "template_not_found": "Shift template not found.",
+          "standby_needs_segments": "A standby needs its times.",
+          "rest_has_no_segments": "A rest day has no times.",
+          "segment_time": "Give the time as HH:MM.",
+          "segment_order": "Each period ends after it starts, in order.",
+          "segment_overlap": "Two periods overlap.",
+          "segment_too_long": "A shift spans at most two days.",
+          "template_needs_work": "A work shift needs at least one work period.",
+          "template_starts_next_day": "A shift starts on its own day.",
+          "break_duration": "A break needs a positive length.",
+          "break_longer_than_work": "The breaks are longer than the work.",
+          "break_outside_work": "A break sits inside the work.",
+          "break_window_incomplete": "Give a break both a start and an end.",
+          "punch_window": "The punch window is not valid.",
+          "nothing_to_publish": "The draft is the same as the published version.",
+          "roster_blocked": "A check blocks this publication. Change the draft and try again.",
+          "roster_needs_override": "A check blocks this publication; give a reason to publish anyway."
+        }
+      }
+    }
+  }
+}

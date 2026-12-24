@@ -1,0 +1,229 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": {
+        "one_on_ones": "1:1 Series, Meetings, agenda, Shared Notes, action items and handover notes between two people.",
+        "author_notes": "Author Notes: a participant's own notes on a 1:1, readable in the product only by their author."
+      },
+      "errors": {
+        "meetings": {
+          "text_too_long": "This text is longer than {max} characters.",
+          "text_required": "Write something first.",
+          "participants_only": "Only the two people in this 1:1 can do this.",
+          "series_ended": "This 1:1 series has ended.",
+          "series_not_active": "This 1:1 series has not started yet.",
+          "no_person": "Your user is not linked to a person, so you cannot take part in 1:1s.",
+          "relationship_not_in_force": "This person has no employment relationship in force today.",
+          "series_with_oneself": "A 1:1 needs two different people.",
+          "not_line_manager": "Only the current line manager starts this series.",
+          "not_second_level": "Only the second-level manager proposes a skip-level series.",
+          "series_exists": "There is already a 1:1 series of this kind between you two.",
+          "counterpart_accepts": "The other person accepts the proposal, not the one who made it.",
+          "handover_written": "The handover note was already written.",
+          "report_shares": "Only the report shares the history of this series.",
+          "share_target": "Choose your current series with your new manager.",
+          "already_shared": "This history was already shared.",
+          "unknown_cadence": "Choose a cadence.",
+          "unknown_kind": "Choose a kind of 1:1.",
+          "date_required": "Choose a date.",
+          "invalid_time": "This time is not valid.",
+          "invalid_zone": "This time zone is not known.",
+          "zone_required": "A time needs its time zone.",
+          "meeting_closed": "This meeting was skipped or cancelled.",
+          "unknown_reference": "This reference cannot be added to the agenda.",
+          "agenda_item_not_yours": "Only the person who added this item can change or remove it.",
+          "unknown_state": "This state is not known.",
+          "state_change": "This meeting cannot move to that state.",
+          "owner_not_participant": "An action item belongs to one of the two people in the 1:1.",
+          "meeting_of_another_series": "This meeting belongs to another series."
+        }
+      },
+      "meetings": {
+        "kinds": {
+          "manager_report": "Manager and report",
+          "skip_level": "Skip level",
+          "peer": "Peers",
+          "mentor": "Mentoring"
+        },
+        "cadences": {
+          "weekly": "Weekly",
+          "biweekly": "Every two weeks",
+          "monthly": "Monthly",
+          "none": "No fixed cadence"
+        },
+        "series_states": {
+          "proposed": "Proposed",
+          "active": "Active",
+          "ended": "Ended"
+        },
+        "meeting_states": {
+          "planned": "Planned",
+          "held": "Held",
+          "skipped": "Skipped",
+          "cancelled": "Cancelled"
+        },
+        "action_states": {
+          "open": "Open",
+          "done": "Done",
+          "cancelled": "Cancelled"
+        },
+        "end_reasons": {
+          "reporting_line_changed": "the reporting line changed",
+          "ended_by_participant": "ended by a participant",
+          "declined": "the proposal was declined",
+          "mentoring_closed": "the mentoring ended"
+        },
+        "reference_kinds": {
+          "goal": "goal",
+          "feedback": "feedback",
+          "review": "review",
+          "development_action": "development action"
+        },
+        "health": {
+          "states": {
+            "healthy": "On cadence",
+            "stale": "No 1:1 held in 60 days",
+            "not_started": "Not started"
+          },
+          "last_held": "last held {date}",
+          "never_held": "none held yet"
+        },
+        "list": {
+          "heading": "1:1s",
+          "propose": "Propose a 1:1",
+          "empty_title": "No 1:1s yet",
+          "empty_description": "Your manager starts a 1:1 series with you, or you can propose one to a colleague.",
+          "awaiting_you": "waiting for your answer",
+          "awaiting_them": "waiting for the other person to accept",
+          "next": "next on {date}",
+          "none_planned": "no meeting planned",
+          "open_items": "{count} open action | {count} open actions",
+          "ended": "{count} ended series | {count} ended series"
+        },
+        "proposal": {
+          "accept": "Accept",
+          "decline": "Decline",
+          "accepted": "The 1:1 series has started.",
+          "decline_title": "Decline this 1:1?",
+          "decline_description": "{name} will see that the proposal was declined."
+        },
+        "start": {
+          "title": "Propose a 1:1",
+          "title_with": "Start a 1:1 series: {name}",
+          "submit": "Start",
+          "propose": "Propose",
+          "intro_manager": "The series starts at once. Only the two of you read its agenda and Shared Notes; your manager and HR see dates and cadence only.",
+          "intro_proposed": "The other person accepts or declines. Only the two of you read its agenda and Shared Notes.",
+          "kind": "Kind",
+          "kind_help": {
+            "manager_report": "With one of your reports.",
+            "peer": "With a colleague.",
+            "mentor": "You mentor the other person.",
+            "skip_level": "With a report of one of your reports."
+          },
+          "person": "Person",
+          "cadence": "Cadence",
+          "cadence_help": "When a meeting is marked held, the next one is planned by this cadence."
+        },
+        "team": {
+          "heading": "1:1s with my team",
+          "empty_title": "No reports today",
+          "empty_description": "When someone reports to you, you can start a 1:1 series here.",
+          "unnamed": "Unnamed person",
+          "no_series": "No 1:1 series yet",
+          "start": "Start 1:1",
+          "further_heading": "Further down the line",
+          "further_help": "Dates and cadence only: what is said in a 1:1 stays with its two people.",
+          "pair": "{manager} and {report}"
+        },
+        "meeting": {
+          "label": "Meeting of {date}",
+          "recorded_by_manager": "recorded by the manager, not seen by {name}",
+          "mark_held": "Mark held",
+          "mark_skipped": "Skipped",
+          "cancel": "Cancel meeting",
+          "replan": "Plan again",
+          "calendar": "Add to calendar",
+          "calendar_failed": "The calendar file could not be made.",
+          "observer": "You see the dates and cadence of this 1:1, never what was said.",
+          "agenda": "Agenda",
+          "agenda_empty": "Nothing on the agenda yet. Either of you can add an item.",
+          "tick": "Discussed: {item}",
+          "added_by": "added by {name}",
+          "reference_hidden": "{kind}: not available to you",
+          "remove_item": "Remove item: {item}",
+          "new_item": "New agenda item",
+          "add_item": "Add",
+          "goals": "Goals: {name}",
+          "unmeasured": "not measured",
+          "shared_notes": "Shared Notes",
+          "shared_notes_help": "Both of you read and write these notes; nobody else does. Do not record health, religion, union activity or other sensitive matters.",
+          "save_notes": "Save notes",
+          "notes_saved": "Shared Notes saved.",
+          "author_note": "My Author Note",
+          "author_note_notice": "Only you can open this note in Huvela. It is personal data about the people it mentions and may be disclosed in a data request or a legal proceeding. Keep it factual.",
+          "save_author_note": "Save my note",
+          "author_note_saved": "Your Author Note was saved.",
+          "author_note_until": "You keep reading your own note for 30 days after the series ended.",
+          "moved": {
+            "planned": "The meeting is planned again.",
+            "held": "Marked held. The next meeting follows the cadence.",
+            "skipped": "Marked skipped.",
+            "cancelled": "The meeting was cancelled."
+          }
+        },
+        "actions": {
+          "heading": "Action items",
+          "none_open": "No open action items.",
+          "close": "Done: {item}",
+          "due": "due {date}",
+          "carried": "carried over",
+          "new": "New action item",
+          "owner": "Owner",
+          "due_on": "Due date",
+          "add": "Add action",
+          "all": "{count} action item | All {count} action items"
+        },
+        "plan": {
+          "open": "Plan a meeting",
+          "title": "Plan a meeting",
+          "submit": "Plan",
+          "intro": "Marking a meeting held plans the next one by the cadence; plan one here for the first meeting or an extra one.",
+          "date": "Date",
+          "time": "Time",
+          "time_help": "Optional, in your time zone ({zone})."
+        },
+        "series": {
+          "with": "1:1 with {name}",
+          "end_title": "End this 1:1 series?",
+          "end_description": "No more meetings are planned. Both of you keep the history.",
+          "end": "End series",
+          "ended_on": "ended {date}: {reason}",
+          "no_account": "{name} has no access to Huvela: what you record here is not seen by them.",
+          "observer": "You see the dates and cadence of this 1:1 only. What is said stays with its two people.",
+          "former": "The reporting line changed: you no longer read this series, except your own Author Notes for 30 days and the handover note you may write.",
+          "meetings": "Meetings",
+          "no_meetings": "No meeting planned yet."
+        },
+        "handover": {
+          "heading": "Handover note by {name}",
+          "write": "Handover note",
+          "help": "One note for the new manager. The report always sees it. Do not record health, religion, union activity or other sensitive matters.",
+          "submit": "Write the handover note",
+          "written": "The handover note was written."
+        },
+        "share": {
+          "heading": "Share this history",
+          "help": "Your new manager does not see these meetings unless you share them. Your Author Notes are never shared.",
+          "shared": "You shared the agenda and Shared Notes of this series with your new manager.",
+          "with": "Share: {name}",
+          "confirm_title": "Share this history? ({name})",
+          "confirm_description": "They will read the agenda and Shared Notes of these meetings. This cannot be undone.",
+          "action": "Share",
+          "done": "History shared ({name}).",
+          "history_heading": "Earlier meetings, shared by the report"
+        }
+      }
+    }
+  }
+}

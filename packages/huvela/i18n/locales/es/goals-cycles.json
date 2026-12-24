@@ -1,0 +1,91 @@
+{
+  "huvela": {
+    "goals": {
+      "cycles": {
+        "new": "Nuevo ciclo",
+        "edit": "Editar ciclo",
+        "goals_link": "Ver los objetivos",
+        "period": "{from} a {to}",
+        "days": "{count} día | {count} días",
+        "yes": "Sí",
+        "no": "No",
+        "phase_line": "Fases",
+        "phase_line_help": "Las fechas se leen en la zona horaria del ciclo ({zone}).",
+        "empty": {
+          "title": "Todavía no hay ciclos de objetivos",
+          "description": "Un Responsable de Objetivos crea un ciclo con sus fechas; los planes y los objetivos se redactan dentro de él."
+        },
+        "form": {
+          "create_title": "Nuevo ciclo de objetivos",
+          "edit_title": "Editar ciclo de objetivos",
+          "intro": "Un ciclo define cuándo se planifican los objetivos, cuándo se bloquea el plan y cuándo se abre el cierre. Nada se suma de un ciclo hijo a su ciclo padre.",
+          "create": "Crear",
+          "save": "Guardar",
+          "settings": "Configuración",
+          "no_parent": "Sin ciclo padre"
+        },
+        "fields": {
+          "name": "Nombre",
+          "code": "Código",
+          "code_help": "Letras minúsculas, dígitos, guiones y guiones bajos; único en la Organización.",
+          "period": "Período",
+          "phase": "Fase hoy",
+          "starts_on": "Inicio",
+          "ends_on": "Fin",
+          "plan_lock_on": "Bloqueo del plan",
+          "plan_lock_on_help": "Hasta esta fecha los objetivos se editan libremente; después, un cambio es una revisión.",
+          "closing_opens_on": "Apertura del cierre",
+          "closing_opens_on_help": "A partir de esta fecha los objetivos se cierran y se evalúan.",
+          "parent": "Ciclo padre",
+          "parent_help": "Opcional. El ciclo padre debe contener las fechas de este ciclo.",
+          "scope": "Alcance",
+          "scope_help": "Quién puede tener objetivos en este ciclo.",
+          "scope_unit": "Unidad",
+          "scope_legal_entity": "Entidad jurídica",
+          "time_zone": "Zona horaria",
+          "time_zone_help": "Las fechas y fases del ciclo se leen en esta zona horaria.",
+          "approval": "Aprobación del plan",
+          "approval_help": "Con aprobación, un objetivo solo se activa cuando su plan está aprobado.",
+          "update_cadence": "Frecuencia de actualización",
+          "grace_days": "Margen",
+          "grace_days_help": "Días tras cada ventana de actualización antes de que cuente como atrasada (0 a 30).",
+          "person_goal_visibility": "Quién ve los objetivos personales por defecto",
+          "person_goal_visibility_help": "El dueño puede ampliarlo para su propio objetivo; quien edita un objetivo puede restringirlo.",
+          "goal_weights": "Pesos de los objetivos",
+          "goal_weights_help": "Cada objetivo de un plan tiene un peso."
+        },
+        "scopes": {
+          "organization": "Toda la Organización",
+          "org_unit": "Una unidad y sus subunidades",
+          "legal_entity": "Una entidad jurídica"
+        },
+        "phases": {
+          "planning": "Planificación",
+          "execution": "Ejecución",
+          "closing": "Cierre",
+          "closed": "Cerrado"
+        },
+        "milestones": {
+          "starts": "Inicio",
+          "plan_lock": "Bloqueo del plan",
+          "closing_opens": "Apertura del cierre",
+          "ends": "Fin"
+        },
+        "approval": {
+          "none": "Sin aprobación",
+          "on_activation": "En la activación",
+          "on_activation_and_change": "En la activación y en cada cambio"
+        },
+        "cadence": {
+          "weekly": "Semanal",
+          "biweekly": "Quincenal",
+          "monthly": "Mensual",
+          "none": "Sin frecuencia fija"
+        }
+      },
+      "profiles": {
+        "steward": "Responsable de Objetivos"
+      }
+    }
+  }
+}

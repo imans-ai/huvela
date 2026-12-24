@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "categories": {
+            "category_101": "General employee (Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT)",
+            "category_102": "Rural employee for a short term (Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008)",
+            "category_103": "Apprentice (Empregado - Aprendiz)",
+            "category_104": "Domestic employee (Empregado - Doméstico)",
+            "category_105": "Fixed-term employee under Lei 9.601/1998 (Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998)",
+            "category_106": "Temporary worker under Lei 6.019/1974 (Trabalhador temporário - Contrato nos termos da Lei 6.019/1974)",
+            "category_107": "Employee, Green and Yellow contract, without monthly advance of the FGTS fine (Empregado - Contrato de trabalho Verde e Amarelo - sem acordo para antecipação mensal da multa rescisória do FGTS)",
+            "category_108": "Employee, Green and Yellow contract, with monthly advance of the FGTS fine (Empregado - Contrato de trabalho Verde e Amarelo - com acordo para antecipação mensal da multa rescisória do FGTS)",
+            "category_111": "Intermittent employee (Empregado - Contrato de trabalho intermitente)",
+            "category_201": "Casual port worker (Trabalhador avulso portuário)",
+            "category_202": "Casual non-port worker (Trabalhador avulso não portuário)",
+            "category_301": "Permanent civil servant (Servidor público titular de cargo efetivo, magistrado, ministro de Tribunal de Contas, conselheiro de Tribunal de Contas e membro do Ministério Público)",
+            "category_302": "Civil servant in an appointed post only (Servidor público ocupante de cargo exclusivo em comissão)",
+            "category_303": "Holder of an elected office (Exercente de mandato eletivo)",
+            "category_304": "Civil servant holding an elected office (Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão)",
+            "category_305": "Civil servant appointed to a board as a government representative (Servidor público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública)",
+            "category_306": "Civil servant on a fixed-term special regime (Servidor público contratado por tempo determinado, sujeito a regime administrativo especial definido em lei própria)",
+            "category_307": "State or Federal District military (Militar dos Estados e Distrito Federal)",
+            "category_308": "Conscript (Conscrito)",
+            "category_309": "Public agent, other (Agente público - Outros)",
+            "category_310": "Occasional civil servant (Servidor público eventual)",
+            "category_311": "Judicial officer at the disposal of the Electoral Court (Ministros, juízes, procuradores, promotores ou oficiais de justiça à disposição da Justiça Eleitoral)",
+            "category_312": "Local assistant (Auxiliar local)",
+            "category_313": "Civil servant called for instruction, examinations or expert work (Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio)",
+            "category_314": "Armed Forces military (Militar das Forças Armadas)",
+            "category_401": "Union official, reported by the union (Dirigente sindical - Informação prestada pelo sindicato)",
+            "category_410": "Assigned worker, reported by the receiving body (Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino)",
+            "category_501": "Union official, special insured (Dirigente sindical - Segurado especial)",
+            "category_701": "Self-employed worker in general (Contribuinte individual - Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual)",
+            "category_711": "Self-employed passenger carrier (Contribuinte individual - Transportador autônomo de passageiros)",
+            "category_712": "Self-employed freight carrier (Contribuinte individual - Transportador autônomo de carga)",
+            "category_721": "Non-employee director, with FGTS (Contribuinte individual - Diretor não empregado, com FGTS)",
+            "category_722": "Non-employee director, without FGTS (Contribuinte individual - Diretor não empregado, sem FGTS)",
+            "category_723": "Owner, partner or board member (Contribuinte individual - Empresário, sócio e membro de conselho de administração ou fiscal)",
+            "category_731": "Cooperative member providing services through a work cooperative (Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho)",
+            "category_734": "Cooperative carrier providing services through a work cooperative (Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho)",
+            "category_738": "Member of a production cooperative (Contribuinte individual - Cooperado filiado a cooperativa de produção)",
+            "category_741": "Individual micro-entrepreneur (Contribuinte individual - Microempreendedor individual)",
+            "category_751": "Retired temporary class judge (Contribuinte individual - Magistrado classista temporário da Justiça do Trabalho ou da Justiça Eleitoral que seja aposentado de qualquer regime previdenciário)",
+            "category_761": "Elected director of a cooperative, association or condominium (Contribuinte individual - Associado eleito para direção de cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração)",
+            "category_771": "Member of a guardianship council (Contribuinte individual - Membro de conselho tutelar, nos termos da Lei 8.069/1990)",
+            "category_781": "Minister of religion or member of a religious order (Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa)",
+            "category_901": "Intern (Estagiário)",
+            "category_902": "Medical or health resident (Médico residente, residente em área profissional de saúde ou médico em curso de formação)",
+            "category_903": "Scholarship holder (Bolsista)",
+            "category_904": "Participant in a training course of a public examination (Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário)",
+            "category_906": "Participant in the National Voluntary Civil Service Programme (Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário)"
+          },
+          "contract_types": {
+            "indefinite": "Without a fixed term",
+            "fixed_term": "Fixed term",
+            "trial": "Trial period contract (Contrato de experiência)",
+            "apprenticeship": "Apprenticeship contract (Contrato de aprendizagem)",
+            "temporary": "Temporary work under Lei 6.019/1974",
+            "internship": "Internship agreement (Termo de compromisso de estágio)",
+            "mandate": "Mandate or fixed term"
+          },
+          "datasets": {
+            "worker_categories": "eSocial table 01, worker categories (eSocial, Tabela 01 — Categorias de Trabalhadores)",
+            "termination_motives": "eSocial table 19, termination motives (eSocial, Tabela 19 — Motivos de Desligamento)",
+            "admission_types": "eSocial S-2200, admission types (eSocial, S-2200 — tipos de admissão)"
+          },
+          "notes": {
+            "no_employment_filing": "Only employees have an eSocial admission (S-2200); interns, officers and contractors have no employment bond."
+          }
+        }
+      }
+    }
+  }
+}

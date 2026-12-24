@@ -1,0 +1,72 @@
+{
+  "huvela": {
+    "climate": {
+      "profiles": { "results_reader": "Climate results reader" },
+      "privacy": { "results_sharing": "Who advanced the sharing stages of a survey round" },
+      "errors": {
+        "results_not_readable": "You cannot read these results at this sharing stage.",
+        "round_not_released": "This round has no released results yet.",
+        "stage_unknown": "Choose a valid sharing stage.",
+        "stage_reached": "That sharing stage has already been reached."
+      },
+      "results": {
+        "open": "View results",
+        "back": "Back to the round",
+        "export": "Download CSV",
+        "closed_on": "Closed on {date}",
+        "coverage": "Reached {reachable} of {inScope} people in scope",
+        "participation": "{percent}% participation",
+        "answered_exact": "{count} response | {count} responses",
+        "answered_range": "From {from} to fewer than {below} responses",
+        "answered_open": "At least {from} responses",
+        "answered_hidden": "Response count withheld",
+        "compared_with": "Compared with the round closed on {date}",
+        "no_previous": "No previous round to compare",
+        "comparison": { "structure_changed": "Structure changed", "no_comparison": "No comparison" },
+        "delta_small": "{points} points from the previous round (small change)",
+        "delta": "{points} points from the previous round",
+        "vs_total": "{points} points from the organization total",
+        "view_insufficient": "Too few answers to show this breakdown.",
+        "not_found": { "title": "Results not found", "description": "Check the link or go back to the round." },
+        "insufficient": { "title": "Insufficient results", "below_minimum": "Fewer than {minimum} answers.", "expired": "The round ended without a release." },
+        "sharing": {
+          "title": "Sharing stages",
+          "description": "Promised share date: {date}",
+          "late": "Results were not shared with everyone by {date}.",
+          "reached": "Reached",
+          "stages": { "owners": "Listening owners", "leadership": "Leadership", "managers": "Managers", "everyone": "Everyone in the audience" },
+          "confirm_title": "Advance sharing to {stage}?",
+          "confirm": { "leadership": "Results readers will see cells within their grant scope.", "managers": "Managers will see results for the groups they currently lead.", "everyone": "Current members of the audience will see the organization summary." },
+          "share": "Share results",
+          "shared": "Sharing stage reached: {stage}",
+          "share_with": "Share results: {stage}"
+        },
+        "views": { "label": "Breakdown", "total": "Organization total" },
+        "mode": { "label": "Cell display", "value": "Released values", "difference": "Difference from total" },
+        "grid": { "title": "Results heatmap", "description": "Only results published for this round can appear here.", "caption": "Results for {survey}", "bands_only": "Bands only", "no_total": "No comparable total", "hidden_short": "— Fewer than {minimum} answers" },
+        "legend": { "title": "Value ranges", "below": "Below {value}", "between": "{from} to {to}", "from": "{value} and above" },
+        "groups": { "total": "Organization total", "unknown": "Unknown", "unnamed": "Unnamed unit", "residual": "Other teams in {unit}", "direct": "{unit} (direct)" },
+        "values": {
+          "tenure_band": { "under_1y": "Under 1 year", "y1_3": "1 to under 3 years", "y3_5": "3 to 5 years", "over_5y": "5 years or more" },
+          "work_arrangement": { "on_site": "On-site", "hybrid": "Hybrid", "remote": "Remote" },
+          "relationship_kind": { "employee": "Employee", "intern": "Intern", "apprentice": "Apprentice", "officer": "Officer", "contractor": "Contractor", "external_worker": "External worker" }
+        },
+        "metric": { "value": "{value} points", "hidden": "— Fewer than {minimum} answers", "not_asked": "Not asked", "bands": "{bands}" },
+        "bands": { "favourable": "Favourable", "neutral": "Neutral", "unfavourable": "Unfavourable", "promoter": "Promoters", "passive": "Passives", "detractor": "Detractors" },
+        "band_share": "{band}: {percent}%",
+        "signals": { "title": "Changes worth reviewing", "description": "Changes observed between comparable rounds.", "worth_reviewing": "A change worth reviewing", "line": "{group} · {metric}: {previous} to {current}" },
+        "trend": { "title": "Series trend", "description": "Compare released scores over time.", "metric": "Metric", "measures": "Released scores in points", "period": "By round close date", "excludes": "Unreleased or non-comparable scores and response counts", "round": "Round", "not_shown": "Score not shown", "empty_title": "No trend to show", "empty_description": "A released score is needed to plot a point." },
+        "items": { "title": "Survey questions", "description": "Released answer bands for the organization total." },
+        "team": { "empty_title": "No team results", "empty_description": "Results appear here once shared for a group you currently lead.", "intro": "These results are for the groups you lead today.", "stage": { "managers": "Shared with managers", "everyone": "Shared with the audience" } },
+        "mine": { "title": "Shared results", "description": "See what was shared from rounds you were invited to.", "empty_title": "No closed rounds", "empty_description": "Results and promised dates will appear here.", "not_shared": "Results not shared yet. Promised for {date}.", "not_shared_late": "Results not shared yet (promised for {date}).", "insufficient": "Too few answers to share results.", "reporting_group": "Your Reporting Group", "reporting_group_hidden": "Not shown to protect anonymity." },
+        "notifications": {
+          "category": "Climate results",
+          "drop_signal": { "label": "Changes worth reviewing", "title": "A change worth reviewing", "body": "Open the results to review any changes you can see.", "description": "A comparable score went down in a new round." },
+          "drop_signal_team": { "label": "Team changes worth reviewing", "description": "A comparable score went down for a group you lead." },
+          "results_shared": { "label": "Results shared", "title": "Survey results shared", "body": "The summary for {survey} is available.", "description": "A survey round shared results with its audience." },
+          "share_date_missed": { "label": "Promised share date missed", "title": "Promised share date missed", "body": "{survey} was not shared with everyone by {promisedOn}.", "description": "The promised date passed before the round was shared with its audience." }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "huvela": {
+    "services": {
+      "requests": {
+        "source": "Central de atendimento",
+        "request_types": {
+          "service_approval": "Aprovação de um chamado ao RH"
+        },
+        "stages": {
+          "manager": "Gestor direto"
+        },
+        "system": {
+          "approval_declined": "O pedido não foi aprovado e foi encerrado sem outra ação."
+        },
+        "privacy": {
+          "requests": "Atender o que as pessoas pedem ao RH pela central de atendimento"
+        },
+        "notifications": {
+          "category": "Chamados ao RH",
+          "reply_posted": {
+            "label": "Uma resposta ao meu chamado",
+            "title": "Nova resposta no chamado {protocol}",
+            "body": "Abra o chamado para ler.",
+            "description": "Quando a central responde a um chamado seu."
+          },
+          "waiting_for_you": {
+            "label": "Um chamado aguardando por mim",
+            "title": "O chamado {protocol} aguarda por você",
+            "body": "A central precisa de algo seu para continuar.",
+            "description": "Quando a central pede algo a você."
+          },
+          "request_resolved": {
+            "label": "Um chamado resolvido",
+            "title": "O chamado {protocol} foi resolvido",
+            "body": "Veja a resposta e confira se está tudo certo.",
+            "description": "Quando um chamado seu é resolvido."
+          },
+          "request_received": {
+            "label": "Um chamado recebido",
+            "title": "O chamado {protocol} foi recebido",
+            "body": "Avisaremos quando houver resposta.",
+            "description": "Quando um chamado é aberto em seu nome, por você ou por alguém por você."
+          }
+        },
+        "errors": {
+          "relationship_required": "Escolha a qual dos seus vínculos o pedido se refere.",
+          "no_relationship": "Você não tem um vínculo ao qual o pedido possa se referir.",
+          "no_linked_person": "Seu acesso não está vinculado a uma pessoa. Peça ao RH para vincular.",
+          "about_or_for": "Um pedido é sobre uma pessoa da equipe ou por alguém, não os dois.",
+          "opener_not_allowed": "Este serviço não pode ser aberto desta forma.",
+          "unknown_channel": "Escolha como a pessoa fez o pedido.",
+          "not_for_yourself": "Abra seus próprios pedidos pela sua página de serviços.",
+          "no_desk": "Este serviço ainda não tem uma central para responder.",
+          "no_approver": "Ninguém pode aprovar este pedido. Fale com o RH.",
+          "requester_only": "Só a pessoa que fez o pedido pode fazer isso.",
+          "body_required": "Escreva uma mensagem.",
+          "body_too_long": "Uma mensagem tem no máximo 5.000 caracteres.",
+          "not_in_this_state": "Isso não pode ser feito no estado atual do chamado.",
+          "unknown_hold_reason": "Escolha por que o chamado aguarda.",
+          "unknown_resolution_code": "Escolha como foi resolvido.",
+          "reason_required": "Informe um motivo.",
+          "reason_too_long": "Um motivo tem no máximo 500 caracteres.",
+          "unknown_method": "Escolha como a resposta foi dada.",
+          "unknown_outcome": "Informe se chegou à pessoa.",
+          "not_a_desk_reply": "Só uma resposta da central é entregue."
+        },
+        "states": {
+          "received": "Recebido",
+          "being_handled": "Em atendimento",
+          "waiting_for_you": "Aguardando você",
+          "resolved": "Resolvido",
+          "closed": "Encerrado",
+          "cancelled": "Cancelado"
+        },
+        "desk_states": {
+          "open": "Aberto",
+          "waiting_requester": "Aguardando a pessoa",
+          "on_hold": "Em espera",
+          "resolved": "Resolvido",
+          "closed": "Encerrado",
+          "cancelled": "Cancelado"
+        },
+        "hold_reasons": {
+          "opinion": "Aguardando parecer",
+          "third_party": "Aguardando terceiros",
+          "approval": "Aguardando aprovação",
+          "scheduled": "Aguardando uma data"
+        },
+        "resolution_codes": {
+          "answered": "Respondido",
+          "done": "Feito",
+          "declined": "Recusado",
+          "referred": "Encaminhado",
+          "duplicate": "Duplicado"
+        },
+        "origins": {
+          "portal": "Pelo portal",
+          "counter": "No balcão",
+          "phone": "Por telefone",
+          "paper": "Em papel",
+          "manager": "Pelo gestor"
+        },
+        "methods": {
+          "in_app": "No aplicativo",
+          "in_person": "Pessoalmente",
+          "phone": "Por telefone",
+          "printed": "Impresso"
+        },
+        "outcomes": {
+          "delivered": "Chegou à pessoa",
+          "attempted": "Tentativa sem sucesso"
+        },
+        "events": {
+          "submitted": "Aberto",
+          "replied": "A central respondeu",
+          "noted": "Nota interna",
+          "asked": "A central pediu algo à pessoa",
+          "requester_replied": "A pessoa escreveu",
+          "held": "Colocado em espera",
+          "resumed": "Retomado",
+          "resolved": "Resolvido",
+          "cancelled": "Cancelado",
+          "delivered": "Entrega registrada",
+          "approval_started": "Enviado para aprovação",
+          "approved": "Aprovado",
+          "rejected": "Não aprovado"
+        },
+        "form": {
+          "relationship_n": "Vínculo {number}",
+          "answer_required": "Responda às perguntas obrigatórias.",
+          "title": "Novo pedido",
+          "relationship": "A qual vínculo o pedido se refere?",
+          "restricted": "Só as pessoas nomeadas da central de RH leem este pedido. Não é anônimo: para denunciar assédio ou má conduta, use o canal de ética.",
+          "optional": "Opcional",
+          "send": "Enviar pedido",
+          "save_draft": "Salvar e terminar depois",
+          "draft_saved": "Salvo. Suas respostas ficam guardadas por sete dias.",
+          "sent": "Pedido {protocol} enviado",
+          "about_report": "Sobre qual pessoa da equipe?"
+        },
+        "mine": {
+          "protocol": "Protocolo {protocol}",
+          "submitted": "Enviado em {date}",
+          "resolved_on": "Resolvido em {date}",
+          "answers": "O que você pediu",
+          "about_you_answers": "O que foi pedido",
+          "about_you": "Seu gestor consultou o RH sobre você, e o RH permite que você veja.",
+          "conversation": "Conversa",
+          "no_messages": "Ainda sem resposta. Você será avisado quando a central responder.",
+          "you": "Você",
+          "desk": "Central de RH",
+          "system": "Huvela",
+          "asks": "A central pergunta",
+          "write": "Escreva para a central",
+          "send": "Enviar",
+          "sent": "Mensagem enviada",
+          "cancel": "Cancelar pedido",
+          "cancel_title": "Cancelar o pedido {protocol}?",
+          "cancel_description": "A central deixa de trabalhar nele. Você pode abrir um novo pedido depois.",
+          "cancelled": "Pedido cancelado",
+          "not_answered": "Sem resposta",
+          "not_found": {
+            "title": "Pedido não encontrado",
+            "description": "Ele não existe ou não é seu. Veja seus pedidos em Minhas solicitações."
+          }
+        },
+        "desk": {
+          "title": "Central de atendimento",
+          "new": "Novo pedido por alguém",
+          "views": {
+            "open": "Abertos",
+            "to_tell": "A avisar"
+          },
+          "empty": {
+            "open": {
+              "title": "Nenhum chamado aberto",
+              "description": "Os chamados das suas centrais que você pode ler aparecem aqui."
+            },
+            "to_tell": {
+              "title": "Nada a avisar",
+              "description": "Respostas para pessoas sem acesso aguardam aqui até alguém avisá-las."
+            }
+          },
+          "columns": {
+            "protocol": "Protocolo",
+            "service": "Serviço",
+            "requester": "Pessoa",
+            "state": "Estado",
+            "desk": "Central",
+            "updated": "Última alteração"
+          },
+          "to_tell_count": "{count} resposta a avisar | {count} respostas a avisar",
+          "new_message": "Nova mensagem da pessoa",
+          "restricted": "Confidencial",
+          "confidential_service": "Pedido confidencial",
+          "facts": "Sobre este chamado",
+          "requester": "Pessoa",
+          "subject": "Sobre",
+          "opened_by": "Aberto por",
+          "origin": "Como chegou",
+          "data_class": "Classe de dados",
+          "version": "Versão {number}",
+          "no_sign_in": "Sem acesso ao sistema: as respostas são avisadas pessoalmente ou por telefone.",
+          "answers": "Formulário",
+          "other_party": "Cita outra pessoa: a pessoa não vê esta resposta aqui.",
+          "internal_note": "Nota interna",
+          "to_tell": "A avisar",
+          "history": "Histórico",
+          "modes": {
+            "reply": "Responder",
+            "ask": "Pedir algo à pessoa",
+            "note": "Nota interna"
+          },
+          "composer": "Mensagem",
+          "send": "Enviar",
+          "sent": "Salvo",
+          "hold": "Colocar em espera",
+          "resume": "Retomar",
+          "resolve": "Resolver",
+          "resolve_title": "Resolver o chamado {protocol}",
+          "code": "Como foi resolvido",
+          "closing_reply": "Resposta final à pessoa",
+          "cancel": "Cancelar",
+          "cancel_title": "Cancelar o chamado {protocol}",
+          "reason": "Motivo",
+          "record_delivery": "Registrar como foi avisado",
+          "delivery_title": "Como a resposta foi dada?",
+          "method": "Como",
+          "outcome": "Resultado",
+          "save": "Salvar",
+          "not_found": {
+            "title": "Chamado não encontrado",
+            "description": "Ele não existe ou você não pode lê-lo: não é das suas centrais, seu acesso não cobre a pessoa, ou é sobre você ou sua equipe."
+          }
+        },
+        "intake": {
+          "title": "Novo pedido por alguém",
+          "description": "Registre o que uma pessoa pede no balcão, por telefone ou em papel. A pessoa é quem pede e vê o chamado quando acessar.",
+          "person": "Pessoa",
+          "service": "Serviço",
+          "service_placeholder": "Escolha um serviço",
+          "channel": "Como a pessoa pediu",
+          "send": "Registrar pedido",
+          "sent": "Pedido {protocol} registrado",
+          "no_services": {
+            "title": "Nenhum serviço aceita pedidos pela central",
+            "description": "Um serviço é aberto a atendentes em Configurações, Serviços."
+          }
+        }
+      }
+    }
+  }
+}

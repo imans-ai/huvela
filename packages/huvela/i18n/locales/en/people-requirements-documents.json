@@ -1,0 +1,230 @@
+{
+  "huvela": {
+    "people": {
+      "requirements_documents": {
+        "tab": {
+          "label": "Documents",
+          "title": "Required documents",
+          "description": "What each employment relationship needs, and every document on file.",
+          "description_self": "The documents the company asks of you, and the ones it holds.",
+          "empty": {
+            "title": "No document is required",
+            "description": "No requirement applies to these relationships."
+          },
+          "relationship": "Employment relationship",
+          "request_missing": "Ask for missing documents",
+          "requested": "No request was needed. | One request was sent, with a task for the person. | {count} requests were sent, each with a task for the person.",
+          "documents": "Documents on file",
+          "document": "Document"
+        },
+        "states": {
+          "satisfied": "In order",
+          "held_outside": "Held outside Huvela",
+          "missing": "Missing",
+          "invalid": "Expired",
+          "unverified": "Waiting for review",
+          "expiring": "Expiring soon"
+        },
+        "list": {
+          "blocks": "Blocks confirmation",
+          "held_outside": "Held outside Huvela: {reason}",
+          "request_open": "Requested, due {date}",
+          "request_submitted": "Sent, waiting for review (due {date})",
+          "request_overdue": "Requested, overdue since {date}",
+          "renew_on": "Renew by {date}",
+          "pending_review": "Uploads to review"
+        },
+        "review": {
+          "open": "Review",
+          "title": "Review the upload",
+          "intro": "Open the file, then accept it or reject it with a reason. An accepted document can no longer be changed.",
+          "decision": "Decision",
+          "accept": "Accept",
+          "reject": "Reject",
+          "reason": "Reason",
+          "reason_help": "The person sees it and can send a new file.",
+          "submit": "Record decision",
+          "nothing_pending": "Nothing is waiting for review in this document."
+        },
+        "policies": {
+          "title": "Document policies",
+          "description": "For each type: whom it is about, its data class, retention, expiry, who sends it and who reads it.",
+          "empty": {
+            "title": "No document type yet",
+            "description": "Document types come from the catalog and the country rules."
+          },
+          "summary": "About: {subject} · Data class: {class}",
+          "tracks_expiry": "expiry tracked",
+          "edit": "Edit policy",
+          "save": "Save policy",
+          "form_intro": "These rules apply to every document of this type in the organization.",
+          "no_acceptance": "No acceptance asked",
+          "subjects": {
+            "person": "The person",
+            "relationship": "One employment relationship",
+            "dependant": "A dependant"
+          },
+          "uploaders": {
+            "self": "The person",
+            "hr": "HR",
+            "guest": "A guest (not available yet)"
+          },
+          "readers": {
+            "self": "The person",
+            "manager": "The manager",
+            "hr": "HR"
+          },
+          "restrictions": {
+            "forbidden": "Forbidden by law",
+            "needs_justification": "Needs a justification"
+          },
+          "sources": {
+            "organization": "Organization",
+            "pack": "Country default",
+            "fallback": "Huvela default"
+          },
+          "fields": {
+            "subject": "About",
+            "data_class": "Data class",
+            "data_class_help": "Who may see the document follows its class.",
+            "retention_rule": "Retention rule",
+            "tracks_expiry": "Track the expiry date",
+            "expiry_lead_days": "Ask for a new one how many days before",
+            "acceptance_level": "Acceptance by the person",
+            "uploaded_by": "Who sends it",
+            "read_by": "Who reads it",
+            "evidences": "Evidence of the data group",
+            "evidences_help": "For example address: an accepted document can back a change request of that group.",
+            "optional": "Optional"
+          }
+        },
+        "requirements": {
+          "title": "Document requirements",
+          "description": "Which documents each relationship needs. Country requirements cannot be removed, only held outside Huvela with a reason.",
+          "empty": {
+            "title": "No requirement yet",
+            "description": "Add the documents the organization asks for."
+          },
+          "add": "Add requirement",
+          "edit": "Edit",
+          "hold": "Held outside Huvela",
+          "new": "New requirement",
+          "save": "Save requirement",
+          "everyone": "Everyone",
+          "inactive": "Switched off",
+          "held_outside": "Held outside Huvela: {reason}",
+          "form_intro": "Choose the document, when it is asked for and the conditions under which it applies.",
+          "pack_intro": "This requirement comes from the country rules and cannot be removed. If the document is kept elsewhere, say why.",
+          "add_predicate": "Add condition",
+          "remove_predicate": "Remove condition",
+          "sources": {
+            "pack": "Country",
+            "organization": "Organization"
+          },
+          "severities": {
+            "block": "Blocks confirmation",
+            "warn": "Warning only"
+          },
+          "triggers": {
+            "at_confirmation": "At confirmation",
+            "before_start": "Before the first day",
+            "every_months": "Every few months",
+            "before_expiry": "Before it expires"
+          },
+          "trigger_text": {
+            "at_confirmation": "At confirmation",
+            "before_start": "On the first day | 1 day before the first day | {count} days before the first day",
+            "before_expiry": "On the expiry date | 1 day before it expires | {count} days before it expires",
+            "every_months": "Every month | Every month | Every {count} months"
+          },
+          "predicates": {
+            "relationship_kind": "Kind of relationship",
+            "worker_category": "Worker category",
+            "job": "Job",
+            "job_attribute": "Job attribute",
+            "establishment": "Establishment",
+            "legal_entity": "Legal entity",
+            "foreign_national": "Nationality other than the company country",
+            "work_arrangement": "Work arrangement"
+          },
+          "fields": {
+            "type": "Document",
+            "predicates": "Conditions",
+            "predicates_help": "All conditions must hold. With none, the requirement applies to everyone.",
+            "predicate_kind": "Condition",
+            "attribute": "Attribute code",
+            "codes": "Codes",
+            "codes_help": "Separate codes with commas.",
+            "values": "Applies to",
+            "trigger": "When it is asked for",
+            "days": "Days",
+            "months": "Months",
+            "severity": "If it is missing",
+            "due_days": "Days the person has to send it",
+            "justification": "Justification tied to the job",
+            "justification_help": "The country allows this document only with a reason. Name the job in the conditions.",
+            "active": "In force",
+            "held_outside": "Held outside Huvela",
+            "held_outside_reason": "Reason",
+            "held_outside_reason_help": "Where the document is kept and why."
+          }
+        },
+        "tasks": {
+          "template": "Send a document",
+          "send": "Send the requested document"
+        },
+        "notifications": {
+          "missing": {
+            "label": "A required document was requested",
+            "description": "When a document a person must have is requested from them, so you can follow it.",
+            "title": "A required document was requested",
+            "body": "Due {dueOn}. Follow the upload and review it when it arrives."
+          }
+        },
+        "ports": {
+          "requirements": "Documents: types, forbidden types, requirements and completeness"
+        },
+        "privacy": {
+          "document_rules": "Keep the document policies and requirements of the organization (no personal data)."
+        },
+        "errors": {
+          "type_required": "Choose a document type.",
+          "unknown_type": "This document type is not in the catalog.",
+          "policy_subject": "Choose whom the document is about.",
+          "policy_data_class": "Choose a data class.",
+          "policy_retention": "Type a retention rule code, such as labour.records.",
+          "policy_lead_days": "Use a number of days from 0 to 365.",
+          "policy_acceptance_level": "Choose an acceptance level from the list.",
+          "policy_uploaded_by": "Choose who sends the document.",
+          "policy_read_by": "Choose readers from the list.",
+          "policy_evidences": "Type the code of a data group, such as address.",
+          "predicate_kind": "This condition is not one Huvela offers.",
+          "predicate_repeated": "Each condition can appear only once.",
+          "predicate_attribute": "Type the attribute code in lowercase letters, digits and underscores.",
+          "predicate_values_required": "Choose at least one value for this condition.",
+          "predicate_too_many_values": "A condition takes at most 50 values.",
+          "predicate_value": "A value of this condition is empty.",
+          "trigger_days": "Use a number of days from 0 to 365.",
+          "trigger_months": "Use a number of months from 1 to 120.",
+          "trigger_kind": "Choose when the document is asked for.",
+          "severity": "Choose what happens if it is missing.",
+          "due_days": "Use a number of days from 0 to 365.",
+          "justification_too_long": "The justification is too long.",
+          "reason_too_long": "The reason is too long.",
+          "type_forbidden": "The country rules forbid asking for this document.",
+          "justification_required": "This document may be asked for only with a justification tied to the job.",
+          "justification_job_required": "Name the job this justification is about in the conditions.",
+          "unknown_pack_requirement": "This country requirement does not exist.",
+          "relationship_cancelled": "This relationship was cancelled.",
+          "review_decision": "Choose accept or reject.",
+          "review_reason_required": "Say why the document is rejected.",
+          "review_not_pending": "This upload is no longer waiting for review.",
+          "confirmation_incomplete": "The record is not complete. Requirements that block the confirmation: {count}."
+        },
+        "mine": {
+          "open": "Open my documents"
+        }
+      }
+    }
+  }
+}

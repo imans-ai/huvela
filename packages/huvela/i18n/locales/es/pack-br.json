@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "name": "Brasil",
+        "identifiers": {
+          "cnpj": "Número de empresa (CNPJ)",
+          "cpf": "Número de contribuyente persona física (CPF)",
+          "caepf": "Registro de actividad económica de persona física (CAEPF)",
+          "cno": "Registro de obras de construcción (CNO)"
+        },
+        "notes": {
+          "cno_layout_only": "El registro de obras (CNO) se comprueba solo por su formato, no por sus dígitos de control."
+        }
+      }
+    }
+  }
+}

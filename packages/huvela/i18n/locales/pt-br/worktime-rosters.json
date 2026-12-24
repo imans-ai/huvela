@@ -1,0 +1,243 @@
+{
+  "huvela": {
+    "worktime": {
+      "rosters": {
+        "nav": {
+          "planning": "Planejamento",
+          "planning_description": "Escalas da equipe e horas extras pedidas com antecedência.",
+          "rosters": "Escalas",
+          "rosters_description": "Planeje e publique as escalas de cada estabelecimento e suas turmas."
+        },
+        "ports": {
+          "rosters": "Verificações de escala"
+        },
+        "privacy": {
+          "rosters": "Escalas e suas versões publicadas: os turnos planejados para cada pessoa."
+        },
+        "notifications": {
+          "roster_published": {
+            "label": "Minha escala publicada ou alterada",
+            "description": "Quando uma escala publicada inclui, altera ou retira um dos seus dias planejados.",
+            "title": "Sua escala mudou",
+            "body": "Os dias de {fromOn} a {toOn} mudaram. Mudanças dentro do prazo de aviso: {lateDays}."
+          }
+        },
+        "kinds": {
+          "work": "Trabalho",
+          "standby": "Sobreaviso",
+          "rest": "Folga",
+          "work_short": "T",
+          "standby_short": "SA",
+          "rest_short": "F"
+        },
+        "limits": {
+          "night_work": "trabalho noturno",
+          "overtime": "horas extras",
+          "standby": "sobreaviso",
+          "long_shift": "jornadas longas",
+          "minor": "trabalho de menor de idade"
+        },
+        "changes": {
+          "added": "incluído",
+          "changed": "alterado",
+          "removed": "retirado"
+        },
+        "severity": {
+          "block": "Bloqueia",
+          "warn": "Aviso",
+          "info": "Nota"
+        },
+        "findings": {
+          "overlapping_shifts": "Este turno se sobrepõe ao turno de {other}.",
+          "relationship_not_active": "O vínculo não está ativo neste dia.",
+          "no_arrangement": "Sem regime de jornada neste dia.",
+          "rest_between_shifts_short": "O descanso entre jornadas é de {restSeconds}; o mínimo é {minSeconds}.",
+          "weekly_rest_missing": "O maior descanso da semana é de {restSeconds}; o mínimo é {minSeconds}.",
+          "consecutive_days": "{days} dias seguidos; o máximo é {maxDays}.",
+          "weekly_hours_over": "{seconds} planejadas na semana; o máximo é {maxSeconds}.",
+          "daily_hours_over": "{seconds} planejadas no dia; o máximo é {maxSeconds}.",
+          "approved_absence": "Uma ausência aprovada cobre este dia.",
+          "restriction_conflict": "Uma restrição limita {limit} neste dia.",
+          "minor_night_work": "{nightSeconds} de trabalho noturno para menor de idade.",
+          "minor_overtime": "{seconds} planejadas para menor de idade, além da jornada normal.",
+          "relationship_in_another_roster": "Já está na escala publicada “{roster}” neste dia.",
+          "late_roster_change": "Dia {change} dentro do prazo de aviso."
+        },
+        "grid": {
+          "palette": "Pincel",
+          "brush_standby": "Sobreaviso 19:00–07:00",
+          "brush_rest": "Folga",
+          "brush_clear": "Limpar",
+          "keyboard_help": "Clique ou arraste sobre as células para pintar. As setas movem, um número escolhe um turno, R folga, S sobreaviso, Del limpa.",
+          "caption": "Semana da escala",
+          "person": "Pessoa",
+          "unnamed": "Sem nome",
+          "empty_cell": "Nada planejado",
+          "not_member": "Fora da turma",
+          "copy_week": "Copiar a semana anterior de {name}"
+        },
+        "table": {
+          "caption": "Turnos planejados da semana",
+          "date": "Data",
+          "draft": "Rascunho",
+          "in_force": "Publicado",
+          "findings": "Verificações"
+        },
+        "editor": {
+          "week": "Semana {index} de {total}: {from} a {to}",
+          "previous_week": "Semana anterior",
+          "next_week": "Próxima semana",
+          "as_grid": "Grade",
+          "as_table": "Tabela",
+          "in_force": "Versão {number} publicada",
+          "unpublished": "Mudanças não publicadas",
+          "unsaved": "Pintura não salva",
+          "save": "Salvar rascunho",
+          "saved": "Rascunho salvo",
+          "discard": "Descartar mudanças",
+          "hidden_members": "{count} membro da turma que você não planeja não aparece. | {count} membros da turma que você não planeja não aparecem.",
+          "no_members_title": "Ninguém para planejar aqui",
+          "no_members_description": "As pessoas entram numa turma pelo regime de jornada. Quando alguém que você planeja estiver numa destas turmas, a linha aparece."
+        },
+        "publish": {
+          "open": "Publicar",
+          "title": "Publicar a versão {number}",
+          "intro": "Publicar avisa cada pessoa afetada e passa a ser o dia planejado dela. Confira antes as mudanças e as verificações.",
+          "submit": "Publicar",
+          "checking": "Verificando a escala…",
+          "blocked": "Uma verificação impede esta publicação. Altere o rascunho e tente de novo.",
+          "blocks": "{count} bloqueio | {count} bloqueios",
+          "warnings": "{count} aviso | {count} avisos",
+          "late_title": "{count} dia muda dentro do prazo de aviso | {count} dias mudam dentro do prazo de aviso",
+          "late_description": "As pessoas afetadas são avisadas na hora; os dias delas mostram a mudança tardia.",
+          "changes": "{count} dia alterado | {count} dias alterados",
+          "no_changes": "O rascunho é igual à versão publicada.",
+          "before": "Publicado",
+          "after": "Rascunho",
+          "late": "tardio",
+          "findings": "Verificações",
+          "override_reason": "Motivo para publicar mesmo assim",
+          "override_help": "Um bloqueio que pode ser superado exige um motivo; ele fica guardado com a versão.",
+          "done": "Versão {number} publicada"
+        },
+        "history": {
+          "open": "Versões",
+          "title": "Versões publicadas",
+          "empty_title": "Nada publicado ainda",
+          "empty_description": "Cada publicação vira uma versão que não muda mais.",
+          "version": "Versão {number}",
+          "changes": "{count} dia alterado | {count} dias alterados",
+          "late": "{count} tardio | {count} tardios",
+          "override": "Publicada apesar de bloqueio"
+        },
+        "list": {
+          "caption": "Escalas",
+          "empty_title": "Nenhuma escala ainda",
+          "empty_description": "Crie uma escala para um estabelecimento e suas turmas e pinte os turnos semana a semana.",
+          "never_published": "Nunca publicada"
+        },
+        "form": {
+          "create_title": "Nova escala",
+          "create": "Criar escala",
+          "intro": "Uma escala cobre um estabelecimento, algumas das suas turmas e até 62 dias. Ela começa vazia.",
+          "establishment": "Estabelecimento",
+          "crews": "Turmas",
+          "crews_help": "As turmas do estabelecimento que esta escala planeja.",
+          "name": "Nome",
+          "from": "Primeiro dia",
+          "to": "Último dia",
+          "range_help": "No máximo 62 dias."
+        },
+        "planning": {
+          "rosters": "Escalas",
+          "overtime": "Autorizações de horas extras"
+        },
+        "overtime": {
+          "title": "Autorizações de horas extras",
+          "ask": "Pedir horas extras",
+          "form_title": "Pedir horas extras",
+          "intro": "As horas extras são pedidas antes e decididas pelo gestor direto. Elas nunca retêm o tempo trabalhado.",
+          "submit": "Enviar pedido",
+          "person": "Pessoa",
+          "myself": "Eu",
+          "from": "Primeiro dia",
+          "to": "Último dia",
+          "hours": "Máximo de horas extras por dia (horas)",
+          "hours_help": "Até 12 horas por dia, em até 31 dias.",
+          "reason": "Motivo",
+          "summary": "{dates} · até {hours} por dia",
+          "empty_title": "Nenhuma autorização de horas extras",
+          "empty_me": "Quando precisar trabalhar além da jornada, peça antes por aqui.",
+          "empty_team": "Os pedidos das pessoas que você gere, e os que você faz por elas, aparecem aqui.",
+          "empty_time": "Os pedidos das pessoas que você acompanha aparecem aqui.",
+          "team_description": "Peça horas extras antes para alguém da equipe; os pedidos das pessoas você decide na Caixa de entrada.",
+          "withdraw": "Retirar",
+          "withdraw_title": "Retirar este pedido?",
+          "withdraw_description": "O pedido de {dates} é retirado e a aprovação dele para.",
+          "withdrawn": "Pedido retirado",
+          "states": {
+            "requested": "Aguardando",
+            "approved": "Aprovado",
+            "rejected": "Recusado",
+            "withdrawn": "Retirado"
+          }
+        },
+        "mine": {
+          "days": "Meus dias",
+          "previous": "Quatro semanas anteriores",
+          "next": "Próximas quatro semanas",
+          "today": "A partir de hoje",
+          "empty_title": "Nenhum dia planejado",
+          "empty_description": "Seus dias planejados aparecem aqui quando sua jornada for controlada.",
+          "late": "Mudou em cima da hora",
+          "from_roster": "Da escala",
+          "crew_title": "Escala da turma {crew}",
+          "crew_description": "A escala publicada da sua turma: só nomes e turnos.",
+          "unavailable": "Indisponível",
+          "you": "{name} (você)",
+          "kinds": {
+            "work": "Trabalho",
+            "rest": "Folga",
+            "holiday": "Feriado",
+            "open": "Flexível",
+            "standby": "Sobreaviso",
+            "unknown": "Ainda não definido"
+          }
+        },
+        "errors": {
+          "roster_not_found": "Escala não encontrada.",
+          "establishment_not_found": "Estabelecimento não encontrado.",
+          "establishment_fixed": "Uma escala mantém o estabelecimento.",
+          "name_required": "Dê à escala um nome de até 120 caracteres.",
+          "range_order": "O último dia é anterior ao primeiro.",
+          "range_too_long": "Escolha no máximo {max} dias.",
+          "crews_required": "Escolha pelo menos uma turma.",
+          "crew_not_found": "Turma não encontrada.",
+          "crew_other_establishment": "Esta turma é de outro estabelecimento.",
+          "not_crew_member": "Esta pessoa não está nas turmas da escala neste dia.",
+          "shift_outside_range": "Este turno está fora dos dias da escala.",
+          "shift_twice": "Esta pessoa tem dois turnos no mesmo dia.",
+          "shift_needs_template": "Um turno de trabalho precisa de um modelo de turno ou dos próprios horários.",
+          "template_or_segments": "Use um modelo de turno ou horários próprios, não os dois.",
+          "template_not_found": "Modelo de turno não encontrado.",
+          "standby_needs_segments": "Um sobreaviso precisa dos horários.",
+          "rest_has_no_segments": "Uma folga não tem horários.",
+          "segment_time": "Informe o horário como HH:MM.",
+          "segment_order": "Cada período termina depois de começar, em ordem.",
+          "segment_overlap": "Dois períodos se sobrepõem.",
+          "segment_too_long": "Um turno abrange no máximo dois dias.",
+          "template_needs_work": "Um turno de trabalho precisa de pelo menos um período de trabalho.",
+          "template_starts_next_day": "Um turno começa no próprio dia.",
+          "break_duration": "Um intervalo precisa de duração positiva.",
+          "break_longer_than_work": "Os intervalos são mais longos que o trabalho.",
+          "break_outside_work": "Um intervalo fica dentro do trabalho.",
+          "break_window_incomplete": "Informe início e fim do intervalo.",
+          "punch_window": "A janela de marcação não é válida.",
+          "nothing_to_publish": "O rascunho é igual à versão publicada.",
+          "roster_blocked": "Uma verificação impede esta publicação. Altere o rascunho e tente de novo.",
+          "roster_needs_override": "Uma verificação impede esta publicação; informe um motivo para publicar mesmo assim."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "huvela": { "insights": { "plans": {
+    "origin": "Metric finding", "open": "Open Action Plan", "source": "Baseline Result link or ID",
+    "sourceHelp": "Freeze one Metric for the whole scope in Explorer, with a single period total and no dimensions or filters. Paste its Result link here.",
+    "finding": "Finding", "hypothesis": "Hypothesis", "target": "Expected Metric value", "reviewDate": "Review date",
+    "baseline": "Baseline: {metric}, definition {version}", "followUp": "Follow-up value", "change": "Observed change: {value}",
+    "noCausality": "Observed change; no causal claim.", "provisional": "At least one value is provisional.",
+    "definitionChanged": "A newer definition exists. Both values use the baseline definition.", "populationChanged": "Headcount changed by more than 20%.",
+    "recordReview": "Record review", "observation": "Observation", "judgement": "Judgement",
+    "judgements": { "effective": "Effective", "insufficient": "Insufficient", "unknown": "Unknown" },
+    "privacy": "Metric findings and reviews for Insights Action Plans",
+    "errors": { "baseline": "Choose a readable baseline with one whole-scope Metric cell.", "date": "Enter a review date after the baseline period. A recorded review cannot be in the future.", "text": "Enter between 1 and 2,000 characters.", "target": "Enter a finite target value.", "judgement": "Choose a judgement.", "active": "Activate the plan before recording a review.", "duplicate": "There is already a review on this date." }
+  } } }
+}

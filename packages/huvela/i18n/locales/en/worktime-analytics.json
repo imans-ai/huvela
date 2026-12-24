@@ -1,0 +1,44 @@
+{
+  "huvela": { "worktime": { "analytics": {
+    "initial": "Initial definition",
+    "origin": "Result origin",
+    "scheduleKnown": "Schedule coverage",
+    "onlyClosed": "Includes closed Time Sheets and imported closed results. Open and reopened sheets are excluded.",
+    "unknownSchedule": "Scheduled time excludes older sheets and days without a recorded schedule.",
+    "includesImported": "This period includes historical results imported from another system.",
+    "postedBank": "Includes posted hour-bank entries only. Open-sheet projections are excluded.",
+    "scheduled_seconds": { "label": "Scheduled seconds before absences" },
+    "worked_seconds": { "label": "Worked seconds" },
+    "deficit_seconds": { "label": "Deficit seconds" },
+    "late_seconds": { "label": "Late seconds" },
+    "overtime_band_1": { "label": "Band 1 overtime seconds" },
+    "overtime_band_2": { "label": "Band 2 overtime seconds" },
+    "overtime_rest_day": { "label": "Rest-day overtime seconds" },
+    "overtime_holiday": { "label": "Holiday overtime seconds" },
+    "scheduled_hours": { "label": "Scheduled hours", "formula": "Scheduled time before subtracting absences, in hours." },
+    "worked_hours": { "label": "Worked hours", "formula": "Worked time in closed results, in hours." },
+    "deficit_hours": { "label": "Deficit hours", "formula": "Time deficits in closed results, in hours." },
+    "late_hours": { "label": "Late hours", "formula": "Lateness in closed results, in hours." },
+    "overtime_band_1_hours": { "label": "Band 1 overtime", "formula": "First-band overtime in closed results, in hours." },
+    "overtime_band_2_hours": { "label": "Band 2 overtime", "formula": "Second-band overtime in closed results, in hours." },
+    "overtime_rest_day_hours": { "label": "Rest-day overtime", "formula": "Overtime on rest days in closed results, in hours." },
+    "overtime_holiday_hours": { "label": "Holiday overtime", "formula": "Overtime on holidays in closed results, in hours." },
+    "bank_balance": { "label": "Hour-bank balance", "formula": "Net posted balance in hours on the reference date." },
+    "bank_lots_expiring": { "label": "Hour-bank lots expiring", "formula": "Lots with remaining hours that expire within 30 days, including the reference date." },
+    "import": {
+      "label": "Historical closed period results",
+      "legal_entity_country": "Legal Entity country",
+      "legal_entity_tax_id": "Legal Entity tax identifier",
+      "registration_number": "Employment Relationship registration number",
+      "month": "First day of the closed month",
+      "issues": {
+        "before_cutover": "Use the first day of a month that ended before both the cutover and today.",
+        "unknown_relationship": "No eligible Employment Relationship matches this Legal Entity, registration number and month.",
+        "native_sheet": "A Huvela Time Sheet already covers part or all of this month.",
+        "already_imported": "Different results are already imported for this month. Revert that import before replacing them.",
+        "duplicate": "More than one row names the same Employment Relationship and month.",
+        "seconds": "Enter a non-negative whole number of seconds, up to 31 days."
+      }
+    }
+  } } }
+}

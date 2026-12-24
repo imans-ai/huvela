@@ -1,0 +1,122 @@
+{
+  "huvela": {
+    "recruiting": {
+      "configuration": {
+        "profiles": {
+          "lead": "Responsable de selección"
+        },
+        "stage_kinds": {
+          "sourcing": "Búsqueda",
+          "application": "Inscripción",
+          "screening": "Preselección",
+          "assessment": "Evaluación",
+          "interview": "Entrevista",
+          "decision": "Decisión",
+          "offer": "Oferta"
+        },
+        "outcomes": {
+          "hired": "Contratado(a)",
+          "rejected": "No seleccionado(a)",
+          "withdrawn": "Desistió"
+        },
+        "reason_classes": {
+          "person": "Sobre la persona y los requisitos",
+          "process": "Sobre el proceso",
+          "candidate": "Decisión de la propia persona candidata"
+        },
+        "close_reasons": {
+          "requirements_not_met": "No cumple los requisitos",
+          "other_candidate_chosen": "Se eligió a otra persona",
+          "opening_filled": "Vacante cubierta",
+          "opening_cancelled": "Vacante cancelada",
+          "hired": "Contratado(a)",
+          "offer_declined": "Rechazó la oferta",
+          "accepted_other_job": "Aceptó otro empleo",
+          "no_reply": "No respondió",
+          "withdrew": "Desistió del proceso"
+        },
+        "settings": {
+          "description": "Si una solicitud de personal necesita aprobación, las plantillas de etapas de las vacantes y los motivos de cierre de las candidaturas.",
+          "approval_title": "Aprobación de las solicitudes",
+          "approval_description": "Con aprobación, cada solicitud va a la Bandeja de entrada del responsable de selección. Sin ella, quien selecciona la autoriza directamente y la solicitud registra quién lo hizo.",
+          "approval_required": "Las solicitudes necesitan aprobación",
+          "approval_not_required": "Quien selecciona autoriza las solicitudes directamente",
+          "saved": "Configuración guardada"
+        },
+        "templates": {
+          "title": "Plantillas de etapas",
+          "description": "La vacante copia las etapas de la plantilla al abrirse; cambiar la plantilla nunca cambia una vacante en curso.",
+          "add": "Nueva plantilla",
+          "inactive": "Fuera de uso",
+          "empty_title": "Aún no hay plantillas de etapas",
+          "empty_description": "Cree una plantilla antes de abrir la primera vacante: tiene una etapa de inscripción y termina en la oferta."
+        },
+        "reasons": {
+          "title": "Motivos de cierre",
+          "description": "Por qué se cierra una candidatura. El resultado y el tipo no cambian una vez creados; desactive el motivo en vez de cambiarlo.",
+          "add": "Nuevo motivo",
+          "inactive": "Desactivado"
+        },
+        "stages": {
+          "add": "Añadir etapa",
+          "move_up": "Subir la etapa",
+          "move_down": "Bajar la etapa",
+          "remove": "Quitar la etapa"
+        },
+        "template_form": {
+          "create_title": "Nueva plantilla de etapas",
+          "edit_title": "Editar la plantilla de etapas",
+          "intro": "Una etapa de inscripción, donde llegan las candidaturas, y una etapa de oferta, la última. La búsqueda, si se usa, va primero.",
+          "stages": "Etapas"
+        },
+        "reason_form": {
+          "create_title": "Nuevo motivo de cierre",
+          "edit_title": "Editar el motivo de cierre",
+          "intro": "Un motivo sobre la persona la descarta; un motivo de la propia persona candidata registra que desistió; un motivo del proceso puede cerrar de ambos modos.",
+          "code_help": "Minúsculas, dígitos y guion bajo; el código no cambia después."
+        },
+        "form": {
+          "create": "Crear",
+          "save": "Guardar"
+        },
+        "fields": {
+          "template_name": "Nombre",
+          "description": "Descripción",
+          "template_active": "Disponible para nuevas vacantes",
+          "stage_kind": "Tipo",
+          "stage_name": "Nombre",
+          "expected_days": "Días hábiles previstos",
+          "code": "Código",
+          "reason_name": "Nombre",
+          "outcome": "Resultado",
+          "reason_class": "Sobre",
+          "requires_note": "Pedir una nota",
+          "reason_active": "Disponible"
+        },
+        "errors": {
+          "requisition_approval_invalid": "Elija si las solicitudes necesitan aprobación.",
+          "stage_kind_unknown": "Elija el tipo de la etapa.",
+          "expected_days_invalid": "Los días previstos son un número entero de 1 a 365.",
+          "stages_too_few": "El flujo tiene al menos dos etapas.",
+          "stages_too_many": "El flujo tiene como máximo veinte etapas.",
+          "stage_name_required": "Ponga un nombre a cada etapa.",
+          "stage_name_repeated": "Dos etapas tienen el mismo nombre.",
+          "application_stage_count": "El flujo tiene exactamente una etapa de inscripción.",
+          "offer_stage_count": "El flujo tiene exactamente una etapa de oferta.",
+          "offer_not_last": "La etapa de oferta es la última.",
+          "sourcing_not_first": "La etapa de búsqueda va primero.",
+          "template_name_required": "Ponga un nombre a la plantilla.",
+          "reason_name_too_long": "El nombre es demasiado largo.",
+          "reason_fixed_once_created": "El código, el resultado y el tipo de un motivo no cambian; desactívelo y cree otro.",
+          "reason_name_required": "Ponga un nombre al motivo.",
+          "reason_code_invalid": "El código usa minúsculas, dígitos y guion bajo.",
+          "reason_outcome_required": "Elija el resultado.",
+          "reason_class_required": "Elija sobre qué es el motivo.",
+          "outcome_class_mismatch": "Un motivo sobre la persona la descarta; un motivo de la propia persona candidata registra que desistió.",
+          "reason_code_taken": "Otro motivo ya tiene este código.",
+          "nothing_to_confirm": "Ninguna actividad de selección tiene aún un plazo de conservación que confirmar en esta empresa."
+        }
+      }
+    }
+  }
+}

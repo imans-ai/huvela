@@ -1,0 +1,221 @@
+{
+  "huvela": {
+    "notifications": {
+      "permissions": {
+        "manage": "Gerenciar as configurações de notificações"
+      },
+      "nav": {
+        "mine": "Notificações",
+        "mine_description": "O que aconteceu no seu trabalho e com o acesso aos seus dados",
+        "settings": "Notificações",
+        "settings_description": "Quais notificações sua organização envia e por quais canais"
+      },
+      "channels": {
+        "in_app": "No aplicativo",
+        "email": "Por e-mail"
+      },
+      "delivery_states": {
+        "pending": "Aguardando envio",
+        "delivered": "Enviada",
+        "not_available": "Indisponível",
+        "refused_demo": "Não enviada (organização de demonstração)"
+      },
+      "channel": {
+        "notice": "Você tem uma nova notificação no Huvela. Abra para ver o que aconteceu."
+      },
+      "withdrawn": {
+        "label": "Notificação",
+        "title": "Esta notificação não está mais disponível para você",
+        "body": "Você não tem mais acesso ao assunto dela."
+      },
+      "types": {
+        "break_glass_review": {
+          "label": "Acesso de emergência a revisar",
+          "description": "Quando alguém abre um acesso de emergência, quem o revisa é avisado na hora.",
+          "title": "{holder} abriu um acesso de emergência",
+          "body": "Ele termina em {endsAt}. Revise por que foi necessário."
+        },
+        "break_glass_opened": {
+          "label": "Seu acesso de emergência",
+          "description": "Confirma que seu acesso de emergência está aberto, até quando, e que ele será revisado.",
+          "title": "Seu acesso de emergência está aberto",
+          "body": "Ele termina em {endsAt}, e os revisores foram avisados."
+        },
+        "grant_given": {
+          "label": "Acesso concedido a você",
+          "description": "Quando você recebe um novo acesso, como um perfil sobre uma equipe ou uma empresa.",
+          "title": "Você recebeu um novo acesso",
+          "body": "Veja o que você pode acessar agora em Para mim."
+        },
+        "grant_ended": {
+          "label": "Acesso encerrado",
+          "description": "Quando um dos seus acessos é encerrado antes do fim previsto.",
+          "title": "Um dos seus acessos foi encerrado",
+          "body": "Veja o que você ainda pode acessar em Para mim."
+        }
+      },
+      "list": {
+        "intro": "O que aconteceu no seu trabalho. O que depende de você, como aprovações e tarefas, fica nas suas pendências.",
+        "unread_only": "Só não lidas",
+        "mark_all_read": "Marcar todas como lidas",
+        "preferences": "Preferências",
+        "unread": "Não lida",
+        "unread_count": "Nenhuma notificação não lida | 1 notificação não lida | {count} notificações não lidas",
+        "mandatory": "Obrigatória",
+        "empty": {
+          "title": "Nenhuma notificação ainda",
+          "description": "Quando algo acontecer no seu trabalho ou com o acesso aos seus dados, você verá aqui."
+        },
+        "no_unread": {
+          "title": "Tudo lido",
+          "description": "Você leu todas as notificações."
+        },
+        "count": "Uma vez | {count} vezes"
+      },
+      "detail": {
+        "crumb": "Notificação",
+        "open": "Abrir",
+        "back": "Todas as notificações",
+        "not_work": "Ler uma notificação não conclui nada. O que depende de você fica nas suas pendências.",
+        "not_found": {
+          "title": "Notificação não encontrada",
+          "description": "Ela não existe ou não é sua."
+        },
+        "contact": {
+          "held": "O e-mail aguarda o horário de trabalho: pode sair a partir de {from}.",
+          "withheld": "O e-mail aguarda até que o horário de trabalho desta pessoa seja conhecido.",
+          "urgent": "Urgente: o e-mail sai na hora, mesmo fora do horário de trabalho.",
+          "relaxed": "Sua organização não segura o e-mail para o horário de trabalho."
+        }
+      },
+      "preferences": {
+        "crumb": "Preferências",
+        "intro": "Escolha como você fica sabendo de cada tipo de notificação. As obrigatórias não podem ser silenciadas.",
+        "mandatory_help": "Você sempre recebe esta notificação no aplicativo.",
+        "off_by_organization": "Sua organização não envia esta notificação.",
+        "empty": {
+          "title": "Nenhum tipo de notificação ainda",
+          "description": "Os tipos de notificação aparecem aqui conforme as partes do Huvela que os enviam forem configuradas."
+        },
+        "saved": "Preferência salva",
+        "failed": "Não foi possível salvar a preferência.",
+        "reset": "Restaurar",
+        "reset_type": "Restaurar o padrão da organização",
+        "reset_done": "De volta ao padrão da organização",
+        "off": "Silenciada: não chega mais até você.",
+        "receive": "Receber: {name}",
+        "panel_intro": "Escolha os canais que chegam até você. Só é possível escolher entre os canais que sua organização usa para esta notificação."
+      },
+      "settings": {
+        "intro": "Escolha quais notificações sua organização envia e por quais canais. As notificações obrigatórias sempre chegam ao aplicativo.",
+        "mandatory_help": "Obrigatória: é sempre enviada no aplicativo e ninguém pode silenciá-la.",
+        "sensitive": "Sensível",
+        "empty": {
+          "title": "Nenhum tipo de notificação ainda",
+          "description": "Os tipos de notificação aparecem aqui conforme as partes do Huvela que os enviam forem configuradas."
+        },
+        "saved": "Configuração salva",
+        "failed": "Não foi possível salvar a configuração.",
+        "reset": "Restaurar",
+        "reset_type": "Restaurar o padrão do Huvela",
+        "reset_done": "De volta ao padrão do Huvela",
+        "off": "Não enviada pela sua organização.",
+        "send": "Enviar: {name}",
+        "panel_intro": "Escolha os canais que esta notificação usa para todos. Cada pessoa ainda pode silenciar uma notificação opcional para si."
+      },
+      "errors": {
+        "mandatory_type": "Esta notificação é obrigatória: não pode ser desligada nem silenciada.",
+        "mandatory_in_app": "Uma notificação obrigatória sempre chega ao aplicativo.",
+        "no_channel": "Escolha pelo menos um canal ou desligue a notificação.",
+        "unknown_channel": "Este canal não existe.",
+        "window_empty": "Escolha pelo menos um dia de trabalho.",
+        "window_too_long": "Uma janela de trabalho tem no máximo 21 períodos.",
+        "window_span": "Cada período de trabalho deve terminar depois de começar, no mesmo dia.",
+        "batch_key": "Não foi possível agrupar esta notificação.",
+        "reset_scope": "Restaure um tipo de notificação ou uma categoria."
+      },
+      "privacy": {
+        "notices": "Avisar as pessoas sobre o que aconteceu no trabalho delas e com o acesso aos dados delas, e guardar as preferências de notificação."
+      },
+      "ports": {
+        "contact_window": "Janela de contato (quando as notificações podem chegar às pessoas fora do app)",
+        "br_contact_window": "Ativa e configurável pela organização (Súmula 428 do TST, art. 4º da CLT). Janela padrão: dias úteis, das 08:00 às 18:00.",
+        "generic_contact_window": "Ativa e configurável pela organização. Janela padrão: dias úteis, das 08:00 às 18:00."
+      },
+      "contact_window": {
+        "title": "Janela de contato",
+        "intro": "As notificações aparecem no app na hora. O e-mail e outros canais fora do app aguardam o horário de trabalho de cada pessoa: pela escala de trabalho quando ela é conhecida; senão, pelo horário definido aqui; senão, pelo padrão do país. Só notificações urgentes, como um alerta de segurança, saem na hora.",
+        "relaxed": "Enviar fora do horário de trabalho",
+        "relaxed_help": "Flexibiliza a janela de contato para todos. Notificações urgentes sempre saem na hora.",
+        "relaxed_help_partial": "Flexibiliza a janela de contato onde a lei do país permite; nos demais lugares ela continua ativa.",
+        "not_relaxable": "Continua ativa: a lei do país exige",
+        "no_establishments": "Ainda não há estabelecimento ativo. O padrão do país vale até você cadastrar um.",
+        "edit": "Alterar horário",
+        "span": "{day}: {from}–{to}",
+        "days": {
+          "1": "Segunda-feira",
+          "2": "Terça-feira",
+          "3": "Quarta-feira",
+          "4": "Quinta-feira",
+          "5": "Sexta-feira",
+          "6": "Sábado",
+          "7": "Domingo"
+        },
+        "settings": {
+          "default": "Padrão do país",
+          "default_help": "O horário de trabalho padrão das regras do país.",
+          "window": "Horário próprio",
+          "window_help": "O horário em que as pessoas deste estabelecimento costumam trabalhar, no fuso dele.",
+          "no_single_window": "Sem janela única",
+          "no_single_window_help": "Este estabelecimento trabalha em turnos: as mensagens fora do app aguardam até que a escala de cada pessoa seja conhecida."
+        },
+        "form": {
+          "title": "Janela de contato: {name}",
+          "intro": "Os horários são lidos no fuso do estabelecimento ({zone}).",
+          "setting": "Horário de trabalho",
+          "days": "Dias e horários",
+          "days_help": "Escolha os dias trabalhados e seus horários. Um turno noturno passa da meia-noite: nesse caso, use \"Sem janela única\".",
+          "from": "{day}: início",
+          "to": "{day}: fim",
+          "save": "Salvar",
+          "invalid_days": "Escolha pelo menos um dia, e faça cada dia terminar depois de começar."
+        }
+      },
+      "categories": {
+        "access": "Acessos",
+        "agenda": "Calendário do DP",
+        "approvals": "Aprovações",
+        "assets": "Equipamentos",
+        "documents": "Documentos e aceites",
+        "people": "Pessoas e equipes",
+        "tasks": "Tarefas",
+        "time-off": "Ausências",
+        "other": "Outras"
+      },
+      "required": {
+        "mandatory": "Obrigatória: aprovações, prazos pelos quais você responde e acessos aos seus dados sempre chegam até você.",
+        "mandatory_in_app": "Uma notificação obrigatória sempre chega pelo app."
+      },
+      "source": {
+        "default": "Padrão",
+        "custom": "Personalizada"
+      },
+      "categories_page": {
+        "locked": "Inclui obrigatórias",
+        "count": "Nenhum tipo | 1 tipo | {count} tipos"
+      },
+      "delivery": {
+        "channels": "Canais",
+        "summary": "Chega por",
+        "edit": "Editar entrega",
+        "edit_defaults": "Editar entrega padrão",
+        "none_chosen": "Nenhum canal escolhido: esta notificação não será enviada.",
+        "unavailable_hint": "ainda não disponível nesta instalação.",
+        "not_offered_hint": "sua organização não usa este canal para esta notificação.",
+        "unavailable_title": "Alguns canais não estão disponíveis aqui",
+        "unavailable_description": "Esta instalação ainda não envia por estes canais: {channels}. As notificações continuam chegando pelo app.",
+        "unavailable_description_organization": "Esta instalação ainda não envia por estes canais: {channels}. Você ainda pode escolhê-los; eles ficam registrados como não disponíveis até a instalação poder enviá-los."
+      }
+    }
+  }
+}

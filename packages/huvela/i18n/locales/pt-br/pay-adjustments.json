@@ -1,0 +1,232 @@
+{
+  "huvela": {
+    "pay": {
+      "adjustments": {
+        "parameters": {
+          "readjustment_rate": "Reajuste salarial (percentual)",
+          "readjustment_fixed_amount": "Reajuste salarial (valor fixo)",
+          "readjustment_ceiling": "Teto do reajuste",
+          "readjustment_proportionality": "Proporcionalidade para admitidos após a data-base",
+          "readjustment_offsets_prior_raises": "Compensa aumentos anteriores"
+        },
+        "ports": {
+          "adjustment": "Reajuste coletivo"
+        },
+        "request_type": "Reajuste coletivo",
+        "stages": {
+          "hr": "RH",
+          "payroll_approver": "Aprovação da folha"
+        },
+        "privacy": {
+          "collective_adjustments": "Reajustes coletivos do salário-base previstos em convenção ou acordo coletivo"
+        },
+        "errors": {
+          "clause_not_approved": "Esta versão da cláusula ainda não foi aprovada.",
+          "clause_not_readjustment": "Esta cláusula não define um reajuste salarial.",
+          "clause_narrative": "A cláusula é apenas texto: registre o percentual ou o valor antes de planejar.",
+          "outside_scope": "A convenção não abrange esta empresa.",
+          "already_planned": "Já existe um reajuste desta cláusula para esta empresa.",
+          "not_editable": "Este reajuste não pode mais ser alterado.",
+          "note_required": "Escreva o motivo da revisão.",
+          "not_covered": "A convenção não se aplica a esta pessoa: isso se decide na aplicabilidade, não aqui.",
+          "amount_required": "Informe o novo valor.",
+          "amount_invalid": "Informe o valor como número, como 3150.00.",
+          "below_current": "O reajuste nunca reduz o salário-base em vigor.",
+          "not_previewed": "Pré-visualize o reajuste antes de enviá-lo.",
+          "rows_need_review": "Ainda há linhas a revisar.",
+          "nothing_to_apply": "Nenhuma linha a aplicar.",
+          "rows_stale": "O salário-base de {count} pessoa(s) mudou desde o planejamento: pré-visualize de novo.",
+          "not_coverable": "Ninguém pode aprovar este reajuste para toda a empresa: confira as concessões de RH e de folha.",
+          "not_withdrawable": "Um reajuste aplicado ou retirado não pode ser retirado.",
+          "reason_required": "Escreva o motivo.",
+          "no_base_pay": "Uma pessoa não tem salário-base na data-base.",
+          "from_required": "Informe a partir de quando.",
+          "from_before_lapse": "A data não pode ser anterior ao fim da convenção.",
+          "review_required": "Informe quando revisar.",
+          "review_before_lapse": "A revisão não pode ser anterior ao fim da convenção."
+        },
+        "explanation": {
+          "base": "Salário-base de {amount} em vigor desde {date}.",
+          "rate": "Reajuste de {rate}% da cláusula.",
+          "band": "Faixa até {upTo}: reajuste de {rate}%.",
+          "band_above": "Faixa acima de {above}: reajuste de {rate}%.",
+          "fixed": "Reajuste fixo de {amount}.",
+          "fixed_minimum": "Aumento mínimo de {amount}.",
+          "proportional": "Admissão em {month}, depois da data-base anterior: {share}% do reajuste.",
+          "ceiling": "Limitado ao teto de {amount}.",
+          "offset": "Compensados {amount} de aumentos desde a data-base anterior.",
+          "increase": "Aumento aplicado: {amount}.",
+          "absorbed": "Aumento compensável de {amount} em {date} absorve parte do reajuste.",
+          "leaver": "Desligamento em {date}: diferenças vão para a folha, sem movimentação."
+        },
+        "reasons": {
+          "not_covered": "A convenção não se aplica a esta pessoa (decisão de aplicabilidade).",
+          "no_base_pay": "Sem salário-base na data-base.",
+          "no_amount": "Remuneração sem valor-base (somente variável).",
+          "rate_unreadable": "O percentual da cláusula não pôde ser lido.",
+          "band_needs_monthly": "Faixas salariais valem para salário mensal; este é pago em outra unidade.",
+          "bands_overlap": "As faixas da cláusula se sobrepõem.",
+          "no_band": "Nenhuma faixa da cláusula cobre este salário.",
+          "proportionality_missing": "Admissão após a data-base anterior e a convenção não diz a proporção.",
+          "proportionality_row_missing": "A convenção não diz a proporção para o mês de admissão.",
+          "proportionality_overlap": "A convenção diz duas proporções para o mês de admissão.",
+          "fixed_needs_monthly": "O valor fixo vale para salário mensal; este é pago em outra unidade.",
+          "ceiling_needs_monthly": "O teto vale para salário mensal; este é pago em outra unidade.",
+          "currency_mismatch": "O valor da cláusula está em outra moeda.",
+          "no_increase_term": "A cláusula não traz percentual nem valor.",
+          "unit_changed": "A unidade salarial mudou depois da data-base.",
+          "stale": "O salário-base mudou desde o planejamento: revise a linha.",
+          "refused_at_apply": "A movimentação desta linha foi recusada ao aplicar: revise a linha.",
+          "excluded_on_revision": "Excluída na revisão.",
+          "returned": "A aprovação devolveu o reajuste para ajustes.",
+          "below_floor": "O novo valor fica abaixo do piso aplicável.",
+          "decrease_needs_reason": "O novo valor reduziria o salário-base.",
+          "pay_schedule_inactive": "O calendário de pagamento não está em uso na data-base.",
+          "pay_unit_not_allowed": "A unidade salarial não é aceita na data-base.",
+          "amount_format": "O novo valor não é um número válido.",
+          "currency": "O valor não está na moeda da empresa.",
+          "refused": "A movimentação desta linha seria recusada."
+        },
+        "states": {
+          "draft": "Rascunho",
+          "previewed": "Pré-visualizado",
+          "pending": "Em aprovação",
+          "applied": "Aplicado",
+          "withdrawn": "Retirado"
+        },
+        "row_states": {
+          "resolved": "Calculada",
+          "needs_review": "A revisar",
+          "excluded": "Excluída"
+        },
+        "plan": {
+          "open": "Planejar reajuste",
+          "title": "Planejar reajuste coletivo",
+          "intro": "Escolha a cláusula de reajuste aprovada e a empresa. O sistema propõe uma linha por pessoa; nada é aplicado antes da pré-visualização, do envio e da aprovação.",
+          "submit": "Planejar",
+          "clause": "Cláusula de reajuste",
+          "clause_help": "Só aparecem cláusulas aprovadas com percentual ou valor.",
+          "clause_option": "{agreement} — {clause} (a partir de {date})",
+          "legal_entity": "Empresa",
+          "all_planned": "Todas as empresas desta cláusula já têm um reajuste.",
+          "no_clauses": "Nenhuma cláusula de reajuste aprovada. Registre-a na convenção coletiva."
+        },
+        "list": {
+          "intro": "Reajustes das convenções e acordos coletivos aplicados ao salário-base, linha por linha, e as cláusulas vencidas que aguardam decisão.",
+          "title": "Reajuste",
+          "effect_date": "Data-base",
+          "state": "Situação",
+          "rows": "Linhas",
+          "counts": "{resolved} calculadas · {review} a revisar · {excluded} excluídas",
+          "retroactive": "Retroativo",
+          "open": "Abrir",
+          "open_named": "Abrir {name}",
+          "empty_title": "Nenhum reajuste coletivo",
+          "empty_description": "Planeje um a partir de uma cláusula de reajuste aprovada de uma convenção coletiva."
+        },
+        "lapsed": {
+          "title": "Cláusulas vencidas",
+          "description": "Cláusulas com valor de convenções que terminaram sem sucessora. O salário-base não muda; decida para cada empresa se a cláusula continua como política, para numa data ou fica provisória até a próxima convenção.",
+          "clause": "Cláusula",
+          "legal_entity": "Empresa",
+          "lapsed_on": "Vencida em",
+          "decision": "Decisão",
+          "waiting": "Aguardando decisão",
+          "decided_from": "{decision} a partir de {date}",
+          "decided_review": "{decision}, revisar em {date}",
+          "decide": "Decidir",
+          "change": "Alterar decisão",
+          "decide_named": "Decidir {name}",
+          "empty_title": "Nenhuma cláusula vencida",
+          "empty_description": "Quando uma convenção termina sem sucessora, suas cláusulas de piso aparecem aqui para decisão.",
+          "decisions": {
+            "continue_as_policy": "Continuar como política da empresa",
+            "stop_from": "Encerrar a partir de uma data",
+            "provisional_pending_successor": "Manter provisoriamente até a nova convenção"
+          },
+          "decision_help": {
+            "continue_as_policy": "Grava o último valor como política da empresa a partir da data.",
+            "stop_from": "A cláusula deixa de valer a partir da data.",
+            "provisional_pending_successor": "O último valor fica marcado como provisório até a data de revisão."
+          },
+          "form_title": "Decidir cláusula vencida",
+          "form_intro": "{agreement} — {clause}, em {entity}, venceu em {date}.",
+          "submit": "Registrar decisão",
+          "from": "A partir de",
+          "review_on": "Revisar em",
+          "note": "Observação",
+          "contractual_warning": "Um benefício mantido por política pode se incorporar ao contrato de trabalho."
+        },
+        "row": {
+          "title": "Linha do reajuste",
+          "on_data_base": "Na data-base",
+          "interval_from": "A partir de {date}",
+          "amount": "Salário-base",
+          "hidden": "Os valores desta linha não estão no seu acesso.",
+          "hidden_short": "Oculto",
+          "how": "Como foi calculado",
+          "before": "Antes",
+          "after": "Depois",
+          "offsets": "Aumentos compensados",
+          "offset_line": "{amount} em {date}",
+          "closed_periods": "Nenhum período fechado | Atinge um período fechado | Atinge {count} períodos fechados",
+          "note": "Observação: {note}",
+          "leaver_title": "Desligado depois da data-base",
+          "leaver_description": "O vínculo terminou em {date}. Ao aplicar, os períodos fechados recebem um impacto e nenhuma movimentação é criada."
+        },
+        "revise": {
+          "submit": "Salvar revisão",
+          "intro": "Defina o valor na data-base ou exclua a linha, sempre com o motivo. As faixas seguintes recebem o mesmo aumento.",
+          "state": "Resultado",
+          "states": {
+            "resolved": "Aplicar com o valor abaixo",
+            "excluded": "Excluir do reajuste"
+          },
+          "amount": "Novo salário-base na data-base",
+          "amount_help": "Na moeda da empresa, nunca abaixo do salário em vigor.",
+          "note": "Motivo",
+          "note_help": "Fica registrado com a linha."
+        },
+        "withdraw": {
+          "title": "Retirar reajuste",
+          "submit": "Retirar",
+          "intro": "{title} deixa de ser aplicado; uma aprovação em andamento é cancelada.",
+          "reason": "Motivo"
+        },
+        "detail": {
+          "lifecycle": "Andamento do reajuste",
+          "stages": {
+            "draft": "Planejado",
+            "previewed": "Pré-visualizado",
+            "pending": "RH e folha aprovam",
+            "applied": "Aplicado"
+          },
+          "person": "Pessoa",
+          "row_state": "Situação",
+          "later": "Depois da data-base",
+          "preview": "Pré-visualizar",
+          "submit": "Enviar para aprovação",
+          "withdraw": "Retirar",
+          "not_found": "Este reajuste não existe.",
+          "intro": "{entity} · data-base {date} (anterior: {previous})",
+          "retroactive_title": "Reajuste retroativo",
+          "retroactive_description": "Vale desde {date}: cada faixa de salário desde então é refeita e os períodos já fechados recebem impactos para a folha.",
+          "review_first": "Nada a revisar | Revise uma linha antes de enviar | Revise {count} linhas antes de enviar",
+          "returned": "Devolvido para ajustes",
+          "applied": "Aplicado em {at}. | Aplicado em {at}; uma pessoa desligada recebeu um impacto sem movimentação. | Aplicado em {at}; {leavers} pessoas desligadas receberam um impacto sem movimentação.",
+          "by_state": "Linhas por situação",
+          "hidden_rows": "Nenhuma linha oculta | Uma linha está fora do seu acesso | {count} linhas estão fora do seu acesso",
+          "rows": "Linhas do reajuste",
+          "leaver": "Desligado",
+          "revised": "Revisada",
+          "later_count": "Nenhuma faixa posterior | Refaz uma faixa posterior | Refaz {count} faixas posteriores",
+          "warnings": "Sem avisos | Um aviso | {count} avisos",
+          "revise": "Revisar",
+          "explain": "Ver cálculo",
+          "open_row": "Abrir a linha de {name}",
+          "before_after": "Antes {before} · depois {after}"
+        }
+      }
+    }
+  }
+}

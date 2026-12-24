@@ -1,0 +1,20 @@
+{
+  "huvela": { "climate": { "journeys": {
+    "series": "Serie por hitos",
+    "trigger": "Evento del ciclo laboral",
+    "releases": "Resultados de las encuestas de incorporación y salida",
+    "triggers": { "onboarding": "Nueva incorporación", "exit": "Salida", "job_change": "Cambio de puesto", "returned": "Regreso de una licencia", "training": "Formación completada" },
+    "templates": {
+      "onboarding": { "name": "Encuesta de incorporación", "description": "Opiniones anónimas a los 30, 60 y 90 días." },
+      "exit": { "name": "Encuesta anónima de salida", "description": "Resultados de toda la organización publicados por período, por separado de la conversación de salida." }
+    },
+    "privacy": "Registros de invitación y elegibilidad para encuestas por hitos"
+  }, "errors": {
+    "journey_window_automatic": "Los períodos de la serie por hitos se cierran automáticamente.",
+    "journey_trigger_locked": "El evento disparador no se puede cambiar después de crear la serie.",
+    "series_kind": "Los eventos abren los períodos de la serie por hitos.",
+    "journey_trigger_unknown": "Elija un evento disparador registrado.",
+    "journey_survey_required": "Elija una encuesta por hitos publicada.",
+    "journey_occurrence_key": "Indique una referencia de evento válida."
+  } } }
+}

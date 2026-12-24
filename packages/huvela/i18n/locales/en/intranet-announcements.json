@@ -1,0 +1,267 @@
+{
+  "huvela": {
+    "intranet": {
+      "announcements": {
+        "notice": {
+          "shared": "Your manager and the publishing team can see whether you have opened and confirmed this. They see no dates or times.",
+          "confirmed_only": "Your manager and the publishing team can see whether you have confirmed this. They see no dates or times.",
+          "policy": "They can also see whether you have accepted the linked policy.",
+          "continue": "Continue to the announcement"
+        },
+        "card": {
+          "confirm_by": "Confirm by {date}"
+        },
+        "feed": {
+          "title": "Needs your confirmation",
+          "more": "{count} more to confirm | {count} more to confirm"
+        },
+        "home": {
+          "title": "Needs your confirmation",
+          "due": "Confirm by {date}",
+          "more": "{count} more | {count} more"
+        },
+        "inbox": {
+          "open": "Read and confirm"
+        },
+        "reader": {
+          "title": "Read confirmation",
+          "due": "Please read and confirm by {date}.",
+          "confirmed": "You confirmed that you read version {number}.",
+          "closed": "This no longer asks you to confirm.",
+          "working_time": "Read and confirm during your working hours.",
+          "attested": "Your manager recorded that you were told about this in person on {date}. You can still confirm here.",
+          "attested_link": "If that is not right, dispute it in My confirmations.",
+          "policy": {
+            "accepted": "You have accepted the linked policy.",
+            "pending": "The linked policy is waiting for your acceptance.",
+            "not_required": "The linked policy does not ask for your acceptance."
+          },
+          "policy_link": "Open my policies",
+          "confirm": "I have read this",
+          "as_seen": "What your manager and the publishing team see: {state}."
+        },
+        "follow_up": {
+          "title": "Follow-up of read confirmations",
+          "purpose": "This list is for following up read confirmations. It is not a conduct record and feeds nothing else.",
+          "detail_on": "It shows whether each person has opened the announcement only while their confirmation is pending, never when.",
+          "detail_off": "It shows whether each person has confirmed, not whether they opened it.",
+          "expired": "The announcement has expired: the list shows how each request ended.",
+          "bar_label": "People by state",
+          "list_all": "Everyone asked, by name",
+          "list_state": "{state}, by name",
+          "nobody": "Nobody in this state.",
+          "manager_description": "Your current direct reports who were asked to confirm this announcement, one state each.",
+          "not_found_title": "Nothing to follow up here",
+          "not_found_description": "This announcement does not ask for a read confirmation, or you cannot see it.",
+          "no_reports_title": "None of your current reports was asked",
+          "no_reports_description": "The list shows only your current direct reports who were asked to confirm this announcement.",
+          "states": {
+            "not_opened": "Not opened yet",
+            "opened_not_confirmed": "Opened, not confirmed",
+            "pending": "Not confirmed yet",
+            "paused": "Follow-up paused",
+            "no_sign_in": "No sign-in",
+            "kiosk_only": "Kiosk only",
+            "told_in_person": "Told in person",
+            "confirmed": "Confirmed",
+            "not_applicable": "Not applicable"
+          },
+          "acceptance": {
+            "accepted": "Policy accepted",
+            "pending": "Policy pending",
+            "not_required": "Policy not required"
+          }
+        },
+        "attest": {
+          "title": "Told in person",
+          "open": "Record told in person",
+          "submit": "Record",
+          "intro": "Record that you told these people about “{title}” in person. Their request stays open: they can still confirm it themselves, and each is told and may dispute it.",
+          "held_on": "Day",
+          "place": "Place",
+          "place_help": "Where you told them, such as a line or a meeting room.",
+          "language": "Language you told it in",
+          "people": "People told",
+          "people_help": "Tick each person who was there. Never yourself.",
+          "nobody": "Everyone has confirmed or was already told.",
+          "page_description": "Choose an announcement to record who you told about it in person."
+        },
+        "attestation_states": {
+          "standing": "Told in person",
+          "disputed": "Disputed",
+          "withdrawn": "Withdrawn"
+        },
+        "mine": {
+          "description": "What you were asked to confirm, what you confirmed, and when someone recorded that you were told in person.",
+          "empty_title": "Nothing to confirm",
+          "empty_description": "When an announcement asks you to confirm that you read it, it appears here.",
+          "pending": "To confirm",
+          "nothing_pending": "Nothing waits for your confirmation.",
+          "done": "Confirmed and closed",
+          "confirmed_at": "You confirmed version {number} on {date}.",
+          "expired": "The announcement expired before you confirmed it.",
+          "closed": "This no longer asks you to confirm.",
+          "attestations": "Told in person",
+          "attestations_help": "A record that your manager told you about an announcement in person. It is not a confirmation of yours.",
+          "attested_on": "Told in person on {date}",
+          "your_dispute": "Your dispute: {text}",
+          "dispute": "Dispute",
+          "dispute_title": "Dispute this record",
+          "dispute_intro": "Say why the record about “{title}” is not right. It then stops counting.",
+          "dispute_text": "What is not right",
+          "dispute_submit": "Send the dispute"
+        },
+        "team": {
+          "description": "Announcements your current direct reports were asked to confirm. Open one to follow it up.",
+          "empty_title": "Nothing to follow up",
+          "empty_description": "When an announcement asks your current direct reports to confirm it, it appears here.",
+          "counts": "{confirmed} of {asked} confirmed · {pending} to confirm"
+        },
+        "readership": {
+          "description": "Totals for the whole Audience are live. Breakdowns are frozen at fixed checkpoints, and small groups are hidden.",
+          "totals": "Totals",
+          "columns": {
+            "addressed": "Addressed",
+            "signIn": "With a sign-in",
+            "opened": "Opened",
+            "confirmedPersonal": "Confirmed personally",
+            "confirmedKiosk": "Confirmed on a kiosk",
+            "attested": "Told in person",
+            "pending": "Not confirmed yet",
+            "notApplicable": "Not applicable"
+          },
+          "breakdowns": "Breakdowns at checkpoints",
+          "no_breakdown": "No breakdown yet. One is frozen at day 3, day 7, the due date and the expiry, never for fewer than ten people.",
+          "checkpoint": "{checkpoint}, by {dimension}",
+          "checkpoints": {
+            "day_3": "Day 3",
+            "day_7": "Day 7",
+            "due": "Due date",
+            "expiry": "Expiry"
+          },
+          "dimensions": {
+            "legal_entity": "company",
+            "establishment": "establishment",
+            "unit": "unit"
+          },
+          "cell": "Group {number}",
+          "cell_counts": "{addressed} addressed · {opened} opened · {confirmed} confirmed · {attested} told in person",
+          "suppressed": "Fewer than 5 people: hidden",
+          "remind": "Send the one reminder",
+          "reminded": "Reminder sent to {count} person. | Reminder sent to {count} people."
+        },
+        "notice_page": {
+          "title": "Printable notice",
+          "open": "Printable notice",
+          "not_found_title": "No printable notice",
+          "not_found_description": "Only announcements marked for common areas have a printable notice.",
+          "meta": "{issuer} · {date} · version {number}",
+          "link": "Read it in the app: {link}",
+          "print": "Print"
+        },
+        "settings": {
+          "description": "How the intranet works for your Organization.",
+          "title": "Follow-up of read confirmations",
+          "help": "“Show opened detail” lets managers and the publishing team see, while a confirmation is pending, whether each person opened the announcement. They never see dates or times. Turning it off hides it at once; turning it on reaches only announcements published afterwards. Below ten people it is never shown.",
+          "organization": "Show opened detail",
+          "organization_help": "On by default. Each company below may turn it off for its people.",
+          "entity": "Show opened detail for this company",
+          "forced_off": "Off: required by the country rules",
+          "turned_on": "Opened detail is on for announcements published from now on.",
+          "turned_off": "Opened detail is off."
+        },
+        "editor": {
+          "title": "What it asks of readers",
+          "help": "A read confirmation asks each addressed person to confirm they read it. It is not an acceptance or a consent: for something that must bind the person, link a Policy Document.",
+          "required": "Ask for a read confirmation",
+          "required_help": "Chosen before publishing; it cannot be switched on or off afterwards. It always passes review and needs at least three people addressed.",
+          "required_fixed": "Fixed once published. For a change, publish a new announcement.",
+          "due_days": "Business days to confirm",
+          "due_days_help": "Counted in each reader’s working calendar.",
+          "enrolment_label": "People who join the Audience later are asked",
+          "enrolment": {
+            "due_date": "Until the due date",
+            "expiry": "Until the announcement expires"
+          },
+          "follow_up_note": "Readers are told that their manager and the publishing team can see whether they opened and confirmed it, without dates or times.",
+          "policy": "Linked Policy Document",
+          "policy_help": "Readers on the policy see their own acceptance, and the follow-up shows it beside the confirmation.",
+          "no_policy": "None",
+          "common_area": "For common areas",
+          "common_area_help": "It gets a printable notice with a link for people who read it on paper."
+        },
+        "notifications": {
+          "requested": {
+            "label": "Read confirmations",
+            "label_quiet": "Read confirmations (without opened detail)",
+            "title": "Please confirm: {title}",
+            "body_shared": "From {issuer}, by {dueOn}. Your manager and the publishing team can see whether you have opened and confirmed this. They see no dates or times.",
+            "body_confirmed_only": "From {issuer}, by {dueOn}. Your manager and the publishing team can see whether you have confirmed this. They see no dates or times."
+          },
+          "reminder": {
+            "label": "Read confirmation reminders",
+            "title": "Reminder: {title}",
+            "body": "This announcement asks you to confirm that you read it, by {dueOn}."
+          },
+          "attestation": {
+            "label": "Told in person",
+            "title": "Recorded: told in person about {title}",
+            "body": "Your manager recorded that you were told about it in person on {heldOn}. If that is not right, dispute it in My confirmations."
+          },
+          "safety_alert": {
+            "label": "Urgent safety alerts",
+            "title": "Urgent safety alert: {title}",
+            "body": "From {issuer}. Open it now."
+          }
+        },
+        "privacy": {
+          "reading_confirmation": "Read confirmations: requests, confirmations, first opens as dates and records of being told in person",
+          "follow_up": "Follow-up of read confirmations: each person’s state shown to the publishing team and the current manager while it is pending"
+        },
+        "ports": {
+          "conduct": "Intranet conduct rules",
+          "br_conduct": "Brazil: opened detail allowed; confirmations during working hours (CLT art. 4, TST Súmula 428)",
+          "generic_conduct": "International core: opened detail allowed; no working-time line"
+        },
+        "errors": {
+          "notice_not_shown": "Show the notice before opening this announcement.",
+          "confirmation_fixed": "A read confirmation is chosen before publishing and cannot change afterwards. Publish a new announcement instead.",
+          "deadline_fixed": "The deadline of a published read confirmation cannot change.",
+          "not_on_board": "A Representatives’ Board cannot carry a read confirmation.",
+          "due_days_out_of_range": "Choose between 1 and {max} business days.",
+          "unknown_policy": "That Policy Document does not exist.",
+          "fewer_than_three": "A read confirmation needs at least three people addressed. For fewer, use a Document with an acceptance.",
+          "confirmation_not_required": "This announcement does not ask for a read confirmation.",
+          "not_asked": "This person was not asked to confirm this announcement.",
+          "already_confirmed": "You have already confirmed this.",
+          "request_closed": "This no longer asks for a confirmation.",
+          "version_changed": "The announcement changed. Read the current version and confirm again.",
+          "unknown_variant": "That language version does not exist.",
+          "people_required": "Tick at least one person.",
+          "too_many_people": "Tick at most {max} people in one session.",
+          "held_in_future": "The day cannot be in the future.",
+          "unknown_locale": "Choose a language of the announcement.",
+          "not_pending": "This person has already confirmed, or the request is closed.",
+          "attestation_not_standing": "This record no longer stands.",
+          "dispute_text_required": "Say what is not right.",
+          "attestation_withdrawn": "This record was already withdrawn.",
+          "announcement_expired": "The announcement has expired.",
+          "already_reminded": "The one manual reminder for this version was already sent.",
+          "reason_required": "Give the reason for the urgent alert.",
+          "alert_needs_published_safety": "Only a published safety announcement can send an urgent alert.",
+          "already_alerted": "The urgent alert was already sent.",
+          "not_a_publisher": "Only the publishing team can see this list.",
+          "not_your_report": "You can record this only for your current direct reports.",
+          "not_your_request": "This request is not yours.",
+          "not_your_attestation": "This record is not about you.",
+          "not_the_attester": "Only whoever recorded it can withdraw it.",
+          "not_for_yourself": "You cannot record this for yourself."
+        },
+        "nav": {
+          "team_confirmations": "Confirmations",
+          "team_confirmations_description": "Announcements your reports were asked to confirm."
+        }
+      }
+    }
+  }
+}

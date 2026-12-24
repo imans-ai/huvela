@@ -1,0 +1,452 @@
+{
+  "huvela": {
+    "compensation": {
+      "reviews": {
+        "features": {
+          "absolute_pay": "Enter exact new pay",
+          "award": "Linked award: {amount} · {date}",
+          "award_runs": "Linked award runs",
+          "award_runs_help": "Enter award run IDs separated by commas. Approved awards are shown for reference.",
+          "export": "Download worksheet CSV",
+          "export_failed": "Could not export this worksheet.",
+          "funding": "Funding method",
+          "held": "Holdback: {amount}",
+          "holdback": "Holdback",
+          "split_currency": "Split {currency} budget",
+          "split_help": "Currently available in this unit: {amount} {currency}. The holdback is not available for proposals.",
+          "split_save": "Save split",
+          "replace": "Submit revised outcome"
+        },
+        "funding_methods": { "amount": "Fixed amount", "percent_of_eligible_pay": "Percent of eligible pay", "sum_of_guideline_targets": "Sum of prorated guideline targets" },
+        "spreadsheet": {
+          "title": "Compensation review proposals",
+          "proposal_id": "Proposal ID",
+          "expected_version": "Expected version",
+          "merit": "Merit (%)",
+          "promotion": "Promotion (%)",
+          "adjustment": "Adjustment (%)",
+          "absolute_amount": "Exact new pay",
+          "new_job_id": "New job ID",
+          "planning_band": "Planning band",
+          "justification": "Justification"
+        },
+        "actions": {
+          "amount": "New authorised amount",
+          "no_sensitive": "Do not record health or other sensitive facts here.",
+          "note": "Note",
+          "reason": "Reason"
+        },
+        "budget": {
+          "before_launch": "Pools are funded when the review is launched.",
+          "rebudget": "Rebudget",
+          "rebudget_title": "Rebudget: {unit}"
+        },
+        "calibration": {
+          "preview": "New pay about {amount} (confirmed on save)",
+          "review_requested": "Ask for a specialist's review",
+          "revise": "Revise",
+          "save": "Save revision",
+          "title": "Revise: {name}"
+        },
+        "cancel": "Cancel review",
+        "cancel_title": "Cancel {name}",
+        "close": "Close review",
+        "components": {
+          "adjustment": "Adjustment",
+          "merit": "Merit",
+          "promotion": "Promotion"
+        },
+        "dates": "Effective {effective} · release {release}",
+        "document_types": {
+          "compensation_letter": "Compensation letter"
+        },
+        "errors": {
+          "absolute_amount": "Enter a non-negative amount with up to two decimal places, without percentages.",
+          "budget_child": "Choose each direct child unit at most once.",
+          "budget_child_version": "A child budget has changed. Refresh before splitting again.",
+          "budget_split_exceeded": "The allocations and holdback exceed the available budget.",
+          "proposal_unavailable": "This proposal is not available for import.",
+          "proposal_version": "This proposal has changed. Download a new worksheet.",
+          "release_after_cutoff": "The release is after the payroll cut-off ({date}).",
+          "release_not_due": "Release on the scheduled date or after marking the outcome communicated.",
+          "release_too_late": "The scheduled release must be within 30 days of approval.",
+          "replacement_not_approved": "Submit a revised outcome for approval or exclude the row.",
+          "already_in_review": "This person is already in the review.",
+          "band_duplicate": "Two bands have the same code.",
+          "break_format": "Range position limits are decimals.",
+          "breaks_ascending": "Range position limits must go up.",
+          "budget_blocked": "A pool is over budget and this review does not allow it.",
+          "budget_unit_cycle": "The budget units form a loop.",
+          "budget_unit_duplicate": "Two budget units have the same id.",
+          "budget_unit_parent": "A budget unit is under a unit that is not in the review.",
+          "budget_unit_same_org_unit": "Two budget units plan the same organisational unit.",
+          "budget_units_required": "Add at least one budget unit.",
+          "cell_band": "A guideline cell names an unknown band.",
+          "cell_column": "A guideline cell names an unknown column.",
+          "cell_duplicate": "Two guideline cells are the same.",
+          "cell_format": "Guideline percents have up to four decimals.",
+          "cell_order": "Minimum, target and maximum must go up.",
+          "component_format": "Type a percent such as 3 or 3.5.",
+          "component_not_in_review": "This review does not have this component.",
+          "component_range": "A percent is between −100 and 100.",
+          "components_required": "Choose at least one component.",
+          "effective_before_period": "The effective date is before the period.",
+          "funding_amount": "Type an amount with up to two decimals.",
+          "funding_currency": "Use a three-letter currency code.",
+          "funding_percent": "Type the budget as a percent.",
+          "funding_unit": "A budget amount names a budget unit of the review.",
+          "in_another_review": "{count} eligible people are already in another open review with a component in common.",
+          "included_and_excluded": "Someone cannot be both included and excluded.",
+          "item_resolved": "This item was already resolved.",
+          "justification_outside_guideline": "Justify a proposal outside the guideline.",
+          "justification_protected_leave": "Justify a proposal below the target for someone on protected leave.",
+          "kinds_required": "Choose at least one relationship kind.",
+          "launcher_is_planner": "You plan in this review, so someone else must launch it.",
+          "legal_entities_required": "Choose at least one Legal Entity.",
+          "legal_entity_not_in_review": "This Legal Entity is not in the review.",
+          "no_assignment": "No Job is recorded for this person.",
+          "no_pay": "No base pay is recorded for this person.",
+          "not_eligible": "This person is not eligible.",
+          "not_in_review": "This person is not in the review.",
+          "not_planner": "You do not plan this row.",
+          "not_planner_above": "Only the planner above or compensation returns a sheet.",
+          "own_row": "Nobody plans their own row.",
+          "package_decided": "The package of this Legal Entity was already approved.",
+          "package_not_coverable": "Nobody can decide this package.",
+          "period_order": "The period ends before it starts.",
+          "planned_by_compensation": "Only compensation plans this row, in calibration.",
+          "planner_not_in_force": "The planner has no relationship in force.",
+          "planner_not_linked": "A planner has no user account ({unit}).",
+          "population_empty": "Nobody is eligible.",
+          "population_not_covered": "Your access does not reach {count} eligible people with their pay.",
+          "reason_required": "Give a reason for each named inclusion or exclusion.",
+          "release_before_period": "The release date is before the period.",
+          "request_decided": "This request was already decided.",
+          "request_reason": "Choose a reason.",
+          "required": "This is required.",
+          "review_state": "The review cannot do this in its current state.",
+          "row_decided": "This row was already decided.",
+          "row_excluded": "This row is excluded from the review.",
+          "row_landed": "This row has landed.",
+          "row_not_ready": "This row is not ready to release.",
+          "row_not_stale": "This row has nothing to resolve.",
+          "rows_landed": "Some rows have landed: the review can no longer be cancelled.",
+          "rows_not_settled": "{count} rows are still waiting to land or be excluded.",
+          "same_planner": "This is already the planner.",
+          "scope_not_covered": "Your access does not cover every Legal Entity of the review.",
+          "sheet_not_open": "The sheet is not open for changes.",
+          "sheet_not_submitted": "The sheet was not submitted.",
+          "sheets_open": "{count} sheets are still open.",
+          "tenure_months": "Type whole months.",
+          "too_long": "This is too long.",
+          "unrated_required": "A matrix with bands needs an \"unrated\" row."
+        },
+        "flags": {
+          "above_maximum": "Above the range maximum",
+          "basis_changed": "Basis changed since launch",
+          "below_minimum": "Below the range minimum",
+          "outside_guideline": "Outside the guideline",
+          "protected_leave": "Protected leave",
+          "review_requested": "Review requested",
+          "signal_contested": "Result under contest"
+        },
+        "form": {
+          "add_unit": "Add a budget unit",
+          "budget": "Budget",
+          "components": "Components",
+          "create": "Create draft",
+          "effective_date": "Effective date",
+          "effective_date_help": "The day the new pay applies.",
+          "funding_percent": "Budget, % of eligible pay",
+          "funding_percent_help": "Each pool is funded at launch from the annualised pay of its rows.",
+          "guidance": "Guidance",
+          "guideline_max": "Merit maximum %",
+          "guideline_min": "Merit minimum %",
+          "guideline_target": "Merit target %",
+          "hired_on_or_before": "Hired on or before",
+          "kinds": "Relationship kinds",
+          "legal_entities": "Legal Entities",
+          "matrix_mode": "Guideline mode",
+          "minimum_tenure": "Minimum tenure in months",
+          "name": "Name",
+          "no_parent": "None (top)",
+          "over_budget": "Over budget",
+          "period_from": "Period from",
+          "period_to": "Period to",
+          "planners": "Planning hierarchy",
+          "planners_help": "Each budget unit plans the people of its unit and below. Nobody plans their own row: it goes to the unit above.",
+          "release_date": "Release date",
+          "release_date_help": "Rows not communicated by then are released on this day.",
+          "remove_unit": "Remove",
+          "save": "Save",
+          "signal_source": "Performance signal",
+          "unit": "Unit",
+          "unit_help": "With every unit below it; empty for everyone.",
+          "unit_name": "Budget unit",
+          "unit_parent": "Above it",
+          "unit_planned": "Organisational unit planned",
+          "unit_planner": "Planner",
+          "units_incomplete": "Every budget unit needs a name and a planner.",
+          "unnamed_unit": "Unnamed unit",
+          "what": "The review",
+          "who": "Who is eligible"
+        },
+        "hidden": "Hidden",
+        "item_kinds": {
+          "entity_transfer": "Moved to another Legal Entity",
+          "job_change": "Changed Job",
+          "new_hire": "Eligible but not in the review",
+          "pay_change": "Pay changed outside the review",
+          "terminated": "No longer employed at the effective date",
+          "unit_change": "Changed unit or manager"
+        },
+        "items": {
+          "check": "Check for changes",
+          "exclude": "Exclude",
+          "exclude_title": "Exclude: {name}",
+          "include": "Include",
+          "include_title": "Include: {name}",
+          "keep": "Keep",
+          "keep_title": "Keep the row: {name}",
+          "none": "Nothing changed in the population since launch.",
+          "resolved_exclude": "Excluded",
+          "resolved_include": "Included",
+          "resolved_keep": "Kept",
+          "title": "Changes since launch"
+        },
+        "kinds": {
+          "employee": "Employees",
+          "intern": "Interns",
+          "officer": "Officers"
+        },
+        "landing": {
+          "count": "{state}: {count}",
+          "exclude": "Exclude",
+          "exclude_title": "Exclude: {name}",
+          "keep": "Keep the approved pay",
+          "keep_title": "Keep the approved pay: {name}",
+          "release": "Release the ready row | Release {count} ready rows",
+          "state": "Landing",
+          "worklist": "Rows to resolve"
+        },
+        "landing_states": {
+          "awaiting_acceptance": "Waiting for acceptance",
+          "excluded": "Excluded",
+          "failed": "Could not be authorised",
+          "landed": "Applied",
+          "pending": "Not decided",
+          "ready": "Ready to release",
+          "stale": "Basis changed",
+          "unchanged": "No change"
+        },
+        "launch": "Launch",
+        "letters": {
+          "delivered": "Delivered with the change",
+          "empty": {
+            "description": "A letter is generated for each changed row when its package is approved.",
+            "title": "No letters yet"
+          },
+          "waiting": "Delivered when the row is applied"
+        },
+        "list": {
+          "effective": "Effective date",
+          "empty": {
+            "description": "A review plans merit, promotion and adjustment increases with a budget, then lands them as approved Movements.",
+            "title": "No compensation reviews yet"
+          },
+          "name": "Review",
+          "new": "New review",
+          "participants": "People",
+          "period": "Period",
+          "state": "State"
+        },
+        "matrix_modes": {
+          "justify": "Justify outside the guideline",
+          "reference": "Reference only"
+        },
+        "meter": {
+          "committed": "Committed (applied)",
+          "no_budget": "No budget set",
+          "over": "Over budget",
+          "remaining": "Remaining",
+          "reserved": "Reserved (approved)"
+        },
+        "nav": {
+          "team_reviews": "Compensation reviews",
+          "team_reviews_description": "Plan the pay of your team in an open review."
+        },
+        "over_budget": {
+          "block": "Do not allow",
+          "require_exception_stage": "Add the budget authority to the approval",
+          "warn": "Warn only"
+        },
+        "package": {
+          "budget_exceeded": "Over budget",
+          "deciders_part": "Rows of its deciders",
+          "exceptions": "No exceptions | 1 exception | {count} exceptions",
+          "label": "Decision package: {entity}",
+          "max_increase": "Highest increase: {percent}%",
+          "none": "No package yet.",
+          "open_case": "Open the approval",
+          "promotions": "No promotions | 1 promotion | {count} promotions",
+          "rows": "No rows · revision {revision} | 1 row · revision {revision} | {count} rows · revision {revision}",
+          "submit": "Submit for approval",
+          "within_budget": "Within budget"
+        },
+        "package_states": {
+          "approved": "Approved",
+          "pending": "Waiting for a decision",
+          "rejected": "Rejected",
+          "returned": "Returned",
+          "withdrawn": "Withdrawn"
+        },
+        "population": {
+          "by_compensation": "Planned by compensation",
+          "count": "No people | 1 person | {count} people",
+          "eligible": "In the review",
+          "empty": {
+            "description": "Add a Legal Entity with people in force to see who would be in.",
+            "title": "Nobody in the review's Legal Entities"
+          },
+          "frozen": "Population",
+          "in": "Eligible",
+          "out": "Not eligible",
+          "proration": "Share of the period",
+          "summary": "{eligible} eligible; {hidden} outside your access are counted, not shown.",
+          "unit": "Planned in"
+        },
+        "privacy": {
+          "letters": "Compensation letters of applied review outcomes",
+          "planning": "Compensation review planning: population, proposals, budgets and decisions",
+          "requests": "Pay-review requests filed by managers"
+        },
+        "profiles": {
+          "compensation_planner": "Compensation planner"
+        },
+        "reasons": {
+          "ended": "Ends before the effective date",
+          "establishment": "Establishment",
+          "excluded": "Excluded by name",
+          "hired_after_cutoff": "Hired after the cut-off",
+          "included": "Included by name",
+          "kind": "Relationship kind",
+          "legal_entity": "Legal Entity",
+          "tenure": "Not enough tenure",
+          "unit": "Unit"
+        },
+        "request_reasons": {
+          "adjustment": "Adjustment",
+          "equity": "Pay equity",
+          "merit": "Merit",
+          "promotion": "Promotion",
+          "retention": "Retention"
+        },
+        "request_states": {
+          "converted": "Turned into a pay change",
+          "declined": "Declined",
+          "requested": "Requested"
+        },
+        "request_type": "Compensation review decision package",
+        "requests": {
+          "amount": "New monthly base pay",
+          "convert": "Start a pay change",
+          "convert_title": "Pay change: {name}",
+          "decline": "Decline",
+          "decline_title": "Decline the request: {name}",
+          "desired": "Desired date",
+          "effective_date": "Effective date",
+          "empty": {
+            "description": "Managers ask here for a report's pay to be reviewed, with a reason and never an amount.",
+            "title": "No pay-review requests"
+          },
+          "filter_all": "All",
+          "filter_open": "Open",
+          "reason": "Reason",
+          "state": "State"
+        },
+        "rows_empty": {
+          "description": "The rows appear when the review is launched.",
+          "title": "Nobody in this review"
+        },
+        "sheet_states": {
+          "accepted": "Accepted",
+          "open": "Open",
+          "returned": "Returned",
+          "submitted": "Submitted"
+        },
+        "signal_sources": {
+          "none": "No signal",
+          "performance": "Released performance results",
+          "planning_band": "Band entered for this review"
+        },
+        "stages": {
+          "budget_authority": "Budget authority",
+          "specialist": "Compensation specialist"
+        },
+        "start_calibration": "Start calibration",
+        "states": {
+          "approved": "Approved",
+          "calibration": "Calibration",
+          "cancelled": "Cancelled",
+          "closed": "Closed",
+          "draft": "Draft",
+          "in_approval": "In approval",
+          "planning": "Planning"
+        },
+        "tabs": {
+          "budget": "Planners and budget",
+          "calibration": "Calibration",
+          "landing": "Landing",
+          "letters": "Letters",
+          "packages": "Packages",
+          "population": "Population",
+          "setup": "Setup"
+        },
+        "team": {
+          "effective": "Effective {date}",
+          "empty": {
+            "description": "When compensation launches a review with a budget unit you plan, it appears here.",
+            "title": "You plan in no open review"
+          }
+        },
+        "worksheet": {
+          "budget_effect": "Budget effect",
+          "caption": "Worksheet",
+          "cell": "{min}% – {target}% – {max}%",
+          "communicate": "Mark communicated",
+          "component_of": "{component}, % for {name}",
+          "current": "Current pay",
+          "desktop_only": "Open on a larger screen to plan.",
+          "empty": {
+            "description": "Rows appear here for the people of the units you plan.",
+            "title": "Nobody to plan in this review"
+          },
+          "flags": "Flags",
+          "goals": "Goals measured: {measured} of {total}",
+          "guideline": "Guideline",
+          "increase": "+{percent}%",
+          "intro": "Propose a percent per component; the new pay, the budget effect and the flags follow. Enter saves a row, Escape puts it back. Your own row is planned above you.",
+          "justification": "Justification",
+          "justification_of": "Justification for {name}",
+          "new_pay": "New pay",
+          "percent_format": "Type a percent such as 3 or 3.5.",
+          "person": "Person",
+          "planner": "Planner: {name}",
+          "pool": "Budget: {unit} ({currency})",
+          "position": "Range position {position}%",
+          "return_note": "What to change",
+          "return_sheet": "Return",
+          "return_title": "Return the sheet: {unit}",
+          "returned_note": "Returned: {note}",
+          "rolled": "With the units below: {proposed} of {authorised}",
+          "routed_upward": "Planned by the planner above",
+          "row_count": "No rows | 1 row | {count} rows",
+          "save": "Save",
+          "sheets": "Planner sheets",
+          "submit_sheet": "Submit sheet",
+          "to_communicate": "Outcomes to communicate"
+        }
+      }
+    }
+  }
+}

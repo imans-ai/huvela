@@ -1,0 +1,36 @@
+{
+  "huvela": { "insights": { "catalogue": {
+    "intro": "Consulta cómo se calcula cada métrica, qué datos utiliza y cómo ha cambiado su definición.",
+    "metric": "Métrica",
+    "formula": "Fórmula",
+    "changelog": "Historial de cambios",
+    "version": "Versión {version}",
+    "owner": "Responsable",
+    "sources": "Fuentes de datos",
+    "tier": "Nivel de divulgación",
+    "tiers": { "open": "Abierto", "sensitive": "Sensible" },
+    "initial_definition": "Definición inicial de la métrica de fuerza laboral.",
+    "separation_class": "Clase de baja",
+    "separation_unavailable": "Las clases de baja requieren acceso a toda la organización.",
+    "span_size": "Número de subordinados directos",
+    "fte_exclusions": "Se excluyen los contratos sin un equivalente registrado; no se estima su valor.",
+    "metrics": {
+      "headcount": { "title": "Plantilla", "formula": "Relaciones activas que cuentan en la plantilla, incluidas las personas de baja temporal." },
+      "workforce": { "title": "Fuerza laboral", "formula": "Todas las relaciones activas, por tipo de relación." },
+      "persons": { "title": "Personas", "formula": "Personas distintas con al menos una relación activa." },
+      "fte": { "title": "Equivalentes a tiempo completo", "formula": "Suma de los equivalentes a tiempo completo registrados en los contratos de la plantilla." },
+      "average_headcount": { "title": "Plantilla media", "formula": "Días de relación que cuentan en la plantilla divididos por los días naturales del período." },
+      "hires": { "title": "Altas", "formula": "Inicios confirmados, incluidas las recontrataciones y excluidos los traslados, sucesiones y conversiones." },
+      "exits": { "title": "Bajas definitivas", "formula": "Últimos días activos de las relaciones de la plantilla, excluidos los traslados, sucesiones y conversiones." },
+      "turnover_rate": { "title": "Tasa de rotación", "formula": "Bajas divididas por la plantilla media del mismo período, multiplicadas por 100." },
+      "transfers_out": { "title": "Traslados de salida", "formula": "Últimos días activos de las relaciones que finalizan por un traslado dentro del grupo." },
+      "transfers_in": { "title": "Traslados de entrada", "formula": "Primeros días activos de las relaciones que comienzan por un traslado dentro del grupo." },
+      "new_hire_retention_90d": { "title": "Retención a los 90 días", "formula": "Proporción de altas activas sin interrupción hasta el día 90, incluso mediante una relación sucesora. Se excluyen los grupos que aún están en observación." },
+      "new_hire_retention_12m": { "title": "Retención a los 12 meses", "formula": "Proporción de altas activas sin interrupción hasta el primer aniversario, incluso mediante una relación sucesora. Se excluyen los grupos que aún están en observación." },
+      "span_of_control": { "title": "Amplitud de supervisión", "formula": "Mediana de subordinados directos activos entre responsables con al menos uno, considerando la supervisión interina cuando corresponda." },
+      "management_layers": { "title": "Niveles de gestión", "formula": "Número de relaciones en la línea jerárquica activa más larga dentro del ámbito." },
+      "internal_mobility_rate": { "title": "Tasa de movilidad interna", "formula": "Cambios de puesto y traslados que cumplen los criterios divididos por la plantilla media, multiplicados por 100. Los traslados dentro del grupo cuentan en el ámbito de la organización." },
+      "promotion_rate": { "title": "Tasa de ascensos", "formula": "Ascensos aplicados divididos por la plantilla media, multiplicados por 100." }
+    }
+  } } }
+}

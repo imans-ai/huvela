@@ -1,0 +1,146 @@
+{
+  "huvela": {
+    "pay": {
+      "recurring": {
+        "group": "Elementos recorrentes",
+        "privacy": {
+          "recurring": "Elementos recorrentes de pagamento e descontos de uma relação de emprego"
+        },
+        "kinds": {
+          "fixed_amount": "Valor fixo",
+          "rate_of_base": "Percentual do salário-base",
+          "quantity_times_unit": "Quantidade × valor unitário",
+          "table_lookup": "Tabela do pacote do país"
+        },
+        "element_kinds": {
+          "earning": "Provento",
+          "deduction": "Desconto",
+          "informative": "Informativo",
+          "employer_charge": "Encargo do empregador"
+        },
+        "origins": {
+          "movement": "Movimentação (contratual)",
+          "manual": "Lançamento manual",
+          "enrolment": "Adesão a benefício",
+          "collective_clause": "Cláusula coletiva",
+          "court_order": "Ordem judicial",
+          "government_instruction": "Instrução governamental"
+        },
+        "statuses": {
+          "active": "Em vigor",
+          "scheduled": "Agendado",
+          "ended": "Encerrado"
+        },
+        "terms": {
+          "rate_of_base": "{percent} % do salário-base",
+          "quantity_times_unit": "{quantity} × {value}",
+          "table_lookup": "Tabela: {parameter}"
+        },
+        "fields": {
+          "person": "Pessoa",
+          "element": "Rubrica",
+          "origin": "Origem",
+          "kind": "Forma de cálculo",
+          "amount": "Valor",
+          "amount_help": "Na moeda da empresa, com ponto ou vírgula para os centavos.",
+          "percent": "Percentual",
+          "percent_help": "Sobre o salário-base; 40 para 40 %.",
+          "quantity": "Quantidade",
+          "unit_value": "Valor unitário",
+          "parameter": "Parâmetro da tabela",
+          "parameter_help": "O código do parâmetro que o pacote do país resolve.",
+          "authorisation": "Autorização de desconto",
+          "decision_ref": "Decisão que executa",
+          "decision_ref_help": "O número do processo, a adesão, a cláusula ou o relatório do governo.",
+          "from": "A partir de",
+          "ends_from": "Último dia",
+          "reason": "Motivo"
+        },
+        "step": {
+          "intro": "O conjunto completo de elementos contratuais depois desta movimentação. Um elemento retirado da lista termina na data da movimentação; um elemento novo começa nela.",
+          "none": "Nenhum elemento contratual.",
+          "add_label": "Adicionar rubrica",
+          "add_placeholder": "Escolha uma rubrica",
+          "add": "Adicionar",
+          "remove": "Retirar",
+          "remove_named": "Retirar: {name}",
+          "unknown_element": "Rubrica indisponível"
+        },
+        "list": {
+          "intro": "Os elementos recorrentes de cada relação de emprego: os contratuais mudam por movimentação; os demais por um lançamento com a decisão que executam.",
+          "filter": "Mostrar",
+          "filter_active": "Em vigor e agendados",
+          "filter_ended": "Encerrados",
+          "person": "Pessoa",
+          "element": "Rubrica",
+          "terms": "Termos",
+          "terms_hidden": "Fora do alcance do seu acesso",
+          "origin": "Origem",
+          "period": "Período",
+          "period_open": "Desde {from}",
+          "period_closed": "{from} a {to}",
+          "status": "Situação",
+          "empty_title": "Nenhum elemento recorrente",
+          "empty_description": "Os elementos aparecem aqui quando uma admissão ou movimentação os traz, ou quando você inicia um lançamento."
+        },
+        "start": {
+          "open": "Iniciar elemento",
+          "title": "Iniciar elemento recorrente",
+          "intro": "Um lançamento que executa uma decisão: um desconto precisa de uma autorização de desconto ativa da mesma pessoa, com base legal compatível.",
+          "element_help": "Somente rubricas lançadas por comando; as contratuais mudam por movimentação.",
+          "authorisation_help": "As autorizações ativas da pessoa escolhida.",
+          "no_authorisation": "Nenhuma",
+          "submit": "Iniciar"
+        },
+        "change": {
+          "open": "Alterar",
+          "open_named": "Alterar: {name}",
+          "title": "Alterar elemento recorrente",
+          "intro": "{name} · {person}. Os dias anteriores mantêm os termos atuais.",
+          "submit": "Salvar alteração"
+        },
+        "end": {
+          "open": "Encerrar",
+          "open_named": "Encerrar: {name}",
+          "title": "Encerrar elemento recorrente",
+          "intro": "{name} · {person}. O elemento deixa de ser pago ou descontado depois do último dia.",
+          "submit": "Encerrar"
+        },
+        "records": {
+          "empty_title": "Nenhum registro de pagamento",
+          "empty_description": "Elementos recorrentes, autorizações de desconto e a conta de pagamento aparecem aqui."
+        },
+        "mine": {
+          "title": "Meus elementos recorrentes",
+          "description": "O que é pago ou descontado todo mês, de onde vem e desde quando."
+        },
+        "errors": {
+          "authorisation_inactive": "A autorização de desconto não está ativa nessa data.",
+          "authorisation_not_for_earning": "Um provento não se apoia em autorização de desconto.",
+          "authorisation_other": "A autorização é de outra relação de emprego.",
+          "authorisation_required": "Um desconto precisa de uma autorização de desconto ativa.",
+          "decision_required": "Informe a decisão que este lançamento executa.",
+          "element_archived": "Esta rubrica está arquivada.",
+          "movement_channel": "Esta rubrica é contratual: ela muda por movimentação.",
+          "command_channel": "Esta rubrica muda por lançamento, não por movimentação.",
+          "nothing_changes": "Os termos informados são iguais aos atuais.",
+          "not_in_force": "O elemento não está em vigor nessa data.",
+          "not_recurring": "Esta rubrica é eventual, não recorrente.",
+          "origin": "Escolha a origem do lançamento.",
+          "origin_basis_mismatch": "A origem não corresponde à base legal da autorização.",
+          "reason_required": "Informe o motivo.",
+          "elements": "Informe a lista de elementos.",
+          "element_twice": "Esta rubrica já está na lista.",
+          "element_unknown": "Rubrica desconhecida.",
+          "calculation_kind": "Escolha a forma de cálculo.",
+          "calculation_not_allowed": "Esta rubrica não admite essa forma de cálculo.",
+          "amount": "Informe um valor maior que zero.",
+          "rate": "Informe um percentual entre 0 e 100.",
+          "quantity": "Informe a quantidade.",
+          "unit_value": "Informe o valor unitário.",
+          "parameter": "Informe o código do parâmetro."
+        }
+      }
+    }
+  }
+}

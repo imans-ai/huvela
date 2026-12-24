@@ -1,0 +1,29 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "requirements": {
+            "types": {
+              "identity_document": "Documento de identidade",
+              "proof_of_address": "Comprovante de endereço",
+              "education_certificate": "Certificado de escolaridade",
+              "work_permit": "Autorização de trabalho",
+              "employment_contract": "Contrato de trabalho",
+              "contract_amendment": "Aditivo contratual",
+              "internship_agreement": "Termo de compromisso de estágio",
+              "service_contract": "Contrato de prestação de serviços"
+            },
+            "fields": {
+              "legal_name": "Nome civil",
+              "start_date": "Data de início"
+            }
+          },
+          "notes": {
+            "requirements_records_only": "As exigências de documentos usam aqui as regras gerais do Huvela: nada legal é verificado."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "payroll": {
+          "datasets": {
+            "payment_deadlines": "Plazos legales de pago de la nómina (salario, 13.º salario, vacaciones, rescisión)",
+            "payment_deadlines_incomplete": "No está confirmado si los plazos del 13.º salario, las vacaciones y la rescisión se mueven cuando caen en un día no hábil: esos plazos se muestran como no confirmados y no se calcula ninguna fecha para ellos."
+          },
+          "run_kinds": {
+            "advance": "Anticipo",
+            "profit_sharing": "Participación en beneficios (PLR)",
+            "regular": "Mensual (competência)",
+            "supplementary": "Complementaria",
+            "termination": "Rescisión",
+            "thirteenth_first": "13.º salario, 1.ª cuota",
+            "thirteenth_second": "13.º salario, 2.ª cuota",
+            "vacation": "Vacaciones"
+          }
+        }
+      }
+    }
+  }
+}

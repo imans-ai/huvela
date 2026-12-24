@@ -1,0 +1,188 @@
+{
+  "huvela": {
+    "structure": {
+      "permissions": {
+        "view": "Ver a estrutura do empregador",
+        "manage": "Gerenciar a estrutura do empregador"
+      },
+      "nav": {
+        "legal_entities": "Empresas",
+        "legal_entities_description": "Os empregadores da sua organização, cada um com seu país e seu identificador fiscal.",
+        "establishments": "Estabelecimentos",
+        "establishments_description": "As unidades registradas de cada empresa, com endereço e fuso horário.",
+        "work_locations": "Locais de trabalho",
+        "work_locations_description": "Onde o trabalho acontece de fato, inclusive remoto."
+      },
+      "ports": {
+        "employer_attributes": "Atributos do país para empresas e estabelecimentos"
+      },
+      "privacy": {
+        "employer": "Identificar o empregador, que pode ser pessoa física, nos registros trabalhistas, fiscais e previdenciários."
+      },
+      "errors": {
+        "duplicate_tax_id": "Já existe uma empresa com este identificador fiscal.",
+        "duplicate_registration_number": "Esta empresa já tem um estabelecimento com este número de inscrição.",
+        "head_office_taken": "Esta empresa já tem uma matriz. Altere aquela primeiro.",
+        "nothing_changed": "Nada foi alterado.",
+        "already_deactivated": "Este registro já está desativado.",
+        "has_active_establishments": "Desative primeiro os estabelecimentos desta empresa.",
+        "has_active_work_locations": "Desative primeiro os locais de trabalho deste estabelecimento.",
+        "before_opening": "Esta data é anterior à abertura do estabelecimento ({openedOn}).",
+        "legal_entity_inactive": "Esta empresa não está em uso nessa data.",
+        "establishment_inactive": "Este estabelecimento não está em uso nessa data.",
+        "work_location_inactive": "Este local de trabalho não está em uso nessa data.",
+        "establishment_of_another_legal_entity": "Este estabelecimento pertence a outra empresa.",
+        "work_location_of_another_establishment": "Este local de trabalho pertence a outro estabelecimento.",
+        "not_in_force": "O vínculo não está vigente em {date}.",
+        "already_set_up": "A empresa já está configurada. Adicione outras empresas em Configurações.",
+        "required": "Preencha este campo.",
+        "currency": "Use o código de moeda de três letras, como BRL ou EUR.",
+        "country": "Use o código de país de duas letras, como BR ou PT.",
+        "pack_data_unsupported": "O pacote deste país não aceita atributos adicionais.",
+        "pack_data_invalid": "Os atributos do país não são válidos."
+      },
+      "work_location_kinds": {
+        "office": "Escritório",
+        "plant": "Fábrica",
+        "warehouse": "Armazém",
+        "store": "Loja",
+        "site": "Obra ou projeto",
+        "remote": "Remoto"
+      },
+      "fields": {
+        "country": "País",
+        "country_help": "Código de duas letras, como BR ou PT.",
+        "tax_id_kind": "Tipo de identificador",
+        "tax_id": "Identificador fiscal",
+        "legal_name": "Razão social",
+        "trade_name": "Nome fantasia",
+        "currency": "Moeda",
+        "currency_help": "Código de três letras, como BRL ou EUR.",
+        "time_zone": "Fuso horário",
+        "time_zone_help": "Usado quando o estabelecimento ou o local de trabalho não informa outro.",
+        "establishment_time_zone_help": "Deixe em branco para usar o fuso horário da empresa.",
+        "work_location_time_zone_help": "Deixe em branco para usar o fuso horário do estabelecimento.",
+        "optional": "Opcional",
+        "legal_entity": "Empresa",
+        "establishment": "Estabelecimento",
+        "registration_kind": "Tipo de inscrição",
+        "registration_number": "Número de inscrição",
+        "head_office": "Matriz",
+        "head_office_help": "Uma empresa tem uma única matriz.",
+        "name": "Nome",
+        "kind": "Tipo",
+        "status": "Situação",
+        "subdivision": "Estado ou região",
+        "subdivision_help": "O código usado no país, como SP.",
+        "municipality_code": "Código do município",
+        "opened_on": "Aberto em",
+        "opened_on_help": "O primeiro dia em que existiu. Hoje, se ficar em branco.",
+        "effective_from": "Vigente a partir de",
+        "effective_from_help": "Os novos valores valem a partir deste dia; datas anteriores mantêm os antigos. Hoje, se ficar em branco.",
+        "address": "Endereço",
+        "street": "Logradouro",
+        "number": "Número",
+        "complement": "Complemento",
+        "district": "Bairro",
+        "city": "Cidade",
+        "postal_code": "CEP"
+      },
+      "form": {
+        "create": "Criar",
+        "save": "Salvar"
+      },
+      "list": {
+        "show_inactive": "Mostrar inativos",
+        "active": "Em uso",
+        "inactive": "Inativo",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "deactivate": "Desativar",
+        "deactivate_named": "Desativar {name}",
+        "menu": "Ações de {name}",
+        "clear_filters": "Limpar filtros",
+        "filters_title": "Filtros"
+      },
+      "deactivate": {
+        "title": "Desativar {name}?",
+        "description": {
+          "legal-entities": "A partir de hoje ela não pode mais ser escolhida em novos registros. O histórico é mantido.",
+          "establishments": "A partir de hoje ele não pode mais ser escolhido em novos registros. O histórico é mantido.",
+          "work-locations": "A partir de hoje ele não pode mais ser escolhido em novos registros. O histórico é mantido."
+        },
+        "confirm": "Desativar",
+        "done": "{name} foi desativado."
+      },
+      "legal_entities": {
+        "new": "Nova empresa",
+        "empty": {
+          "title": "Nenhuma empresa ainda",
+          "description": "Comece pela sua empresa: algumas respostas criam a empresa e a matriz.",
+          "description_view": "Um proprietário da organização configura a empresa aqui.",
+          "action": "Configurar a empresa"
+        },
+        "form": {
+          "create_title": "Nova empresa",
+          "edit_title": "Editar empresa",
+          "intro": "O empregador como registrado na Receita. O identificador fiscal é verificado pelas regras do país."
+        },
+        "search": "Buscar por nome ou CNPJ"
+      },
+      "establishments": {
+        "new": "Novo estabelecimento",
+        "empty": {
+          "title": "Nenhum estabelecimento ainda",
+          "description": "Cada empresa tem pelo menos a matriz. Adicione aqui as outras unidades registradas."
+        },
+        "form": {
+          "create_title": "Novo estabelecimento",
+          "edit_title": "Editar estabelecimento",
+          "create_intro": "Uma unidade registrada da empresa, com número de inscrição próprio.",
+          "edit_intro": "As alterações valem a partir da data escolhida; datas passadas mantêm os valores que tinham.",
+          "registration": "Número de inscrição {number}"
+        },
+        "search": "Buscar por nome, cidade ou inscrição"
+      },
+      "work_locations": {
+        "new": "Novo local de trabalho",
+        "empty": {
+          "title": "Nenhum local de trabalho ainda",
+          "description": "Locais de trabalho são opcionais. Adicione-os quando o trabalho acontecer em outro lugar que não o próprio estabelecimento."
+        },
+        "form": {
+          "create_title": "Novo local de trabalho",
+          "edit_title": "Editar local de trabalho",
+          "intro": "Onde o trabalho acontece de fato. Fuso horário e região próprios, quando informados, prevalecem sobre os do estabelecimento.",
+          "no_establishment": "Sem estabelecimento"
+        },
+        "search": "Buscar por nome, estabelecimento ou cidade"
+      },
+      "first_run": {
+        "title": "Configure sua empresa",
+        "intro": "Algumas respostas criam sua empresa e a matriz. Você pode adicionar outras empresas e estabelecimentos depois.",
+        "company": {
+          "title": "Empresa",
+          "description": "O empregador como registrado na Receita."
+        },
+        "site": {
+          "title": "Matriz",
+          "description": "Onde a empresa está registrada. O que ficar em branco recebe os dados da empresa.",
+          "registration_help": "Deixe em branco para usar o identificador fiscal da empresa."
+        },
+        "submit": "Criar empresa",
+        "done": {
+          "title": "Sua empresa está configurada",
+          "description": "Adicione outras empresas, estabelecimentos e locais de trabalho em Configurações.",
+          "action": "Abrir empresas"
+        }
+      },
+      "home": {
+        "first_run": {
+          "title": "Configure sua empresa",
+          "description": "O Huvela precisa saber quem é o empregador antes de tudo. Leva um minuto.",
+          "action": "Começar"
+        }
+      }
+    }
+  }
+}

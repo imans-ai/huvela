@@ -1,0 +1,37 @@
+{
+  "huvela": { "intranet": { "events": {
+    "month": "Month", "agenda": "Agenda", "previous": "Previous month", "next": "Next month",
+    "empty": "No events in this view", "more": "+{count} more", "company": "Company Space",
+    "create": "Publish an event", "edit": "Edit event", "save": "Save", "space": "Space", "title": "Title", "description": "Description",
+    "all_day": "All day", "zone": "Event time zone (IANA)", "start": "Start", "end": "End", "end_exclusive": "First day after the event",
+    "place": "Place", "link": "Event link", "your_time": "Your local time", "download": "Download calendar file",
+    "off_hours": "Optional, outside working hours", "capacity": "Capacity", "photography": "Photography notice", "no_photo": "I prefer not to be photographed",
+    "rsvp_label": "Responses", "repeat": "Repeat", "until": "Final date", "scope_label": "Apply to", "private_name": "Name unavailable",
+    "going_count": "{count} going", "waiting_count": "{count} on the waiting list",
+    "back": "Go back", "cancel": "Cancel event", "cancel_prompt": "People going or waiting will be notified. The event stays visible as cancelled.",
+    "postpone": "Postpone event", "hold": "Mark as held",
+    "status": { "scheduled": "Scheduled", "cancelled": "Cancelled", "postponed": "Postponed", "held": "Held" },
+    "response": { "invited": "Invited", "going": "Going", "not_going": "Not going", "waitlisted": "On the waiting list", "cancelled": "Cancelled" },
+    "rsvp": { "none": "No responses", "open": "Open responses", "invite": "Invitation only" },
+    "frequency": { "once": "Once", "daily": "Daily", "weekly": "Weekly", "monthly": "Monthly" },
+    "scope": { "one": "This occurrence", "following": "This and following occurrences", "future": "All future occurrences" },
+    "layers": { "events": "Company and Space events", "holidays": "Public holidays", "celebrations": "Celebrations" },
+    "celebrations": { "birthday": "Birthday: {name}", "work_anniversary": "Work anniversary: {name}" },
+    "notifications": {
+      "event_invited": { "title": "Event invitation", "body": "Open the event to view your invitation." },
+      "event_reminder": { "title": "Event reminder", "body": "Open the event to check when it starts." },
+      "event_changed": { "title": "Event updated", "body": "Open the event to check its latest status." },
+      "waitlist_promoted": { "title": "A place opened up", "body": "Open the event to see your response." }
+    },
+    "privacy": "Voluntary participation in events. Organisers see individual responses; identifiable responses are kept for 90 days after the occurrence.",
+    "errors": {
+      "invalid_timing": "Set a future start and an end after it.", "series_limit": "A series can cover at most 52 occurrences and 12 months.",
+      "invalid_rsvp": "Choose a valid response mode.", "invalid_capacity": "Enter a positive whole capacity for an event with responses.",
+      "invalid_reminder": "Enter zero to 30 business days.", "location_required": "Enter a place or event link.", "invalid_link": "Enter a valid HTTPS link.",
+      "cannot_manage_event": "You cannot manage this event.", "space_fixed": "An event cannot move to another Space.", "too_many_people": "There are too many people on this event.",
+      "event_closed": "This occurrence can no longer be changed.", "fixed_participation": "An edit must preserve existing responses, organisers and invitations.",
+      "person_outside_space": "Invitees and organisers must be able to see the event.", "cannot_respond": "You cannot respond to this event.",
+      "no_photography_notice": "This event has no photography notice.", "event_not_ended": "Mark the event as held after it ends.", "invalid_window": "Choose a calendar window of up to 63 days."
+    }
+  } } }
+}

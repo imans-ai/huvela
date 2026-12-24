@@ -1,0 +1,141 @@
+{
+  "huvela": {
+    "devices": {
+      "permissions": {
+        "manage": "Cadastrar dispositivos compartilhados e entregar aos trabalhadores os códigos do PIN"
+      },
+      "nav": {
+        "devices": "Dispositivos",
+        "devices_description": "Quiosques e telas de avisos de cada estabelecimento, e os PINs dos trabalhadores."
+      },
+      "privacy": {
+        "worker_pin": "Identificar o trabalhador num quiosque compartilhado com um PIN, para o que o quiosque registra sobre o vínculo",
+        "identification": "Registrar cada tentativa de identificação num dispositivo compartilhado, para limitar tentativas e bloquear um PIN sob ataque"
+      },
+      "page": {
+        "description": "Dispositivos compartilhados de cada estabelecimento e os PINs que os trabalhadores usam no quiosque."
+      },
+      "kinds": {
+        "kiosk": "Quiosque",
+        "kiosk_description": "Um tablet compartilhado onde o trabalhador se identifica com um PIN.",
+        "notice_screen": "Tela de avisos",
+        "notice_screen_description": "Uma tela em área comum que mostra avisos e nunca pede PIN."
+      },
+      "states": {
+        "active": "Ativo",
+        "revoked": "Revogado",
+        "revoked_on": "Revogado em {date}"
+      },
+      "fields": {
+        "name": "Nome",
+        "establishment": "Estabelecimento",
+        "kind": "Tipo",
+        "capabilities": "O que pode fazer",
+        "credential": "Credencial",
+        "state": "Situação",
+        "reason": "Motivo"
+      },
+      "list": {
+        "title": "Dispositivos",
+        "description": "Um dispositivo não tem as permissões de nenhum usuário: faz apenas aquilo para o que foi cadastrado.",
+        "actions": "Ações",
+        "actions_of": "Ações: {name}",
+        "credential_line": "Termina em {hint} · emitida em {date}",
+        "include_revoked": "Mostrar dispositivos revogados",
+        "empty_title": "Nenhum dispositivo ainda",
+        "empty_description": "Cadastre um quiosque ou uma tela de avisos para um estabelecimento. A credencial aparece uma única vez, para ser instalada no dispositivo.",
+        "no_capability_title": "Ainda não há para que cadastrar um dispositivo",
+        "no_capability_description": "Um dispositivo é cadastrado para algo que uma área oferece nele, como registrar o ponto num quiosque. O primeiro chega com o quiosque do ponto."
+      },
+      "enrol": {
+        "title": "Cadastrar dispositivo",
+        "submit": "Cadastrar",
+        "intro": "O dispositivo recebe uma credencial própria, mostrada uma única vez depois do cadastro. Instale-a no dispositivo; ela não aparece de novo.",
+        "name_help": "Como as pessoas do estabelecimento o chamam, por exemplo \"Tablet da portaria\".",
+        "capabilities_help": "Apenas o que combina com o tipo escolhido.",
+        "identifies_worker": "O trabalhador se identifica com um PIN.",
+        "no_fitting_capability": "Ainda não há nada oferecido para este tipo de dispositivo."
+      },
+      "credential": {
+        "title": "Credencial: {name}",
+        "description": "Instale esta credencial no dispositivo agora. Ela aparece só desta vez; se for perdida, gere outra.",
+        "done": "Já instalei"
+      },
+      "rotate": {
+        "action": "Gerar nova credencial",
+        "title": "Gerar nova credencial? ({name})",
+        "description": "A credencial atual deixa de funcionar na hora. O dispositivo só volta a funcionar depois que a nova for instalada.",
+        "confirm": "Gerar"
+      },
+      "revoke": {
+        "action": "Revogar",
+        "title": "Revogar: {name}",
+        "intro": "O dispositivo deixa de funcionar na hora e de vez. Para usá-lo de novo, cadastre-o como um novo dispositivo.",
+        "submit": "Revogar"
+      },
+      "pins": {
+        "title": "PINs dos trabalhadores",
+        "description": "O trabalhador define o PIN no quiosque com um código de uso único que você entrega pessoalmente. Você nunca vê nem escolhe o PIN.",
+        "search": "Buscar trabalhador pelo nome",
+        "search_hint": "Digite pelo menos duas letras do nome do trabalhador.",
+        "empty_title": "Ninguém encontrado",
+        "empty_description": "Só aparecem os trabalhadores que o seu acesso cobre.",
+        "issue": "Entregar código",
+        "states": {
+          "none": "Sem PIN",
+          "code_issued": "Código entregue",
+          "code_expired": "Código vencido, não usado",
+          "active": "PIN definido",
+          "active_since": "PIN definido · {date}",
+          "code_issued_until": "Código entregue · válido até {date}"
+        },
+        "reset": {
+          "action": "Redefinir PIN",
+          "title": "Redefinir o PIN deste trabalhador?",
+          "description": "O PIN atual deixa de funcionar, todos os bloqueios são retirados e você recebe um novo código de uso único para entregar pessoalmente.",
+          "confirm": "Redefinir"
+        },
+        "issued": {
+          "title": "Código de uso único: {name}",
+          "description": "Leia ou anote o código para o trabalhador agora: ele aparece só desta vez. Válido até {date}.",
+          "done": "Já entreguei"
+        }
+      },
+      "refusals": {
+        "not_recognised": "Esta matrícula e este PIN não conferem. Confira e tente de novo.",
+        "pin_not_set": "Você ainda não tem PIN. Peça ao RH um código de uso único.",
+        "set_pin": "Defina primeiro o seu PIN, com o código de uso único que o RH entregou.",
+        "no_code": "Você não tem um código de uso único válido. Peça um novo ao RH.",
+        "locked": "Tentativas demais. Este PIN está bloqueado por enquanto.",
+        "device_busy": "Tentativas demais neste dispositivo. Ele volta a aceitar identificações em instantes."
+      },
+      "fallbacks": {
+        "another_device": "Use outro quiosque",
+        "browser": "Use o Huvela no navegador",
+        "hr_records": "Peça ao RH que registre por você",
+        "ask_hr_for_code": "Peça ao RH um código de uso único"
+      },
+      "errors": {
+        "name_required": "Dê um nome ao dispositivo.",
+        "name_too_long": "O nome é longo demais (no máximo 80 caracteres).",
+        "unknown_kind": "Escolha quiosque ou tela de avisos.",
+        "establishment_inactive": "Este estabelecimento não está em uso.",
+        "device_revoked": "Este dispositivo foi revogado.",
+        "reason_required": "Diga por que o dispositivo é revogado.",
+        "reason_too_long": "O motivo é longo demais (no máximo 500 caracteres).",
+        "no_replay": "Esta resposta traz um segredo mostrado uma única vez e não pode ser repetida. Tente de novo.",
+        "capability_missing": "Este dispositivo não foi cadastrado para isto.",
+        "no_capability": "Escolha pelo menos uma coisa que o dispositivo possa fazer.",
+        "unknown_capability": "Isto não é algo para o que um dispositivo possa ser cadastrado: {capability}.",
+        "capability_kind": "Isto não combina com este tipo de dispositivo: {capability}.",
+        "pin_active": "Este trabalhador já tem PIN. Redefina-o.",
+        "not_a_kiosk": "Só um quiosque cadastrado identifica um trabalhador.",
+        "identifier_required": "Digite a sua matrícula ou passe o crachá.",
+        "pin_format": "O PIN tem exatamente seis dígitos.",
+        "pin_repeated": "O PIN não pode ser um único dígito repetido.",
+        "pin_sequence": "O PIN não pode ser uma sequência, como 123456.",
+        "pin_matches_code": "O PIN não pode ser a sua matrícula."
+      }
+    }
+  }
+}

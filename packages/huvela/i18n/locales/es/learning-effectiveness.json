@@ -1,0 +1,8 @@
+{
+  "huvela": { "learningEffectiveness": {
+    "title": "Eficacia de la formación", "choose": "Elegir una formación", "empty": "Todavía no hay datos de formación", "enrolled": "Inscripciones", "completed": "Finalizaciones", "noShow": "Ausencias", "minutes": "Minutos de formación",
+    "reaction": "Valoraciones anónimas", "usefulness": "Utilidad", "close": "Cerrar la recogida de valoraciones", "confirmClose": "Esta versión no aceptará más respuestas. Los resultados solo se publicarán si hay suficientes respuestas.",
+    "application": "Seguimiento de la aplicación", "upcoming": "Próximos", "due": "Pendientes de iniciar", "opened": "Iniciados", "result": "Resultado previsto y nota de la persona responsable", "interpretation": "La finalización y las valoraciones de la formación no miden la competencia laboral ni demuestran un efecto en los resultados del negocio.",
+    "state": { "hidden": "Solo la persona responsable del programa y los instructores pueden ver las valoraciones", "not_opened": "Sin iniciar", "collecting": "En recogida", "suppressed": "No hay suficientes respuestas para mostrar los resultados", "released": "Publicada" }
+  } }
+}

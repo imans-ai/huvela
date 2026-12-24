@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "pay": {
+      "tax": {
+        "privacy": {
+          "tax": "Tax profiles and pay declarations of an employment relationship"
+        },
+        "ports": {
+          "records": "The country's tax and employer records"
+        },
+        "errors": {
+          "declaration_kind": "The country pack does not describe this declaration.",
+          "declared_in_future": "The declaration date cannot be after today.",
+          "records_only": "This country types none of this data: nothing to enter.",
+          "required": "Required field.",
+          "boolean": "Choose yes or no.",
+          "code": "Choose one of the codes.",
+          "digits": "Enter digits only, as many as required.",
+          "decimal": "Enter a number within the limits.",
+          "year": "Enter the year with 4 digits.",
+          "text": "Text empty or too long."
+        }
+      }
+    }
+  }
+}

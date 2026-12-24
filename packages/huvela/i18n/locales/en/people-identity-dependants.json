@@ -1,0 +1,179 @@
+{
+  "huvela": {
+    "people": {
+      "identity_dependants": {
+        "tab": "Dependants",
+        "worklists": {
+          "evidence_due": "Dependant evidence due",
+          "disposal": "Dependants proposed for disposal"
+        },
+        "privacy": {
+          "dependants": "Keep the dependants a person declares and the purposes each one counts for (income tax, family allowance, health plan), with their evidence, for as long as the purpose needs them."
+        },
+        "purposes": {
+          "demo_school_support": "School support (demonstration)",
+          "unknown": "Purpose no longer offered",
+          "fields": {
+            "school_year": "School year"
+          }
+        },
+        "relations": {
+          "other": "Other"
+        },
+        "approvals": {
+          "stage_hr": "HR",
+          "dependant_proposal": "Dependant proposed by the employee",
+          "designation_proposal": "Dependant purpose proposed by the employee"
+        },
+        "warnings": {
+          "exclusive_purpose_claimed": "Saved, but this dependant is already claimed for this purpose by someone else in the same period. | Saved, but this dependant is already claimed for this purpose by someone else in the same period. | Saved, but this dependant is already claimed for this purpose by {count} other people in the same period."
+        },
+        "states": {
+          "proposed": "Waiting for HR",
+          "returned": "Returned to you",
+          "active": "In force",
+          "rejected": "Refused",
+          "withdrawn": "Withdrawn",
+          "cancelled": "Cancelled"
+        },
+        "validity": {
+          "not_yet": "Not started",
+          "in_force": "In force",
+          "ended": "Ended"
+        },
+        "evidence": {
+          "held": "Evidence held",
+          "held_renewal": "Evidence held, renewal due {date}",
+          "due_soon": "Evidence due {date}",
+          "overdue": "Evidence overdue since {date}",
+          "none_owed": "No evidence owed"
+        },
+        "form": {
+          "add_title": "Add a dependant",
+          "edit_title": "Change the dependant",
+          "propose_title": "Propose a dependant",
+          "resend_title": "Send the dependant again",
+          "propose_submit": "Send to HR",
+          "save": "Save",
+          "propose_intro": "HR checks what you send before it counts. Give only what is asked.",
+          "add_intro": "Recorded at once. Ask only for what a purpose needs, especially about children.",
+          "scope_relationship": "{entity} · registration {number}",
+          "scope_relationship_unnumbered": "{entity} · relationship being drafted",
+          "scope_entity": "{entity} · the whole company"
+        },
+        "fields": {
+          "name": "Full name",
+          "birth_date": "Birth date",
+          "relation": "Relation to the person",
+          "identifier": "Identifier (optional)",
+          "identifier_help": "Only when a purpose needs it, such as a tax number for income tax.",
+          "issuing_country": "Issuing country",
+          "scheme": "Identifier type",
+          "identifier_value": "Number",
+          "purpose": "Purpose",
+          "scope": "Counts for",
+          "scope_help": "The employment relationship or the company this purpose applies to.",
+          "valid_from": "From",
+          "valid_to": "Until (optional)",
+          "last_day": "Last day",
+          "reason": "Reason"
+        },
+        "designations": {
+          "propose_title": "Propose a purpose",
+          "add_title": "Add a purpose",
+          "intro": "What {name} counts for, from when and until when.",
+          "evidence_note": "This purpose asks for evidence. Upload it in your documents; HR attaches it here.",
+          "period": "{from} to {to}",
+          "since": "Since {from}",
+          "propose": "Propose a purpose",
+          "add": "Add a purpose",
+          "add_named": "Add a purpose for {name}",
+          "list_named": "Purposes of {name}",
+          "edit": "Change",
+          "edit_named": "Change {purpose}",
+          "end": "End",
+          "end_named": "End {purpose}",
+          "cancel": "Cancel",
+          "cancel_named": "Cancel {purpose}",
+          "withdraw_named": "Withdraw {purpose}"
+        },
+        "list": {
+          "title": "Dependants",
+          "description": "The people recorded under this person and the purposes each one counts for.",
+          "description_self": "The people you declared and what they count for. HR checks every change you propose.",
+          "add": "Add a dependant",
+          "propose": "Propose a dependant",
+          "edit": "Change",
+          "edit_named": "Change {name}",
+          "resend": "Correct and send again",
+          "withdraw": "Withdraw",
+          "withdraw_named": "Withdraw the proposal for {name}",
+          "dispose": "Dispose",
+          "dispose_named": "Dispose of the record of {name}",
+          "minor": "Minor",
+          "disposal_proposed": "No purpose for 90 days: proposed for disposal",
+          "no_birth_date": "Birth date not given",
+          "empty": {
+            "title": "No dependants recorded",
+            "description": "Add a dependant when a purpose needs one, such as a health plan.",
+            "description_self": "Propose a dependant when you need one for a benefit or a deduction; HR checks it.",
+            "description_view": "Nothing recorded for this person."
+          }
+        },
+        "actions": {
+          "end_title": "End the purpose",
+          "end_submit": "End",
+          "end_intro": "The purpose stops counting after the last day. Its history is kept.",
+          "cancel_title": "Cancel the purpose",
+          "cancel_submit": "Cancel the purpose",
+          "cancel_intro": "For a purpose recorded by mistake. It is kept in the trail with the reason.",
+          "dispose_title": "Dispose of the dependant",
+          "dispose_submit": "Dispose",
+          "dispose_intro": "The dependant has had no purpose for 90 days. Their data is deleted; the trail keeps the reason.",
+          "withdraw_dependant_title": "Withdraw the proposal",
+          "withdraw_dependant_submit": "Withdraw",
+          "withdraw_dependant_intro": "HR will no longer see this proposal.",
+          "withdraw_designation_title": "Withdraw the proposal",
+          "withdraw_designation_submit": "Withdraw",
+          "withdraw_designation_intro": "HR will no longer see this proposal."
+        },
+        "errors": {
+          "name_required": "Enter the dependant's full name.",
+          "birth_date_future": "The birth date cannot be in the future.",
+          "unknown_relation": "Choose a relation from the list.",
+          "issuing_country": "Choose the issuing country.",
+          "unknown_scheme": "Choose an identifier type of that country.",
+          "identifier_check_digits": "The check digits do not match.",
+          "identifier_format": "The number is not in the expected format.",
+          "linked_to_self": "A person cannot be their own dependant.",
+          "dependant_of_another_person": "This dependant belongs to someone else.",
+          "not_linked": "Your user is not linked to a person yet. Ask HR to link it.",
+          "not_a_proposal": "This proposal is no longer waiting.",
+          "reason_required": "Give a reason.",
+          "not_proposed_for_disposal": "This dependant is not proposed for disposal.",
+          "unknown_purpose": "Choose a purpose from the list.",
+          "relation_not_allowed": "This purpose does not accept that relation.",
+          "validity_order": "The end comes before the start.",
+          "unknown_relationship": "Choose one of the person's employment relationships.",
+          "no_relationship_in_entity": "The person has no relationship with that company.",
+          "purpose_field_unknown": "This purpose does not ask for that field.",
+          "purpose_field_required": "This purpose needs this field.",
+          "purpose_field_too_long": "Too long.",
+          "purpose_field_date": "Enter a date.",
+          "purpose_field_code": "Choose a value from the list.",
+          "purpose_minor_only": "This purpose is only for minors.",
+          "purpose_fields": "Check the purpose's fields.",
+          "exclusive_purpose_claimed": "Someone else already claims this dependant for this purpose.",
+          "evidence_not_found": "That document was not found among the person's documents.",
+          "evidence_type": "This purpose does not accept that kind of document.",
+          "dependant_not_active": "Decide the dependant first.",
+          "designation_of_another_dependant": "This purpose belongs to another dependant.",
+          "designation_closed": "This purpose was closed and cannot change.",
+          "designation_not_readable": "The purpose was saved but cannot be shown to you.",
+          "designation_not_active": "This purpose is not in force.",
+          "evidence_already_attached": "That document is already attached."
+        }
+      }
+    }
+  }
+}

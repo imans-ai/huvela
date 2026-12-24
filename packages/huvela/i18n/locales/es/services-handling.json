@@ -1,0 +1,9 @@
+{
+  "huvela": { "services": { "handling": {
+    "duplicate": "Se cerró una solicitud duplicada. Esta solicitud sigue en trámite.",
+    "opinion": "Solicitud de opinión",
+    "opinion_completed": "La persona completó la solicitud de opinión sin añadir una nota.",
+    "referred": "Remitimos esta solicitud al canal de ética.",
+    "waiting": "La solicitud {protocol} espera tu respuesta"
+  } } }
+}

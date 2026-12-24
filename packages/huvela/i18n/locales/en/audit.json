@@ -1,0 +1,10 @@
+{
+  "huvela": {
+    "audit": {
+      "privacy": {
+        "events": "Audit trail: who changed what, when and why, so that decisions can be explained and proven later.",
+        "access_log": "Access log: who read, downloaded or exported sensitive personal data, so that every such access can be accounted for."
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "huvela": {
+    "inbox": {
+      "nav": {
+        "inbox": "Pendências",
+        "inbox_description": "Aprovações, tarefas, aceites e outros trabalhos que esperam por você"
+      },
+      "kinds": {
+        "approval": "Aprovação",
+        "task": "Tarefa",
+        "acceptance": "Aceite",
+        "work": "A fazer",
+        "acknowledgement": "Aviso"
+      },
+      "party": {
+        "requester": "Pedido por {name}",
+        "subject": "Sobre {name}"
+      },
+      "on_behalf_of": "Em substituição a {name}",
+      "actions": {
+        "approval": "Decidir",
+        "task": "Abrir tarefa",
+        "acceptance": "Ler e aceitar",
+        "work": "Abrir",
+        "acknowledgement": "Marcar como visto",
+        "open": "Abrir",
+        "named": "{action}: {name}"
+      },
+      "due": {
+        "none": "Sem prazo",
+        "on": "Prazo: {date}",
+        "overdue_since": "Prazo vencido: {date}"
+      },
+      "filters": {
+        "label": "Mostrar",
+        "all": "Tudo ({count})",
+        "approval": "Aprovações ({count})",
+        "task": "Tarefas ({count})",
+        "acceptance": "Aceites ({count})",
+        "work": "A fazer ({count})",
+        "acknowledgement": "Avisos ({count})",
+        "any": "Tudo"
+      },
+      "page": {
+        "empty": {
+          "title": "Nada esperando por você",
+          "description": "Aprovações que pedirem a sua decisão, tarefas atribuídas a você, documentos que precisem do seu aceite e avisos para você ver aparecerão aqui."
+        },
+        "waiting": "Nenhum item esperando | 1 item esperando | {count} itens esperando",
+        "no_kind": "Nada deste tipo esperando por você.",
+        "pages": "Páginas",
+        "previous": "Anteriores",
+        "next": "Próximos",
+        "unavailable": {
+          "title": "Alguns itens não puderam ser carregados",
+          "description": "Parte do que espera por você está faltando nesta lista agora. O restante está aqui; tente de novo em alguns minutos."
+        },
+        "list_label": "Itens da caixa de pendências",
+        "pane_label": "Item escolhido",
+        "more": "Mostrando os primeiros {count} itens. Resolva estes ou vá para a próxima página."
+      },
+      "home": {
+        "title": "Pendências",
+        "waiting": "Nenhum item esperando por você | 1 item esperando por você | {count} itens esperando por você",
+        "nothing": "Nada esperando por você agora.",
+        "overdue": "Nenhum atrasado | 1 atrasado | {count} atrasados",
+        "open": "Ver pendências"
+      },
+      "errors": {
+        "cursor_invalid": "Esta página da lista não existe mais. Volte para o início das pendências.",
+        "acknowledgement_key_invalid": "A chave do aviso precisa nomear o seu módulo, como goals.assigned_goal.",
+        "acknowledgement_title_missing": "Dê um título ao aviso.",
+        "acknowledgement_title_too_long": "O título do aviso tem no máximo 300 caracteres.",
+        "acknowledgement_link_invalid": "O link do aviso precisa ser uma página do Huvela.",
+        "acknowledgement_recipients_missing": "Indique ao menos uma pessoa para ver o aviso."
+      },
+      "privacy": {
+        "acknowledgements": "Mostrar às pessoas os avisos que elas devem ver e registrar quando disseram que os viram"
+      },
+      "tabs": {
+        "pending": "Pendentes",
+        "history": "Histórico"
+      },
+      "groups": {
+        "overdue": "Atrasados",
+        "today": "Hoje",
+        "this_week": "Próximos 7 dias",
+        "later": "Depois"
+      },
+      "bulk": {
+        "approve": "Aprovar",
+        "select_item": "Selecionar: {name}",
+        "needs_input": "Este item precisa de uma informação sua: abra-o para decidir.",
+        "refused": "Não foi possível aprovar este item.",
+        "approved": "Nenhum item aprovado | 1 item aprovado | {count} itens aprovados",
+        "failed": "Nenhum item recusado | 1 item não aprovado | {count} itens não aprovados",
+        "failed_help": "Os itens não aprovados continuam selecionados, cada um com o motivo."
+      },
+      "keys": {
+        "label": "Atalhos de teclado",
+        "move": "Mover",
+        "open": "Abrir",
+        "select": "Selecionar",
+        "list": "Voltar à lista"
+      },
+      "pane": {
+        "full_page": "Abrir página completa",
+        "what": "O que é",
+        "due": "Prazo",
+        "since": "Esperando desde",
+        "for": "Em nome de",
+        "decided_at": "Quando",
+        "asked_on": "Pedido em",
+        "document_type": "Tipo de documento",
+        "level": "Nível de aceite",
+        "not_found": {
+          "title": "Este item não espera mais por você",
+          "description": "Ele foi decidido, concluído ou retirado, ou agora espera por outra pessoa.",
+          "history": "Ver histórico"
+        },
+        "empty": {
+          "title": "Escolha um item",
+          "description": "Escolha um item na lista, ou mova com j e k e abra com Enter."
+        }
+      },
+      "focus": {
+        "progress": "{position} de {total}",
+        "show_list": "Ver como lista",
+        "one_at_a_time": "Um por vez",
+        "previous": "Anterior",
+        "next": "Próximo",
+        "approve": "Aprovar",
+        "approved": "Aprovado",
+        "all_clear": {
+          "title": "Tudo em dia",
+          "description": "Nada espera por você agora. Novas aprovações, tarefas e avisos aparecerão aqui.",
+          "history": "Ver histórico"
+        }
+      },
+      "outcomes": {
+        "approved": "Aprovado",
+        "returned": "Devolvido",
+        "rejected": "Recusado",
+        "completed": "Concluída",
+        "accepted": "Aceito",
+        "seen": "Visto",
+        "done": "Feito"
+      },
+      "history": {
+        "empty": {
+          "title": "Nada resolvido ainda",
+          "description": "O que você aprovar, concluir, aceitar ou marcar como visto aparecerá aqui, do mais recente para o mais antigo."
+        },
+        "no_kind": "Você ainda não resolveu nada deste tipo.",
+        "older": "Mais antigos",
+        "newer": "Mais recentes",
+        "back": "Voltar ao histórico"
+      }
+    }
+  }
+}

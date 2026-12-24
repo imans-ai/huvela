@@ -1,0 +1,11 @@
+{
+  "huvela": { "benefits": { "analytics": {
+    "label": "Estimated employer benefit cost",
+    "formula": "Sum of estimated employer shares from Benefit Entitlements, by month and currency.",
+    "initial": "Initial definition of estimated employer benefit cost.",
+    "currency": "Currency",
+    "coverage": "Covers calculable employer shares for whole months. These are estimates, not billed or paid amounts.",
+    "exclusions": "Excludes employee contributions, invoices, dependant details, restricted records and entitlements that cannot be valued.",
+    "noCoverage": "No estimated employer benefit cost is available for this selection."
+  } } }
+}

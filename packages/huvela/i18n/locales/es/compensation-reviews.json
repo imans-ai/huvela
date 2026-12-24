@@ -1,0 +1,452 @@
+{
+  "huvela": {
+    "compensation": {
+      "reviews": {
+        "features": {
+          "absolute_pay": "Introducir el nuevo salario exacto",
+          "award": "Incentivo vinculado: {amount} · {date}",
+          "award_runs": "Lotes de incentivos vinculados",
+          "award_runs_help": "Indica los identificadores de lote separados por comas. Los incentivos aprobados se muestran como referencia.",
+          "export": "Descargar la hoja en CSV",
+          "export_failed": "No se pudo exportar esta hoja.",
+          "funding": "Método de financiación",
+          "held": "Reserva: {amount}",
+          "holdback": "Reserva",
+          "split_currency": "Repartir el presupuesto en {currency}",
+          "split_help": "Disponible en esta unidad: {amount} {currency}. La reserva no está disponible para propuestas.",
+          "split_save": "Guardar el reparto",
+          "replace": "Enviar el resultado revisado"
+        },
+        "funding_methods": { "amount": "Importe fijo", "percent_of_eligible_pay": "Porcentaje del salario elegible", "sum_of_guideline_targets": "Suma de los objetivos prorrateados" },
+        "spreadsheet": {
+          "title": "Propuestas de revisión salarial",
+          "proposal_id": "ID de propuesta",
+          "expected_version": "Versión esperada",
+          "merit": "Mérito (%)",
+          "promotion": "Promoción (%)",
+          "adjustment": "Ajuste (%)",
+          "absolute_amount": "Nuevo salario exacto",
+          "new_job_id": "ID del nuevo puesto",
+          "planning_band": "Banda de planificación",
+          "justification": "Justificación"
+        },
+        "actions": {
+          "amount": "Nuevo importe autorizado",
+          "no_sensitive": "No registre aquí datos de salud u otros datos sensibles.",
+          "note": "Observación",
+          "reason": "Motivo"
+        },
+        "budget": {
+          "before_launch": "Las bolsas se calculan cuando se inicia la revisión.",
+          "rebudget": "Represupuestar",
+          "rebudget_title": "Represupuestar: {unit}"
+        },
+        "calibration": {
+          "preview": "Nuevo salario aproximado {amount} (se confirma al guardar)",
+          "review_requested": "Pedir revisión de un especialista",
+          "revise": "Revisar",
+          "save": "Guardar revisión",
+          "title": "Revisar: {name}"
+        },
+        "cancel": "Cancelar revisión",
+        "cancel_title": "Cancelar: {name}",
+        "close": "Cerrar revisión",
+        "components": {
+          "adjustment": "Ajuste",
+          "merit": "Mérito",
+          "promotion": "Promoción"
+        },
+        "dates": "Vigencia {effective} · liberación {release}",
+        "document_types": {
+          "compensation_letter": "Carta de remuneración"
+        },
+        "errors": {
+          "absolute_amount": "Introduce un importe no negativo con hasta dos decimales, sin porcentajes.",
+          "budget_child": "Selecciona cada unidad hija directa como máximo una vez.",
+          "budget_child_version": "Cambió un presupuesto hijo. Actualiza la página antes de repartirlo.",
+          "budget_split_exceeded": "Las asignaciones y la reserva superan el presupuesto disponible.",
+          "proposal_unavailable": "Esta propuesta no está disponible para importar.",
+          "proposal_version": "Esta propuesta ha cambiado. Descarga una hoja nueva.",
+          "release_after_cutoff": "La liberación es posterior al cierre de nómina ({date}).",
+          "release_not_due": "Libera el resultado en la fecha prevista o tras marcarlo como comunicado.",
+          "release_too_late": "La liberación debe programarse dentro de los 30 días posteriores a la aprobación.",
+          "replacement_not_approved": "Envía un resultado revisado para su aprobación o excluye la fila.",
+          "already_in_review": "Esta persona ya está en la revisión.",
+          "band_duplicate": "Dos bandas tienen el mismo código.",
+          "break_format": "Los límites de posición en la banda son decimales.",
+          "breaks_ascending": "Los límites de posición deben ser crecientes.",
+          "budget_blocked": "Una bolsa supera el presupuesto y esta revisión no lo permite.",
+          "budget_unit_cycle": "Las unidades de presupuesto forman un ciclo.",
+          "budget_unit_duplicate": "Dos unidades de presupuesto tienen el mismo identificador.",
+          "budget_unit_parent": "Una unidad de presupuesto está bajo una unidad fuera de la revisión.",
+          "budget_unit_same_org_unit": "Dos unidades de presupuesto planifican la misma unidad organizativa.",
+          "budget_units_required": "Incluya al menos una unidad de presupuesto.",
+          "cell_band": "Una celda de la pauta indica una banda desconocida.",
+          "cell_column": "Una celda de la pauta indica una columna desconocida.",
+          "cell_duplicate": "Dos celdas de la pauta son iguales.",
+          "cell_format": "Los porcentajes de la pauta tienen hasta cuatro decimales.",
+          "cell_order": "Mínimo, objetivo y máximo deben ser crecientes.",
+          "component_format": "Indique un porcentaje como 3 o 3.5.",
+          "component_not_in_review": "Esta revisión no tiene este componente.",
+          "component_range": "El porcentaje está entre −100 y 100.",
+          "components_required": "Elija al menos un componente.",
+          "effective_before_period": "La vigencia es anterior al período.",
+          "funding_amount": "Indique un importe con hasta dos decimales.",
+          "funding_currency": "Use un código de moneda de tres letras.",
+          "funding_percent": "Indique el presupuesto como porcentaje.",
+          "funding_unit": "Un importe de presupuesto debe indicar una unidad de la revisión.",
+          "in_another_review": "{count} personas elegibles ya están en otra revisión abierta con un componente en común.",
+          "included_and_excluded": "Nadie puede estar incluido y excluido a la vez.",
+          "item_resolved": "Este elemento ya fue resuelto.",
+          "justification_outside_guideline": "Justifique una propuesta fuera de la pauta.",
+          "justification_protected_leave": "Justifique una propuesta por debajo del objetivo para alguien en licencia protegida.",
+          "kinds_required": "Elija al menos un tipo de vínculo.",
+          "launcher_is_planner": "Usted planifica en esta revisión; otra persona debe iniciarla.",
+          "legal_entities_required": "Elija al menos una empresa.",
+          "legal_entity_not_in_review": "Esta empresa no está en la revisión.",
+          "no_assignment": "No hay puesto registrado para esta persona.",
+          "no_pay": "No hay salario base registrado para esta persona.",
+          "not_eligible": "Esta persona no es elegible.",
+          "not_in_review": "Esta persona no está en la revisión.",
+          "not_planner": "Usted no planifica esta fila.",
+          "not_planner_above": "Solo el planificador superior o remuneración devuelve una hoja.",
+          "own_row": "Nadie planifica su propia fila.",
+          "package_decided": "El paquete de esta empresa ya fue aprobado.",
+          "package_not_coverable": "Nadie puede decidir este paquete.",
+          "period_order": "El período termina antes de empezar.",
+          "planned_by_compensation": "Solo remuneración planifica esta fila, en la calibración.",
+          "planner_not_in_force": "El planificador no tiene vínculo activo.",
+          "planner_not_linked": "Un planificador no tiene cuenta de usuario ({unit}).",
+          "population_empty": "Nadie es elegible.",
+          "population_not_covered": "Su acceso no alcanza a {count} personas elegibles con su salario.",
+          "reason_required": "Indique el motivo de cada inclusión o exclusión nominal.",
+          "release_before_period": "La liberación es anterior al período.",
+          "request_decided": "Esta solicitud ya fue decidida.",
+          "request_reason": "Elija un motivo.",
+          "required": "Campo obligatorio.",
+          "review_state": "La revisión no lo permite en su estado actual.",
+          "row_decided": "Esta fila ya fue decidida.",
+          "row_excluded": "Esta fila está excluida de la revisión.",
+          "row_landed": "Esta fila ya se aplicó.",
+          "row_not_ready": "Esta fila no está lista para liberar.",
+          "row_not_stale": "Esta fila no tiene nada que resolver.",
+          "rows_landed": "Algunas filas ya se aplicaron: la revisión no se puede cancelar.",
+          "rows_not_settled": "{count} filas aún esperan aplicación o exclusión.",
+          "same_planner": "Este ya es el planificador.",
+          "scope_not_covered": "Su acceso no cubre todas las empresas de la revisión.",
+          "sheet_not_open": "La hoja no está abierta a cambios.",
+          "sheet_not_submitted": "La hoja no fue enviada.",
+          "sheets_open": "{count} hojas siguen abiertas.",
+          "tenure_months": "Indique meses enteros.",
+          "too_long": "Texto demasiado largo.",
+          "unrated_required": "Una matriz con bandas necesita la fila \"sin evaluación\"."
+        },
+        "flags": {
+          "above_maximum": "Por encima del máximo de la banda",
+          "basis_changed": "Base modificada desde el inicio",
+          "below_minimum": "Por debajo del mínimo de la banda",
+          "outside_guideline": "Fuera de la pauta",
+          "protected_leave": "Licencia protegida",
+          "review_requested": "Revisión solicitada",
+          "signal_contested": "Resultado impugnado"
+        },
+        "form": {
+          "add_unit": "Añadir unidad de presupuesto",
+          "budget": "Presupuesto",
+          "components": "Componentes",
+          "create": "Crear borrador",
+          "effective_date": "Fecha de vigencia",
+          "effective_date_help": "El día en que se aplica el nuevo salario.",
+          "funding_percent": "Presupuesto, % del salario elegible",
+          "funding_percent_help": "Cada bolsa se calcula al inicio sobre el salario anualizado de sus filas.",
+          "guidance": "Pauta",
+          "guideline_max": "Mérito máximo %",
+          "guideline_min": "Mérito mínimo %",
+          "guideline_target": "Mérito objetivo %",
+          "hired_on_or_before": "Contratado hasta",
+          "kinds": "Tipos de vínculo",
+          "legal_entities": "Empresas",
+          "matrix_mode": "Modo de la pauta",
+          "minimum_tenure": "Antigüedad mínima en meses",
+          "name": "Nombre",
+          "no_parent": "Ninguna (superior)",
+          "over_budget": "Por encima del presupuesto",
+          "period_from": "Período desde",
+          "period_to": "Período hasta",
+          "planners": "Jerarquía de planificación",
+          "planners_help": "Cada unidad de presupuesto planifica a las personas de su unidad y las inferiores. Nadie planifica su propia fila: pasa a la unidad superior.",
+          "release_date": "Fecha de liberación",
+          "release_date_help": "Las filas no comunicadas para entonces se liberan este día.",
+          "remove_unit": "Quitar",
+          "save": "Guardar",
+          "signal_source": "Señal de desempeño",
+          "unit": "Unidad",
+          "unit_help": "Con todas las unidades inferiores; vacío para todos.",
+          "unit_name": "Unidad de presupuesto",
+          "unit_parent": "Por encima",
+          "unit_planned": "Unidad organizativa planificada",
+          "unit_planner": "Planificador",
+          "units_incomplete": "Toda unidad de presupuesto necesita nombre y planificador.",
+          "unnamed_unit": "Unidad sin nombre",
+          "what": "La revisión",
+          "who": "Quién es elegible"
+        },
+        "hidden": "Oculto",
+        "item_kinds": {
+          "entity_transfer": "Trasladado a otra empresa",
+          "job_change": "Cambió de puesto",
+          "new_hire": "Elegible, pero fuera de la revisión",
+          "pay_change": "Salario modificado fuera de la revisión",
+          "terminated": "Sin vínculo en la fecha de vigencia",
+          "unit_change": "Cambió de unidad o responsable"
+        },
+        "items": {
+          "check": "Buscar cambios",
+          "exclude": "Excluir",
+          "exclude_title": "Excluir: {name}",
+          "include": "Incluir",
+          "include_title": "Incluir: {name}",
+          "keep": "Mantener",
+          "keep_title": "Mantener la fila: {name}",
+          "none": "Nada cambió en la población desde el inicio.",
+          "resolved_exclude": "Excluida",
+          "resolved_include": "Incluida",
+          "resolved_keep": "Mantenida",
+          "title": "Cambios desde el inicio"
+        },
+        "kinds": {
+          "employee": "Empleados",
+          "intern": "Becarios",
+          "officer": "Administradores"
+        },
+        "landing": {
+          "count": "{state}: {count}",
+          "exclude": "Excluir",
+          "exclude_title": "Excluir: {name}",
+          "keep": "Mantener el valor aprobado",
+          "keep_title": "Mantener el valor aprobado: {name}",
+          "release": "Liberar la fila lista | Liberar {count} filas listas",
+          "state": "Aplicación",
+          "worklist": "Filas por resolver"
+        },
+        "landing_states": {
+          "awaiting_acceptance": "Esperando aceptación",
+          "excluded": "Excluida",
+          "failed": "No autorizada",
+          "landed": "Aplicada",
+          "pending": "No decidida",
+          "ready": "Lista para liberar",
+          "stale": "Base modificada",
+          "unchanged": "Sin cambio"
+        },
+        "launch": "Iniciar",
+        "letters": {
+          "delivered": "Entregada con el cambio",
+          "empty": {
+            "description": "Se genera una carta por cada fila modificada cuando se aprueba su paquete.",
+            "title": "Aún no hay cartas"
+          },
+          "waiting": "Se entrega cuando se aplique la fila"
+        },
+        "list": {
+          "effective": "Vigencia",
+          "empty": {
+            "description": "Una revisión planifica aumentos por mérito, promoción y ajuste con presupuesto y los aplica como movimientos aprobados.",
+            "title": "Aún no hay revisiones salariales"
+          },
+          "name": "Revisión",
+          "new": "Nueva revisión",
+          "participants": "Personas",
+          "period": "Período",
+          "state": "Estado"
+        },
+        "matrix_modes": {
+          "justify": "Justificar fuera de la pauta",
+          "reference": "Solo referencia"
+        },
+        "meter": {
+          "committed": "Comprometido (aplicado)",
+          "no_budget": "Sin presupuesto",
+          "over": "Por encima del presupuesto",
+          "remaining": "Restante",
+          "reserved": "Reservado (aprobado)"
+        },
+        "nav": {
+          "team_reviews": "Revisiones salariales",
+          "team_reviews_description": "Planifique la remuneración de su equipo en una revisión abierta."
+        },
+        "over_budget": {
+          "block": "No permitir",
+          "require_exception_stage": "Incluir al responsable del presupuesto en la aprobación",
+          "warn": "Solo avisar"
+        },
+        "package": {
+          "budget_exceeded": "Por encima del presupuesto",
+          "deciders_part": "Filas de los aprobadores",
+          "exceptions": "Ninguna excepción | 1 excepción | {count} excepciones",
+          "label": "Paquete de decisión: {entity}",
+          "max_increase": "Mayor aumento: {percent}%",
+          "none": "Aún no hay paquete.",
+          "open_case": "Abrir la aprobación",
+          "promotions": "Ninguna promoción | 1 promoción | {count} promociones",
+          "rows": "Ninguna fila · revisión {revision} | 1 fila · revisión {revision} | {count} filas · revisión {revision}",
+          "submit": "Enviar a aprobación",
+          "within_budget": "Dentro del presupuesto"
+        },
+        "package_states": {
+          "approved": "Aprobado",
+          "pending": "Esperando decisión",
+          "rejected": "Rechazado",
+          "returned": "Devuelto",
+          "withdrawn": "Retirado"
+        },
+        "population": {
+          "by_compensation": "Planificado por remuneración",
+          "count": "Ninguna persona | 1 persona | {count} personas",
+          "eligible": "En la revisión",
+          "empty": {
+            "description": "Incluya una empresa con personas activas para ver quién entraría.",
+            "title": "Nadie en las empresas de la revisión"
+          },
+          "frozen": "Población",
+          "in": "Elegible",
+          "out": "No elegible",
+          "proration": "Parte del período",
+          "summary": "{eligible} elegibles; {hidden} fuera de su acceso se cuentan, no se muestran.",
+          "unit": "Planificado en"
+        },
+        "privacy": {
+          "letters": "Cartas de remuneración de los resultados aplicados",
+          "planning": "Planificación de la revisión salarial: población, propuestas, presupuestos y decisiones",
+          "requests": "Solicitudes de revisión salarial hechas por responsables"
+        },
+        "profiles": {
+          "compensation_planner": "Planificador de remuneración"
+        },
+        "reasons": {
+          "ended": "Termina antes de la vigencia",
+          "establishment": "Establecimiento",
+          "excluded": "Excluido nominalmente",
+          "hired_after_cutoff": "Contratado después de la fecha de corte",
+          "included": "Incluido nominalmente",
+          "kind": "Tipo de vínculo",
+          "legal_entity": "Empresa",
+          "tenure": "Antigüedad insuficiente",
+          "unit": "Unidad"
+        },
+        "request_reasons": {
+          "adjustment": "Ajuste",
+          "equity": "Equidad salarial",
+          "merit": "Mérito",
+          "promotion": "Promoción",
+          "retention": "Retención"
+        },
+        "request_states": {
+          "converted": "Convertida en cambio salarial",
+          "declined": "Rechazada",
+          "requested": "Solicitada"
+        },
+        "request_type": "Paquete de decisión de la revisión salarial",
+        "requests": {
+          "amount": "Nuevo salario base mensual",
+          "convert": "Iniciar cambio salarial",
+          "convert_title": "Cambio salarial: {name}",
+          "decline": "Rechazar",
+          "decline_title": "Rechazar la solicitud: {name}",
+          "desired": "Fecha deseada",
+          "effective_date": "Fecha de vigencia",
+          "empty": {
+            "description": "Los responsables piden aquí que se revise el salario de un colaborador, con motivo y nunca con importe.",
+            "title": "No hay solicitudes de revisión salarial"
+          },
+          "filter_all": "Todas",
+          "filter_open": "Abiertas",
+          "reason": "Motivo",
+          "state": "Estado"
+        },
+        "rows_empty": {
+          "description": "Las filas aparecen cuando se inicia la revisión.",
+          "title": "Nadie en esta revisión"
+        },
+        "sheet_states": {
+          "accepted": "Aceptada",
+          "open": "Abierta",
+          "returned": "Devuelta",
+          "submitted": "Enviada"
+        },
+        "signal_sources": {
+          "none": "Sin señal",
+          "performance": "Resultados de desempeño publicados",
+          "planning_band": "Banda indicada en esta revisión"
+        },
+        "stages": {
+          "budget_authority": "Responsable del presupuesto",
+          "specialist": "Especialista en remuneración"
+        },
+        "start_calibration": "Iniciar calibración",
+        "states": {
+          "approved": "Aprobada",
+          "calibration": "En calibración",
+          "cancelled": "Cancelada",
+          "closed": "Cerrada",
+          "draft": "Borrador",
+          "in_approval": "En aprobación",
+          "planning": "En planificación"
+        },
+        "tabs": {
+          "budget": "Planificadores y presupuesto",
+          "calibration": "Calibración",
+          "landing": "Aplicación",
+          "letters": "Cartas",
+          "packages": "Paquetes",
+          "population": "Población",
+          "setup": "Configuración"
+        },
+        "team": {
+          "effective": "Vigencia {date}",
+          "empty": {
+            "description": "Cuando remuneración inicie una revisión con una unidad que usted planifica, aparecerá aquí.",
+            "title": "Usted no planifica en ninguna revisión abierta"
+          }
+        },
+        "worksheet": {
+          "budget_effect": "Efecto en el presupuesto",
+          "caption": "Hoja de trabajo",
+          "cell": "{min}% – {target}% – {max}%",
+          "communicate": "Marcar como comunicado",
+          "component_of": "{component}, %: {name}",
+          "current": "Salario actual",
+          "desktop_only": "Abra en una pantalla más grande para planificar.",
+          "empty": {
+            "description": "Las filas aparecen aquí para las personas de las unidades que usted planifica.",
+            "title": "Nadie que planificar en esta revisión"
+          },
+          "flags": "Alertas",
+          "goals": "Objetivos medidos: {measured} de {total}",
+          "guideline": "Pauta",
+          "increase": "+{percent}%",
+          "intro": "Proponga un porcentaje por componente; el nuevo salario, el efecto en el presupuesto y las alertas se actualizan. Enter guarda la fila, Esc la deshace. Su propia fila se planifica por encima de usted.",
+          "justification": "Justificación",
+          "justification_of": "Justificación: {name}",
+          "new_pay": "Nuevo salario",
+          "percent_format": "Escriba un porcentaje como 3 o 3.5.",
+          "person": "Persona",
+          "planner": "Planificador: {name}",
+          "pool": "Presupuesto: {unit} ({currency})",
+          "position": "Posición en la banda {position}%",
+          "return_note": "Qué cambiar",
+          "return_sheet": "Devolver",
+          "return_title": "Devolver la hoja: {unit}",
+          "returned_note": "Devuelta: {note}",
+          "rolled": "Con las unidades inferiores: {proposed} de {authorised}",
+          "routed_upward": "Planificada por el planificador superior",
+          "row_count": "Ninguna fila | 1 fila | {count} filas",
+          "save": "Guardar",
+          "sheets": "Hojas de los planificadores",
+          "submit_sheet": "Enviar hoja",
+          "to_communicate": "Resultados por comunicar"
+        }
+      }
+    }
+  }
+}

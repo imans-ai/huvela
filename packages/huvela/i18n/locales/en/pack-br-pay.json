@@ -1,0 +1,88 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "pay": {
+          "datasets": {
+            "element_natures": "Natures of pay items (eSocial Tabela 03, Natureza das Rubricas)",
+            "social_security_incidences": "Social security incidence codes of a pay item (eSocial S-1010, codIncCP)",
+            "income_tax_incidences": "Income tax incidence codes of a pay item (eSocial Tabela 21, codIncIRRF)",
+            "fgts_incidences": "FGTS incidence codes of a pay item (eSocial S-1010, codIncFGTS)",
+            "minimum_wage": "National minimum wage, per month of the 44-hour week (annual decrees)"
+          },
+          "elements": {
+            "errors": {
+              "incidence": "This code is not in the eSocial table in force on that date.",
+              "nature": "This nature is not in eSocial Tabela 03 on that date.",
+              "rubric_table": "The rubric table identifier has at most 8 characters.",
+              "insured_only": "Social security codes 15 and 16 apply only to natures that admit the insured-only incidence (eSocial Tabela 03)."
+            },
+            "fields": {
+              "fgts": "FGTS incidence",
+              "income_tax": "Income tax incidence",
+              "nature": "eSocial nature",
+              "social_security": "Social security incidence"
+            },
+            "starter": {
+              "alimony": "Alimony",
+              "assistential_contribution": "Assistential contribution",
+              "award": "Award (prêmio)",
+              "daily_allowance": "Travel allowance (diárias)",
+              "danger_premium": "Danger premium (periculosidade)",
+              "fgts_informative": "FGTS (informative)",
+              "function_premium": "Function allowance",
+              "health_plan_contribution": "Health plan contribution",
+              "hour_bank_payout": "Hour bank payout",
+              "income_tax_withheld": "Income tax withheld (IRRF)",
+              "internship_stipend": "Internship stipend",
+              "maternity_pay": "Maternity pay",
+              "night_premium": "Night premium",
+              "notice_in_lieu": "Notice paid in lieu",
+              "officer_fee": "Officer fee (pró-labore)",
+              "overtime_100": "Overtime at 100%",
+              "profit_sharing": "Profit sharing (PLR)",
+              "rest_day_on_absences": "Rest day lost to absences (DSR)",
+              "rest_day_on_overtime": "Paid rest day on overtime (DSR)",
+              "salary_in_kind": "Salary in kind",
+              "seniority_premium": "Seniority premium",
+              "social_security_employee": "Employee social security (INSS)",
+              "thirteenth_salary": "13th salary",
+              "transfer_allowance": "Transfer allowance",
+              "transport_voucher_share": "Transport voucher share",
+              "unhealthiness_premium": "Unhealthiness premium (insalubridade)",
+              "union_dues": "Union dues",
+              "vacation_days_sold": "Vacation days sold (abono)",
+              "vacation_one_third": "One-third vacation bonus",
+              "vacation_pay": "Vacation pay",
+              "worker_credit_instalment": "Payroll-deducted loan (Crédito do Trabalhador)"
+            },
+            "validate_with_processor": "Starter classifications are proposals: validate them with whoever processes your payroll."
+          },
+          "schemes": {
+            "br_bank": "Bank account",
+            "br_pix": "Pix key"
+          },
+          "records": {
+            "tax_profile": "Tax profile",
+            "concurrent_employment": "Has other employments (concurrent employment)",
+            "contribution_indicator": "Contribution withholding indicator (indMV)",
+            "other_employers_remuneration": "Remuneration at other employers",
+            "employer_tax_id": "The other employer's CNPJ",
+            "category": "Worker category",
+            "remuneration": "Remuneration",
+            "employer_legal_entity": "Employer data",
+            "tax_classification": "Tax classification (Table 08)",
+            "employer_establishment": "Establishment data",
+            "cnae": "CNAE",
+            "fpas": "FPAS",
+            "third_party_code": "Third-party code",
+            "rat": "RAT",
+            "fap": "FAP",
+            "fap_year": "FAP year",
+            "tax_allocation": "Tax allocation"
+          }
+        }
+      }
+    }
+  }
+}

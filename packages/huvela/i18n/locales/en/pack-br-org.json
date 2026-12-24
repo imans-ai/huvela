@@ -1,0 +1,29 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "org": {
+          "attributes": {
+            "cbo": "Occupation code (CBO (Classificação Brasileira de Ocupações))",
+            "demands_professional_training": "Demands professional training, counted for the apprentice quota",
+            "differentiated_category": "Differentiated professional category (Categoria profissional diferenciada)"
+          },
+          "errors": {
+            "invalid": "This value is not valid.",
+            "unknown": "The Brazil pack keeps no such job attribute.",
+            "cbo_unknown": "This code is not in the CBO table Huvela has.",
+            "cbo_stale": "Huvela's CBO table does not cover this date: update Huvela.",
+            "cbo_not_in_force": "No CBO table is in force on this date."
+          },
+          "datasets": {
+            "cbo": "Brazilian occupation classification (CBO — Classificação Brasileira de Ocupações)",
+            "cbo_incomplete": "Only the occupations confirmed one by one on the official site; other codes are refused until the full table is published."
+          },
+          "notes": {
+            "cbo_subset": "The CBO table is incomplete: only the confirmed occupations are accepted."
+          }
+        }
+      }
+    }
+  }
+}

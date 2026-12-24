@@ -1,0 +1,29 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "requirements": {
+            "types": {
+              "identity_document": "Identity document",
+              "proof_of_address": "Proof of address",
+              "education_certificate": "Education certificate",
+              "work_permit": "Work permit",
+              "employment_contract": "Employment contract",
+              "contract_amendment": "Contract amendment",
+              "internship_agreement": "Internship agreement",
+              "service_contract": "Service contract"
+            },
+            "fields": {
+              "legal_name": "Legal name",
+              "start_date": "Start date"
+            }
+          },
+          "notes": {
+            "requirements_records_only": "Document requirements use Huvela's general rules here: nothing statutory is checked."
+          }
+        }
+      }
+    }
+  }
+}

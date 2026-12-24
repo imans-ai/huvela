@@ -1,0 +1,234 @@
+{
+  "huvela": {
+    "obligations": {
+      "register": {
+        "caption": "Obligaciones por vencimiento",
+        "privacy": {
+          "register": "Llevar el registro de las obligaciones sobre cada persona (altas, bajas, cambios de contrato y de datos personales) con sus entregas y evidencias, para probar que el empleador las cumplió"
+        },
+        "agenda": {
+          "explanation": "Contado desde {anchor} en el calendario de la entidad legal",
+          "organization_item": "{name}"
+        },
+        "kinds": {
+          "duty": "Obligación",
+          "filing": "Declaración"
+        },
+        "states": {
+          "open": "Abierta",
+          "delivered": "Entregada, falta evidencia",
+          "fulfilled": "Cumplida",
+          "returned": "Devuelta",
+          "not_applicable": "No aplica",
+          "waived": "Dispensada",
+          "cancelled": "Cancelada"
+        },
+        "urgency": {
+          "upcoming": "Próxima",
+          "due_soon": "Vence pronto",
+          "due_today": "Vence hoy",
+          "overdue": "Atrasada",
+          "closed": "Cerrada"
+        },
+        "progress": {
+          "open": "No entregada",
+          "delivered_without_receipt": "Entregada sin recibo",
+          "delivered_evidence_missing": "Entregada, falta evidencia",
+          "evidence_received": "Evidencia recibida",
+          "fulfilled": "Hecha",
+          "returned": "Devuelta",
+          "not_applicable": "No aplica",
+          "waived": "Dispensada",
+          "cancelled": "Cancelada",
+          "decision_needed": "Requiere decisión"
+        },
+        "evidence": {
+          "claimed": "Según quien la entregó",
+          "document": "Documento",
+          "receipt": "Recibo"
+        },
+        "completion": {
+          "none": "la propia entrega",
+          "document": "un documento de lo entregado",
+          "receipt": "el recibo de la otra parte",
+          "payment": "un documento que pruebe el pago"
+        },
+        "deliverers": {
+          "employer": "Su equipo",
+          "processor": "Procesador externo"
+        },
+        "columns": {
+          "obligation": "Obligación",
+          "subject": "Sobre",
+          "legal_entity": "Entidad legal",
+          "due": "Vencimiento",
+          "progress": "Situación",
+          "deliverer": "Entregada por"
+        },
+        "row": {
+          "person_hidden": "Persona oculta",
+          "period": "Período {period}",
+          "legal_entity": "Entidad legal",
+          "due": "Vence el {date}",
+          "event_type": "Evento {code}"
+        },
+        "actions": {
+          "deliver": "Registrar entrega",
+          "not_applicable": "No aplica",
+          "waive": "Dispensar",
+          "keep": "Mantenerla",
+          "lapse": "Ya no aplica"
+        },
+        "attempt": {
+          "title": "Registrar una entrega",
+          "save": "Registrar entrega",
+          "asks": "Esta obligación se cumple con {evidence}.",
+          "level": "Evidencia",
+          "levels": {
+            "claimed": "Según quien la entregó",
+            "claimed_help": "Alguien informa que se entregó. Sigue abierta si la obligación pide más.",
+            "receipt": "Recibo de la otra parte",
+            "receipt_help": "El organismo o la otra parte devolvió un recibo o número de protocolo."
+          },
+          "receipt": "Recibo o número de protocolo",
+          "receipt_help": "Tal como lo dio la otra parte.",
+          "delivered_on": "Entregada el",
+          "on_behalf_of": "Entregada por",
+          "on_behalf_of_help": "La oficina contable o el proveedor de nómina que la entregó.",
+          "note": "Nota"
+        },
+        "closure": {
+          "reason": "Motivo",
+          "not_applicable": {
+            "title": "Registrar que no aplica",
+            "save": "Registrar",
+            "description": "Diga por qué esta obligación no aplica. Queda en el registro, cerrada, con el motivo."
+          },
+          "waive": {
+            "title": "Dispensar esta obligación",
+            "save": "Dispensar",
+            "description": "Solo se pueden dispensar las obligaciones que definió su organización. Diga por qué."
+          },
+          "keep": {
+            "title": "Mantener la obligación",
+            "save": "Mantener",
+            "description": "Lo que la abrió se deshizo después de la entrega. Manténgala cuando sigue en pie, por ejemplo una declaración que ahora hay que excluir."
+          },
+          "lapse": {
+            "title": "La obligación ya no aplica",
+            "save": "Cerrar",
+            "description": "Lo que la abrió se deshizo después de la entrega. Ciérrela cuando ya no aplica y diga qué se hizo con la entrega."
+          }
+        },
+        "page": {
+          "intro": "Obligaciones legales y contractuales de cada entidad legal por vencimiento. Una obligación solo queda hecha cuando llega su evidencia: una entrega informada por alguien sigue abierta mientras falta el recibo.",
+          "calendar": "Calendario del DP",
+          "settings": "Configuración",
+          "month": "{month} de {year}",
+          "previous_month": "Mes anterior",
+          "next_month": "Mes siguiente",
+          "views": {
+            "list": "Lista",
+            "month": "Mes"
+          },
+          "filters": {
+            "view": "Vista",
+            "legal_entity": "Entidad legal",
+            "all_entities": "Todas las entidades legales",
+            "family": "Familia",
+            "all_families": "Todas las familias",
+            "state": "Situación",
+            "live": "Pendientes",
+            "all_states": "Todas, incluidas las cerradas",
+            "urgency": "Urgencia",
+            "any_urgency": "Cualquier urgencia",
+            "kind": "Tipo",
+            "all_kinds": "Obligaciones y declaraciones"
+          },
+          "summary": {
+            "overdue": "{count} atrasada | {count} atrasadas",
+            "due_soon": "{count} vence pronto | {count} vencen pronto",
+            "evidence_missing": "{count} esperando evidencia | {count} esperando evidencia",
+            "decisions": "{count} requiere decisión | {count} requieren decisión"
+          },
+          "empty": {
+            "title": "Todavía no hay obligaciones",
+            "description": "Las obligaciones aparecen aquí cuando se inicia el registro en Configuración y a medida que se contrata, cambian contratos o salen personas."
+          },
+          "no_results": {
+            "title": "Ninguna obligación con estos filtros",
+            "description": "Cambie o borre los filtros para ver más."
+          },
+          "month_empty": {
+            "title": "Nada vence este mes",
+            "description": "Ninguna obligación del registro vence este mes con estos filtros."
+          }
+        },
+        "detail": {
+          "breadcrumb": "Obligación",
+          "owed_to": "Debida a: {counterparty}",
+          "statutory": "Legal",
+          "organization": "De su organización",
+          "stale": "Vencimiento no confirmado",
+          "legal_entity": "Entidad legal",
+          "about": "Sobre",
+          "fact_date": "Fecha del hecho",
+          "due": "Vencimiento",
+          "deliverer": "Entregada por",
+          "completion": "Se cumple con",
+          "event_type": "Tipo de evento",
+          "delivered_on": "Primera entrega el",
+          "days_late": "{count} día de atraso | {count} días de atraso",
+          "closed_reason": "Motivo",
+          "evidence_missing": "Sigue abierta hasta que se registre {evidence}.",
+          "decision": {
+            "title": "Lo que abrió esta obligación se deshizo después de la entrega",
+            "description": "Decida si sigue en pie o si ya no aplica."
+          },
+          "hidden": {
+            "title": "Parte de esta obligación está oculta para usted",
+            "description": "Su acceso no cubre los datos laborales que revela, como la fecha del hecho.",
+            "value": "Oculto"
+          },
+          "explanation": {
+            "title": "Por qué este vencimiento",
+            "description": "La regla tal como se aplicó cuando se abrió la obligación, en el calendario de la entidad legal.",
+            "anchor": "Contado desde {date}.",
+            "moved": "La regla cayó en {from}; el vencimiento pasó a {to}.",
+            "skipped": "Se saltó {date}: {reason}.",
+            "source": "Fuente: {source}",
+            "unconfirmed": "Sin confirmar: {note}",
+            "stale": "El calendario o las definiciones todavía no cubren esta fecha: el vencimiento es el nominal."
+          },
+          "attempts": {
+            "title": "Entregas",
+            "description": "Cada entrega registrada, con su evidencia. Las entregas registradas nunca cambian.",
+            "none": "Todavía no hay entregas registradas.",
+            "delivered_on": "Entregada el {date}",
+            "receipt": "Recibo {receipt}",
+            "on_behalf_of": "Por {name}",
+            "payment_proof": "Prueba el pago",
+            "recorded_at": "Registrada: {at}"
+          },
+          "not_found": {
+            "title": "Obligación no encontrada",
+            "description": "No existe o está fuera de su acceso."
+          }
+        },
+        "errors": {
+          "obligation_closed": "Esta obligación está cerrada: no se puede registrar nada más.",
+          "delivered_in_future": "La fecha de entrega no puede ser posterior a hoy.",
+          "delivered_on": "Indique la fecha de entrega.",
+          "receipt_required": "Indique el recibo o número de protocolo.",
+          "evidence_required": "Adjunte el documento que prueba la entrega.",
+          "payment_needs_document": "Un comprobante de pago necesita su documento.",
+          "reason_required": "Diga por qué.",
+          "cannot_mark_not_applicable": "Ya se entregó algo: ya no se puede marcar como no aplica.",
+          "not_waivable": "Una obligación legal no se puede dispensar.",
+          "no_decision_needed": "Esta obligación no tiene una decisión pendiente.",
+          "no_legal_entity": "Registre una entidad legal antes de iniciar el registro."
+        }
+      }
+    }
+  }
+}

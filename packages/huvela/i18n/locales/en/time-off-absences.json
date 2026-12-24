@@ -1,0 +1,227 @@
+{
+  "huvela": {
+    "time_off": {
+      "absences": {
+        "ports": {
+          "treatment": "Treatment of absences",
+          "collisions": "Overlapping absences"
+        },
+        "privacy": {
+          "administration": "Absence administration: absences, their segments and the absence timeline of each employment"
+        },
+        "errors": {
+          "end_before_start": "The last day cannot be before the first.",
+          "end_required": "This type needs a last day.",
+          "partial_not_allowed": "This type is taken in whole days only.",
+          "partial_one_day": "Part of a day covers one date only.",
+          "interval_required": "Give the start and end times.",
+          "interval_backwards": "The end time must be after the start time.",
+          "interval_needs_hours": "Only a type counted in hours takes a time interval.",
+          "outside_relationship": "The dates fall outside this employment.",
+          "type_inactive": "This type is no longer offered.",
+          "overlap": "Another absence already covers these dates.",
+          "collision_needs_review": "Another absence covers these dates and the rules need a review before both can be recorded.",
+          "cannot_interrupt_before_start": "The running absence starts on or after this one, so it cannot be interrupted.",
+          "preview_required": "These dates are in the past: check what the change touches first.",
+          "preview_stale": "Something changed since the check. Check again.",
+          "backdate_required": "The change lands in a closed period: it needs the permission to change absences in closed periods.",
+          "return_before_start": "The return must be after the first day.",
+          "interrupt_after_start": "An absence can be interrupted only after its first day.",
+          "interrupt_inside": "The interruption must fall inside the absence.",
+          "cause_required": "Say what interrupts the absence.",
+          "reason_required": "Give a reason.",
+          "absence_closed": "This absence was cancelled and can no longer change.",
+          "locked_period": "These dates are in a closed period. Ask someone who may record into a closed period to record the absence."
+        },
+        "day_parts": {
+          "full": "Whole day",
+          "first_half": "First half of the day",
+          "second_half": "Second half of the day",
+          "interval": "Some hours"
+        },
+        "states": {
+          "reported": "Waiting for confirmation",
+          "confirmed": "Confirmed",
+          "cancelled": "Cancelled",
+          "dismissed": "Dismissed"
+        },
+        "units": {
+          "calendar_days": "{n} calendar day | {n} calendar days",
+          "working_days": "{n} working day | {n} working days",
+          "hours": "{n} hour | {n} hours"
+        },
+        "fields": {
+          "relationship": "Employment",
+          "type": "Type",
+          "day_part": "Part of the day",
+          "starts_on": "First day",
+          "on": "Date",
+          "open_end": "The last day is not known yet",
+          "open_end_help": "Record the last day or the return when it is known.",
+          "ends_on": "Last day",
+          "ends_on_help": "The last day away, not the day of the return.",
+          "start_time": "From",
+          "end_time": "To",
+          "note": "Note",
+          "note_help": "Only people who may see the type of this absence read the note. Never write a diagnosis.",
+          "optional": "Optional",
+          "person": "Person",
+          "dates": "Dates",
+          "state": "State",
+          "expected_end": "Expected last day",
+          "actual_return_on": "Returned on",
+          "actual_return_on_help": "The first day back at work. The absence ends the day before.",
+          "interrupted_on": "Interrupted from",
+          "interrupted_on_help": "The first day the absence no longer holds.",
+          "cause": "Cause",
+          "reason": "Reason",
+          "cancel_reason": "Why it was cancelled",
+          "occurrence_ref": "Linked to",
+          "nexus_recognised_on": "Occupational nexus recognised on"
+        },
+        "form": {
+          "record_title": "Record an absence",
+          "record_intro": "Record what happened or will happen. Statutory rules never stop you recording a real absence; overlapping dates do.",
+          "record": "Record",
+          "confirm": "Confirm",
+          "records_only": "Records and your own policies only: no statutory checks for this employer.",
+          "type_placeholder": "Choose a type"
+        },
+        "preview": {
+          "title": "This change reaches into the past",
+          "blocked_title": "This change lands in a closed period",
+          "touched_between": "It changes the days from {from} to the day before {to}.",
+          "touched_from": "It changes the days from {from} on.",
+          "no_locks": "No closed period of another area is touched.",
+          "lock": "A period closed by {owner}, from {from} to the day before {to}: it will show what changed.",
+          "needs_backdate": "Only someone allowed to change absences in closed periods can confirm it.",
+          "evidence_only": "The running absence continues: this one is kept as a record only."
+        },
+        "actions": {
+          "change": "Change the last day",
+          "change_submit": "Save",
+          "change_intro": "Extend or shorten the absence, or leave the last day empty while it is not known.",
+          "return": "Record the return",
+          "return_submit": "Record",
+          "return_intro": "The absence ends the day before the person came back.",
+          "interrupt": "Interrupt",
+          "interrupt_submit": "Interrupt",
+          "interrupt_intro": "Something else starts and ends this absence the day before.",
+          "correct": "Correct",
+          "correct_submit": "Correct",
+          "correct_intro": "Use this when the dates were recorded wrongly. Areas that closed those days will see the correction.",
+          "correct_reason_help": "What was wrong in the record.",
+          "cancel": "Cancel the absence",
+          "cancel_submit": "Cancel the absence",
+          "cancel_intro": "The absence did not or will not happen. Its record stays in the history.",
+          "cancel_reason_help": "Why it is cancelled."
+        },
+        "list": {
+          "away": "Away",
+          "interval": "from {from} to {to}",
+          "between": "{from} to {to}",
+          "expected_until": "{from}, expected until {to}",
+          "since": "Since {from}",
+          "unnamed": "Person without a name",
+          "in_progress": "In progress",
+          "details": "Details",
+          "intro": "Every absence you may see. What a row shows of the type depends on your access and on the type.",
+          "truncated": "Only the first rows are shown. Narrow the filters to see the rest.",
+          "empty": {
+            "title": "No absences here",
+            "description": "Absences recorded from a person’s record appear here."
+          }
+        },
+        "filters": {
+          "when": {
+            "label": "When",
+            "all": "Any date",
+            "current": "In progress today",
+            "upcoming": "Upcoming",
+            "past": "Past"
+          },
+          "state": {
+            "label": "State",
+            "live": "Recorded",
+            "reported": "Waiting for confirmation",
+            "cancelled": "Cancelled",
+            "all": "All"
+          }
+        },
+        "tab": {
+          "title": "Time off",
+          "description": "Absences of this person, current and upcoming first.",
+          "cancelled": "Cancelled",
+          "empty": {
+            "title": "No absences recorded",
+            "description": "Absences of this person appear here once recorded."
+          }
+        },
+        "detail": {
+          "quantity_open": "Counted once the last day is known",
+          "needs_review": "Needs review",
+          "yes": "Yes",
+          "no": "No",
+          "not_found": {
+            "title": "Absence not found",
+            "description": "It does not exist or you may not see it.",
+            "action": "All absences"
+          },
+          "evidence_only": "Kept as a record only",
+          "records_only": "Records and your own policies only: this employer has no statutory checks.",
+          "dates": "Dates",
+          "estimate": "(estimate)",
+          "segments": "Segments",
+          "segments_help": "Each stretch with one treatment, and how many days or hours it counts.",
+          "assumed": "Assumed from the calendar",
+          "status": {
+            "provisional": "Provisional",
+            "final": "Final"
+          },
+          "locks": "Closed periods",
+          "locks_help": "Periods other areas closed over these dates. A change shows up there to be reviewed.",
+          "no_locks": "No other area has closed these dates.",
+          "history": "History",
+          "history_help": "Every segment ever recorded, oldest first. Nothing is edited: a change adds a row.",
+          "removed": "Removed",
+          "occurrence_kinds": {
+            "occurrence": "A safety occurrence",
+            "accident_report": "An accident report"
+          }
+        },
+        "treatment": {
+          "contract_effect": "Effect on the contract",
+          "payer": "Paid by",
+          "service_time": "Counts as service",
+          "vacation_acquisition": "Counts towards vacation",
+          "annual_bonus": "Counts towards the annual bonus",
+          "deposits": "Severance fund deposits due",
+          "basis": "Why",
+          "effects": {
+            "none": "None",
+            "interruption": "Interruption (paid, counts as service)",
+            "suspension": "Suspension"
+          },
+          "payers": {
+            "employer": "The employer",
+            "social_security": "Social security",
+            "employer_reimbursed": "The employer, reimbursed by social security",
+            "none": "Nobody: unpaid",
+            "pending": "Pending a decision"
+          }
+        }
+      },
+      "overview": {
+        "intro": "Who is away and the absences to look after.",
+        "away_today": {
+          "title": "Away today",
+          "description": "Absences in progress today. The type shows only where your access and the type allow it.",
+          "empty": {
+            "title": "Nobody is away today",
+            "description": "Absences in progress appear here."
+          }
+        }
+      }
+    }
+  }
+}

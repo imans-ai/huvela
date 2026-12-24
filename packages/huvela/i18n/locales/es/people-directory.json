@@ -1,0 +1,187 @@
+{
+  "huvela": {
+    "people": {
+      "directory": {
+        "kinds": {
+          "employee": "Empleado",
+          "intern": "Pasante",
+          "officer": "Directivo estatutario",
+          "contractor": "Contratista",
+          "external_worker": "Trabajador externo"
+        },
+        "list": {
+          "search": "Busca por nombre, puesto o unidad",
+          "kind": "Tipo de relación",
+          "every_kind": "Todos los tipos",
+          "org_chart": "Organigrama",
+          "count": "Ningún colega coincide | Un colega coincide | {count} colegas coinciden",
+          "more_relationships": "ninguna otra relación | una relación más | {count} relaciones más",
+          "empty": {
+            "title": "Todavía no hay nadie en el directorio",
+            "description": "Los colegas aparecen aquí cuando empieza su relación laboral."
+          },
+          "no_results": {
+            "title": "Ningún colega coincide",
+            "description": "Prueba otro nombre, puesto o unidad, o borra los filtros."
+          }
+        },
+        "card": {
+          "no_job": "Puesto no registrado",
+          "legal_entity": "Empresa",
+          "unit": "Unidad",
+          "manager": "Responsable",
+          "no_manager": "Sin responsable indicado",
+          "work_city": "Trabaja en",
+          "work_email": "Correo de trabajo",
+          "work_phone": "Teléfono de trabajo",
+          "in_chart": "Ver en el organigrama",
+          "about_title": "Acerca de",
+          "about_description": "Lo que este colega eligió compartir.",
+          "birthday": "Cumpleaños",
+          "personal_phone": "Teléfono personal",
+          "languages": "Idiomas",
+          "links": "Enlaces",
+          "not_found": {
+            "title": "Este colega no está en el directorio",
+            "description": "Puede que aún no haya empezado, que se haya ido o que no aparezca para ti.",
+            "action": "Volver al directorio"
+          }
+        },
+        "restricted": {
+          "name": "Perfil restringido"
+        },
+        "picker": {
+          "placeholder": "Elige un colega",
+          "search": "Escribe un nombre",
+          "no_match": "Ningún colega con ese nombre",
+          "type_to_search": "Escribe un nombre para buscar"
+        },
+        "chart": {
+          "title": "Organigrama",
+          "path": "Unidades superiores",
+          "up": "Subir a {unit}",
+          "top": "Parte superior del organigrama",
+          "open": "Centrar aquí",
+          "find": "Buscar un colega",
+          "head": "Responsable",
+          "vacant": "Responsable vacante",
+          "away": "Responsable ausente",
+          "acting": "Interino(a)",
+          "managed_by": "Gestionada por",
+          "people_count": "ninguna persona | una persona | {count} personas",
+          "units_count": "ninguna unidad | una unidad | {count} unidades",
+          "show_people": "No mostrar a nadie | Mostrar una persona | Mostrar {count} personas",
+          "hide_people": "Ocultar personas",
+          "members_of": "Personas de la unidad {unit}",
+          "dotted_toggle": "Mostrar líneas punteadas",
+          "dotted_title": "Líneas punteadas",
+          "dotted_description": "Quién trabaja también con otro responsable. Una línea punteada no da derechos de aprobación ni de acceso.",
+          "dotted_to": "tiene una línea punteada con",
+          "no_dotted": "No hay líneas punteadas entre estas unidades.",
+          "load_failed": "No se pudieron cargar las unidades inferiores. Inténtalo de nuevo.",
+          "empty": {
+            "title": "Todavía no hay unidades",
+            "description": "El organigrama aparece cuando se configuran las unidades de la organización."
+          },
+          "view": {
+            "label": "Organigrama de",
+            "units": "Unidades",
+            "people": "Personas"
+          },
+          "as_of": "Mostrando el organigrama al {date}.",
+          "as_of_today": "Mostrando el organigrama de hoy, {date}.",
+          "tick": "ninguna unidad cambia | una unidad cambia | {count} unidades cambian",
+          "reports_count": "ningún subordinado directo | un subordinado directo | {count} subordinados directos",
+          "restricted_reason": "No se muestra: el perfil está restringido.",
+          "focus": {
+            "parent": "Arriba",
+            "children": "Abajo",
+            "no_children": "Nada abajo.",
+            "up": "Subir a {name}",
+            "show_card": "Tarjeta en foco",
+            "show_list": "Lista",
+            "view_label": "Mostrar como"
+          },
+          "people_empty": {
+            "title": "Nadie que mostrar",
+            "description": "Ningún colega figura en la lista en esta fecha."
+          }
+        },
+        "incoming": {
+          "title": "Se incorporan a tu equipo",
+          "description": "Hasta que empiecen solo se muestran su nombre, puesto y fecha de inicio.",
+          "hire": "Empieza el {date}",
+          "transfer": "Se une a tu equipo el {date}"
+        },
+        "settings": {
+          "title": "Directorio",
+          "description": "A quién ven los colegas en el directorio y el organigrama.",
+          "scope": "Quién aparece para cada persona",
+          "scopes": {
+            "organization": "Toda la organización",
+            "organization_help": "Los colegas ven personas de todas las empresas del grupo.",
+            "legal_entity": "Solo su propia empresa",
+            "legal_entity_help": "Los colegas ven solo personas de las empresas en las que trabajan."
+          },
+          "listed_kinds": "Quién aparece además de empleados, pasantes y directivos",
+          "listed_kinds_help": "Quien está de baja sigue apareciendo y nunca se muestra el motivo.",
+          "list_external_workers": "Mostrar trabajadores externos",
+          "list_contractors": "Mostrar contratistas"
+        },
+        "restriction": {
+          "tab": "Visibilidad",
+          "title": "Visibilidad en el directorio",
+          "description": "Una restricción de visibilidad oculta a esta persona del directorio, la búsqueda, los selectores, los cumpleaños y las exportaciones; el organigrama muestra un marcador en su lugar.",
+          "badge": "Oculto(a) en el directorio",
+          "set_action": "Restringir visibilidad",
+          "lift_action": "Retirar restricción",
+          "states": {
+            "scheduled": "Programada",
+            "in_force": "En vigor",
+            "ended": "Finalizada",
+            "lifted": "Retirada"
+          },
+          "period_open": "Desde el {from}, hasta que se retire",
+          "period_until": "Del {from} al {to}",
+          "period_lifted": "Desde el {from}, retirada el {on}",
+          "reason": "Motivo",
+          "reason_hidden": "No visible para ti",
+          "lift_reason": "Por qué se retiró",
+          "set_title": "Restringir visibilidad",
+          "set_intro": "Úsalo para proteger a alguien, por ejemplo a petición suya. Los colegas no la encontrarán y el organigrama mostrará un marcador.",
+          "set_submit": "Restringir",
+          "set_reason_help": "Queda registrado con la decisión. Solo lo ven quienes pueden restringir la visibilidad.",
+          "lift_title": "Retirar la restricción",
+          "lift_intro": "Desde este día la persona vuelve a aparecer en el directorio.",
+          "lift_submit": "Retirar",
+          "lift_reason_help": "Queda registrado con la decisión.",
+          "valid_from": "Desde",
+          "valid_to": "Hasta",
+          "valid_to_help": "Déjalo en blanco para mantenerla hasta que se retire.",
+          "lift_on": "Visible de nuevo desde",
+          "optional": "Opcional",
+          "empty": {
+            "title": "Esta persona aparece en el directorio",
+            "description": "Restringe su visibilidad para ocultarla a los colegas durante un periodo."
+          }
+        },
+        "errors": {
+          "reason_required": "Indica un motivo.",
+          "starts_in_past": "La restricción empieza hoy o después.",
+          "period_invalid": "El último día es igual o posterior al primero.",
+          "restriction_overlaps": "Esta persona ya tiene una restricción en parte de ese periodo.",
+          "already_lifted": "Esta restricción ya se retiró.",
+          "already_ended": "Esta restricción ya terminó.",
+          "lift_in_past": "Retírala desde hoy o un día posterior."
+        },
+        "privacy": {
+          "directory_publication": "Mostrar a los colegas entre sí en el directorio y el organigrama, y registrar las restricciones de visibilidad que ocultan a alguien para su protección."
+        },
+        "unlinked": {
+          "title": "No hay nadie que mostrarte",
+          "description": "Tu cuenta no está vinculada a una persona de esta organización. Por eso, el directorio y el organigrama muestran solo a las personas que te da una concesión de acceso. Pide una a un administrador si la necesitas."
+        }
+      }
+    }
+  }
+}

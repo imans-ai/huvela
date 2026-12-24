@@ -1,0 +1,16 @@
+{
+  "huvela": { "goals_alignment": {
+    "cycle": "Goal cycle", "empty": "No alignment to show", "progress": "{value} progress · {coverage} coverage",
+    "restricted": "One restricted contribution | {count} restricted contributions", "restricted_parent": "Restricted parent goal",
+    "unaligned": "Collective goals without a primary link", "organization": "Organization goals", "closed": "Closed unit",
+    "adoption": "{withPlan} of {eligible} eligible relationships with goals · {stale} overdue",
+    "links": "Alignment links", "contributes_to": "{from} contributes to {to}", "depends_on": "{from} depends on {to}",
+    "notice": "An alignment link to your goal changed", "privacy": "Record who creates and removes goal alignment links"
+  }, "goals": { "errors": {
+    "alignment_input": "Check the link details.", "cannot_link_goal": "You cannot link this goal.", "alignment_cancelled": "Cancelled goals cannot be linked.",
+    "alignment_cycle_window": "Choose a goal in the same or an enclosing cycle.", "alignment_cycle": "This link would create a cycle.",
+    "alignment_exists": "This link already exists.", "alignment_primary_exists": "This goal already has a primary link.",
+    "goal_source_person": "A person’s goal cannot be a measurement source.", "goal_source_audience": "The source must be visible to the whole audience of this goal.",
+    "goal_source_cycle": "This source would create a circular dependency.", "unknown_goal_source": "Choose a source goal you can see."
+  } } }
+}

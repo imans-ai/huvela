@@ -1,0 +1,242 @@
+{
+  "huvela": {
+    "tasks": {
+      "permissions": {
+        "use": "See and complete the tasks assigned to you, and the checklists you are on",
+        "manage": "See the task templates and reassign tasks"
+      },
+      "nav": {
+        "templates": "Task templates",
+        "templates_description": "The checklists areas start, with each task's owner, deadline and evidence"
+      },
+      "privacy": {
+        "assigned_work": "Assigned work of the employment relationship (onboarding, offboarding, reviews), with a trail of who did what"
+      },
+      "notifications": {
+        "task_assigned": {
+          "label": "A task assigned to you",
+          "description": "When a task is given to you or to a role you hold.",
+          "title": "A task waits for you",
+          "body": "Open it to see what is asked, by when and the evidence it needs."
+        },
+        "task_overdue": {
+          "label": "A task of yours is overdue",
+          "description": "When a task of yours passes its due date.",
+          "title": "A task of yours is past its due date",
+          "body": "Others may be waiting for it: open it when you can."
+        }
+      },
+      "builtin": {
+        "break_glass_review": {
+          "name": "Break-glass review",
+          "review": "Review the break-glass access"
+        }
+      },
+      "roles": {
+        "newcomer": "The newcomer",
+        "reviewers": "The reviewers of the access"
+      },
+      "owner_rules": {
+        "line_manager": "Line manager (level {level})",
+        "unit_head": "Head of the unit",
+        "person": "A named person",
+        "profile_holders": "Holders of the profile: {profile}",
+        "participant": "A participant of the process"
+      },
+      "owners": {
+        "nobody": "Nobody yet: a manager of tasks must assign it",
+        "fallback": "The template's fallback owners"
+      },
+      "evidence": {
+        "none": "Nothing: marking it done is enough",
+        "confirmation": "A confirmation that it was done",
+        "document": "A document of the type: {type}",
+        "questionnaire": "A questionnaire answered",
+        "acceptance": "An acceptance of a document",
+        "record": "A record held by another module"
+      },
+      "due_rules": {
+        "none": "No deadline",
+        "calendar_rule": "Deadline by a calendar rule",
+        "on_anchor": "Due on the reference date",
+        "calendar_days_before": "{count} day before the reference date | {count} days before the reference date",
+        "calendar_days_after": "{count} day after the reference date | {count} days after the reference date",
+        "business_days_before": "{count} business day before the reference date | {count} business days before the reference date",
+        "business_days_after": "{count} business day after the reference date | {count} business days after the reference date"
+      },
+      "list_states": {
+        "open": "In progress",
+        "done": "Done",
+        "cancelled": "Cancelled"
+      },
+      "badges": {
+        "overdue": "Overdue",
+        "waiting": "Waiting",
+        "open": "To do",
+        "done": "Done",
+        "cancelled": "Cancelled",
+        "waived": "Waived"
+      },
+      "checklist": {
+        "crumb": "Checklist",
+        "about": "About: {person}",
+        "anchor": "Reference date: {date}",
+        "progress_label": "Progress of the checklist",
+        "progress": "Done: {done} of {total}",
+        "overdue": "{count} overdue | {count} overdue",
+        "cancelled": "Cancelled: {reason}",
+        "tasks_label": "Tasks of the checklist",
+        "waiting_on": "Waits for: {tasks}",
+        "due": "Due: {date}",
+        "done_on": "Done: {date}",
+        "not_found": {
+          "title": "This checklist is not available",
+          "description": "It does not exist or it does not concern you.",
+          "back": "Back to Home"
+        }
+      },
+      "panel": {
+        "crumb": "Task",
+        "not_found": {
+          "title": "This task is not available",
+          "description": "It does not exist or it does not concern you.",
+          "back": "Back to Home"
+        },
+        "owners": "Who does it",
+        "due": "Due date",
+        "no_due": "No deadline",
+        "checklist": "Checklist",
+        "requirement": "Evidence required",
+        "complete": {
+          "title": "Complete the task",
+          "action": "Complete task"
+        },
+        "waiting": {
+          "title": "Not yet",
+          "description": "These tasks must be done first: {tasks}"
+        },
+        "not_yours": "This task is assigned to someone else. You can follow it here.",
+        "optional": "Optional",
+        "linked": {
+          "title": "Evidence this task waits for",
+          "ready": "It is there: you can complete the task.",
+          "open": "Open it",
+          "missing": "The process this task belongs to has not named the evidence yet. Complete it once it has."
+        },
+        "confirmation": {
+          "label": "I confirm this was done",
+          "note": "Note"
+        },
+        "document": {
+          "label": "Document",
+          "placeholder": "Choose the document",
+          "none": "No issued document of this type is on the person's record yet. Store it among their documents, then come back."
+        },
+        "completed": {
+          "title": "Completed",
+          "by": "By {name}, {date}",
+          "evidence": {
+            "document": "A document was given as evidence.",
+            "questionnaire": "The questionnaire was answered.",
+            "acceptance": "The document was accepted."
+          }
+        },
+        "someone": "someone",
+        "done": {
+          "task": "Task completed",
+          "checklist": "Task completed: the checklist is done"
+        },
+        "reassign": {
+          "title": "Reassign",
+          "person": "New owner",
+          "person_help": "Type two letters of the name.",
+          "reason": "Reason",
+          "action": "Reassign task",
+          "done": "Task reassigned"
+        },
+        "on_behalf": "Done by {name} on behalf of {person}: {note}"
+      },
+      "templates": {
+        "empty": {
+          "title": "No task templates yet",
+          "description": "Templates appear here when an area publishes one, such as onboarding."
+        },
+        "intro": "Areas publish these templates and start checklists from them. A published version never changes: a checklist already started keeps the version it started from.",
+        "version": "Version {number}, published {date}",
+        "code": "Code: {code}",
+        "versions": "{count} version | {count} versions",
+        "items_label": "Tasks of the template",
+        "waits_for": "Waits for: {tasks}",
+        "fallback": "When nobody matches a task's owner: {owner}"
+      },
+      "errors": {
+        "template_key": "The template code must be like module.name.",
+        "template_name_required": "Give the template a name.",
+        "template": {
+          "items_required": "A template needs at least one task.",
+          "too_many_items": "A template has at most 100 tasks.",
+          "circular_dependency": "Tasks cannot wait for each other in a circle.",
+          "item": {
+            "key": "Each task needs a code in lower case.",
+            "duplicate_key": "Two tasks have the same code.",
+            "title_required": "Each task needs a title.",
+            "depends_on_itself": "A task cannot wait for itself.",
+            "unknown_dependency": "A task waits for a task the template does not have.",
+            "unknown_anchor": "A task counts its deadline from a reference date the checklist does not have.",
+            "due_after_itself": "A task cannot be due after itself.",
+            "unknown_due_item": "A task is due after a task the checklist does not have."
+          },
+          "owner": {
+            "level": "The manager level goes from 1 to 5.",
+            "profile_required": "Choose the access profile.",
+            "role": "The participant role must be a code in lower case."
+          },
+          "evidence": {
+            "kind": "This kind of evidence does not exist.",
+            "document_type_required": "Choose the document type.",
+            "record_kind": "The kind of record must be like module.name."
+          }
+        },
+        "unknown_relationship": "This employment relationship was not found.",
+        "subject_mismatch": "The person or legal entity does not match the employment relationship.",
+        "not_an_owner": "Only the people this task is assigned to can complete it.",
+        "task_not_open": "This task is no longer open.",
+        "list_not_open": "This checklist is no longer open.",
+        "waiting_on": "Other tasks must be done first.",
+        "evidence_required": "This task needs its evidence to be completed.",
+        "evidence_kind": "This is not the kind of evidence the task requires.",
+        "confirmation_required": "Confirm that the task was done.",
+        "evidence_reference_required": "Say which record is the evidence.",
+        "evidence_not_linked": "This record was not named as the evidence of this task.",
+        "evidence_not_found": "The evidence was not found, or you cannot see it.",
+        "evidence_not_ready": "The evidence is not there yet: it is still waiting to be answered, accepted, reviewed or issued.",
+        "evidence_wrong_type": "This document is not of the type the task requires.",
+        "evidence_other_person": "This evidence is about someone else.",
+        "reason_required": "Give a reason.",
+        "unknown_person": "This person was not found.",
+        "evidence_unsupported": "No module answers for this kind of record.",
+        "record_kind_unregistered": "No module answers for this kind of record yet.",
+        "list_hidden": "This checklist is not released yet.",
+        "list_not_hidden": "This checklist was already released.",
+        "anchor_name": "A reference date needs a name in lower case.",
+        "anchor_value": "A reference date must be a day or a moment.",
+        "anchors_required": "Give at least one reference date.",
+        "unknown_anchor": "This checklist has no such reference date.",
+        "origin": "Say which area and which record opened the checklist.",
+        "items_required": "Give at least one task.",
+        "waiver_reason_class": "Choose why the task is waived.",
+        "note_required": "Write a note.",
+        "on_behalf_of_self": "You cannot complete a task on your own behalf.",
+        "owner_has_login": "This person can sign in: they complete their own tasks.",
+        "participant_role": "The role must be a code in lower case.",
+        "own_checklist": "You cannot waive a task of your own checklist."
+      },
+      "waiver_reasons": {
+        "not_applicable": "Does not apply",
+        "held_outside": "Done outside the system",
+        "superseded": "Replaced by another task",
+        "exception": "An exception was granted"
+      }
+    }
+  }
+}

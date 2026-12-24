@@ -1,0 +1,58 @@
+[
+  {
+    "id": "clt-settle-01-without-cause",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 146, caput", "CLT art. 146, parágrafo único", "CLT art. 147"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "Dismissal without cause on 2026-01-20: the vested period is owed whole and the open one by eight counted months (the compliance document's 'oito avos'). Days only, never amounts.",
+    "input": {
+      "regimeCode": "br.clt_vacation", "legalEnd": "2026-01-20", "reasonClass": "without_cause", "openingComplete": true,
+      "lots": [
+        { "key": "regime:br.clt_vacation:1", "sequence": 1, "earnFrom": "2024-06-01", "earnTo": "2025-05-31", "useBy": "2026-05-31", "state": "vested", "entitledDays": 30, "takenDays": 0, "soldDays": 0, "unjustifiedDays": 0 },
+        { "key": "regime:br.clt_vacation:2", "sequence": 2, "earnFrom": "2025-06-01", "earnTo": "2026-05-31", "useBy": "2027-05-31", "state": "accruing", "entitledDays": 17.5, "takenDays": 0, "soldDays": 0, "unjustifiedDays": 0 }
+      ]
+    },
+    "expected": {
+      "status": "settled",
+      "lots": [
+        { "key": "regime:br.clt_vacation:1", "kind": "vested_unused", "days": "30", "lateDays": "0" },
+        { "key": "regime:br.clt_vacation:2", "kind": "proportional", "days": "20", "avos": 8 }
+      ]
+    }
+  },
+  {
+    "id": "clt-settle-02-for-cause",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 146, parágrafo único"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "Dismissal for cause keeps the vested period and drops the proportional one.",
+    "input": {
+      "regimeCode": "br.clt_vacation", "legalEnd": "2026-01-20", "reasonClass": "for_cause", "openingComplete": true,
+      "lots": [
+        { "key": "regime:br.clt_vacation:1", "sequence": 1, "earnFrom": "2024-06-01", "earnTo": "2025-05-31", "useBy": "2026-05-31", "state": "vested", "entitledDays": 30, "takenDays": 10, "soldDays": 0, "unjustifiedDays": 0 },
+        { "key": "regime:br.clt_vacation:2", "sequence": 2, "earnFrom": "2025-06-01", "earnTo": "2026-05-31", "useBy": "2027-05-31", "state": "accruing", "entitledDays": 17.5, "takenDays": 0, "soldDays": 0, "unjustifiedDays": 0 }
+      ]
+    },
+    "expected": {
+      "status": "settled",
+      "lots": [
+        { "key": "regime:br.clt_vacation:1", "kind": "vested_unused", "days": "20" },
+        { "key": "regime:br.clt_vacation:2", "kind": "forfeited", "days": "0" }
+      ]
+    }
+  },
+  {
+    "id": "clt-settle-03-overdue",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 137", "TST Súmula 81"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "A lot whose concession deadline passed before the legal end: every remaining day is late (needs-validation br.time-off.vacation-late-days); payroll decides the double.",
+    "input": {
+      "regimeCode": "br.clt_vacation", "legalEnd": "2026-11-30", "reasonClass": "resignation", "openingComplete": true,
+      "lots": [
+        { "key": "regime:br.clt_vacation:7", "sequence": 7, "earnFrom": "2024-09-14", "earnTo": "2025-09-13", "useBy": "2026-09-13", "state": "vested", "entitledDays": 24, "takenDays": 0, "soldDays": 0, "unjustifiedDays": 7 }
+      ]
+    },
+    "expected": { "status": "settled", "lots": [{ "key": "regime:br.clt_vacation:7", "kind": "overdue", "days": "24", "lateDays": "24" }] }
+  }
+]

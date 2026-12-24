@@ -1,0 +1,14 @@
+{
+  "huvela": { "journeys": { "analytics": {
+    "board": "Indicadores de planes",
+    "fixedScope": "Los informes de planes se publican para toda la organización.",
+    "time_to_ready": "Tiempo de preparación de la contratación",
+    "time_to_ready_rule": "Mediana de días desde la apertura del expediente hasta que se registra que está listo.",
+    "cleared_on_time": "Autorización a tiempo para empezar",
+    "cleared_on_time_rule": "Proporción autorizada antes del primer día o en ese día. No disponible si faltan pruebas de la autorización en la fecha de inicio.",
+    "early_exits": "Bajas tempranas",
+    "early_exits_rule": "Personas distintas que causaron baja durante la prueba o en los primeros 90 días, sin incluir las sucesiones internas.",
+    "departure_factors": "Factores de salida",
+    "departure_factors_rule": "Personas distintas por factor registrado en conversaciones realizadas en los últimos 12 meses cerrados. Se ocultan los grupos pequeños y los cambios menores."
+  } } }
+}

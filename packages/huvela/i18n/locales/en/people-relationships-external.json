@@ -1,0 +1,234 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_external": {
+        "title": "External parties",
+        "description": "Agencies, service providers, contractor companies, schools and training entities that take part in a contract without being one of your legal entities.",
+        "roles": {
+          "agency": "Staffing agency",
+          "provider": "Service provider",
+          "contractor_company": "Contractor's company",
+          "school": "School",
+          "training_entity": "Training entity",
+          "training_provider": "Training provider",
+          "occupational_clinic": "Occupational health clinic",
+          "safety_consultancy": "Safety consultancy",
+          "assistance_provider": "Assistance provider"
+        },
+        "types": {
+          "organization": "Organization",
+          "natural_person": "Individual"
+        },
+        "parties": {
+          "new": "New external party",
+          "edit": "Edit",
+          "edit_named": "Edit {name}",
+          "archive_named": "Archive {name}",
+          "restore_named": "Restore {name}",
+          "edit_title": "Edit external party",
+          "archive": "Archive",
+          "restore": "Restore",
+          "archived": "Archived",
+          "search": "Search by name or tax ID",
+          "role_filter": "Role",
+          "any_role": "Any role",
+          "include_archived": "Show archived",
+          "count": "No external parties | One external party | {count} external parties",
+          "empty_title": "No external party yet",
+          "empty_description": "Add the agencies, providers, schools and companies your contracts name.",
+          "empty_search": "No external party matches the search.",
+          "saved": "External party saved.",
+          "archived_notice": "External party archived. Contracts that name it keep it.",
+          "restored_notice": "External party restored.",
+          "columns": {
+            "name": "Name",
+            "type": "Type",
+            "roles": "Roles",
+            "tax_id": "Tax ID",
+            "country": "Country",
+            "actions": "Actions"
+          },
+          "form": {
+            "intro": "An external party is named by contract terms: the agency or provider of an external worker, a contractor's own company, an intern's school, an apprentice's training entity.",
+            "type": "Type",
+            "name": "Name",
+            "country": "Country",
+            "country_help": "Two-letter code, such as BR or PT. The tax ID is checked by that country's rules.",
+            "tax_id_kind": "Tax ID type",
+            "tax_id": "Tax ID",
+            "roles": "Roles",
+            "roles_help": "At least one. A role a contract relies on cannot be removed.",
+            "contact_email": "Contact e-mail",
+            "contact_phone": "Contact phone",
+            "optional": "Optional",
+            "submit_new": "Save external party",
+            "submit_edit": "Save changes"
+          },
+          "picker": {
+            "placeholder": "Choose an external party",
+            "none": "No external party with this role. Add one on the External parties page."
+          }
+        },
+        "engagement": {
+          "title": "Contract parties",
+          "description": "Who takes part in this contract besides the legal entity.",
+          "external_party": "External party",
+          "supervisor": "Supervisor at the school",
+          "coordinator": "Contract coordinator",
+          "coordinator_help": "The contact inside the organization. Not a manager: no approvals, no team, no access to records.",
+          "service": "Service description",
+          "none": "Not recorded",
+          "guardrails_title": "How this kind of contract is handled",
+          "guardrails": "Never on payroll, no leave accrual, no performance or disciplinary process, manages no one, no reference number from the series and no manager: the contract coordinator is the contact. No setting changes this."
+        },
+        "draft": {
+          "open": "Record an engagement",
+          "title": "Record a contractor or an external worker",
+          "intro": "A draft records nothing as fact yet. Confirm it on the Employment tab to record the start. No reference number is given and no manager is set.",
+          "kind": "Kind",
+          "kind_help": {
+            "contractor": "A person engaged directly or through their own company.",
+            "external_worker": "A worker of an agency or a provider who works at the legal entity."
+          },
+          "legal_entity": "Engaging legal entity",
+          "start": "Engagement start",
+          "external_party": "External party",
+          "external_party_help": {
+            "contractor": "The contractor's own company, when engaged through one.",
+            "external_worker": "The agency or provider that employs the worker. Required."
+          },
+          "coordinator": "Contract coordinator",
+          "coordinator_placeholder": "Search a person of this legal entity",
+          "coordinator_none": "Nobody of this legal entity matches.",
+          "contract_type": "Term",
+          "indefinite": "No end date",
+          "fixed_term": "Until a date",
+          "planned_end": "Last day",
+          "service": "Service description",
+          "service_help": "What is delivered, as the contract describes it.",
+          "submit": "Save draft",
+          "saved": "Draft saved. Confirm it on the Employment tab."
+        },
+        "review": {
+          "title": "Classification review",
+          "description": "A confidential, human assessment of signs of disguised employment. Visible only to people with its permission; never to the contract coordinator.",
+          "default_questions": "These questions are a documented default awaiting validation by a specialist. They are not legal advice, and nothing is concluded from the answers: the conclusion is yours.",
+          "open": "Start a review",
+          "continue": "Continue the review",
+          "save": "Save answers",
+          "conclude": "Conclude review",
+          "saved": "Answers saved.",
+          "concluded_notice": "Review concluded. It can no longer be changed.",
+          "due": "A review is due.",
+          "not_due": "Next review on {date}.",
+          "empty_title": "No review yet",
+          "empty_description": "Record a review when the engagement starts and whenever the way of working changes.",
+          "indicators": "No answer is yes | One answer is yes | {count} answers are yes",
+          "unanswered": "All questions answered | One question unanswered | {count} questions unanswered",
+          "reviewer": "Reviewer: {name}",
+          "reviewed_on": "Reviewed on {date}",
+          "history": "Earlier reviews ({count})",
+          "note": "Facts behind the answer",
+          "conclusion": "Conclusion",
+          "conclusion_help": "In your own words, with what you checked.",
+          "outcome": "Outcome",
+          "next_review": "Next review",
+          "next_review_help": "Default: one year from today.",
+          "states": {
+            "open": "Open",
+            "concluded": "Concluded"
+          },
+          "answers": {
+            "yes": "Yes",
+            "no": "No",
+            "unknown": "Not known"
+          },
+          "outcomes": {
+            "no_action": "No action needed",
+            "adjust_engagement": "Adjust how the work is arranged",
+            "refer_to_specialist": "Refer to a legal specialist",
+            "end_or_reclassify": "End or reclassify the contract"
+          },
+          "elements": {
+            "personal_service": "Personal service",
+            "continuity": "Continuity",
+            "pay": "Pay",
+            "subordination": "Subordination",
+            "integration": "Integration into the organization"
+          },
+          "questions": {
+            "cannot_be_substituted": "Must the work be done by this person, with no one else allowed to stand in?",
+            "works_continuously": "Does the person work for the legal entity continuously, not just for occasional jobs?",
+            "fixed_monthly_pay": "Is the pay a fixed monthly amount, whatever is delivered?",
+            "paid_for_time_not_deliverables": "Is the person paid for time spent rather than for results?",
+            "takes_orders_on_how_and_when": "Does someone at the legal entity decide how and when the work is done?",
+            "schedule_set_or_controlled": "Are working hours set or checked by the legal entity?",
+            "reports_to_a_manager": "Does the person report to a manager as the team does?",
+            "same_tasks_as_employees": "Does the person do the same tasks as staff with an employment contract?",
+            "core_activity_of_the_entity": "Is the work part of the legal entity's core activity?",
+            "uses_entity_tools_and_identity": "Does the person use the legal entity's tools, uniform, badge or e-mail as staff do?",
+            "operational_exclusivity": "Is the person, in practice, unable to work for others?"
+          }
+        },
+        "list": {
+          "reviews_due": "Classification reviews due",
+          "external_party_filter": "External party",
+          "any_party": "Any external party"
+        },
+        "privacy": {
+          "classification_review": "Assess, confidentially, whether contractors and external workers show signs of disguised employment, and record the reviewer's conclusion.",
+          "external_party": "Record the individuals who take part in a contract without being one of the legal entities, such as an intern's supervisor at the school."
+        },
+        "errors": {
+          "tax_id_format": "This tax ID is not in a valid format.",
+          "tax_id_check_digits": "The check digits of this tax ID do not match.",
+          "tax_id_kind_required": "Choose the type of tax ID.",
+          "tax_id_kind_unknown": "This country does not use the tax ID type {kind}.",
+          "tax_id_taken": "Another external party already has this tax ID.",
+          "party_type": "Choose organization or individual.",
+          "party_name": "Enter a name of up to 200 characters.",
+          "party_country": "Enter a two-letter country code.",
+          "party_roles": "Choose at least one role.",
+          "contact_email": "Enter a valid e-mail address.",
+          "contact_phone": "Enter a valid phone number.",
+          "party_exists": "This external party already exists.",
+          "party_archived": "This external party is archived.",
+          "party_not_archived": "This external party is not archived.",
+          "party_type_in_use": "Contracts name this external party, so its type cannot change.",
+          "party_role_in_use": "Contracts rely on these roles: {roles}.",
+          "external_party_required": "This contract must name an external party.",
+          "external_party_required_external_worker": "An external worker needs the agency or provider they belong to.",
+          "external_party_unknown": "This external party does not exist.",
+          "external_party_archived": "This external party is archived and cannot be named on a new contract.",
+          "external_party_not_organization": "Choose an organization, not an individual.",
+          "external_party_role_contractor": "For a contractor, choose a contractor's company.",
+          "external_party_role_external_worker": "For an external worker, choose a staffing agency or a service provider.",
+          "external_party_role_intern": "For an intern, choose a school or an agency.",
+          "external_party_role_employee": "This external party does not have a fitting role.",
+          "external_party_role_officer": "This external party does not have a fitting role.",
+          "supervisor_not_for_kind": "Only an intern has a supervisor at the school.",
+          "supervisor_not_natural_person": "The supervisor must be an individual.",
+          "coordinator_required": "Choose the contract coordinator.",
+          "coordinator_not_for_kind": "Only contractors and external workers have a contract coordinator.",
+          "coordinator_unknown": "This contract coordinator does not exist.",
+          "coordinator_self": "A person cannot coordinate their own contract.",
+          "coordinator_other_legal_entity": "The contract coordinator must belong to the same legal entity.",
+          "coordinator_kind": "The contract coordinator must hold an employment, internship or office relationship.",
+          "coordinator_not_in_force": "The contract coordinator's relationship is not in force on the start date.",
+          "group_refused_for_kind": "Contractors and external workers have no reporting line; record a contract coordinator instead.",
+          "coordinator_no_review": "A contract coordinator never sees the classification review of the contract they coordinate.",
+          "review_about_self": "A classification review is never shown to the person it is about.",
+          "review_only_non_employee": "Classification reviews are for contractors and external workers only.",
+          "review_relationship_cancelled": "This contract was cancelled.",
+          "review_answer": "This answer is not valid.",
+          "review_already_open": "A review of this contract is already open.",
+          "review_concluded": "This review is concluded and cannot change.",
+          "review_unanswered": "Answer every question before concluding ({count} left).",
+          "review_conclusion_required": "Write the conclusion.",
+          "review_outcome_required": "Choose the outcome.",
+          "next_review_before_review": "The next review must be after today."
+        }
+      }
+    }
+  }
+}

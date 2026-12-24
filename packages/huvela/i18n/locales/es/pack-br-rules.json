@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "rules": {
+          "datasets": {
+            "examples": "Límites de horas extra y banco de horas (banco de horas), ejemplos"
+          }
+        }
+      }
+    }
+  }
+}

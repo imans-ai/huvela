@@ -1,0 +1,277 @@
+{
+  "huvela": {
+    "worktime": {
+      "arrangements": {
+        "group": "Jornada de trabajo",
+        "privacy": {
+          "arrangements": "La jornada de cada persona: horario, equipo y modo de control."
+        },
+        "step": {
+          "standard_schedule": "Mantener la jornada actual (estándar en la contratación)",
+          "per_week": "{hours} a la semana",
+          "no_crew": "Sin equipo",
+          "schedule_help": "Lo que se espera que la persona trabaje. Cambiarlo después es un cambio de contrato.",
+          "crew_help": "El equipo fija el día de inicio de la rotación.",
+          "basis_help": "El identificador de la aceptación, documento o cláusula que fundamenta este modo."
+        },
+        "fields": {
+          "schedule": "Jornada",
+          "crew": "Equipo",
+          "control_mode": "Modo de control",
+          "basis_kind": "Fundamento",
+          "basis_ref": "Registro del fundamento",
+          "basis_reason": "Código del motivo legal",
+          "optional": "Opcional",
+          "name": "Nombre",
+          "code": "Código",
+          "code_help": "Un código corto para importaciones y archivos, como oficina_44h.",
+          "segment_kind": "Tramo",
+          "from": "Desde",
+          "to": "Hasta",
+          "from_next_day": "Empieza al día siguiente",
+          "to_next_day": "Termina al día siguiente",
+          "paid": "Remunerada",
+          "recording": "Cómo se registra la pausa",
+          "lead_minutes": "Ventana de marcación antes (minutos)",
+          "lag_minutes": "Ventana de marcación después (minutos)",
+          "holiday_treatment": "En festivo",
+          "schedule_kind": "Tipo",
+          "core_from": "Franja obligatoria desde",
+          "core_to": "Franja obligatoria hasta",
+          "active": "Ofrecida para nuevas jornadas",
+          "establishment": "Establecimiento",
+          "anchor_date": "La rotación empieza el",
+          "active_from": "Activo desde",
+          "roster_visible": "Los miembros ven el cuadrante publicado de su equipo",
+          "weekly_hours": "Horas semanales",
+          "cycle": "Ciclo",
+          "contractual": "Horas",
+          "version": "Versión"
+        },
+        "control_modes": {
+          "punch": "Todas las entradas y salidas",
+          "exception": "Solo desviaciones (ponto por exceção)",
+          "exempt": "Fuera del control de jornada"
+        },
+        "control_modes_help": {
+          "punch": "La persona registra cada entrada y salida.",
+          "exception": "Solo se registra lo que se aparta de la jornada; requiere acuerdo.",
+          "exempt": "Una excepción legal, nunca el nombre del puesto; registre la evidencia."
+        },
+        "basis_kinds": {
+          "acceptance": "Aceptación firmada",
+          "document": "Documento",
+          "agreement_clause": "Cláusula de convenio colectivo"
+        },
+        "tab": {
+          "title": "Jornada",
+          "period": "Del {from} al {to}",
+          "since": "Desde {from}",
+          "relationship": "Relación {number}",
+          "relationship_unnumbered": "Relación laboral",
+          "no_basis": "sin evidencia registrada",
+          "in_force": "Vigencia",
+          "no_arrangement": "Aún sin jornada. Un cambio de contrato la fija.",
+          "this_week": "Esta semana",
+          "history": "Historial",
+          "empty_title": "Sin jornada que mostrar",
+          "empty_description": "Las relaciones con control de jornada muestran aquí su jornada.",
+          "warnings": "Lo que dice la ley sobre esta asignación"
+        },
+        "unknown_reasons": {
+          "no_arrangement": "Sin jornada",
+          "roster_unpublished": "Cuadrante aún no publicado",
+          "absences_unavailable": "No se pudieron leer las ausencias",
+          "calendar_stale": "El calendario de festivos está desactualizado",
+          "schedule_missing": "No se pudo leer la jornada",
+          "not_tracked": "Sin control de jornada"
+        },
+        "expected_kinds": {
+          "work": "Día de trabajo",
+          "rest": "Descanso",
+          "holiday": "Festivo",
+          "open": "Sin horario previsto"
+        },
+        "segment_kinds": {
+          "work": "Trabajo",
+          "break": "Pausa",
+          "standby": "Guardia"
+        },
+        "holiday_treatments": {
+          "off": "Libre",
+          "worked_as_normal": "Trabajado como día normal (parte del régimen)",
+          "worked_as_holiday": "Trabajado y contado como trabajo en festivo"
+        },
+        "recordings": {
+          "punched": "Marcada por la persona",
+          "pre_assigned": "Preasignada (pré-assinalado)"
+        },
+        "templates": {
+          "edit_title": "Editar turno",
+          "create_title": "Nuevo turno",
+          "intro": "Las horas son locales del lugar de trabajo. Guardar un cambio crea una versión; las jornadas mantienen la versión que usan hasta guardarse de nuevo.",
+          "segments": "Tramos",
+          "remove_segment": "Quitar tramo",
+          "add_segment": "Añadir tramo"
+        },
+        "form": {
+          "save": "Guardar",
+          "create": "Crear"
+        },
+        "schedule_kinds": {
+          "pattern": "Patrón fijo",
+          "flexible": "Flexible",
+          "rostered": "Por cuadrante",
+          "as_worked": "Según lo trabajado"
+        },
+        "schedule_kinds_help": {
+          "pattern": "Un ciclo de días, cada uno con turno o descanso: semana, 12x36, 6x1.",
+          "flexible": "Un objetivo por día y una franja obligatoria opcional; se concilia por semana.",
+          "rostered": "Sin patrón: el cuadrante publicado es todo el plan.",
+          "as_worked": "Sin previsión: el tiempo cuenta como trabajado (trabajo intermitente)."
+        },
+        "schedules": {
+          "rest_day": "Descanso",
+          "rest_short": "descanso",
+          "cycle_day": "Día {day}",
+          "edit_title": "Editar jornada",
+          "create_title": "Nueva jornada",
+          "intro": "Las personas se vinculan a una jornada por un cambio de contrato. Guardar un cambio crea una versión desde ahora; el pasado mantiene la versión usada.",
+          "cycle": "Ciclo de {days} días",
+          "add_day": "Añadir día",
+          "remove_day": "Quitar el último día",
+          "targets": "Horas por día de la semana"
+        },
+        "weekdays": {
+          "1": "Lunes",
+          "2": "Martes",
+          "3": "Miércoles",
+          "4": "Jueves",
+          "5": "Viernes",
+          "6": "Sábado",
+          "7": "Domingo"
+        },
+        "crews": {
+          "edit_title": "Editar equipo",
+          "create_title": "Nuevo equipo",
+          "intro": "Un equipo agrupa personas de un establecimiento que rotan juntas. Los miembros entran por su jornada.",
+          "anchor_help": "El primer día de la rotación para todos los miembros."
+        },
+        "page": {
+          "title": "Jornadas",
+          "description": "Jornadas, turnos y equipos. La jornada de una persona cambia por un cambio de contrato.",
+          "empty_title": "Aún no hay jornadas",
+          "empty_description": "Cree un turno y luego una jornada que lo use.",
+          "schedules": "Jornadas",
+          "schedules_description": "Lo que se espera que las personas trabajen.",
+          "inactive": "No ofrecida",
+          "edit": "Editar {name}",
+          "templates": "Turnos",
+          "templates_description": "Los turnos con los que se construyen las jornadas.",
+          "crews": "Equipos",
+          "crews_description": "Grupos que rotan juntos en un establecimiento.",
+          "no_crews": "Sin equipos. Las jornadas rotativas usan el día de inicio de cada persona."
+        },
+        "builtin": {
+          "standard": "Semana estándar"
+        },
+        "parameters": {
+          "daily_hours_standard": "Jornada diaria estándar",
+          "weekly_hours_standard": "Jornada semanal estándar",
+          "daily_overtime_max": "Máximo de horas extra por día",
+          "weekly_rest_days": "Días de descanso semanal",
+          "weekly_rest_min": "Descanso semanal mínimo",
+          "rest_between_shifts_min": "Descanso mínimo entre jornadas",
+          "consecutive_days_max": "Máximo de días trabajados seguidos",
+          "tolerance_per_mark": "Tolerancia por marcación",
+          "tolerance_per_day": "Tolerancia por día",
+          "break_long_threshold": "Jornada por encima de la cual se debe la pausa larga",
+          "break_long_min": "Pausa larga mínima",
+          "break_short_threshold": "Jornada por encima de la cual se debe la pausa corta",
+          "break_short_min": "Pausa corta mínima",
+          "break_max": "Pausa máxima",
+          "break_suppressed_premium": "Recargo por pausa suprimida",
+          "night_start": "Inicio del período nocturno",
+          "night_end": "Fin del período nocturno",
+          "night_hour_length": "Duración de la hora nocturna",
+          "night_premium": "Recargo nocturno",
+          "night_extension_applies": "Prórroga del horario nocturno",
+          "overtime_band_2_after": "Segunda franja de horas extra empieza después de",
+          "overtime_premium_band_2": "Recargo de la segunda franja de horas extra",
+          "overtime_premium_rest_day": "Recargo por trabajo en día de descanso",
+          "overtime_premium_holiday": "Recargo por trabajo en festivo",
+          "overtime_authorisation_required": "Las horas extra requieren autorización",
+          "hour_bank_credit_factor": "Factor de crédito de la bolsa de horas",
+          "hour_bank_daily_credit_max": "Crédito diario máximo en la bolsa de horas",
+          "hour_bank_balance_max": "Saldo máximo de la bolsa de horas",
+          "hour_bank_negative_max": "Saldo negativo máximo de la bolsa de horas",
+          "standby_rate": "Retribución de la guardia localizable (sobreaviso)",
+          "on_premises_standby_rate": "Retribución de la guardia presencial (prontidão)",
+          "roster_notice_days": "Antelación de aviso de la escala",
+          "statement_response_days": "Plazo para responder al resumen de jornada (espelho de ponto)",
+          "overtime_premium": "Recargo por horas extra",
+          "hour_bank_window": "Plazo de compensación de la bolsa de horas (banco de horas)"
+        },
+        "errors": {
+          "code_format": "Use minúsculas, números, guion o guion bajo (hasta 40).",
+          "name_required": "Indique un nombre (hasta 120 caracteres).",
+          "template_not_found": "Este turno ya no existe.",
+          "schedule_not_found": "Esta jornada ya no existe.",
+          "crew_not_found": "Este equipo ya no existe.",
+          "duplicate_code": "Otro registro ya usa el código {code}.",
+          "unknown_template": "Elija un turno activo para cada día de trabajo.",
+          "kind_fixed": "El tipo de una jornada no cambia. Cree otra jornada.",
+          "builtin_stays_active": "La jornada estándar sigue activa: las contrataciones sin jornada la usan.",
+          "crew_dates": "El equipo debe terminar después de empezar.",
+          "range_order": "El fin del período es anterior al inicio.",
+          "range_too_long": "Elija como máximo {max} días.",
+          "basis_shape": "Indique la base: su tipo y el registro al que remite.",
+          "not_tracked": "Esta relación no lleva control de jornada, así que no tiene jornada.",
+          "schedule_other_entity": "Esta jornada pertenece a otra empresa.",
+          "crew_inactive": "Este equipo no está activo en la fecha de efecto.",
+          "crew_other_establishment": "Este equipo pertenece a otro establecimiento.",
+          "control_mode": "Elija un modo de control.",
+          "time_zone": "Indique una zona horaria como America/Manaus.",
+          "template_needs_work": "Un turno necesita al menos un tramo de trabajo.",
+          "break_window_incomplete": "Indique el inicio y el fin de la pausa, o ninguno.",
+          "break_duration": "La duración de la pausa no coincide con sus horas.",
+          "segment_order": "Cada tramo debe terminar después de empezar.",
+          "segment_too_long": "Un turno puede ocupar como máximo dos días.",
+          "segment_overlap": "Los tramos se superponen. Ordénelos sin superposición.",
+          "template_starts_next_day": "Un turno empieza en su propio día.",
+          "break_outside_work": "La pausa debe quedar dentro de la jornada.",
+          "break_longer_than_work": "Las pausas son más largas que el trabajo.",
+          "punch_window": "La ventana de marcación es de seis horas como máximo a cada lado.",
+          "cycle_length": "Un ciclo tiene entre 1 y 56 días.",
+          "cycle_without_work": "El ciclo necesita al menos un día de trabajo.",
+          "targets_week": "Indique un objetivo para cada uno de los siete días.",
+          "target_seconds": "El objetivo diario está entre 0 y 24 horas.",
+          "core_window": "La franja obligatoria debe terminar después de empezar.",
+          "schedule_inactive": "Esta jornada ya no se ofrece para nuevas asignaciones.",
+          "anchor_date": "Indique el inicio de la rotación como una fecha."
+        },
+        "findings": {
+          "exception_without_basis": "El registro por excepción requiere acuerdo escrito o convenio colectivo (CLT art. 74 §4).",
+          "control_basis_missing": "Esta persona está fuera del control de jornada sin evidencia registrada.",
+          "regime_basis_required": "La escala 12x36 requiere acuerdo escrito o convenio colectivo (CLT art. 59-A).",
+          "daily_limit_exceeded": "Un día de esta jornada supera el límite diario con horas extra.",
+          "schedule_exceeds_limit": "Esta jornada pide más horas semanales de las que permite la ley.",
+          "contract_mismatch": "La jornada y las horas semanales contratadas difieren.",
+          "contract_above_statutory": "Las horas semanales contratadas superan el límite legal.",
+          "intern_limit": "Un becario trabaja como máximo 6 horas al día y 30 a la semana (Lei 11.788, art. 10).",
+          "apprentice_limit": "Un aprendiz trabaja como máximo 6 horas al día (CLT art. 432).",
+          "transition_rest_short": "El cambio de jornada deja menos descanso que el mínimo entre jornadas.",
+          "function_bonus_unknown": "Aún no se pudo comprobar la gratificación de función: conserve la prueba de que es de al menos el 40% del salario (CLT art. 62, II).",
+          "function_bonus_below": "La gratificación de función es inferior al 40% del salario que exige la exención del art. 62, II de la CLT."
+        },
+        "ports": {
+          "arrangements": "Comprobaciones de la jornada asignada"
+        },
+        "nav": {
+          "schedules": "Jornadas",
+          "schedules_description": "Jornadas, turnos y equipos a los que se asigna a las personas."
+        }
+      }
+    }
+  }
+}

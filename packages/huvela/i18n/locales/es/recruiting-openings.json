@@ -1,0 +1,170 @@
+{
+  "huvela": {
+    "recruiting": {
+      "openings": {
+        "privacy": {
+          "hiring_teams": "Conducción de procesos de selección: quién está en el equipo de selección de cada vacante, en qué rol y desde cuándo."
+        },
+        "pack": {
+          "selection_rules": "Reglas de selección",
+          "br_notes": "Un requisito no puede exigir más de seis meses de experiencia en el mismo tipo de actividad (CLT, art. 442-A)."
+        },
+        "findings": {
+          "experience_over_six_months": "Exige más de seis meses de experiencia en el mismo tipo de actividad."
+        },
+        "states": {
+          "draft": "Borrador",
+          "open": "Abierta",
+          "paused": "En pausa",
+          "closed": "Cerrada",
+          "cancelled": "Cancelada"
+        },
+        "roles": {
+          "recruiter": "Reclutador(a)",
+          "hiring_manager": "Responsable de la vacante",
+          "interviewer": "Entrevistador(a)"
+        },
+        "criterion_kinds": {
+          "requirement": "Requisito",
+          "assessed": "Evaluado en las entrevistas"
+        },
+        "confidential": "Confidencial",
+        "fields": {
+          "number": "Número",
+          "title": "Título",
+          "unit": "Unidad",
+          "slots": "Plazas autorizadas",
+          "lead": "Reclutador(a) principal",
+          "state": "Estado",
+          "requisition": "Solicitud",
+          "template": "Plantilla de etapas",
+          "confidential": "Vacante confidencial",
+          "opened_at": "Abierta el",
+          "role": "Rol",
+          "criterion_name": "Criterio",
+          "criterion_kind": "Tipo",
+          "criterion_description": "Descripción",
+          "months_in_activity": "Meses de experiencia en la actividad"
+        },
+        "list": {
+          "description": "Las vacantes de los lugares que cubre su acceso y aquellas en cuyo equipo de selección usted está.",
+          "search": "Buscar por número o título",
+          "all_states": "Todos los estados",
+          "add": "Abrir vacante",
+          "slots": "{free} libres de {live}",
+          "filled": "Todas las plazas cubiertas",
+          "empty_title": "Aún no hay vacantes",
+          "empty_description": "Una vacante se abre a partir de una solicitud autorizada."
+        },
+        "form": {
+          "title": "Abrir vacante",
+          "intro": "La vacante copia las etapas de la plantilla elegida. Usted pasa a ser su reclutador(a) principal y el responsable de la solicitud se une al equipo.",
+          "template_help": "Las etapas pueden cambiarse después, en la propia vacante.",
+          "title_help": "Vacío: el título de la solicitud.",
+          "confidential_help": "Solo su equipo de selección y quien tenga acceso a vacantes confidenciales la verán.",
+          "submit": "Abrir",
+          "save": "Guardar"
+        },
+        "actions": {
+          "pause": "Pausar",
+          "resume": "Reanudar",
+          "close": "Cerrar la vacante",
+          "cancel": "Cancelar la vacante"
+        },
+        "detail": {
+          "not_found_title": "Vacante no encontrada",
+          "not_found_description": "No existe o su acceso no llega hasta ella.",
+          "my_role": "Usted: {role}",
+          "age": "Abierta hace {count} día | Abierta hace {count} días",
+          "filled_title": "Todas las plazas están cubiertas",
+          "filled_description": "Cierre la vacante cuando termine la selección.",
+          "paused_title": "En pausa",
+          "pause_intro": "La selección se detiene hasta que la vacante se reanude. Indique el motivo.",
+          "close_intro": "La vacante se cierra y su equipo de selección deja de acceder a ella. Indique el motivo.",
+          "cancel_intro": "La vacante se cancela y su equipo de selección deja de acceder a ella. Indique el motivo.",
+          "resumed": "Vacante reanudada"
+        },
+        "team": {
+          "title": "Equipo de selección",
+          "edit": "Cambiar el equipo",
+          "edit_title": "Equipo de selección",
+          "intro": "Al menos un(a) reclutador(a), uno de ellos el principal, y al menos un responsable de la vacante. Quien usted quite deja de acceder a la vacante hoy; quien usted añada accede a ella desde hoy.",
+          "lead": "Principal",
+          "make_lead": "Hacer principal",
+          "remove": "Quitar del equipo",
+          "add_title": "Añadir a alguien",
+          "search": "Nombre",
+          "find": "Buscar",
+          "since": "Desde {date}"
+        },
+        "stages": {
+          "title": "Etapas",
+          "revision": "Revisión {revision}",
+          "edit": "Cambiar las etapas",
+          "edit_title": "Etapas de la vacante",
+          "intro": "Renombre, reordene, añada o quite etapas. Una etapa conserva su tipo; una etapa quitada queda retirada.",
+          "expected": "{count} día previsto | {count} días previstos"
+        },
+        "criteria": {
+          "title": "Criterios de selección",
+          "edit": "Cambiar los criterios",
+          "edit_title": "Criterios de selección",
+          "intro": "Un requisito se cumple o no; lo demás se evalúa en las entrevistas. Los requisitos se comprueban con la ley del país al guardar.",
+          "empty": "Aún no hay criterios.",
+          "months": "{count} mes de experiencia en la actividad | {count} meses de experiencia en la actividad",
+          "add": "Añadir criterio",
+          "move_up": "Subir",
+          "move_down": "Bajar",
+          "remove": "Quitar el criterio"
+        },
+        "worklist": {
+          "description": "Las vacantes en las que usted recluta, lo que ya puede cerrarse y las solicitudes que dependen de usted.",
+          "empty_title": "Nada le espera",
+          "empty_description": "Las vacantes en las que usted recluta y las solicitudes que dependen de usted aparecen aquí.",
+          "mine_title": "Sus vacantes",
+          "mine_description": "De la más antigua a la más reciente; las abiertas hace más de {days} días quedan marcadas.",
+          "ageing": "Abierta hace tiempo",
+          "filled_title": "Listas para cerrar",
+          "filled_description": "Todas las plazas de su solicitud están cubiertas.",
+          "to_authorise_title": "Por autorizar",
+          "to_authorise_description": "Solicitudes que esperan autorización directa.",
+          "validity_title": "Vigencia por terminar",
+          "validity_description": "Solicitudes permanentes cuya vigencia termina en diez días o menos.",
+          "valid_until": "Vigente hasta {date}"
+        },
+        "errors": {
+          "outside_your_grants": "Su acceso no cubre este lugar.",
+          "confidential_needs_grant": "Una vacante confidencial requiere acceso a vacantes confidenciales de este lugar.",
+          "requisition_not_authorised": "La solicitud no está autorizada.",
+          "opening_already_live": "Esta solicitud ya tiene una vacante en curso.",
+          "opening_ended": "La vacante está cerrada o cancelada.",
+          "template_unknown": "Elija una plantilla de etapas activa.",
+          "reason_required": "Indique el motivo.",
+          "role_invalid": "Elija un rol.",
+          "member_not_working": "Esta persona no trabaja aquí hoy.",
+          "team_too_large": "Un equipo de selección tiene como máximo 40 lugares.",
+          "member_repeated": "Alguien aparece dos veces en el mismo rol.",
+          "recruiter_required": "El equipo necesita al menos un(a) reclutador(a).",
+          "one_lead_required": "Exactamente un(a) reclutador(a) es el principal.",
+          "lead_is_a_recruiter": "Solo un(a) reclutador(a) puede ser el principal.",
+          "hiring_manager_required": "El equipo necesita al menos un responsable de la vacante.",
+          "stage_unknown": "Una etapa ya no forma parte de esta vacante.",
+          "stage_kind_changed": "Una etapa existente conserva su tipo.",
+          "stage_repeated": "Una etapa aparece dos veces.",
+          "criteria_too_many": "Una vacante tiene como máximo 30 criterios.",
+          "criterion_name_required": "Ponga nombre a todos los criterios.",
+          "criterion_kind_invalid": "Elija el tipo del criterio.",
+          "criterion_unknown": "Un criterio ya no forma parte de esta vacante.",
+          "months_in_activity_invalid": "Los meses de experiencia son un número entero mayor que cero.",
+          "requirement_blocked": "La ley no permite este requisito ({reference}).",
+          "competencies_unavailable": "No hay un catálogo de competencias disponible: describa el criterio con palabras.",
+          "competency_unknown": "No se encontró la competencia.",
+          "cannot_pause": "Solo se pausa una vacante abierta.",
+          "cannot_resume": "Solo se reanuda una vacante en pausa.",
+          "cannot_close": "Solo se cierra una vacante abierta o en pausa.",
+          "cannot_cancel": "La vacante ya terminó."
+        }
+      }
+    }
+  }
+}

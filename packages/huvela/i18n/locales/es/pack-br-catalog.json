@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Niveles educativos del registro del trabajador en eSocial (grau de instrução)"
+          },
+          "education_level": {
+            "level_01": "Analfabeto (analfabeto)",
+            "level_02": "Primaria hasta el 5.º año incompleta (até o 5º ano incompleto)",
+            "level_03": "5.º año de primaria completo (5º ano completo)",
+            "level_04": "6.º a 9.º año de primaria incompletos (6º ao 9º ano incompleto)",
+            "level_05": "Primaria completa (ensino fundamental completo)",
+            "level_06": "Secundaria incompleta (ensino médio incompleto)",
+            "level_07": "Secundaria completa (ensino médio completo)",
+            "level_08": "Educación superior incompleta (educação superior incompleta)",
+            "level_09": "Educación superior completa (educação superior completa)",
+            "level_10": "Posgrado completo (pós-graduação completa)",
+            "level_11": "Maestría completa (mestrado completo)",
+            "level_12": "Doctorado completo (doutorado completo)"
+          }
+        }
+      }
+    }
+  }
+}

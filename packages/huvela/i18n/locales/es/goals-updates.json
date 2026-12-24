@@ -1,0 +1,189 @@
+{
+  "huvela": {
+    "goals": {
+      "updates": {
+        "title": "Actualizaciones",
+        "post": "Registrar actualización",
+        "posted": "Actualización registrada",
+        "corrected": "Actualización corregida",
+        "correct": "Corregir",
+        "none": "Todavía no hay actualizaciones. El progreso y el estado aparecen con la primera.",
+        "owed": "Se espera una actualización en el período del {from} al {to}.",
+        "stale_title": "Sin actualización reciente",
+        "stale_description": "No se declaró ningún estado en el último período esperado y ya pasaron los días de tolerancia.",
+        "stale_badge": "Sin actualización reciente",
+        "history": {
+          "label": "Actualizaciones, de la más reciente a la más antigua",
+          "recorded_by": "Registrada por {author}",
+          "recorded_for": "Registrada por {author} en nombre de {owner}",
+          "corrected": "Corregida después",
+          "correction": "Corrección",
+          "reason": "Motivo de la corrección: {reason}",
+          "milestones_done": "Hitos cumplidos: {count} de {total}"
+        },
+        "handover": {
+          "title": "Notas de traspaso",
+          "description": "Dejadas por la jefatura anterior después del cambio de jefe.",
+          "by": "Autoría: {author}",
+          "saved": "Nota de traspaso guardada",
+          "write": "Escribir nota de traspaso",
+          "form_title": "Nota de traspaso",
+          "submit": "Guardar la nota",
+          "intro": "Hasta hace poco, usted era jefe de {owner}. Deje una nota sobre la meta \"{title}\" para la persona y para la nueva jefatura, sobre el trabajo: lo acordado y lo que está en curso. Plazo para escribirla: {until}.",
+          "text": "Nota"
+        },
+        "form": {
+          "title": "Registrar actualización",
+          "correct_title": "Corregir actualización",
+          "submit": "Registrar",
+          "correct_submit": "Guardar la corrección",
+          "intro": "Cuente cómo va la meta \"{title}\": el estado, los valores medidos y, si quiere, una nota. Las actualizaciones no se aprueban.",
+          "intro_on_behalf": "Está registrando una actualización de la meta \"{title}\" en nombre de la persona responsable, a quien se le avisará. Aparecerá como registrada por usted.",
+          "reason": "¿Por qué la corrige?",
+          "as_of": "Fecha de la actualización",
+          "as_of_help": "El día en que se midieron los valores. No puede ser futura.",
+          "status": "Estado",
+          "status_help": "Su lectura de la meta, digan lo que digan los números.",
+          "no_status": "No declarar estado ahora",
+          "no_change": "Sin cambios: {status}",
+          "readings": "Valores",
+          "readings_help": "Complete solo lo que midió. Un campo vacío no registra nada.",
+          "last_value": "Último valor: {value}",
+          "no_value_yet": "Todavía sin valor.",
+          "preview_progress": "Con este valor, el progreso de esta línea quedaría en {percent} %.",
+          "preview_complies": "Este valor está dentro del límite.",
+          "preview_not_complies": "Este valor está fuera del límite.",
+          "series_saved": "Valores registrados",
+          "series_preview": "Valor nuevo (sin guardar)",
+          "series_empty": "Todavía no hay valores registrados",
+          "sparkline": "Valores de {title}",
+          "info": {
+            "measures": "Los valores registrados en las actualizaciones, uno por día; una actualización corregida cuenta por su corrección.",
+            "period": "Desde la primera actualización de la meta hasta la fecha de esta actualización.",
+            "excludes": "Actualizaciones corregidas después y días sin valor."
+          },
+          "milestones_help": "Marque los hitos cumplidos.",
+          "binary_unanswered": "No responder ahora",
+          "binary_done": "Cumplido",
+          "binary_not_done": "Todavía no cumplido",
+          "note": "Nota",
+          "note_help": "Escriba sobre el trabajo. No escriba sobre salud, familia ni otros asuntos personales.",
+          "progress": "Progreso",
+          "obstacles": "Obstáculos en el trabajo",
+          "next_steps": "Próximos pasos",
+          "link": "Enlace de evidencia",
+          "link_help": "Un enlace a un informe o documento. Huvela guarda la dirección y nunca la abre.",
+          "link_label": "Nombre del enlace"
+        },
+        "quick": {
+          "title": "Actualizaciones pendientes",
+          "description": "Metas que esperan una actualización en este período. Elija el estado y regístrelo, o abra la meta para el formulario completo.",
+          "stale": "Sin actualización reciente",
+          "due": "Pendiente en este período",
+          "status_of": "Estado de la meta {title}",
+          "post": "Registrar",
+          "more": "Actualización completa",
+          "post_readings": "Registrar sus valores"
+        },
+        "attention": {
+          "title": "Pendientes",
+          "description": "Lo que requiere su atención en las metas, calculado a partir de los equipos y unidades de hoy.",
+          "until": "Plazo: {date}",
+          "open": "Abrir la meta",
+          "kinds": {
+            "update_due": "Actualización pendiente",
+            "stale": "Sin actualización reciente",
+            "handover_note": "Dejar nota de traspaso",
+            "review_after_change": "Revisar esta meta después del cambio de jefe",
+            "accountable_vacant": "Elegir una nueva persona responsable",
+            "unit_closed": "La unidad dueña se cerró: reasigne, cierre o cancele la meta",
+            "reporter_gone": "Un Resultado clave se quedó sin persona que reporta"
+          }
+        },
+        "team": {
+          "nothing": {
+            "title": "Hoy no tiene colaboradores a cargo",
+            "description": "Metas del equipo muestra las metas de las personas que le reportan hoy y las metas de unidad de las que usted es responsable."
+          },
+          "reports": "Mis colaboradores",
+          "reports_help": "Lo que requiere acción va primero. La lista nunca se ordena por progreso.",
+          "last_update": "Última actualización: {date}",
+          "no_update": "Todavía sin actualizaciones",
+          "counts": "Activas: {active} · Borradores: {drafts}",
+          "flags": {
+            "manager_changed": "Nueva jefatura: revisar las metas",
+            "stale": "Sin actualización reciente",
+            "at_risk": "En riesgo o desviada",
+            "no_plan": "Todavía sin metas",
+            "not_reported": "Todavía sin estado declarado"
+          },
+          "no_goals": "Ninguna meta en un ciclo abierto.",
+          "accountable": "Metas de las que soy responsable",
+          "accountable_help": "Metas de la Organización y de unidades que están bajo su responsabilidad."
+        },
+        "home": {
+          "mine_title": "Mis metas",
+          "mine_open": "Abrir mis metas",
+          "updates_due": "{count} actualización pendiente | {count} actualizaciones pendientes",
+          "stale": "{count} meta sin actualización reciente | {count} metas sin actualización reciente",
+          "team_title": "Metas del equipo",
+          "team_open": "Abrir metas del equipo",
+          "to_review": "{count} colaborador con nueva jefatura: revise sus metas | {count} colaboradores con nueva jefatura: revise sus metas",
+          "team_stale": "{count} meta sin actualización reciente | {count} metas sin actualización reciente",
+          "at_risk": "{count} meta en riesgo o desviada | {count} metas en riesgo o desviadas"
+        },
+        "notifications": {
+          "updates_due": {
+            "label": "Actualizaciones de metas pendientes",
+            "title": "Actualizaciones de metas pendientes",
+            "body": "Algunas de sus metas esperan una actualización en este período.",
+            "description": "Una vez por período, mientras alguna de sus metas espere una actualización."
+          },
+          "update_recorded_for_you": {
+            "label": "Se registró una actualización en su nombre",
+            "title": "Se registró una actualización en una de sus metas",
+            "body": "Su jefatura o un Responsable de Objetivos registró en su nombre una actualización con fecha {dateOn}.",
+            "description": "Cuando otra persona registra una actualización de una de sus metas."
+          }
+        },
+        "inbox": {
+          "handover_note": "La jefatura anterior dejó una nota de traspaso en una meta"
+        }
+      },
+      "privacy": {
+        "goal_updates": "Actualizaciones de metas, sus valores y notas, y notas de traspaso"
+      },
+      "errors": {
+        "as_of_in_future": "La fecha de una actualización no puede ser futura.",
+        "as_of_outside_cycle": "La fecha debe estar dentro del ciclo.",
+        "empty_update": "Declare un estado, indique un valor o escriba una nota.",
+        "unknown_status": "Elija un estado.",
+        "status_not_yours": "No puede declarar el estado de esta meta.",
+        "note_too_long": "La nota es demasiado larga.",
+        "note_not_yours": "Quien reporta registra solo valores.",
+        "duplicate_reading": "Indique un valor por Resultado clave.",
+        "key_result_not_open": "Este Resultado clave no recibe valores en las actualizaciones.",
+        "not_your_key_result": "Usted reporta otros Resultados clave de esta meta.",
+        "reading_done_required": "Indique si está cumplido.",
+        "reading_milestones_required": "Marque los hitos cumplidos.",
+        "unknown_milestone": "Este hito no pertenece al Resultado clave.",
+        "reading_value": "Indique un número, con punto para los decimales.",
+        "too_many_links": "Indique como máximo cinco enlaces.",
+        "evidence_not_yours": "Quien reporta registra solo valores.",
+        "evidence_link": "Indique una dirección web que empiece por http:// o https://.",
+        "evidence_label": "El nombre del enlace es demasiado largo.",
+        "goal_not_active": "Solo una meta activa recibe actualizaciones.",
+        "not_your_update": "Solo quien la registró puede corregir una actualización.",
+        "update_superseded": "Esta actualización ya fue corregida.",
+        "not_previous_manager": "Solo la jefatura anterior puede dejar una nota de traspaso, dentro de los 30 días del cambio.",
+        "handover_text": "Escriba la nota.",
+        "handover_note_exists": "Ya dejó una nota de traspaso en esta meta."
+      }
+    },
+    "notifications": {
+      "categories": {
+        "goals": "Metas"
+      }
+    }
+  }
+}

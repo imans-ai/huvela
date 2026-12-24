@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "journeys": {
+      "permissions": {
+        "offboarding_request": "Solicitar o desligamento de um liderado",
+        "journeys_view": "Ver jornadas",
+        "journeys_manage": "Gerir jornadas",
+        "hiring_view": "Ver processos de admissão",
+        "hiring_manage": "Revisar e formalizar processos de admissão",
+        "offboarding_view": "Ver processos de desligamento",
+        "offboarding_manage": "Planejar e encerrar processos de desligamento",
+        "alumni_manage": "Gerir a rede de ex-colaboradores",
+        "journeys_configure": "Configurar modelos de jornada",
+        "journeys_waive": "Dispensar um item de jornada",
+        "offboarding_undisclosed": "Ver desligamentos ainda não comunicados",
+        "offboarding_legal_review": "Fazer a revisão jurídica de um desligamento",
+        "exit_interviews_read": "Ler entrevistas de desligamento",
+        "rehire_notes_read": "Ler notas de recontratação",
+        "rehire_notes_manage": "Escrever e confirmar notas de recontratação",
+        "offboarding_early_revocation": "Revogar acessos antes de um desligamento ser comunicado"
+      },
+      "nav": {
+        "my_hiring": "Minha admissão",
+        "my_hiring_description": "O que ainda falta antes do meu primeiro dia.",
+        "my_journey": "Minha jornada",
+        "my_journey_description": "Meu plano de integração ou de desligamento, minhas tarefas e conversas de acompanhamento.",
+        "team_journeys": "Jornadas da equipe",
+        "team_journeys_description": "Integrações, desligamentos e movimentações dos meus liderados.",
+        "group": "Admissões e jornadas",
+        "board": "Jornadas",
+        "board_description": "Jornadas por tipo e fase, o que está atrasado e as listas de trabalho.",
+        "hiring": "Admissões",
+        "hiring_description": "Preenchimento assistido e revisão, o kit, a liberação e a formalização.",
+        "offboarding": "Desligamentos",
+        "offboarding_description": "Planos, avaliações, comunicação, pendências e encerramento.",
+        "alumni": "Ex-colaboradores",
+        "alumni_description": "A rede de ex-colaboradores e a exportação.",
+        "settings": "Jornadas",
+        "settings_description": "Modelos de jornada, marcos, antecedências e signatários do empregador."
+      },
+      "breadcrumbs": {
+        "journey": "Jornada",
+        "new_offboarding": "Solicitar desligamento",
+        "hiring_case": "Processo de admissão",
+        "offboarding_case": "Processo de desligamento",
+        "template": "Modelo de jornada"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Admissões e jornadas aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

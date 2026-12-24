@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "worktime": {
+      "handoff": {
+        "purposes": {
+          "handoff": "Envío de las cantidades de tiempo a la nómina"
+        },
+        "page": {
+          "revision": "Competencia {competence} · revisión {revision}",
+          "sheets": "Ninguna hoja | Una hoja | {count} hojas",
+          "accepted_on": "Aceptada el {date}",
+          "awaiting": "Esperando a la nómina",
+          "accept": "Registrar aceptación",
+          "accepted": "Aceptación registrada",
+          "export": "Descargar CSV (no es un archivo legal)",
+          "failed": "No se pudo completar",
+          "empty": {
+            "title": "Aún no hay envíos",
+            "description": "Se emite una revisión cada vez que se cierran hojas de un período."
+          }
+        },
+        "errors": {
+          "code_invalid": "Los códigos usan letras, dígitos, puntos, guiones y guion bajo.",
+          "different_periods": "Compare dos revisiones del mismo período.",
+          "export_required": "No puede exportar la jornada a la nómina.",
+          "handoff_not_found": "Envío no encontrado.",
+          "name_required": "Indique un nombre.",
+          "too_many_mappings": "Demasiadas correspondencias.",
+          "text_too_long": "El texto es demasiado largo."
+        }
+      }
+    }
+  }
+}

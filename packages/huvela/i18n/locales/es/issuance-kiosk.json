@@ -1,0 +1,25 @@
+{
+  "huvela": { "issuance": {
+    "device_capabilities": { "confirm_receipt": "Confirmar artículos recibidos en el mostrador" },
+    "kiosk": {
+      "title": "Quiosco del almacén",
+      "description": "Revisa los artículos entregados y confirma de una vez todo lo que recibiste.",
+      "evidence": "El PIN confirma la recepción, pero no es una firma. Su validez como prueba para la ficha de EPI aún requiere una evaluación especializada. Si lo necesitas, pide la opción en papel en el mostrador.",
+      "countdown": "La pantalla se limpiará en {seconds} s",
+      "finish": "Limpiar pantalla",
+      "registration": "Número de registro",
+      "pin": "PIN del trabajador",
+      "confirmPin": "Vuelve a introducir tu PIN para confirmar",
+      "open": "Ver mis artículos",
+      "empty": "No tienes entregas pendientes de confirmación.",
+      "sitting": "Entrega {index} · {place}",
+      "notReceived": "No recibí este artículo",
+      "account": "¿Qué ocurrió?",
+      "higherLevel": "Esta entrega incluye una declaración que no se puede firmar con el PIN. Pregunta en el mostrador por la opción en papel.",
+      "confirm": "Confirmar mi recepción",
+      "receipt": "Recepción registrada",
+      "result": "Artículos confirmados: {confirmed}. Artículos enviados a revisión: {disputed}.",
+      "line": { "awaiting": "Pendiente de confirmación", "confirmed": "Confirmado", "disputed": "En revisión", "withdrawn": "Retirado" }
+    }
+  } }
+}

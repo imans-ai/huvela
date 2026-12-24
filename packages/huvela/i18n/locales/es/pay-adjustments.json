@@ -1,0 +1,232 @@
+{
+  "huvela": {
+    "pay": {
+      "adjustments": {
+        "parameters": {
+          "readjustment_rate": "Reajuste salarial (porcentaje)",
+          "readjustment_fixed_amount": "Reajuste salarial (importe fijo)",
+          "readjustment_ceiling": "Tope del reajuste",
+          "readjustment_proportionality": "Proporcionalidad para admitidos después de la fecha base (data-base)",
+          "readjustment_offsets_prior_raises": "Compensa aumentos anteriores"
+        },
+        "ports": {
+          "adjustment": "Reajuste colectivo"
+        },
+        "request_type": "Reajuste colectivo",
+        "stages": {
+          "hr": "RR. HH.",
+          "payroll_approver": "Aprobación de la nómina"
+        },
+        "privacy": {
+          "collective_adjustments": "Reajustes colectivos del salario base que exige un convenio colectivo"
+        },
+        "errors": {
+          "clause_not_approved": "Esta versión de la cláusula aún no está aprobada.",
+          "clause_not_readjustment": "Esta cláusula no fija un reajuste salarial.",
+          "clause_narrative": "La cláusula es solo texto: registre el porcentaje o el importe antes de planificar.",
+          "outside_scope": "El convenio no abarca esta empresa.",
+          "already_planned": "Ya existe un reajuste de esta cláusula para esta empresa.",
+          "not_editable": "Este reajuste ya no se puede cambiar.",
+          "note_required": "Escriba el motivo de la revisión.",
+          "not_covered": "El convenio no se aplica a esta persona: eso se decide en la aplicabilidad, no aquí.",
+          "amount_required": "Indique el nuevo importe.",
+          "amount_invalid": "Indique el importe como número, por ejemplo 3150.00.",
+          "below_current": "Un reajuste nunca reduce el salario base vigente.",
+          "not_previewed": "Previsualice el reajuste antes de enviarlo.",
+          "rows_need_review": "Aún hay filas por revisar.",
+          "nothing_to_apply": "No hay ninguna fila que aplicar.",
+          "rows_stale": "El salario base de {count} persona(s) cambió desde la planificación: previsualice de nuevo.",
+          "not_coverable": "Nadie puede aprobar este reajuste para toda la empresa: revise las concesiones de RR. HH. y de nómina.",
+          "not_withdrawable": "Un reajuste aplicado o retirado no se puede retirar.",
+          "reason_required": "Escriba el motivo.",
+          "no_base_pay": "Una persona no tiene salario base en la fecha base.",
+          "from_required": "Indique desde cuándo.",
+          "from_before_lapse": "La fecha no puede ser anterior al fin del convenio.",
+          "review_required": "Indique cuándo revisarlo.",
+          "review_before_lapse": "La revisión no puede ser anterior al fin del convenio."
+        },
+        "explanation": {
+          "base": "Salario base de {amount} vigente desde {date}.",
+          "rate": "Reajuste del {rate}% de la cláusula.",
+          "band": "Tramo hasta {upTo}: reajuste del {rate}%.",
+          "band_above": "Tramo por encima de {above}: reajuste del {rate}%.",
+          "fixed": "Aumento fijo de {amount}.",
+          "fixed_minimum": "Aumento mínimo de {amount}.",
+          "proportional": "Admisión en {month}, después de la fecha base anterior: {share}% del reajuste.",
+          "ceiling": "Limitado al tope de {amount}.",
+          "offset": "Compensados {amount} de aumentos desde la fecha base anterior.",
+          "increase": "Aumento aplicado: {amount}.",
+          "absorbed": "Un aumento compensable de {amount} el {date} absorbe parte del reajuste.",
+          "leaver": "Baja el {date}: las diferencias van a la nómina, sin movimiento."
+        },
+        "reasons": {
+          "not_covered": "El convenio no se aplica a esta persona (decisión de aplicabilidad).",
+          "no_base_pay": "Sin salario base en la fecha base.",
+          "no_amount": "Remuneración sin importe base (solo variable).",
+          "rate_unreadable": "No se pudo leer el porcentaje de la cláusula.",
+          "band_needs_monthly": "Los tramos salariales valen para salario mensual; este se paga en otra unidad.",
+          "bands_overlap": "Los tramos de la cláusula se solapan.",
+          "no_band": "Ningún tramo de la cláusula cubre este salario.",
+          "proportionality_missing": "Admisión después de la fecha base anterior y el convenio no indica la proporción.",
+          "proportionality_row_missing": "El convenio no indica la proporción para el mes de admisión.",
+          "proportionality_overlap": "El convenio indica dos proporciones para el mes de admisión.",
+          "fixed_needs_monthly": "El importe fijo vale para salario mensual; este se paga en otra unidad.",
+          "ceiling_needs_monthly": "El tope vale para salario mensual; este se paga en otra unidad.",
+          "currency_mismatch": "El importe de la cláusula está en otra moneda.",
+          "no_increase_term": "La cláusula no indica porcentaje ni importe.",
+          "unit_changed": "La unidad salarial cambió después de la fecha base.",
+          "stale": "El salario base cambió desde la planificación: revise la fila.",
+          "refused_at_apply": "El movimiento de esta fila se rechazó al aplicar: revise la fila.",
+          "excluded_on_revision": "Excluida en la revisión.",
+          "returned": "La aprobación devolvió el reajuste para cambios.",
+          "below_floor": "El nuevo importe queda por debajo del mínimo aplicable.",
+          "decrease_needs_reason": "El nuevo importe reduciría el salario base.",
+          "pay_schedule_inactive": "El calendario de pago no está en uso en la fecha base.",
+          "pay_unit_not_allowed": "La unidad salarial no se admite en la fecha base.",
+          "amount_format": "El nuevo importe no es un número válido.",
+          "currency": "El importe no está en la moneda de la empresa.",
+          "refused": "El movimiento de esta fila se rechazaría."
+        },
+        "states": {
+          "draft": "Borrador",
+          "previewed": "Previsualizado",
+          "pending": "En aprobación",
+          "applied": "Aplicado",
+          "withdrawn": "Retirado"
+        },
+        "row_states": {
+          "resolved": "Calculada",
+          "needs_review": "Por revisar",
+          "excluded": "Excluida"
+        },
+        "plan": {
+          "open": "Planificar reajuste",
+          "title": "Planificar reajuste colectivo",
+          "intro": "Elija la cláusula de reajuste aprobada y la empresa. Se propone una fila por persona; nada se aplica antes de previsualizar, enviar y aprobar.",
+          "submit": "Planificar",
+          "clause": "Cláusula de reajuste",
+          "clause_help": "Solo aparecen cláusulas aprobadas con porcentaje o importe.",
+          "clause_option": "{agreement} — {clause} (desde {date})",
+          "legal_entity": "Empresa",
+          "all_planned": "Todas las empresas de esta cláusula ya tienen un reajuste.",
+          "no_clauses": "Aún no hay cláusula de reajuste aprobada. Regístrela en el convenio colectivo."
+        },
+        "list": {
+          "intro": "Reajustes de los convenios colectivos aplicados al salario base fila por fila, y las cláusulas vencidas que esperan una decisión.",
+          "title": "Reajuste",
+          "effect_date": "Fecha base (data-base)",
+          "state": "Estado",
+          "rows": "Filas",
+          "counts": "{resolved} calculadas · {review} por revisar · {excluded} excluidas",
+          "retroactive": "Retroactivo",
+          "open": "Abrir",
+          "open_named": "Abrir {name}",
+          "empty_title": "Aún no hay reajustes colectivos",
+          "empty_description": "Planifique uno a partir de una cláusula de reajuste aprobada de un convenio colectivo."
+        },
+        "lapsed": {
+          "title": "Cláusulas vencidas",
+          "description": "Cláusulas con valor de convenios que terminaron sin sucesor. El salario base no cambia; decida para cada empresa si la cláusula continúa como política, termina en una fecha o queda provisional hasta el próximo convenio.",
+          "clause": "Cláusula",
+          "legal_entity": "Empresa",
+          "lapsed_on": "Vencida el",
+          "decision": "Decisión",
+          "waiting": "Esperando una decisión",
+          "decided_from": "{decision} desde {date}",
+          "decided_review": "{decision}, revisar el {date}",
+          "decide": "Decidir",
+          "change": "Cambiar la decisión",
+          "decide_named": "Decidir {name}",
+          "empty_title": "No hay cláusulas vencidas",
+          "empty_description": "Cuando un convenio termina sin sucesor, sus cláusulas de mínimo aparecen aquí para decidir.",
+          "decisions": {
+            "continue_as_policy": "Continuar como política de la empresa",
+            "stop_from": "Terminar desde una fecha",
+            "provisional_pending_successor": "Mantener provisionalmente hasta el próximo convenio"
+          },
+          "decision_help": {
+            "continue_as_policy": "Registra el último valor como política de la empresa desde la fecha.",
+            "stop_from": "La cláusula deja de valer desde la fecha.",
+            "provisional_pending_successor": "El último valor queda marcado como provisional hasta la fecha de revisión."
+          },
+          "form_title": "Decidir una cláusula vencida",
+          "form_intro": "{agreement} — {clause}, en {entity}, venció el {date}.",
+          "submit": "Registrar la decisión",
+          "from": "Desde",
+          "review_on": "Revisar el",
+          "note": "Nota",
+          "contractual_warning": "Un beneficio mantenido como política puede incorporarse al contrato de trabajo."
+        },
+        "row": {
+          "title": "Fila del reajuste",
+          "on_data_base": "En la fecha base",
+          "interval_from": "Desde {date}",
+          "amount": "Salario base",
+          "hidden": "Los importes de esta fila están fuera de su acceso.",
+          "hidden_short": "Oculto",
+          "how": "Cómo se calculó",
+          "before": "Antes",
+          "after": "Después",
+          "offsets": "Aumentos compensados",
+          "offset_line": "{amount} el {date}",
+          "closed_periods": "Ningún período cerrado | Afecta a un período cerrado | Afecta a {count} períodos cerrados",
+          "note": "Nota: {note}",
+          "leaver_title": "Baja después de la fecha base",
+          "leaver_description": "La relación terminó el {date}. Al aplicar, los períodos cerrados reciben un impacto y no se crea ningún movimiento."
+        },
+        "revise": {
+          "submit": "Guardar la revisión",
+          "intro": "Fije el importe en la fecha base o excluya la fila, siempre con el motivo. Los intervalos siguientes reciben el mismo aumento.",
+          "state": "Resultado",
+          "states": {
+            "resolved": "Aplicar con el importe de abajo",
+            "excluded": "Excluir del reajuste"
+          },
+          "amount": "Nuevo salario base en la fecha base",
+          "amount_help": "En la moneda de la empresa, nunca por debajo del salario vigente.",
+          "note": "Motivo",
+          "note_help": "Queda registrado con la fila."
+        },
+        "withdraw": {
+          "title": "Retirar el reajuste",
+          "submit": "Retirar",
+          "intro": "{title} deja de aplicarse; una aprobación en curso se cancela.",
+          "reason": "Motivo"
+        },
+        "detail": {
+          "lifecycle": "Estado del reajuste",
+          "stages": {
+            "draft": "Planificado",
+            "previewed": "Previsualizado",
+            "pending": "RR. HH. y nómina aprueban",
+            "applied": "Aplicado"
+          },
+          "person": "Persona",
+          "row_state": "Estado",
+          "later": "Después de la fecha base",
+          "preview": "Previsualizar",
+          "submit": "Enviar a aprobación",
+          "withdraw": "Retirar",
+          "not_found": "Este reajuste no existe.",
+          "intro": "{entity} · fecha base {date} (anterior: {previous})",
+          "retroactive_title": "Reajuste retroactivo",
+          "retroactive_description": "Vale desde {date}: cada intervalo de salario desde entonces se rehace y los períodos ya cerrados reciben impactos para la nómina.",
+          "review_first": "Nada por revisar | Revise una fila antes de enviar | Revise {count} filas antes de enviar",
+          "returned": "Devuelto para cambios",
+          "applied": "Aplicado el {at}. | Aplicado el {at}; una persona dada de baja recibió un impacto sin movimiento. | Aplicado el {at}; {leavers} personas dadas de baja recibieron un impacto sin movimiento.",
+          "by_state": "Filas por estado",
+          "hidden_rows": "Ninguna fila oculta | Una fila está fuera de su acceso | {count} filas están fuera de su acceso",
+          "rows": "Filas del reajuste",
+          "leaver": "Baja",
+          "revised": "Revisada",
+          "later_count": "Ningún intervalo posterior | Rehace un intervalo posterior | Rehace {count} intervalos posteriores",
+          "warnings": "Sin avisos | Un aviso | {count} avisos",
+          "revise": "Revisar",
+          "explain": "Ver cálculo",
+          "open_row": "Abrir la fila de {name}",
+          "before_after": "Antes {before} · después {after}"
+        }
+      }
+    }
+  }
+}

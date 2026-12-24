@@ -1,0 +1,116 @@
+{
+  "huvela": {
+    "performance": {
+      "cycle_states": {
+        "draft": "Draft",
+        "scheduled": "Scheduled",
+        "running": "Running",
+        "closed": "Closed",
+        "cancelled": "Cancelled"
+      },
+      "cycles": {
+        "new": "New cycle",
+        "name": "Name",
+        "template": "Template",
+        "period": "Assessment period",
+        "state": "State",
+        "progress": "Progress",
+        "released_of": "{released} of {total} released",
+        "empty": {
+          "title": "No review cycle yet",
+          "description": "Create a cycle from a published template: choose the period, the dates and who takes part, see the preview and launch."
+        },
+        "new_heading": "New review cycle",
+        "new_description": "The template, the dates and who takes part. The preview shows who is in and why before the launch.",
+        "step_template": "Template and period",
+        "step_dates": "Stage dates",
+        "step_population": "Who takes part",
+        "period_from": "Period from",
+        "period_to": "Period to",
+        "answering_due": "Answers due",
+        "answering_due_help": "Answers are taken until seven days later.",
+        "cutoff": "Final cutoff for answers",
+        "conclusion_due": "Conclusions due",
+        "release_from": "Release from",
+        "release_until": "Release until",
+        "release_window": "Release window",
+        "legal_entity": "Legal Entity",
+        "any_legal_entity": "Every Legal Entity",
+        "unit": "Unit",
+        "descendants": "Include the units below",
+        "reference_date": "Reference date",
+        "reference_date_help": "Who takes part is decided on this date.",
+        "admitted_on_or_before": "Admitted on or before",
+        "preview": "Preview who takes part",
+        "launch": "Launch cycle",
+        "save_draft": "Save as draft",
+        "launch_confirm_title": "Launch {name}?",
+        "launch_confirm_description": "Nobody gets a review | 1 person gets a review and the forms open now. | {count} people get a review and the forms open now.",
+        "cancel": "Cancel cycle",
+        "cancel_confirm_title": "Cancel {name}?",
+        "cancel_confirm_description": "The draft is cancelled and can no longer be launched.",
+        "cancel_reason": "Cancelled on the cycle page",
+        "reviews_heading": "Reviews",
+        "reviewee": "Reviewee",
+        "reviewing_manager": "Reviewing Manager",
+        "forms": "Forms",
+        "count_in_state": "{state}: {count}",
+        "release_ready": "Nothing to release | Release 1 ready result | Release {count} ready results",
+        "release_confirm_title": "Nothing to release | Release 1 result? | Release {count} results?",
+        "release_confirm_description": "Each person receives the Result Document and may acknowledge it. The results no longer change.",
+        "released_count": "No result released | 1 result released | {count} results released",
+        "no_reviews": {
+          "title": "No review within your reach",
+          "description": "The reviews of this cycle show to those whose access covers the people reviewed."
+        },
+        "anchor_date": "Anchor date",
+        "anchor_on": "{date} · opens on {opens}"
+      },
+      "population": {
+        "summary": "Nobody takes part on {date} | 1 person takes part on {date} | {count} people take part on {date}",
+        "included": "Nobody included | 1 person included | {count} people included",
+        "excluded": "Nobody left out | 1 person left out | {count} people left out",
+        "no_user_account": "Everyone has access | 1 without access to Huvela (no self-review) | {count} without access to Huvela (no self-review)",
+        "no_reviewing_manager": "Everyone has a manager | 1 without a Reviewing Manager | {count} without a Reviewing Manager",
+        "warnings": {
+          "no_user_account": "No access to Huvela",
+          "no_reviewing_manager": "No Reviewing Manager"
+        },
+        "reasons": {
+          "excluded": "excluded by HR",
+          "admitted_after": "admitted after the cutoff date",
+          "not_in_force": "relationship not in force on the reference date"
+        }
+      },
+      "overview": {
+        "empty": {
+          "title": "No cycle yet",
+          "description": "Publish a template and launch the first review cycle."
+        },
+        "none_running": "No cycle is running right now.",
+        "answering_due": "answers due {date}",
+        "collecting": "None answering | 1 answering | {count} answering",
+        "concluding": "None awaiting a Conclusion | 1 awaiting a Conclusion | {count} awaiting a Conclusion",
+        "ready": "None ready | 1 ready to release | {count} ready to release"
+      },
+      "errors": {
+        "code_taken": "This code is already in use.",
+        "conclusion_before_answering": "Conclusions are due before answers.",
+        "cutoff_before_due": "The final cutoff is before the due date.",
+        "cycle_not_draft": "The cycle was already launched or cancelled.",
+        "date_invalid": "Give a valid date.",
+        "included_and_excluded": "A person cannot be included and excluded at once.",
+        "name_required": "Give the name.",
+        "period_reversed": "The period ends before it starts.",
+        "population_changed": "Who takes part changed since the preview; preview again.",
+        "population_empty": "Nobody takes part in this cycle.",
+        "predicates_invalid": "The eligibility rule is not valid.",
+        "relationship_unknown": "One of the included relationships does not exist.",
+        "release_before_answering": "Release ends before answers are due.",
+        "release_window_reversed": "The release window ends before it starts.",
+        "template_retired": "This template was retired.",
+        "time_zone_invalid": "The time zone is not valid."
+      }
+    }
+  }
+}

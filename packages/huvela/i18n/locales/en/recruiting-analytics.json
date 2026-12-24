@@ -1,0 +1,19 @@
+{
+  "huvela": { "recruiting": { "insights": { "analytics": {
+    "board": "Recruiting insights",
+    "aggregateOnly": "Candidate facts are available only through recruiting aggregates.",
+    "fixedScope": "These recruiting reports are released for the whole organization.",
+    "time_to_fill": "Time to fill",
+    "time_to_fill_rule": "Days from slot authorization to offer acceptance, by opening. Days to the start date are reported separately.",
+    "time_to_hire": "Time to hire",
+    "time_to_hire_rule": "Days from candidacy creation to offer acceptance, by opening.",
+    "stage_conversion": "Stage conversion",
+    "stage_conversion_rule": "Count each candidacy once per stage kind. Reached counts later stages and hires; entered counts actual visits only.",
+    "source_effectiveness": "Source effectiveness",
+    "source_effectiveness_rule": "Candidacies, interviews held, offers sent and hires by coded origin.",
+    "offer_acceptance": "Offer acceptance",
+    "offer_acceptance_rule": "Accepted offers divided by accepted, declined and expired offers.",
+    "requisition_ageing": "Requisition ageing",
+    "requisition_ageing_rule": "Free slots grouped by elapsed days since authorization. Confidential openings are excluded."
+  } } } }
+}

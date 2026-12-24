@@ -1,0 +1,17 @@
+{
+  "huvela": { "services": {
+    "team": {
+      "title": "Team services", "status": "Requests from your team", "no_status": "There are no requests whose status you can see.",
+      "count": "{count} team request | {count} team requests", "away": "While I am away",
+      "contacts": "Who to let know", "contacts_help": "Please ask these people to visit HR.",
+      "preference": "Contact preference", "edit_contact": "Change contact preference", "method": "How to get in touch", "note": "Optional note", "save": "Save",
+      "contact_help": "Tell HR how you prefer to hear back. If you choose your supervisor, HR can ask them to direct you to HR without sharing the request.",
+      "agent_help": "Record only what the person asked for. Do not include information about the request.",
+      "contact_purpose": "Remember how a person prefers HR to contact them.",
+      "methods": { "in_app": "In Huvela", "in_person": "In person", "phone": "By phone", "via_supervisor": "Through the supervisor" },
+      "bulletin": { "info": "Service bulletin", "disruption": "Service disruption", "title": "Service bulletins", "add": "Add bulletin", "surface": "Where it appears", "catalog": "Services catalogue", "desk": "Service desk", "service": "Single service", "key": "Desk or service code", "kind": "Type", "from": "First day", "until": "Last day", "text_pt-br": "Text in Portuguese", "text_en": "Text in English", "text_es": "Text in Spanish", "audience_needed": "Choose an audience for this bulletin." }
+    },
+    "offer": { "errors": { "bulletin_surface": "Choose a valid place to show this bulletin.", "bulletin_kind": "Choose a bulletin type.", "bulletin_period": "The end date must be on or after the start date.", "bulletin_text": "Add bulletin text of at most 200 characters per language." } },
+    "desk": { "errors": { "contact_method": "Choose a contact method.", "contact_note": "Use at most 200 characters in the note." } }
+  } }
+}

@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "obligations": {
+      "definitions": {
+        "ports": {
+          "definitions": "Obrigações legais, seus prazos e famílias de eventos"
+        },
+        "privacy": {
+          "settings": "Manter quem envia cada família de eventos em cada empresa, com quem alterou"
+        },
+        "legal_entity": "Empresa",
+        "intro": "O que o registro abre em cada empresa e quem envia cada família de eventos. As obrigações do Pacote de País vêm da lei; sua organização acrescenta as próprias.",
+        "no_structure": {
+          "title": "Nenhuma empresa ainda",
+          "description": "Cadastre primeiro uma empresa nas Configurações: as obrigações são devidas por uma empresa."
+        },
+        "start": {
+          "title": "O registro",
+          "description": "A partir do mês escolhido, admissões, alterações contratuais, desligamentos e as obrigações recorrentes abrem aqui as suas obrigações, e a cada mês abre o seguinte. Até lá o calendário do DP mostra as obrigações recorrentes a partir das definições. Iniciar de novo mantém o primeiro início.",
+          "from": "A partir do mês",
+          "action": "Iniciar o registro",
+          "done": "O registro foi iniciado. {count} obrigação aberta. | O registro foi iniciado. {count} obrigações abertas."
+        },
+        "filers": {
+          "title": "Quem envia",
+          "description": "Quem envia cada família de eventos nesta empresa. O Huvela não transmite nada ao governo nesta versão: sua equipe envia a partir dos fatos que o Huvela fornece, ou o processador externo envia.",
+          "columns": {
+            "family": "Família de eventos",
+            "filer": "Quem envia",
+            "from": "Desde"
+          },
+          "processor": "Processador externo",
+          "processor_help": "O escritório de contabilidade ou o prestador da folha envia e você registra o recibo.",
+          "huvela": "Sua equipe",
+          "huvela_help": "Sua equipe envia a partir dos fatos que o Huvela fornece e registra o recibo.",
+          "needs_engine": "Indisponível: estes eventos precisam de um motor de folha que o Huvela ainda não tem.",
+          "default": "Padrão",
+          "next": "{who} a partir de {date}",
+          "since": "Desde {date}",
+          "change": "Alterar",
+          "form_title": "Quem envia esta família",
+          "save": "Salvar",
+          "who": "Quem envia",
+          "from": "A partir de",
+          "from_help": "As obrigações já abertas mantêm quem as entrega.",
+          "reason": "Motivo",
+          "empty": {
+            "title": "Nenhuma família de eventos aqui",
+            "description": "O país desta empresa não tem declarações no Pacote de País: valem só as obrigações da sua organização."
+          }
+        },
+        "list": {
+          "title": "Obrigações",
+          "description": "Todas as obrigações que valem hoje nesta empresa. As legais não podem ser alteradas nem dispensadas.",
+          "add": "Adicionar obrigação",
+          "edit": "Editar",
+          "statutory": "Legal",
+          "organization": "Da sua organização",
+          "completion": "Cumprida com {evidence}",
+          "source": "Fonte: {source}",
+          "unconfirmed": "Não confirmado: {note}",
+          "records_only": "Este país não tem obrigações legais no Huvela: só as da sua organização aparecem.",
+          "stale": "As obrigações legais passaram das datas que a fonte cobre: a última versão aparece e as datas ficam sinalizadas.",
+          "empty": {
+            "title": "Nenhuma obrigação vale aqui",
+            "description": "Adicione uma obrigação da sua organização, como o envio dos insumos da folha à contabilidade."
+          }
+        },
+        "form": {
+          "create_title": "Adicionar obrigação",
+          "edit_title": "Editar a obrigação",
+          "create_intro": "Uma obrigação da sua organização nesta empresa. Ela sempre pode ser dispensada.",
+          "edit_intro": "A alteração vale a partir da próxima ocorrência; as obrigações já abertas mantêm a regra.",
+          "create": "Adicionar",
+          "save": "Salvar",
+          "name": "Nome",
+          "code": "Código",
+          "code_help": "Letras minúsculas, números e sublinhado; não muda depois de criado.",
+          "counterparty": "Devida a",
+          "counterparty_help": "O escritório, prestador, sindicato ou pessoas a quem é devida.",
+          "trigger": "Abre",
+          "recurrence_month": "No mês",
+          "anchor": "Contado a partir",
+          "rule": "Vence",
+          "amount": "Quantos",
+          "unit": "Unidade",
+          "direction": "Quando",
+          "day": "Dia do mês",
+          "months": "Meses depois",
+          "months_help": "0 para o mesmo mês, 1 para o seguinte.",
+          "day_kind": "Calendário",
+          "shift": "Quando o dia não é útil",
+          "lead_days": "Vence em breve a partir de",
+          "lead_days_help": "Dias antes do vencimento em que aparece como vence em breve.",
+          "completion": "Cumprida com",
+          "legal_reference": "Fonte",
+          "active_from": "Vale a partir de",
+          "active_until": "Vale até"
+        },
+        "triggers": {
+          "monthly": "Todo mês",
+          "yearly": "Todo ano",
+          "yearly_in": "Todo ano, no mês: {month}",
+          "admission": "A cada admissão",
+          "contract_change": "A cada alteração contratual",
+          "personal_data_change": "A cada alteração cadastral",
+          "leave": "A cada afastamento",
+          "termination": "A cada desligamento",
+          "reinstatement": "A cada reintegração",
+          "run": "A cada folha calculada"
+        },
+        "months": {
+          "1": "janeiro",
+          "2": "fevereiro",
+          "3": "março",
+          "4": "abril",
+          "5": "maio",
+          "6": "junho",
+          "7": "julho",
+          "8": "agosto",
+          "9": "setembro",
+          "10": "outubro",
+          "11": "novembro",
+          "12": "dezembro"
+        },
+        "anchors": {
+          "fact_date": "A data do fato",
+          "period_start": "O início do período",
+          "period_end": "O fim do período"
+        },
+        "rule_kinds": {
+          "relative": "Um número de dias a partir da data",
+          "day_of_month": "Um dia do mês",
+          "last_business_day": "O último dia útil do mês"
+        },
+        "directions": {
+          "after": "Depois",
+          "before": "Antes"
+        },
+        "units": {
+          "calendar_days": "dia corrido | dias corridos",
+          "business_days": "dia útil | dias úteis"
+        },
+        "day_kinds": {
+          "labour": "calendário trabalhista",
+          "banking": "calendário bancário"
+        },
+        "shifts": {
+          "none": "Manter o dia",
+          "earlier": "O dia útil anterior",
+          "later": "O dia útil seguinte"
+        },
+        "rules": {
+          "relative": "{count} {unit} {when} ({days})",
+          "after": {
+            "fact_date": "após a data do fato",
+            "period_start": "após o início do período",
+            "period_end": "após o fim do período"
+          },
+          "before": {
+            "fact_date": "antes da data do fato",
+            "period_start": "antes do início do período",
+            "period_end": "antes do fim do período"
+          },
+          "on": {
+            "fact_date": "Na data do fato ({days})",
+            "period_start": "No primeiro dia do período ({days})",
+            "period_end": "No último dia do período ({days})"
+          },
+          "day_of_month": "Dia {day} {month} ({days})",
+          "last_business_day": "Último dia útil {month} ({days})"
+        },
+        "months_of": {
+          "same": {
+            "fact_date": "do mês do fato",
+            "period_start": "do mês do período",
+            "period_end": "do mês do período"
+          },
+          "next": {
+            "fact_date": "do mês seguinte ao fato",
+            "period_start": "do mês seguinte ao período",
+            "period_end": "do mês seguinte ao período"
+          },
+          "later": {
+            "fact_date": "do mês que fica {count} mês após o fato | do mês que fica {count} meses após o fato",
+            "period_start": "do mês que fica {count} mês após o período | do mês que fica {count} meses após o período",
+            "period_end": "do mês que fica {count} mês após o período | do mês que fica {count} meses após o período"
+          }
+        },
+        "errors": {
+          "code": "Use de 2 a 60 letras minúsculas, números ou sublinhado, começando por uma letra.",
+          "code_taken": "Outra obrigação já tem este código.",
+          "name": "Informe o nome.",
+          "counterparty": "Diga a quem é devida.",
+          "date": "Informe uma data.",
+          "family": "Escolha uma família do calendário do DP.",
+          "recurrence_month": "Escolha o mês.",
+          "anchor": "Esta data não serve de referência para o que abre a obrigação.",
+          "rule_amount": "Informe um número de dias entre 0 e 365.",
+          "rule_day": "Informe um dia entre 1 e 31.",
+          "rule_months": "Informe um número de meses entre 0 e 12.",
+          "lead_days": "Informe entre 0 e 90 dias.",
+          "active_until": "O fim precisa ser depois do início.",
+          "filing_family": "Esta família de eventos não existe para esta empresa.",
+          "needs_engine": "Estes eventos precisam de um motor de folha que o Huvela ainda não tem: só o processador externo pode enviá-los."
+        }
+      }
+    }
+  }
+}

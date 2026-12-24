@@ -1,0 +1,12 @@
+{
+  "huvela": { "insights": { "workforce": {
+    "intro": "Compare o quadro aprovado para o fechamento do mês com os FTEs reais e a capacidade disponível para contratar.",
+    "month": "Mês", "key": "Grupo do plano", "unassigned": "Sem atribuição", "fte": "FTE", "headcount": "Número de pessoas",
+    "empty": "Não há dados do quadro para este mês e escopo", "noPlan": "Não há um plano aprovado comparável para este grupo.",
+    "card": "Planejado e realizado", "open": "Abrir a ponte do quadro", "explanation": "Como funciona a ponte",
+    "formula": "Do quadro planejado, subtraia os FTEs reais, as entradas líquidas e as vagas comprometidas para obter a capacidade de contratação. Admissões, desligamentos e transferências líquidas já estão refletidos nos FTEs reais. Saldo negativo indica quadro acima do plano.",
+    "excluded": "Vagas confidenciais, decisões não comunicadas e registros restritos ficam de fora. As entradas líquidas refletem admissões confirmadas e desligamentos aplicados previstos até o fechamento do mês.",
+    "positionLines": "Linhas orçamentárias para posições planejadas", "line": "{key} · Linha {n} · {fte} FTE", "create": "Criar posições planejadas", "created": "Nenhuma posição nova criada | Uma posição planejada criada | {count} posições planejadas criadas",
+    "buckets": { "plan": "Planejado", "actual": "Realizado", "arriving": "Entradas líquidas", "committed": "Vagas comprometidas", "openToHire": "Disponível para contratar", "hires": "Admissões", "exits": "Desligamentos", "transfers": "Transferências líquidas" }
+  } } }
+}

@@ -1,0 +1,264 @@
+{
+  "huvela": {
+    "journeys": {
+      "hiring": {
+        "permissions": {
+          "participate": "Participar da própria admissão"
+        },
+        "privacy": {
+          "hiring_cases": "Admissões: dados e documentos coletados antes da contratação, sua revisão e a assinatura dos documentos da admissão."
+        },
+        "hidden": "Oculto",
+        "states": {
+          "drafting": "Aguardando o rascunho",
+          "collecting": "Coletando",
+          "in_review": "Em revisão",
+          "ready": "Pronta para formalizar",
+          "formalized": "Formalizada",
+          "cancelled": "Cancelada"
+        },
+        "sources": {
+          "manual": "Aberta pelo RH",
+          "offer": "Vinda de uma proposta aceita",
+          "rehire": "Recontratação",
+          "conversion": "Conversão de vínculo"
+        },
+        "participation": {
+          "assisted": "Preenchida pelo RH",
+          "linked_user": "A pessoa participa pelo próprio acesso"
+        },
+        "participant_states": {
+          "your_action": "Sua vez",
+          "under_review": "Em revisão",
+          "accepted": "Aceita",
+          "waiting_on_employer": "Aguardando a empresa"
+        },
+        "section_states": {
+          "needed": "A preencher",
+          "on_file": "Já em cadastro",
+          "submitted": "Enviada para revisão",
+          "returned": "Devolvida",
+          "accepted": "Aceita"
+        },
+        "sections": {
+          "contact": "Contato pessoal",
+          "address": "Endereço residencial",
+          "emergency_contact": "Contato de emergência",
+          "fields": {
+            "personal_email": "E-mail pessoal",
+            "personal_phone": "Telefone pessoal",
+            "line1": "Endereço (rua e número)",
+            "line2": "Complemento",
+            "district": "Bairro",
+            "city": "Cidade",
+            "region": "Estado ou região",
+            "postal_code": "CEP ou código postal",
+            "country": "País (código de duas letras)",
+            "contact_name": "Nome do contato",
+            "relation": "Relação",
+            "contact_phone": "Telefone do contato",
+            "relation_options": {
+              "spouse": "Cônjuge",
+              "partner": "Companheiro ou companheira",
+              "parent": "Pai ou mãe",
+              "child": "Filho ou filha",
+              "sibling": "Irmão ou irmã",
+              "relative": "Outro parente",
+              "friend": "Amigo ou amiga",
+              "other": "Outra relação"
+            }
+          }
+        },
+        "collection": {
+          "title": "Etapas da admissão",
+          "nothing_left": "Nada pendente com você por enquanto.",
+          "left": "Nenhuma seção pendente | Uma seção pendente | Seções pendentes: {count}",
+          "returned_title": "Devolvida pelo RH",
+          "under_review": "Enviada. O RH vai revisar; você ainda pode corrigir antes da revisão.",
+          "on_file": "Já está no cadastro e vale; não precisa enviar de novo.",
+          "accepted": "Aceita pelo RH.",
+          "required": "Preencha este campo.",
+          "send": "Enviar",
+          "enter": "Registrar pela pessoa"
+        },
+        "review": {
+          "assisted": "Registrada pelo RH",
+          "sent_at": "Enviada em {date}",
+          "returned_because": "Devolvida: {reason}",
+          "values_hidden": "Os dados enviados ficam ocultos para quem não tem acesso a dados de identificação pessoal.",
+          "confirm_on_file": "Confirmar o que está no cadastro",
+          "accept": "Aceitar",
+          "return": "Devolver com motivo",
+          "return_title": "Devolver a seção",
+          "return_intro": "A pessoa lê o motivo e corrige só esta seção. Escreva o que precisa mudar.",
+          "reason": "Motivo"
+        },
+        "clearance": {
+          "purpose": "Liberação para iniciar",
+          "fix": "Acompanhe pela admissão",
+          "unknown": "Liberação ainda não avaliada",
+          "states": {
+            "cleared": "Liberado para iniciar",
+            "not_cleared": "Ainda não liberado para iniciar"
+          },
+          "handled_by_hr": "O RH está cuidando do que falta.",
+          "hidden": "Nenhum outro item | Mais um item que você não pode ver | Itens que você não pode ver: {count}",
+          "reasons": {
+            "not_formalized": "A admissão ainda não foi formalizada.",
+            "kit_unsigned": "Há um documento da admissão sem todas as assinaturas.",
+            "kit_missing": "Há um documento da admissão que ainda não foi gerado.",
+            "exam_unknown": "O resultado do exame admissional não está registrado.",
+            "exam_pending": "O exame admissional ainda não foi realizado.",
+            "exam_not_fit": "O exame admissional não concluiu pela aptidão."
+          }
+        },
+        "kit": {
+          "title": "Documentos da admissão",
+          "items": {
+            "employment_contract": "Contrato de trabalho",
+            "internship_agreement": "Termo de compromisso de estágio"
+          },
+          "generate": "Gerar documentos",
+          "not_generated": "Os documentos ainda não foram gerados.",
+          "none": "Nenhum documento é pedido para este tipo de vínculo.",
+          "no_template": "Sem modelo na organização: registre a cópia assinada.",
+          "signed_on_date": "assinado em {date}",
+          "states": {
+            "pending": "Aguardando assinatura",
+            "complete": "Assinado",
+            "superseded": "Substituído",
+            "void": "Sem efeito"
+          },
+          "signers": {
+            "subject": "A pessoa contratada",
+            "school": "A instituição de ensino",
+            "guardian": "O responsável legal",
+            "training_entity": "A entidade formadora"
+          },
+          "signer_states": {
+            "pending": "pendente",
+            "signed": "assinou",
+            "refused": "recusou",
+            "unable": "não pôde assinar",
+            "superseded": "versão substituída",
+            "withdrawn": "pedido retirado"
+          },
+          "record": "Registrar cópia assinada",
+          "record_title": "Registrar a cópia assinada",
+          "record_intro": "Registre uma assinatura feita em papel, com a cópia digitalizada. Ninguém aceita no sistema em nome de outra pessoa: isto registra o papel.",
+          "signer": "Quem assinou",
+          "scan": "Cópia digitalizada",
+          "scan_help": "PDF ou foto do documento assinado.",
+          "drop": "Escolha o arquivo ou tire uma foto",
+          "signed_on": "Data no papel",
+          "signed_on_help": "Vazio: hoje. Nunca uma data futura.",
+          "witnesses": "Testemunhas",
+          "witnesses_help": "Um nome por linha, até cinco.",
+          "note": "Observação"
+        },
+        "cancel": {
+          "title": "Cancelar a admissão",
+          "submit": "Cancelar a admissão",
+          "intro": "O vínculo em rascunho é cancelado e os documentos gerados ficam sem efeito; as cópias assinadas são mantidas. Quem acompanha a vaga é avisado.",
+          "reason": "Motivo"
+        },
+        "case": {
+          "tabs": {
+            "review": "Revisão",
+            "entry": "Registro pelo RH"
+          },
+          "not_found_title": "Admissão não encontrada",
+          "not_found_description": "Esta admissão não existe ou está fora do seu acesso.",
+          "starts_on": "Início em {date}",
+          "hiring_manager": "Gestão contratante: {name}",
+          "formalize": "Formalizar",
+          "cancel": "Cancelar",
+          "formalize_when_ready": "Formalize quando todas as seções estiverem aceitas e nada impedir a confirmação.",
+          "cancelled_title": "Admissão cancelada",
+          "formalized_title": "Admissão formalizada",
+          "formalized_description": "O vínculo está confirmado e a integração foi aberta.",
+          "open_onboarding": "Abrir a integração",
+          "drafting_title": "Falta o rascunho do vínculo",
+          "drafting_description": "A pessoa foi cadastrada. Registre a empresa, o tipo de vínculo, o primeiro dia e o contrato; a coleta começa em seguida.",
+          "draft": "Registrar o vínculo",
+          "take_draft": "Usar o rascunho já existente",
+          "sections_title": "Dados da pessoa",
+          "requests_title": "Documentos pedidos"
+        },
+        "requests": {
+          "open": "Aguardando envio",
+          "submitted": "Enviado para revisão",
+          "fulfilled": "Recebido",
+          "cancelled": "Cancelado",
+          "due": "Prazo: {date}"
+        },
+        "list": {
+          "page_title": "Admissões",
+          "page_description": "Quem está para começar: os dados a revisar, os documentos a assinar e quem já está liberado para iniciar.",
+          "not_cleared": "Não liberados para iniciar",
+          "all": "Em andamento",
+          "filter": "Situação",
+          "empty_title": "Nenhuma admissão",
+          "empty_description": "Uma admissão começa ao cadastrar uma pessoa nova, a partir de uma proposta aceita ou de um vínculo em rascunho.",
+          "no_results": "Nenhuma admissão nesta situação.",
+          "progress": "Seções concluídas: {done} de {asked}",
+          "returned": "Nenhuma devolvida | Uma devolvida | Devolvidas: {count}"
+        },
+        "mine": {
+          "page_title": "Minha admissão",
+          "page_description": "O que ainda falta antes do seu primeiro dia.",
+          "empty_title": "Nenhuma admissão em andamento",
+          "empty_description": "Esta página mostra a sua admissão enquanto ela estiver em andamento, até o primeiro dia.",
+          "starts_on": "Seu primeiro dia: {date}",
+          "sections_title": "Seus dados",
+          "requests_title": "Documentos para enviar",
+          "upload": "Enviar foto ou arquivo",
+          "kit_title": "Documentos para assinar",
+          "kit_signed": "Assinado",
+          "kit_to_sign": "Aguardando a sua assinatura",
+          "kit_paper": "Por enquanto a assinatura é feita em papel: o RH entrega o documento e registra a cópia assinada."
+        },
+        "notifications": {
+          "section_returned": {
+            "label": "Seção da admissão devolvida",
+            "description": "Quando o RH devolve uma seção da sua admissão para correção.",
+            "title": "Uma seção da sua admissão foi devolvida",
+            "body": "Veja o motivo e corrija em Minha admissão."
+          }
+        },
+        "errors": {
+          "source_ref_required": "Informe a referência da proposta.",
+          "source_ref": "A referência é longa demais.",
+          "draft_or_relationship": "Informe um rascunho novo ou um vínculo existente, não os dois.",
+          "several_drafts": "A pessoa tem mais de um vínculo em rascunho: escolha qual.",
+          "relationship_not_draft": "Este vínculo não é um rascunho.",
+          "case_formalized": "A admissão já foi formalizada.",
+          "case_cancelled": "A admissão foi cancelada.",
+          "case_not_drafted": "Registre primeiro o rascunho do vínculo.",
+          "case_not_ready": "A admissão ainda não está pronta para formalizar.",
+          "reason_required": "Informe o motivo.",
+          "reason_too_long": "O motivo é longo demais.",
+          "section_unknown": "Esta seção não é pedida nesta admissão.",
+          "section_accepted": "Esta seção já foi aceita.",
+          "section_not_submitted": "Esta seção não foi enviada para revisão.",
+          "return_reason_required": "Diga o que precisa mudar.",
+          "field_unknown": "Este campo não faz parte da seção.",
+          "field_shape": "O valor não está no formato esperado.",
+          "field_required": "Preencha este campo.",
+          "field_too_long": "O valor é longo demais.",
+          "field_choice": "Escolha uma das opções.",
+          "review_own": "Ninguém revisa a própria admissão.",
+          "reviewer_is_manager": "A gestão direta da pessoa não revisa os dados dela.",
+          "kit_complete": "Todos os documentos da admissão já foram gerados.",
+          "kit_document_closed": "Este documento não aguarda mais assinatura.",
+          "signer_required": "Escolha quem assinou.",
+          "signer_unknown": "Esta pessoa não assina este documento.",
+          "signer_answered": "Esta assinatura já foi registrada.",
+          "sections_pending": "Há seções da admissão que ainda não foram aceitas.",
+          "offer_not_handed_over": "Esta proposta não abriu nenhuma admissão.",
+          "start_change_unavailable": "O primeiro dia de um rascunho ainda não pode ser alterado por aqui: cancele e registre de novo, ou altere no vínculo."
+        }
+      }
+    }
+  }
+}

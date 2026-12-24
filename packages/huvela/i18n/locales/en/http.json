@@ -1,0 +1,7 @@
+{
+  "huvela": {
+    "http": {
+      "internal_error": "Something went wrong on our side. Try again; if it keeps happening, give the support team the reference {correlationId}."
+    }
+  }
+}

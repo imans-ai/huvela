@@ -1,0 +1,265 @@
+{
+  "huvela": {
+    "journeys": {
+      "onboarding": {
+        "nav": {
+          "trial_reviews": "Avaliações do período de experiência"
+        },
+        "hidden": "Oculto",
+        "ruler": "Marcos da integração",
+        "start_date": "Primeiro dia",
+        "starts_on": "Início em {date}",
+        "team_title": "Integração",
+        "team_description": "Escolha o padrinho ou madrinha, prepare as orientações do primeiro dia, registre os acompanhamentos e recomende o resultado da experiência.",
+        "not_found_title": "Integração não encontrada",
+        "not_found_description": "Esta jornada não é uma integração de que você participa, ou ainda não foi aberta.",
+        "as": {
+          "subject": "Sua integração",
+          "manager": "Como gestor ou gestora",
+          "buddy": "Como padrinho ou madrinha",
+          "hr": "Como RH"
+        },
+        "mine": {
+          "own": "Minha integração",
+          "buddy_description": "Você é padrinho ou madrinha nesta integração."
+        },
+        "brief": {
+          "title": "Orientações do primeiro dia",
+          "form_title": "Orientações do primeiro dia",
+          "form_intro": "O que a pessoa precisa para chegar bem. O rascunho pode ter lacunas; para liberar, informe o horário de chegada e um local ou um link.",
+          "save": "Salvar as orientações",
+          "arrival_time": "Horário de chegada",
+          "arrival_in_zone": "{time} ({zone})",
+          "time_zone": "Fuso horário",
+          "time_zone_help": "Um fuso IANA, como America/Sao_Paulo.",
+          "place": "Local",
+          "place_help": "O endereço ou a sala. Deixe vazio para um primeiro dia remoto com link.",
+          "link": "Link",
+          "contact": "Por quem procurar",
+          "contact_note": "Como encontrar",
+          "what_to_bring": "O que levar",
+          "agenda": "Agenda",
+          "support": "Canais de suporte",
+          "released_on": "Liberadas para a pessoa em {date}.",
+          "draft_help": "Rascunho: a pessoa vê as orientações quando forem liberadas.",
+          "not_ready": "Suas orientações do primeiro dia ainda não estão prontas. Você receberá um aviso quando estiverem.",
+          "none": "Ainda não há orientações do primeiro dia.",
+          "empty": "Nada preenchido ainda.",
+          "edit": "Editar as orientações",
+          "fill": "Preencher as orientações",
+          "release": "Liberar para a pessoa"
+        },
+        "buddy": {
+          "title": "Padrinho ou madrinha",
+          "description": "Um colega que acolhe a pessoa. Vê o cartão da jornada, as orientações e as próprias tarefas, nunca os acompanhamentos.",
+          "none": "Ainda não foi escolhido.",
+          "choose": "Escolher padrinho ou madrinha",
+          "change": "Trocar padrinho ou madrinha",
+          "form_title": "Escolher padrinho ou madrinha",
+          "form_intro": "O papel vale até o fim da jornada. Escolher outra pessoa substitui a atual.",
+          "person": "Colega",
+          "submit": "Escolher"
+        },
+        "check_ins": {
+          "title": "Acompanhamentos",
+          "description": "Conversas em marcos depois do primeiro dia, com anotações dos dois lados. Não há nota nem pontuação.",
+          "empty": "Esta integração não tem acompanhamentos.",
+          "milestone": "Acompanhamento de {days} dias",
+          "required": "Obrigatório",
+          "optional": "Opcional",
+          "due": "Previsto para {date}",
+          "overdue": "Atrasado",
+          "held_on_date": "Realizado em {date}",
+          "skipped_because": "Não aconteceu: {reason}",
+          "notes_hidden": "Anotações ocultas: seu acesso não inclui dados de desempenho.",
+          "manager_notes": "Anotações da liderança",
+          "newcomer_notes": "Anotações da pessoa",
+          "skip_note": "Observação",
+          "follow_up_on": "acompanhar em {date}",
+          "hold": "Registrar o acompanhamento",
+          "skip": "Não aconteceu",
+          "write_own": "Escrever minhas anotações",
+          "edit_own": "Editar minhas anotações",
+          "hold_title": "Acompanhamento de {days} dias",
+          "own_title": "Minhas anotações do acompanhamento de {days} dias",
+          "save_own": "Salvar minhas anotações",
+          "hold_intro": "Registre que a conversa aconteceu, suas anotações e os pontos de atenção a acompanhar. A pessoa lê suas anotações.",
+          "own_intro": "O que você quer dizer sobre estes primeiros dias. Sua liderança lê suas anotações.",
+          "no_health": "Não registre informações de saúde aqui.",
+          "held_on": "Realizado em",
+          "held_on_help": "Deixe vazio para hoje.",
+          "points": "Pontos de atenção",
+          "points_help": "Algo a acompanhar, com um tema e, se útil, um dia para olhar de novo.",
+          "topic": "Tema",
+          "point_note": "O que acompanhar",
+          "follow_up": "Acompanhar em",
+          "add_point": "Adicionar ponto de atenção",
+          "remove_point": "Remover este ponto",
+          "skip_title": "O acompanhamento de {days} dias não aconteceu",
+          "skip_intro": "Diga por quê. O item fica concluído e o motivo fica registrado.",
+          "skip_reason": "Motivo"
+        },
+        "check_in_states": {
+          "scheduled": "Agendado",
+          "held": "Realizado",
+          "skipped": "Não aconteceu"
+        },
+        "skip_reasons": {
+          "absent": "A pessoa estava ausente",
+          "rescheduled_outside": "Feito fora do Huvela",
+          "not_needed": "Não foi necessário",
+          "left": "A pessoa saiu da empresa"
+        },
+        "attention_topics": {
+          "tools_and_access": "Ferramentas e acessos",
+          "workload": "Carga de trabalho",
+          "team_integration": "Integração com a equipe",
+          "role_clarity": "Clareza sobre a função",
+          "training": "Treinamento",
+          "schedule": "Horários e turnos"
+        },
+        "catalogs": {
+          "attention_topic": "Temas de pontos de atenção"
+        },
+        "trial": {
+          "title": "Avaliação do período de experiência",
+          "description": "Aberta antes do fim de cada período de experiência. A liderança recomenda e o RH decide; o silêncio não decide nada.",
+          "none": "Sem avaliação do período de experiência: o contrato não tem fim de experiência.",
+          "term": "Período de experiência {sequence}, termina em {date}",
+          "term_end": "Fim do período de experiência {sequence}",
+          "decide_by": "Decisão até {date}",
+          "decided": "Decidido: {outcome}",
+          "lapsed": "O período terminou sem decisão. O RH registra o que aconteceu.",
+          "escalated": "RH alertado",
+          "recommended": "Recomendação: {outcome}",
+          "recommended_extend": "Recomendação: prorrogar a experiência até {date}",
+          "recommend": "Recomendar",
+          "change": "Mudar a recomendação",
+          "recommend_title": "Recomendar o resultado da experiência",
+          "cite_performance": "Citar como evidência a avaliação de início de vínculo divulgada",
+          "performance_contested": "O resultado da avaliação de início de vínculo está em contestação e não pode ser citado.",
+          "recommend_intro": "O período de experiência termina em {date}. O RH decide a partir da sua recomendação.",
+          "outcome": "Resultado",
+          "extend_to": "Novo fim da experiência",
+          "extend_to_help": "O pacote do país confere o limite (no Brasil, 90 dias no total e uma prorrogação).",
+          "note": "Justificativa",
+          "filter": "Mostrar",
+          "filters": {
+            "pending": "Aguardando decisão",
+            "decided": "Decididas",
+            "lapsed": "Vencidas sem decisão"
+          },
+          "empty_title": "Nenhuma avaliação do período de experiência aqui",
+          "empty_description": "Uma avaliação do período de experiência abre dez dias antes do fim do período.",
+          "page_title": "Avaliações do período de experiência",
+          "page_description": "Avaliações abertas antes do fim de cada período de experiência, as mais próximas primeiro. Decida no caso de aprovação, pela Caixa de entrada."
+        },
+        "trial_outcomes": {
+          "extend": "Prorrogar a experiência",
+          "keep": "Manter após a experiência",
+          "end": "Encerrar no fim do período"
+        },
+        "trial_outcome_help": {
+          "extend": "Uma alteração contratual para um fim posterior da mesma experiência.",
+          "keep": "Uma alteração contratual para prazo indeterminado a partir do dia seguinte ao fim do período.",
+          "end": "Um caso de desligamento por término do contrato."
+        },
+        "trial_states": {
+          "open": "Aguardando recomendação",
+          "recommended": "Aguardando o RH",
+          "decided": "Decidida",
+          "lapsed": "Vencida sem decisão"
+        },
+        "request_types": {
+          "trial_decision": "Decisão da avaliação do período de experiência"
+        },
+        "stages": {
+          "hr": "RH"
+        },
+        "notifications": {
+          "brief_released": {
+            "label": "Orientações do primeiro dia liberadas",
+            "description": "Quando as suas orientações do primeiro dia ficam prontas.",
+            "title": "Suas orientações do primeiro dia estão prontas",
+            "body": "Veja quando e onde chegar em {startOn}."
+          },
+          "trial_review_due": {
+            "label": "Avaliação do período de experiência aberta",
+            "description": "Quando abre a avaliação do período de experiência de alguém da sua equipe.",
+            "title": "Uma avaliação do período de experiência aguarda sua recomendação",
+            "body": "O período de experiência termina em {termEndOn}."
+          },
+          "trial_review_escalated": {
+            "label": "Avaliação do período de experiência sem decisão",
+            "description": "Quando nada foi decidido três dias antes do fim de um período de experiência.",
+            "title": "Uma avaliação do período de experiência ainda não tem decisão",
+            "body": "O período de experiência termina em {termEndOn}. Nada é decidido sem o RH."
+          }
+        },
+        "privacy": {
+          "briefs": "Orientações do primeiro dia das integrações",
+          "check_ins": "Acompanhamentos da integração e seus pontos de atenção",
+          "trial_reviews": "Avaliações antes do fim do período de experiência"
+        },
+        "template": {
+          "phases": {
+            "before_start": "Antes do início",
+            "first_week": "Primeira semana",
+            "first_months": "Primeiros meses"
+          },
+          "items": {
+            "verify_start": "Conferir os dados do início",
+            "choose_buddy": "Escolher um padrinho ou madrinha",
+            "first_day_brief": "Preencher as orientações do primeiro dia",
+            "equipment": "Providenciar os equipamentos",
+            "work_access": "Providenciar os acessos de trabalho",
+            "welcome_conversation": "Conversa de boas-vindas",
+            "accept_policies": "Aceitar as políticas da empresa",
+            "complete_profile": "Completar o próprio cadastro",
+            "check_in_7": "Acompanhamento de 7 dias",
+            "check_in_30": "Acompanhamento de 30 dias",
+            "check_in_60": "Acompanhamento de 60 dias",
+            "check_in_90": "Acompanhamento de 90 dias"
+          }
+        },
+        "errors": {
+          "attention_by_manager": "Só a liderança registra pontos de atenção.",
+          "attention_follow_up": "O dia de acompanhamento não pode estar no passado.",
+          "attention_note": "Escreva o que acompanhar (no máximo 1.000 caracteres).",
+          "attention_too_many": "No máximo 20 pontos de atenção.",
+          "attention_topic": "Escolha um tema da lista.",
+          "brief_contact_unknown": "Esta pessoa não foi encontrada.",
+          "brief_empty": "Preencha as orientações antes de liberá-las.",
+          "brief_released": "As orientações já foram liberadas.",
+          "brief_time_zone": "Fuso horário desconhecido.",
+          "brief_link": "O link começa com https://.",
+          "brief_place_required": "Informe um local ou um link antes de liberar as orientações.",
+          "brief_time": "Escreva o horário como HH:MM.",
+          "brief_time_required": "Informe o horário de chegada antes de liberar as orientações.",
+          "brief_too_long": "Este campo está longo demais.",
+          "buddy_is_manager": "A liderança não pode ser padrinho ou madrinha.",
+          "buddy_unknown": "Esta pessoa não foi encontrada.",
+          "check_in_not_yours": "Só a pessoa, a liderança e o RH escrevem em um acompanhamento.",
+          "check_in_held": "Este acompanhamento já foi realizado.",
+          "check_in_skipped": "Este acompanhamento foi registrado como não realizado.",
+          "extend_to_after_end": "O novo fim deve ser depois do fim atual da experiência.",
+          "extend_to_required": "Informe o novo fim da experiência.",
+          "extend_to_not_allowed": "Só a prorrogação tem novo fim.",
+          "review_closed": "Esta avaliação do período de experiência já foi decidida.",
+          "review_lapsed": "O período de experiência terminou; a avaliação venceu.",
+          "held_on": "O dia da conversa deve estar entre o primeiro dia e hoje.",
+          "journey_not_open": "Esta integração não está aberta.",
+          "milestone": "O marco de um acompanhamento é um número inteiro de dias, de 1 a 365.",
+          "notes_too_long": "As anotações estão longas demais.",
+          "note_too_long": "A observação está longa demais.",
+          "not_the_manager": "Só a liderança ou o RH faz isto.",
+          "skip_by_manager": "Só a liderança ou o RH registra que um acompanhamento não aconteceu.",
+          "skip_reason": "Escolha um motivo.",
+          "trial_movements_unavailable": "A alteração contratual não pode ser preparada nesta instalação.",
+          "trial_not_coverable": "Ninguém pode decidir esta avaliação: confira a rota de aprovação.",
+          "trial_outcome": "Escolha um resultado."
+        }
+      }
+    }
+  }
+}

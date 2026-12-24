@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "agreements": {
+          "instruments": {
+            "cct": "Convención colectiva de trabajo (CCT)",
+            "act": "Acuerdo colectivo de trabajo (ACT)"
+          },
+          "errors": {
+            "unknown_instrument": "En Brasil, el instrumento es una convención (CCT) o un acuerdo (ACT).",
+            "term_required": "El instrumento colectivo debe tener plazo de vigencia (prazo de vigência, CLT art. 613).",
+            "term_too_long": "El instrumento colectivo dura como máximo dos años (CLT art. 614, §3º): el último día permitido es {lastDay}."
+          },
+          "reasons": {
+            "establishment_in_scope": "El establecimiento está en el ámbito (abrangência) del instrumento. Confirme que los empleados pertenecen a la categoría cubierta.",
+            "category_needs_evidence": "El instrumento declara una categoría profesional; una categoría diferenciada (categoria diferenciada, CLT art. 511, §3º) requiere evidencia antes de aplicarse."
+          },
+          "notes": {
+            "first_proposer": "Las propuestas solo consideran el establecimiento y la categoría declarada; la actividad económica, la base territorial y las categorías diferenciadas esperan validación de un especialista."
+          }
+        }
+      }
+    }
+  }
+}

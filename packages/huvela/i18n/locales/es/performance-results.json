@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "performance": {
+      "results": {
+        "contest": "Impugnar el resultado",
+        "amend": "Rectificar el resultado",
+        "decide": "Resolver la impugnación",
+        "outcome": "Decisión",
+        "files": "Archivos de respaldo (opcional)",
+        "file_limit": "Selecciona hasta tres archivos de un máximo de 2 MB cada uno.",
+        "download_error": "No se pudo abrir el archivo.",
+        "deadline": "Puedes impugnar el resultado hasta el {date}. Este plazo no limita tus derechos legales.",
+        "submit": "Enviar",
+        "reason": "Motivo",
+        "summary": "Nueva conclusión (opcional)",
+        "rating": "Nueva calificación (opcional)",
+        "current": "Versión actual: {number}.",
+        "note": "Explicación",
+        "notice": "Describe los hechos. No incluyas información sobre salud, religión o afiliación sindical.",
+        "states": { "open": "Impugnación abierta", "changed": "Resultado rectificado", "upheld": "Resultado original confirmado", "reassess": "Nueva evaluación solicitada", "closed": "Cerrada sin decisión" },
+        "reasons": { "factual_error": "Error de hecho", "missing_evidence": "Falta de pruebas", "procedure_not_followed": "Incumplimiento del procedimiento", "other": "Otro", "data_error": "Error en los datos", "rater_set": "Grupo de evaluadores", "redaction": "Supresión de contenido" }
+      }
+    }
+  }
+}

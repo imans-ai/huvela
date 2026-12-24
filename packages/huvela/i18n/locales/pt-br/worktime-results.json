@@ -1,0 +1,330 @@
+{
+  "huvela": {
+    "worktime": {
+      "results": {
+        "ports": {
+          "classification": "Classificação da jornada"
+        },
+        "notes": {
+          "generic_classification": "Somente registros: classificado pelos valores da política da empresa, sem regra legal."
+        },
+        "privacy": {
+          "results": "Resultados diários e semanais da jornada e ciências das inconsistências.",
+          "overtime_authorisations": "Autorizações de horas extras pedidas com antecedência e suas decisões."
+        },
+        "permissions": {
+          "time_acknowledge": "Dar ciência das inconsistências da equipe",
+          "overtime_request": "Pedir horas extras"
+        },
+        "nav": {
+          "exceptions": "Inconsistências de ponto"
+        },
+        "errors": {
+          "range_order": "A data final vem antes da inicial.",
+          "range_too_long": "Escolha no máximo {max} dias.",
+          "month_format": "Informe o mês como AAAA-MM.",
+          "finding_changed": "Este dia mudou desde que foi exibido. Atualize e tente de novo.",
+          "finding_not_acknowledgeable": "Esta inconsistência bloqueia o fechamento e se resolve pelo próprio caminho, não com ciência.",
+          "relationship_not_found": "Vínculo não encontrado.",
+          "nothing_to_acknowledge": "Escolha ao menos uma inconsistência.",
+          "authorisation_not_found": "Autorização de horas extras não encontrada.",
+          "authorisation_too_long": "Peça no máximo {max} dias de uma vez.",
+          "authorisation_seconds": "Informe entre alguns minutos e 12 horas por dia.",
+          "reason_required": "Informe um motivo.",
+          "no_decider": "Ninguém pode decidir este pedido ainda. Peça ao RH para definir quem aprova.",
+          "authorisation_closed": "Este pedido já foi decidido ou retirado."
+        },
+        "day": {
+          "flexible": "Flexível",
+          "provisional": "Provisório",
+          "computed": "Recalculado agora",
+          "expected": "Previsto: {expected}",
+          "marks": "Marcações",
+          "no_marks": "Sem marcações",
+          "unpaired": "Sem par",
+          "slices": "Como o dia conta",
+          "night_extension": "noturno prorrogado",
+          "night": "noturno",
+          "quantities": "Totais",
+          "findings": "Precisa de atenção",
+          "acknowledged": "Com ciência",
+          "empty_title": "Nada neste dia",
+          "empty_description": "Dias trabalhados ou previstos aparecem aqui."
+        },
+        "bar": {
+          "title": "O dia em 24 horas",
+          "expected": "Previsto",
+          "excused": "Ausência",
+          "overtime": "Horas extras"
+        },
+        "states": {
+          "complete": "Completo",
+          "needs_review": "Precisa de revisão",
+          "unsupported": "Não calculado"
+        },
+        "sources": {
+          "original": "Original",
+          "included": "Incluída",
+          "declared": "Declarada",
+          "pre_assigned": "Pré-assinalada",
+          "exception": "Predefinida (ponto por exceção)",
+          "disregarded": "Desconsiderada"
+        },
+        "slice_kinds": {
+          "worked": "Trabalhado",
+          "break": "Intervalo",
+          "standby": "Sobreaviso",
+          "declared": "Tempo declarado"
+        },
+        "severities": {
+          "blocks_closing": "Bloqueia o fechamento",
+          "needs_treatment": "Precisa de tratamento",
+          "warning": "Alerta",
+          "info": "Informação"
+        },
+        "attention": {
+          "blocking": "{count} bloqueia o fechamento | {count} bloqueiam o fechamento",
+          "acknowledge": "Dar ciência",
+          "no_absence": "Sem ausência",
+          "no_absence_recorded": "Sem marcações: registrado que não houve ausência",
+          "empty_title": "Nada precisa de atenção",
+          "empty_team": "Os dias da equipe que precisam de decisão ou ciência aparecem aqui.",
+          "team_title": "Precisa de atenção",
+          "team_description": "Dias da sua equipe atual, mais graves primeiro.",
+          "empty_exceptions": "As inconsistências das pessoas que você acompanha aparecem aqui.",
+          "exceptions_title": "Inconsistências de ponto",
+          "exceptions_description": "Dias que precisam de atenção nos últimos dois meses, mais graves primeiro."
+        },
+        "statement": {
+          "provisional_title": "Espelho provisório",
+          "provisional_description": "Muda até o fechamento do período. O espelho fechado é o que você confirma ou contesta; dar ciência não é concordar.",
+          "totals": "Totais do mês",
+          "days": "Dias",
+          "title": "Espelho de ponto",
+          "previous": "Mês anterior",
+          "next": "Próximo mês",
+          "empty_title": "Nenhum dia neste mês",
+          "empty_description": "Os dias trabalhados ou previstos no mês aparecem aqui.",
+          "worked_of": "{worked} de {expected}",
+          "days_count": "{count} dia | {count} dias"
+        },
+        "board": {
+          "title": "Ponto da equipe",
+          "description": "Quem está presente hoje, pelas marcações. Ausência de marcação não é falta.",
+          "nobody_title": "Você não gerencia ninguém hoje",
+          "nobody_description": "Sua equipe aparece aqui quando alguém se reportar a você.",
+          "in_now": "{count} presente agora | {count} presentes agora",
+          "attention": "{count} dia precisa de atenção | {count} dias precisam de atenção",
+          "unnamed": "Sem nome",
+          "expected": "Previsto das {from} às {to}",
+          "expected_unknown": "Jornada prevista desconhecida",
+          "last_mark": "Última marcação: {time}",
+          "late": "Atraso de {minutes} min",
+          "days_attention": "{count} dia precisa de atenção | {count} dias precisam de atenção"
+        },
+        "presence": {
+          "in": "Presente",
+          "on_break": "Em intervalo",
+          "out": "Saiu",
+          "not_expected": "Não previsto",
+          "unknown": "Desconhecido"
+        },
+        "report": {
+          "title": "Ponto do colaborador"
+        },
+        "quantities": {
+          "regular": "Normais",
+          "overtime_band_1": "Horas extras",
+          "overtime_band_2": "Horas extras, segunda faixa",
+          "overtime_rest_day": "Trabalho em folga",
+          "overtime_holiday": "Trabalho em feriado",
+          "night_clock": "Noturno (relógio)",
+          "night_converted_extra": "Redução da hora noturna",
+          "break_suppressed": "Intervalo suprimido",
+          "standby": "Sobreaviso",
+          "on_premises_standby": "Prontidão",
+          "expected": "Previsto",
+          "excused": "Abonado",
+          "deficit": "Faltante",
+          "late": "Atraso",
+          "early_leave": "Saída antecipada",
+          "break_taken": "Intervalo usufruído",
+          "worked": "Trabalhado",
+          "overtime_weekly": "Horas extras semanais",
+          "deficit_weekly": "Faltante na semana",
+          "weekly_rest_lost_days": "Repouso semanal remunerado perdido"
+        },
+        "today": {
+          "title": "Hoje",
+          "attention": "{count} dos seus dias precisa de atenção | {count} dos seus dias precisam de atenção",
+          "open_day": "Ver o dia de hoje",
+          "open_statement": "Espelho de ponto"
+        },
+        "findings": {
+          "odd_marks": {
+            "title": "Marcação sem par",
+            "resolve": "Inclua a marcação que falta ou indique o par. A saída esquecida nunca é fechada sozinha."
+          },
+          "no_marks_expected_day": {
+            "title": "Sem marcações em dia de trabalho",
+            "resolve": "Registre a ausência em Férias e ausências, declare o tempo trabalhado ou inclua as marcações. Se não houve ausência, diga “Sem ausência”."
+          },
+          "expectation_unknown": {
+            "title": "A jornada prevista é desconhecida",
+            "resolve": "Publique a escala ou defina a jornada."
+          },
+          "unattributed_punch": {
+            "title": "Marcação sem dono",
+            "resolve": "Atribua na caixa de atribuição."
+          },
+          "acquisition_gap": {
+            "title": "Marcações podem estar faltando",
+            "resolve": "Aguarde os dados do relógio ou dispense com motivo."
+          },
+          "rule_needs_review": {
+            "title": "Uma regra precisa de revisão",
+            "resolve": "Revise a regra ou registre como foi tratada."
+          },
+          "rule_conflict": {
+            "title": "Duas regras em conflito",
+            "resolve": "Decida qual regra se aplica."
+          },
+          "rule_unsupported": {
+            "title": "Sem regra para este cálculo",
+            "resolve": "Defina uma política da empresa ou registre como foi tratado."
+          },
+          "pending_treatment": {
+            "title": "Solicitação aguardando decisão",
+            "resolve": "O aprovador decide na caixa de entrada."
+          },
+          "open_contest": {
+            "title": "Contestação em aberto",
+            "resolve": "Responda a contestação."
+          },
+          "late": {
+            "title": "Atraso",
+            "resolve": "Justifique, ou fica como falta no fechamento."
+          },
+          "early_leave": {
+            "title": "Saída antecipada",
+            "resolve": "Justifique, ou fica como falta no fechamento."
+          },
+          "missing_hours": {
+            "title": "Horas faltantes",
+            "resolve": "Justifique, ou ficam como falta no fechamento."
+          },
+          "probable_duplicate": {
+            "title": "Provável marcação duplicada",
+            "resolve": "Desconsidere a segunda marcação se for duplicada."
+          },
+          "worked_while_absent": {
+            "title": "Trabalho em dia de ausência",
+            "resolve": "Corrija a ausência ou dê ciência."
+          },
+          "status_not_active": {
+            "title": "Marcação fora da vigência do vínculo",
+            "resolve": "Corrija as datas ou dê ciência."
+          },
+          "reservation_uncovered": {
+            "title": "Folga não coberta pelo banco",
+            "resolve": "Ajuste a reserva ou dê ciência."
+          },
+          "bank_shortfall": {
+            "title": "Banco de horas abaixo do limite",
+            "resolve": "Revise o saldo ou dê ciência."
+          },
+          "unauthorised_overtime": {
+            "title": "Hora extra sem autorização",
+            "resolve": "Dê ciência; o tempo continua devido."
+          },
+          "over_daily_limit": {
+            "title": "Acima do limite diário de horas extras",
+            "resolve": "Dê ciência; o tempo continua devido."
+          },
+          "work_on_rest_day": {
+            "title": "Trabalho na folga",
+            "resolve": "Dê ciência."
+          },
+          "work_on_holiday": {
+            "title": "Trabalho em feriado",
+            "resolve": "Dê ciência."
+          },
+          "short_break": {
+            "title": "Intervalo menor que o devido",
+            "resolve": "Dê ciência; o intervalo suprimido continua devido."
+          },
+          "no_break": {
+            "title": "Intervalo não usufruído",
+            "resolve": "Dê ciência; o intervalo suprimido continua devido."
+          },
+          "rest_between_shifts_short": {
+            "title": "Interjornada menor que a mínima",
+            "resolve": "Dê ciência; o que é devido continua devido."
+          },
+          "weekly_rest_missing": {
+            "title": "Sem descanso semanal",
+            "resolve": "Dê ciência; o que é devido continua devido."
+          },
+          "consecutive_days": {
+            "title": "Muitos dias seguidos",
+            "resolve": "Dê ciência."
+          },
+          "cross_relationship_rest": {
+            "title": "Descanso curto entre dois vínculos",
+            "resolve": "Dê ciência."
+          },
+          "late_roster_change": {
+            "title": "Mudança de escala em cima da hora",
+            "resolve": "Dê ciência."
+          },
+          "unplanned_work": {
+            "title": "Trabalho fora do horário previsto",
+            "resolve": "Dê ciência ou justifique."
+          },
+          "outside_core_hours": {
+            "title": "Ausente na faixa obrigatória",
+            "resolve": "Dê ciência."
+          },
+          "outside_zone": {
+            "title": "Marcação fora da área",
+            "resolve": "Nada a fazer."
+          },
+          "clock_untrusted": {
+            "title": "Relógio do dispositivo não confiável",
+            "resolve": "Nada a fazer."
+          },
+          "offline_late": {
+            "title": "Marcações offline chegaram depois",
+            "resolve": "Nada a fazer."
+          },
+          "recorder_event": {
+            "title": "Evento do registrador",
+            "resolve": "Nada a fazer."
+          },
+          "within_tolerance": {
+            "title": "Variações dentro da tolerância",
+            "resolve": "Nada a fazer: não são descontadas nem pagas."
+          },
+          "call_out": {
+            "title": "Acionado no sobreaviso",
+            "resolve": "Nada a fazer."
+          },
+          "control_basis_missing": {
+            "title": "Fora do controle ou ponto por exceção sem evidência",
+            "resolve": "Registre o acordo ou o fundamento legal."
+          },
+          "apprentice_overtime": {
+            "title": "Hora extra de aprendiz",
+            "resolve": "A jornada do aprendiz não pode ser prorrogada (CLT art. 432)."
+          }
+        },
+        "overtime": {
+          "request_type": "Autorização de horas extras",
+          "stages": {
+            "manager": "Gestor direto"
+          }
+        }
+      }
+    }
+  }
+}

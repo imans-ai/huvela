@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "obligations": {
+      "definitions": {
+        "ports": {
+          "definitions": "Statutory obligations, their deadlines and Filing Families"
+        },
+        "privacy": {
+          "settings": "Keeping who files each family of events at each legal entity, with who changed it"
+        },
+        "legal_entity": "Legal entity",
+        "intro": "What the register opens for each legal entity, and who files each family of events. The Country Pack's obligations come with the law; your organization adds its own.",
+        "no_structure": {
+          "title": "No legal entity yet",
+          "description": "Register a legal entity in Settings first: obligations are owed by a legal entity."
+        },
+        "start": {
+          "title": "The register",
+          "description": "From the month you choose, hires, contract changes, terminations and the recurring obligations open their obligations here, and each month the next one opens. Until then the DP calendar shows the recurring obligations from the definitions. Starting again keeps the first start.",
+          "from": "From the month",
+          "action": "Start the register",
+          "done": "The register is started. {count} obligation opened. | The register is started. {count} obligations opened."
+        },
+        "filers": {
+          "title": "Who files",
+          "description": "Who files each family of events at this legal entity. Huvela transmits nothing to the authority in this release: your team files from the facts Huvela gives it, or the external processor does.",
+          "columns": {
+            "family": "Family of events",
+            "filer": "Who files",
+            "from": "Since"
+          },
+          "processor": "External processor",
+          "processor_help": "The accounting office or payroll provider files and you record the receipt.",
+          "huvela": "Your team",
+          "huvela_help": "Your team files from the facts Huvela gives it and records the receipt.",
+          "needs_engine": "Not available: these events need a payroll engine Huvela does not have yet.",
+          "default": "Default",
+          "next": "{who} from {date}",
+          "since": "Since {date}",
+          "change": "Change",
+          "form_title": "Who files this family",
+          "save": "Save",
+          "who": "Who files",
+          "from": "From",
+          "from_help": "Obligations already opened keep who delivers them.",
+          "reason": "Reason",
+          "empty": {
+            "title": "No families of events here",
+            "description": "The country of this legal entity has no filings in its Country Pack: only your organization's obligations apply."
+          }
+        },
+        "list": {
+          "title": "Obligations",
+          "description": "Every obligation that applies at this legal entity today. Statutory ones cannot be changed or waived.",
+          "add": "Add an obligation",
+          "edit": "Edit",
+          "statutory": "Statutory",
+          "organization": "Your organization's",
+          "completion": "Fulfilled by {evidence}",
+          "source": "Source: {source}",
+          "unconfirmed": "Not confirmed: {note}",
+          "records_only": "This country has no statutory obligations in Huvela: only your organization's are listed.",
+          "stale": "The statutory obligations are past the dates their source covers: the last version is shown and their dates are flagged.",
+          "empty": {
+            "title": "No obligations apply here",
+            "description": "Add an obligation your organization owes, such as sending the payroll inputs to the accounting office."
+          }
+        },
+        "form": {
+          "create_title": "Add an obligation",
+          "edit_title": "Edit the obligation",
+          "create_intro": "An obligation your organization owes at this legal entity. It is always waivable.",
+          "edit_intro": "A change applies from the next occurrence; obligations already opened keep their rule.",
+          "create": "Add",
+          "save": "Save",
+          "name": "Name",
+          "code": "Code",
+          "code_help": "Lowercase letters, digits and underscores, fixed once created.",
+          "counterparty": "Owed to",
+          "counterparty_help": "The office, provider, union or people it is owed to.",
+          "trigger": "Opens",
+          "recurrence_month": "In the month",
+          "anchor": "Counted from",
+          "rule": "Due",
+          "amount": "How many",
+          "unit": "Unit",
+          "direction": "When",
+          "day": "Day of the month",
+          "months": "Months later",
+          "months_help": "0 for the same month, 1 for the next.",
+          "day_kind": "Calendar",
+          "shift": "When the day is not a business day",
+          "lead_days": "Due soon from",
+          "lead_days_help": "Days before the due date it shows as due soon.",
+          "completion": "Fulfilled by",
+          "legal_reference": "Source",
+          "active_from": "Active from",
+          "active_until": "Active until"
+        },
+        "triggers": {
+          "monthly": "Every month",
+          "yearly": "Every year",
+          "yearly_in": "Every year in {month}",
+          "admission": "At each hire",
+          "contract_change": "At each contract change",
+          "personal_data_change": "At each change of personal data",
+          "leave": "At each leave",
+          "termination": "At each termination",
+          "reinstatement": "At each reinstatement",
+          "run": "At each payroll run"
+        },
+        "months": {
+          "1": "January",
+          "2": "February",
+          "3": "March",
+          "4": "April",
+          "5": "May",
+          "6": "June",
+          "7": "July",
+          "8": "August",
+          "9": "September",
+          "10": "October",
+          "11": "November",
+          "12": "December"
+        },
+        "anchors": {
+          "fact_date": "The date of the fact",
+          "period_start": "The start of the period",
+          "period_end": "The end of the period"
+        },
+        "rule_kinds": {
+          "relative": "A number of days from the date",
+          "day_of_month": "A day of the month",
+          "last_business_day": "The last business day of the month"
+        },
+        "directions": {
+          "after": "After",
+          "before": "Before"
+        },
+        "units": {
+          "calendar_days": "day | days",
+          "business_days": "business day | business days"
+        },
+        "day_kinds": {
+          "labour": "labour calendar",
+          "banking": "banking calendar"
+        },
+        "shifts": {
+          "none": "Keep the day",
+          "earlier": "The business day before",
+          "later": "The business day after"
+        },
+        "rules": {
+          "relative": "{count} {unit} {when} ({days})",
+          "after": {
+            "fact_date": "after the date of the fact",
+            "period_start": "after the start of the period",
+            "period_end": "after the end of the period"
+          },
+          "before": {
+            "fact_date": "before the date of the fact",
+            "period_start": "before the start of the period",
+            "period_end": "before the end of the period"
+          },
+          "on": {
+            "fact_date": "On the date of the fact ({days})",
+            "period_start": "On the first day of the period ({days})",
+            "period_end": "On the last day of the period ({days})"
+          },
+          "day_of_month": "Day {day} {month} ({days})",
+          "last_business_day": "Last business day {month} ({days})"
+        },
+        "months_of": {
+          "same": {
+            "fact_date": "of the month of the fact",
+            "period_start": "of the period's month",
+            "period_end": "of the period's month"
+          },
+          "next": {
+            "fact_date": "of the month after the fact",
+            "period_start": "of the month after the period",
+            "period_end": "of the month after the period"
+          },
+          "later": {
+            "fact_date": "of the month {count} months after the fact | of the month {count} months after the fact",
+            "period_start": "of the month {count} months after the period | of the month {count} months after the period",
+            "period_end": "of the month {count} months after the period | of the month {count} months after the period"
+          }
+        },
+        "errors": {
+          "code": "Use 2 to 60 lowercase letters, digits or underscores, starting with a letter.",
+          "code_taken": "Another obligation already has this code.",
+          "name": "Enter the name.",
+          "counterparty": "Say to whom it is owed.",
+          "date": "Enter a date.",
+          "family": "Choose a family of the DP calendar.",
+          "recurrence_month": "Choose the month.",
+          "anchor": "This date cannot be counted from for what opens it.",
+          "rule_amount": "Enter a number of days between 0 and 365.",
+          "rule_day": "Enter a day between 1 and 31.",
+          "rule_months": "Enter a number of months between 0 and 12.",
+          "lead_days": "Enter between 0 and 90 days.",
+          "active_until": "The end must be after the start.",
+          "filing_family": "This family of events does not exist for this legal entity.",
+          "needs_engine": "These events need a payroll engine Huvela does not have yet: only the external processor can file them."
+        }
+      }
+    }
+  }
+}

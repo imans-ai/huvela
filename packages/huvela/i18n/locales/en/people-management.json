@@ -1,0 +1,241 @@
+{
+  "huvela": {
+    "people": {
+      "management": {
+        "unknown_person": "Unnamed person",
+        "privacy": {
+          "management": "Record who heads each unit and who covers as acting manager, and keep the history of who managed each employment relationship."
+        },
+        "sources": {
+          "explicit": "Named manager",
+          "unit_head": "Unit head",
+          "inherited": "From the unit above",
+          "acting": "Acting manager",
+          "none": "No manager"
+        },
+        "roles": {
+          "head": "Unit head",
+          "acting": "Acting"
+        },
+        "states": {
+          "active": "Active",
+          "pre_hire": "Starting soon",
+          "ended": "Ended",
+          "cancelled": "Cancelled"
+        },
+        "errors": {
+          "cycle": "This change would make a chain of managers loop back on itself (from {on}). Change one of the lines first.",
+          "self_appointment": "You cannot appoint yourself. Ask another person in HR.",
+          "appointee_not_in_force": "This person has no employment relationship in force on {on}.",
+          "appointment_outlasts_relationship": "The appointment would last beyond the end of the employment relationship ({end}).",
+          "may_not_manage": "This kind of relationship cannot manage people.",
+          "until_before_from": "The last day is before the first day.",
+          "unit_not_open": "The unit is not open on {on}.",
+          "unit_closes_before_until": "The unit is no longer open on {on}.",
+          "headship_taken": "The unit already has a head in this period (from {from}). End that appointment first.",
+          "target_required": "Choose what the acting manager covers: the unit or one manager.",
+          "until_required": "An acting appointment needs a last day.",
+          "cover_self": "A manager cannot cover for themself.",
+          "covered_not_in_force": "The manager to cover has no employment relationship in force on {on}.",
+          "cover_taken": "Someone already covers in this period (from {from}).",
+          "pack_refused": "The country rules do not allow this appointment.",
+          "already_cancelled": "This appointment was already cancelled.",
+          "already_ends": "This appointment already ends on {until}. Choose an earlier last day.",
+          "manager_required": "Name the manager.",
+          "manager_self": "A person cannot report to themself.",
+          "manager_not_in_force": "The manager has no employment relationship in force on that date."
+        },
+        "notifications": {
+          "report_incoming": {
+            "label": "Someone starts reporting to you",
+            "description": "When someone is about to start reporting to you.",
+            "title": "{name} reports to you from {startsOn}",
+            "body": "Open My team to see who is joining."
+          },
+          "report_leaving": {
+            "label": "Someone stops reporting to you",
+            "description": "When someone is about to stop reporting to you.",
+            "title": "{name} reports to you until {endsOn}",
+            "body": "After that day you no longer see their employment details."
+          },
+          "acting_started": {
+            "label": "You are appointed acting manager",
+            "description": "When you are appointed to manage a team for a period.",
+            "title": "You are acting manager from {fromOn} to {untilOn}",
+            "body": "For that period you see the team and decide its approvals."
+          },
+          "acting_ending": {
+            "label": "Your acting appointment is ending",
+            "description": "When the period you manage a team as acting manager is about to end.",
+            "title": "Your acting appointment ends on {untilOn}",
+            "body": "After that day the team returns to its manager."
+          }
+        },
+        "diff": {
+          "title": "Who sees whom",
+          "intro": "As of {on}, this change moves the people below from one manager to another.",
+          "none": "Nobody changes manager.",
+          "nobody": "Nobody",
+          "change": "Before: {before}. After: {after}.",
+          "hidden": "{count} more change about people outside what you can see: counted, not named. | {count} more changes about people outside what you can see: counted, not named.",
+          "capability": {
+            "manager": "Manager access",
+            "manager_help": "What managers see and decide for the people who report to them, among the people this change touches."
+          },
+          "before": "Before",
+          "after": "After",
+          "count": "{count} person | {count} people",
+          "gained": "+{count} person gained | +{count} people gained",
+          "lost": "−{count} person lost | −{count} people lost",
+          "gained_label": "Gained",
+          "lost_label": "Lost",
+          "by_manager": "By manager",
+          "holder": "{name}: {gained}, {lost}",
+          "unmanaged": "Without a manager",
+          "people": "People",
+          "as": {
+            "unit_head": "As unit head",
+            "acting": "As acting manager",
+            "explicit": "As named manager",
+            "inherited": "Through a unit below with no head",
+            "none": "No manager"
+          },
+          "show_names": "Show names",
+          "hide_names": "Hide names",
+          "named_title": "People whose manager changes"
+        },
+        "forms": {
+          "head": {
+            "title": "Appoint the unit head",
+            "submit": "Appoint",
+            "intro": "Everyone in the unit who reports to its head will report to this person from the first day."
+          },
+          "acting": {
+            "title": "Appoint an acting manager",
+            "submit": "Appoint",
+            "intro": "The acting manager stands in for the unit head for the period: they see the team and decide its approvals. The head stays on record."
+          },
+          "end": {
+            "title": "End the appointment",
+            "submit": "End",
+            "intro": "Choose the last day. A day before the first day cancels the appointment.",
+            "who": "{name}, since {from}."
+          },
+          "check": "Check the change",
+          "check_first": "Check the change to see who gains and loses a manager before you confirm.",
+          "records_only": "The country rules for this legal entity are not available yet: only the records are checked."
+        },
+        "fields": {
+          "head": "Unit head",
+          "acting": "Acting manager",
+          "person_help": "Type part of the name.",
+          "from": "First day",
+          "until": "Last day",
+          "optional": "Optional",
+          "until_acting_help": "An acting appointment always ends.",
+          "last_day": "Last day",
+          "last_day_help": "The appointment holds until the end of this day.",
+          "reason": "Reason"
+        },
+        "unit": {
+          "panel": "Head and members",
+          "head": "Head",
+          "vacant": "Vacant",
+          "acting": "Acting",
+          "members_report_to": "Members report to",
+          "appoint_head": "Appoint head",
+          "appoint_acting": "Appoint acting manager",
+          "appointments": "Appointments",
+          "no_appointments": "No appointments yet. Appoint a head to give the unit a manager.",
+          "current": "Now",
+          "end": "End",
+          "period": "From {from} to {until}",
+          "period_open": "Since {from}",
+          "members": "{count} member | {count} members",
+          "members_hidden": "You can see who the members are with access to people records."
+        },
+        "team": {
+          "not_linked": {
+            "title": "Your user is not linked to a person yet",
+            "description": "My team shows the people who report to you once HR links your user to your person record."
+          },
+          "nobody": {
+            "title": "Nobody reports to you today",
+            "description": "People appear here when you head a unit, someone names you as their manager, or you are appointed acting manager."
+          },
+          "reports": "{count} person reports to you | {count} people report to you",
+          "reports_description": "As of {on}.",
+          "leaving_on": "Until {on}",
+          "covered_by": "Covered by {name}",
+          "covering": "Covering for {name}",
+          "incoming": "Coming to your team",
+          "incoming_description": "You see their details from their first day.",
+          "starts_on": "From {on}",
+          "acting": "Acting periods",
+          "acting_description": "When you cover for a manager, or someone covers for you.",
+          "acting_holding": "You cover {target} from {from} to {until}",
+          "acting_covered": "{name} covers for you from {from} to {until}",
+          "acting_now": "Now",
+          "acting_upcoming": "Coming up",
+          "coverage": {
+            "label": "Today's coverage",
+            "in": "In today",
+            "away": "Away today",
+            "not_started": "Not yet started"
+          },
+          "filter_status": "Showing {shown} of {total}",
+          "filtered_empty": "Nobody in this group today.",
+          "grid_label": "Your team around you",
+          "card": {
+            "you": "You",
+            "reports": "{count} report | {count} reports",
+            "away_until": "Away until {on}",
+            "away_until_estimate": "Away until about {on}",
+            "away_open": "Away, return date not recorded",
+            "leaving": "Last day on your team: {on}",
+            "acting_for_you": "Covers for you from {from} to {until}",
+            "not_started": "Not yet started",
+            "starts": "First day on your team: {on}"
+          }
+        },
+        "member": {
+          "not_found": {
+            "title": "This person is not on your team",
+            "description": "They may have moved or the link is wrong.",
+            "action": "Back to My team"
+          },
+          "reports_to": "Reports to {name}",
+          "no_manager": "Nobody manages this relationship today.",
+          "covering_for": "Covering: {name}",
+          "fields": {
+            "legal_entity": "Legal entity",
+            "unit": "Unit",
+            "job": "Job",
+            "start": "Start",
+            "end": "End",
+            "state": "Status",
+            "work_email": "Work e-mail",
+            "work_phone": "Work phone"
+          },
+          "hidden": "Some details are not shown to you."
+        },
+        "settings": {
+          "title": "Reporting",
+          "description": "Who new employment relationships report to by default. Changing it never changes relationships already recorded.",
+          "default_mode": "Default for new relationships",
+          "modes": {
+            "unit_head": "Unit head",
+            "unit_head_help": "The manager is the head of the person's unit; a vacant headship passes to the unit above.",
+            "explicit": "Named manager",
+            "explicit_help": "HR names the manager on each hire; if that person leaves, nobody is put in their place without HR."
+          },
+          "save": "Save",
+          "saved": "Saved."
+        },
+        "list": {
+          "manager_missing": "Manager missing"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "huvela": {
+    "time_off_collective": {
+      "request_type": "Collective Absence",
+      "stage": "HR",
+      "ports": {
+        "collective": "Collective Absence review"
+      },
+      "privacy": {
+        "collective_absences": "Collective Absences: who a shutdown reached and how"
+      },
+      "notifications": {
+        "applied": {
+          "label": "Collective Absence placed by the employer",
+          "title": "You are part of a collective time off",
+          "body": "From {startsOn} to {endsOn}."
+        }
+      },
+      "reasons": {
+        "applied": "Collective Absence applied"
+      },
+      "exclusions": {
+        "on_leave": "Already away on these dates: program their time off individually."
+      },
+      "failures": {
+        "no_access": "Outside your access: not applied."
+      },
+      "errors": {
+        "name_required": "Give it a name.",
+        "periods_required": "Add at least one period.",
+        "too_many_periods": "A Collective Absence has at most three periods.",
+        "ends_before_start": "The last day is before the first.",
+        "periods_overlap": "Two periods overlap.",
+        "scope_required": "Choose the Establishment or the unit.",
+        "scope_outside_entity": "This scope does not belong to the Legal Entity.",
+        "scope_unknown": "This unit does not exist on that date.",
+        "type_unknown": "This type does not exist for the Legal Entity.",
+        "type_inactive": "This type is no longer in use.",
+        "type_not_collective": "A shutdown is recorded as vacation, a compensatory day, or paid or unpaid leave, never as a protected or health type.",
+        "not_editable": "Only a draft or a rejected Collective Absence can be changed.",
+        "not_submittable": "Only a draft or a rejected Collective Absence can be sent.",
+        "stale_dataset": "The statutory rules for these dates are not available in this release.",
+        "review_errors": "The checks of the Country Pack do not allow it as it is.",
+        "no_approver": "Nobody can approve it: name an approver in the approval routes.",
+        "not_approved": "It can be applied once it is approved.",
+        "already_started": "It has already started.",
+        "already_cancelled": "It is already cancelled.",
+        "reason_required": "Say why.",
+        "blackout_ended": "This Blackout Period has ended.",
+        "blackout_blocks": "These dates fall in the Blackout Period “{name}” ({startsOn} to {endsOn}): requests are not accepted then.",
+        "exception_outside_entity": "An exception must be a relationship of the Legal Entity."
+      },
+      "states": {
+        "draft": "Draft",
+        "pending": "Waiting for approval",
+        "approved": "Approved, not applied",
+        "applied": "Applied",
+        "rejected": "Rejected",
+        "cancelled": "Cancelled"
+      },
+      "levels": {
+        "error": "Not allowed",
+        "exception": "Exception",
+        "warning": "Warning",
+        "needs_review": "To review"
+      },
+      "scopes": {
+        "legal_entity": "The whole Legal Entity",
+        "establishments": "One Establishment",
+        "units": "One unit and the units below it"
+      },
+      "scope_unknown": "A scope that no longer exists",
+      "categories": {
+        "vacation": "Vacation",
+        "compensatory": "Compensatory time off",
+        "study": "Study",
+        "unpaid": "Unpaid leave",
+        "other": "Other",
+        "sickness": "Sickness",
+        "work_accident": "Work accident",
+        "parental": "Parental leave",
+        "bereavement": "Bereavement",
+        "family_care": "Family care",
+        "civic_duty": "Civic duty",
+        "unjustified": "Unjustified absence",
+        "disciplinary_suspension": "Disciplinary suspension",
+        "contract_suspension": "Contract suspension"
+      },
+      "columns": {
+        "name": "Name",
+        "scope": "Who",
+        "dates": "Dates",
+        "state": "State",
+        "members": "Members"
+      },
+      "page": {
+        "title": "Collective Absences",
+        "intro": "Shutdowns for an Establishment or a unit, and the Blackout Periods in which requests are refused or warned. Each one is previewed member by member before anything is written.",
+        "filter": "State",
+        "all_states": "Every state",
+        "new": "New Collective Absence",
+        "blackouts_link": "Blackout Periods",
+        "drafted": "Draft saved. Check each member before sending it.",
+        "list": "Collective Absences",
+        "days": "{days} calendar day | {days} calendar days",
+        "members_applied": "{included} in, {excluded} left out, {failed} not applied",
+        "members_preview": "Previewed on its page",
+        "empty": {
+          "title": "No Collective Absence yet",
+          "description": "A shutdown for an Establishment or a unit appears here once it is drafted."
+        }
+      },
+      "picture": {
+        "title": "The year ahead: Collective Absences and Blackout Periods",
+        "legend": "Applied Collective Absences are solid and the others dashed; a Blackout Period that blocks is striped and one that warns is dashed. The list below has the same facts.",
+        "collective_lane": "Collective Absences",
+        "blackout_lane": "Blackout Periods"
+      },
+      "form": {
+        "new_title": "New Collective Absence",
+        "edit_title": "Change the Collective Absence",
+        "intro": "Saving keeps a draft: nothing is written for anyone until it is approved and applied.",
+        "save": "Save draft",
+        "name": "Name",
+        "name_help": "As the people reached will read it.",
+        "legal_entity": "Legal Entity",
+        "scope": "Who it reaches",
+        "establishment": "Establishment",
+        "unit": "Unit",
+        "unit_help": "The units below it are included.",
+        "type": "Recorded as",
+        "type_help": "Vacation, a compensatory day, or paid or unpaid leave.",
+        "type_placeholder": "Choose a type",
+        "periods": "Periods",
+        "periods_help": "Up to three. In Brazil, at most two a year and each of at least ten calendar days.",
+        "starts_on": "First day of period {number}",
+        "ends_on": "Last day of period {number}",
+        "add_period": "Add a period",
+        "remove_period": "Remove",
+        "remove_period_named": "Remove period {number}",
+        "note": "Note"
+      },
+      "members": {
+        "title": "Who it reaches",
+        "preview_intro": "A preview: nothing is written until it is applied. The population is read again on each period’s first day when it is applied.",
+        "applied_intro": "What was written for each person when it was applied.",
+        "none": "Nobody is in its scope on these dates.",
+        "caption": "Members",
+        "unnamed": "A person",
+        "groups": {
+          "in_preview": "{count} person would take it | {count} people would take it",
+          "out_preview": "{count} person would be left out | {count} people would be left out",
+          "failed_preview": "{count} person could not take it | {count} people could not take it",
+          "in": "{count} person takes it | {count} people take it",
+          "out": "{count} person left out | {count} people left out",
+          "failed": "{count} person not applied | {count} people not applied"
+        },
+        "outcomes": {
+          "include": "Takes it",
+          "included": "Applied",
+          "exclude": "Left out",
+          "excluded": "Left out",
+          "failed": "Not applied"
+        },
+        "days": "Away {days} day | Away {days} days",
+        "held": "holds {days} days of balance",
+        "held_proportional": "holds {days} proportional days",
+        "paid_leave": "{days} day beyond it as paid leave | {days} days beyond it as paid leave",
+        "no_figures": "No balance to read",
+        "hidden": "{count} more person outside your access is in it. | {count} more people outside your access are in it.",
+        "columns": {
+          "person": "Person",
+          "outcome": "Outcome",
+          "days": "Days",
+          "notes": "Notes"
+        }
+      },
+      "detail": {
+        "breadcrumb": "Collective Absence",
+        "what": "What and when",
+        "scope_establishments": "Everyone at {names}",
+        "scope_units": "Everyone in {names} and the units below",
+        "period": "Period {number}: {from} to {to}",
+        "records_only": "Records only",
+        "records_only_help": "No Country Pack reviews it: records and your own policies only, no statutory checks.",
+        "cancel_reason_shown": "Cancelled: {reason}",
+        "issues": "Checks",
+        "stale_dataset": "The statutory rules for these dates are not available in this release (they cover until {until}).",
+        "formalities": "Formalities",
+        "actions": "Actions",
+        "apply_help": "Applying writes each member’s absence, all or nothing per person; a person whose dates collide is listed and left as they were.",
+        "submitted": "Sent for approval.",
+        "applied": "Applied: {included} in, {excluded} left out, {failed} not applied.",
+        "cancelled": "Cancelled.",
+        "cancel_title": "Cancel the Collective Absence",
+        "cancel_intro": "If it was applied, each member’s absence is cancelled and the days return to their balance.",
+        "cancel_reason": "Why"
+      },
+      "actions": {
+        "edit": "Change",
+        "submit": "Send for approval",
+        "apply": "Apply",
+        "cancel": "Cancel it"
+      },
+      "blackouts": {
+        "title": "Blackout Periods",
+        "intro": "Dates in which worker requests are refused or only warned. A Blackout Period never stops HR recording an absence, employer programming that a deadline requires, or a protected type.",
+        "new": "New Blackout Period",
+        "include_ended": "Show ended ones",
+        "saved": "Blackout Period saved.",
+        "edit": "Change",
+        "edit_named": "Change “{name}”",
+        "ended": "Ended",
+        "every_type": "Every type that is not protected",
+        "exceptions_line": "Never for: {names}",
+        "scope_line": {
+          "legal_entity": "All of {name}",
+          "establishment": "Establishment: {name}",
+          "unit": "Unit and the units below: {name}"
+        },
+        "scopes": {
+          "legal_entity": "The whole Legal Entity",
+          "establishment": "One Establishment",
+          "unit": "One unit and the units below it"
+        },
+        "effects": {
+          "warn": "Warns",
+          "block": "Blocks requests",
+          "warn_help": "Requests go through, with a warning their approver sees.",
+          "block_help": "Worker requests are refused; employer programming is only warned."
+        },
+        "columns": {
+          "name": "Name",
+          "scope": "Where",
+          "dates": "Dates",
+          "effect": "Effect",
+          "actions": "Actions"
+        },
+        "empty": {
+          "title": "No Blackout Period",
+          "description": "Dates in which requests are refused or warned appear here once they are set."
+        },
+        "end": {
+          "action": "End",
+          "named": "End “{name}”",
+          "title": "End this Blackout Period?",
+          "description": "“{name}” will no longer apply to any request.",
+          "confirm": "End it",
+          "done": "Blackout Period ended."
+        },
+        "form": {
+          "new_title": "New Blackout Period",
+          "edit_title": "Change the Blackout Period",
+          "intro": "A block refuses worker requests of types that are not protected. It never stops HR recording an absence, employer programming or a protected type.",
+          "save": "Save",
+          "name": "Name",
+          "legal_entity": "Legal Entity",
+          "scope": "Where it applies",
+          "establishment": "Establishment",
+          "unit": "Unit",
+          "unit_help": "The units below it are included.",
+          "starts_on": "First day",
+          "ends_on": "Last day",
+          "effect": "What it does",
+          "categories": "Only for",
+          "categories_help": "If you select no categories or types, the rule applies to every non-protected type.",
+          "categories_placeholder": "Choose categories",
+          "type_count": "One specific type | {count} specific types",
+          "exceptions": "Never for",
+          "exceptions_help": "People whose requests it never touches.",
+          "add_exception": "Add a person",
+          "remove_exception": "Remove",
+          "remove_exception_named": "Remove {name}",
+          "exception_hidden": "A person outside your access"
+        }
+      }
+    }
+  }
+}

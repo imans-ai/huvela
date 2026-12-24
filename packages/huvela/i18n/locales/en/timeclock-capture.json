@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "capture": {
+        "errors": {
+          "notice_required": "Write the notice workers read before anything is captured.",
+          "assessment_required": "Record that an impact assessment exists before capturing coordinates or photos.",
+          "retention_out_of_bounds": "Keep captured evidence between 4 and 60 months.",
+          "no_method": "Allow at least one way to punch."
+        },
+        "purposes": {
+          "capture_evidence": "Keep the position, photo or address taken at a punch, where the workplace policy asks for it, to support the place recorded.",
+          "punch_policies": "Record who set each workplace punch policy and its impact assessment."
+        }
+      }
+    }
+  }
+}

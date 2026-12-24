@@ -1,0 +1,141 @@
+{
+  "huvela": {
+    "devices": {
+      "permissions": {
+        "manage": "Registrar dispositivos compartidos y entregar a los trabajadores los códigos del PIN"
+      },
+      "nav": {
+        "devices": "Dispositivos",
+        "devices_description": "Quioscos y pantallas de avisos de cada establecimiento, y los PIN de los trabajadores."
+      },
+      "privacy": {
+        "worker_pin": "Identificar al trabajador en un quiosco compartido con un PIN, para lo que el quiosco registra sobre la relación laboral",
+        "identification": "Registrar cada intento de identificación en un dispositivo compartido, para limitar los intentos y bloquear un PIN bajo ataque"
+      },
+      "page": {
+        "description": "Dispositivos compartidos de cada establecimiento y los PIN que los trabajadores usan en el quiosco."
+      },
+      "kinds": {
+        "kiosk": "Quiosco",
+        "kiosk_description": "Una tableta compartida donde el trabajador se identifica con un PIN.",
+        "notice_screen": "Pantalla de avisos",
+        "notice_screen_description": "Una pantalla en un área común que muestra avisos y nunca pide un PIN."
+      },
+      "states": {
+        "active": "Activo",
+        "revoked": "Revocado",
+        "revoked_on": "Revocado el {date}"
+      },
+      "fields": {
+        "name": "Nombre",
+        "establishment": "Establecimiento",
+        "kind": "Tipo",
+        "capabilities": "Qué puede hacer",
+        "credential": "Credencial",
+        "state": "Estado",
+        "reason": "Motivo"
+      },
+      "list": {
+        "title": "Dispositivos",
+        "description": "Un dispositivo no tiene los permisos de ningún usuario: solo hace aquello para lo que se registró.",
+        "actions": "Acciones",
+        "actions_of": "Acciones: {name}",
+        "credential_line": "Termina en {hint} · emitida el {date}",
+        "include_revoked": "Mostrar dispositivos revocados",
+        "empty_title": "Aún no hay dispositivos",
+        "empty_description": "Registre un quiosco o una pantalla de avisos para un establecimiento. Su credencial se muestra una sola vez, para instalarla en el dispositivo.",
+        "no_capability_title": "Aún no hay para qué registrar un dispositivo",
+        "no_capability_description": "Un dispositivo se registra para algo que un área ofrece en él, como fichar en un quiosco. El primero llega con el quiosco del control horario."
+      },
+      "enrol": {
+        "title": "Registrar dispositivo",
+        "submit": "Registrar",
+        "intro": "El dispositivo recibe una credencial propia, que se muestra una sola vez tras el registro. Instálela en el dispositivo; no volverá a mostrarse.",
+        "name_help": "Cómo lo llaman en el establecimiento, por ejemplo \"Tableta de la portería\".",
+        "capabilities_help": "Solo lo que corresponde al tipo elegido.",
+        "identifies_worker": "El trabajador se identifica con un PIN.",
+        "no_fitting_capability": "Aún no se ofrece nada para este tipo de dispositivo."
+      },
+      "credential": {
+        "title": "Credencial: {name}",
+        "description": "Instale esta credencial en el dispositivo ahora. Solo se muestra esta vez; si se pierde, genere otra.",
+        "done": "Ya la instalé"
+      },
+      "rotate": {
+        "action": "Generar nueva credencial",
+        "title": "¿Generar nueva credencial? ({name})",
+        "description": "La credencial actual deja de funcionar al instante. El dispositivo solo vuelve a funcionar cuando se instale la nueva.",
+        "confirm": "Generar"
+      },
+      "revoke": {
+        "action": "Revocar",
+        "title": "Revocar: {name}",
+        "intro": "El dispositivo deja de funcionar al instante y para siempre. Para volver a usarlo, regístrelo como un dispositivo nuevo.",
+        "submit": "Revocar"
+      },
+      "pins": {
+        "title": "PIN de los trabajadores",
+        "description": "El trabajador define su PIN en el quiosco con un código de un solo uso que usted entrega en persona. Usted nunca ve ni elige el PIN.",
+        "search": "Buscar trabajador por nombre",
+        "search_hint": "Escriba al menos dos letras del nombre del trabajador.",
+        "empty_title": "No se encontró a nadie",
+        "empty_description": "Solo aparecen los trabajadores que su acceso cubre.",
+        "issue": "Entregar código",
+        "states": {
+          "none": "Sin PIN",
+          "code_issued": "Código entregado",
+          "code_expired": "Código vencido, sin usar",
+          "active": "PIN definido",
+          "active_since": "PIN definido · {date}",
+          "code_issued_until": "Código entregado · válido hasta {date}"
+        },
+        "reset": {
+          "action": "Restablecer PIN",
+          "title": "¿Restablecer el PIN de este trabajador?",
+          "description": "El PIN actual deja de funcionar, se levantan todos los bloqueos y usted recibe un nuevo código de un solo uso para entregar en persona.",
+          "confirm": "Restablecer"
+        },
+        "issued": {
+          "title": "Código de un solo uso: {name}",
+          "description": "Léale o anote el código al trabajador ahora: solo se muestra esta vez. Válido hasta {date}.",
+          "done": "Ya lo entregué"
+        }
+      },
+      "refusals": {
+        "not_recognised": "Este número y este PIN no coinciden. Revíselos e inténtelo de nuevo.",
+        "pin_not_set": "Aún no tiene PIN. Pida a RR. HH. un código de un solo uso.",
+        "set_pin": "Defina primero su PIN, con el código de un solo uso que le dio RR. HH.",
+        "no_code": "No tiene un código de un solo uso válido. Pida uno nuevo a RR. HH.",
+        "locked": "Demasiados intentos. Este PIN está bloqueado por ahora.",
+        "device_busy": "Demasiados intentos en este dispositivo. Volverá a aceptar identificaciones en breve."
+      },
+      "fallbacks": {
+        "another_device": "Use otro quiosco",
+        "browser": "Use Huvela en un navegador",
+        "hr_records": "Pida a RR. HH. que lo registre por usted",
+        "ask_hr_for_code": "Pida a RR. HH. un código de un solo uso"
+      },
+      "errors": {
+        "name_required": "Dé un nombre al dispositivo.",
+        "name_too_long": "El nombre es demasiado largo (80 caracteres como máximo).",
+        "unknown_kind": "Elija quiosco o pantalla de avisos.",
+        "establishment_inactive": "Este establecimiento no está en uso.",
+        "device_revoked": "Este dispositivo fue revocado.",
+        "reason_required": "Indique por qué se revoca el dispositivo.",
+        "reason_too_long": "El motivo es demasiado largo (500 caracteres como máximo).",
+        "no_replay": "Esta respuesta contiene un secreto que se muestra una sola vez y no puede repetirse. Inténtelo de nuevo.",
+        "capability_missing": "Este dispositivo no se registró para esto.",
+        "no_capability": "Elija al menos una cosa que el dispositivo pueda hacer.",
+        "unknown_capability": "Esto no es algo para lo que se pueda registrar un dispositivo: {capability}.",
+        "capability_kind": "Esto no corresponde a este tipo de dispositivo: {capability}.",
+        "pin_active": "Este trabajador ya tiene PIN. Restablézcalo.",
+        "not_a_kiosk": "Solo un quiosco registrado identifica a un trabajador.",
+        "identifier_required": "Escriba su número de empleado o pase su credencial.",
+        "pin_format": "El PIN tiene exactamente seis dígitos.",
+        "pin_repeated": "El PIN no puede ser un mismo dígito repetido.",
+        "pin_sequence": "El PIN no puede ser una secuencia, como 123456.",
+        "pin_matches_code": "El PIN no puede ser su número de empleado."
+      }
+    }
+  }
+}

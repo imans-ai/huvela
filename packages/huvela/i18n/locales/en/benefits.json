@@ -1,0 +1,114 @@
+{
+  "huvela": {
+    "benefits": {
+      "settings": {
+        "unrestrictedEligibility": "Allow all relationships in the plan’s Legal Entity",
+        "incompleteCriterion": "Choose a value for each criterion or remove it before publishing.",
+        "plans": "Benefit plans", "create": "Create plan", "publish": "Publish version", "revise": "Publish a successor", "confirmReplacement": "End the selected version and apply the new terms from {date}?", "confirmPublication": "Apply these terms from {date}?",
+        "kind": "Benefit kind", "delivery": "Delivery", "regulatoryProfile": "Regulatory profile code", "entity": "Legal Entity", "from": "Effective from", "until": "End date (exclusive)", "invalidUntil": "The end date must be after the start date.", "source": "Source of the right", "mode": "Enrolment mode", "counting": "Counting rule", "currency": "Currency code", "contract": "Contract reference", "waitingDays": "Waiting period (days)",
+        "transport": "Transport", "meal": "Meal", "food": "Food", "health": "Health", "dental": "Dental", "life_insurance": "Life insurance", "private_pension": "Private pension", "childcare": "Childcare", "wellbeing": "Wellbeing", "education": "Education", "other": "Other", "card": "Card", "reimbursement": "Reimbursement", "in_kind": "In kind",
+        "law": "Law", "collective_clause": "Collective clause", "policy": "Policy", "self_service": "Self-service", "hr_only": "HR only", "automatic": "Automatic", "offer_required": "Offer required", "planned_working_days": "Planned working days", "planned_presential_days": "Planned on-site days", "calendar_days": "Calendar days", "fixed_monthly": "Fixed monthly", "manual": "Manual",
+        "code": "Code", "employer": "Employer cost", "employeeCost": "Employee contribution", "parameter": "Rule Parameter", "meal_daily_value": "Daily meal value", "food_monthly_value": "Monthly food value", "childcare_cap": "Childcare cap", "remove": "Remove", "addOption": "Add option", "addGroup": "Add Legal Entity group", "removeGroup": "Remove group", "eligibilityHelp": "All criteria in a group must match. Matching any group qualifies. With no groups, there is no audience restriction.",
+        "predicate_legal_entity": "Legal Entity", "predicate_establishment": "Establishment", "predicate_work_location": "Work Location", "predicate_unit": "Organisational Unit", "predicate_job": "Job", "predicate_relationship_kind": "Relationship kind", "predicate_worker_category": "Worker Category", "predicate_work_arrangement": "Work arrangement", "predicate_tenure": "Tenure", "predicate_manages_people": "Manages people",
+        "empty": "No benefit plans", "emptyDescription": "Configured plans and their effective versions appear here.",
+        "rename": "Rename plan", "name": "Plan name", "noVersions": "No published versions.",
+        "effective": "Effective from {date}", "ends": "Ends before {date}", "options": "Options",
+        "eligibility": "Eligibility", "waiting": "Waiting period: {count} days", "groups": "Rule groups: {count}",
+        "provider": "Provider", "unknownProvider": "Provider record unavailable", "noProvider": "No provider assigned"
+      },
+      "invoice_sheet": { "title": "Provider invoice (aggregate only)", "provider_id": "Provider reference", "legal_entity_id": "Legal Entity reference", "reference": "Invoice reference", "period_from": "First day of billed month", "row_number": "Row number", "beneficiary_reference": "Enrolment reference", "option": "Option code", "amount": "Billed amount", "currency": "Currency", "designation_reference": "Dependant designation reference", "copayment": "Co-payment total" },
+      "designations": { "health": "Health plan coverage", "childcare": "Childcare benefit" },
+      "parameters": { "meal_daily_value": "Daily meal value", "food_monthly_value": "Monthly food value", "childcare_cap": "Monthly childcare cap", "childcare_max_age": "Maximum childcare age in months" },
+      "invoice": { "upload": "Upload provider invoice", "reconcile": "Reconcile invoice", "empty": "No invoice variances to show", "aggregate_only": "Upload a monthly CSV of aggregate charges. Do not include diagnoses, procedures or individual service records.", "providerId": "Provider reference", "legalEntityId": "Legal entity reference", "reference": "Invoice reference", "from": "First day of the invoice month", "file": "Invoice CSV", "variance": { "billed_not_enrolled": "Billed without enrolment", "enrolled_not_billed": "Enrolled but not billed", "ended_still_billed": "Ended but still billed", "amount_mismatch": "Amount differs", "option_mismatch": "Option differs", "dependant_mismatch": "Dependant billing differs" } },
+      "permissions": {
+        "view": "View benefit plans, enrolments and providers",
+        "manage": "Manage enrolments, transport declarations and provider files",
+        "configure": "Configure benefit plans, eligibility rules and providers",
+        "self": "Manage my benefits"
+      },
+      "privacy": {
+        "eligibility_exceptions": "Decide dated exceptions to Benefit Plan eligibility",
+        "enrolments": "Administer participation in Benefit Plans",
+        "transport_declarations": "Keep transport declarations and signed waivers",
+        "provider_instructions": "Reconcile enrolment instructions with the benefit provider",
+        "continuation_offers": "Review and record offers to continue health coverage after employment ends"
+      },
+      "payroll": {
+        "source": "Benefits",
+        "credit_order": "Approved benefit credit order",
+        "employee_contribution": "Authorised benefit contribution"
+      },
+      "approval": "Decide Benefit Plan enrolment",
+      "regulation": "Benefit Plan regulation",
+      "analyst_profile": "Benefits analyst",
+      "continuation": { "title": "Continue your health coverage", "reply_by": "Reply by {date}.", "accept": "Continue coverage", "decline": "Decline continuation", "empty": "No continuation offers awaiting review", "endedOn": "Employment ended: {date}", "review": "Review continuation", "outcome": "Decision", "offered": "Offer continuation", "not_applicable": "Not applicable", "modality": "Termination modality", "dismissed_without_cause": "Dismissal without cause", "retirement": "Retirement", "other": "Other", "unknown": "Unknown", "contribution": "Contribution type", "premium": "Premium", "employer_paid": "Employer paid", "copayment_only": "Co-payment only", "months": "Reviewed contribution months", "history": "Months verified by payroll: {verifiedMonths}. Months with a deduction instruction only: {unverifiedMonths}. Check for additional provider and pre-Huvela history.", "templateId": "Published template reference", "generate": "Generate letter", "letterId": "Issued letter reference", "deliveredOn": "Delivery date", "deliveryReference": "Delivery evidence reference", "reason": "Reason" },
+      "lapse": { "finding": "A benefit value from an expired collective clause needs review", "empty": "No expired benefit clauses for review" },
+      "operations": {
+        "add_external": "Add proof of a premium paid outside Huvela Payroll",
+        "external_month": "Premium month (select the first day)",
+        "external_document": "Issued payment evidence document ID",
+        "external_count": "Months verified from external payment evidence: {count}",
+        "enrol": "Request enrolment", "change": "Change enrolment", "decide": "Decide request", "childcare": "Approve childcare receipt", "exception": "Record eligibility exception",
+        "prepare": "Prepare provider file", "approve": "Approve file", "export": "Export file", "dispatch": "Record dispatch", "respond": "Record provider response", "retry": "Retry instruction",
+        "required_field": "Required field: {field}.", "invalid_field": "Check the value for {field}.",
+        "relationshipId": "Employment relationship ID", "planId": "Benefit plan ID", "option": "Option code", "date": "Effective date", "enrolmentId": "Enrolment ID", "version": "Record version", "kind": "Change type",
+        "reason": "Reason", "designationId": "Dependant designation ID", "caseVersion": "Approval case version", "outcome": "Outcome", "comment": "Comment (optional)", "receiptId": "Issued receipt document ID", "expenseOn": "Expense date", "amount": "Receipt amount",
+        "from": "Start date", "until": "End date (optional)", "to": "Credit period end (optional)", "decision": "Decision", "evidenceId": "Evidence document ID (optional)", "providerId": "Provider ID", "cutoff": "Cut-off date", "enrolmentIds": "Enrolment IDs, separated by commas",
+        "continuationOfferId": "Accepted continuation offer ID (optional)", "fileId": "File ID", "reference": "Provider reference", "instructionId": "Instruction ID", "confirmedOn": "Confirmed date", "saved": "Completed. Reference: {id}. Version: {version}.",
+        "values": { "option_change": "Change option", "dependant_add": "Add dependant", "dependant_remove": "Remove dependant", "suspend": "Suspend", "resume": "Resume", "end": "End", "include": "Include", "exclude": "Exclude", "approved": "Approve", "rejected": "Reject", "acknowledged": "Acknowledged" }
+      },
+      "mine": {
+        "enrol": "Request enrolment",
+        "option": "Plan option",
+        "empty": "No benefits to show",
+        "empty_description": "Plans and signed transport declarations for your current employment will appear here.",
+        "eligible": "Eligible",
+        "ineligible": "Not eligible",
+        "pending": "Awaiting approval",
+        "active": "Active",
+        "scheduled": "Scheduled",
+        "suspended": "Suspended",
+        "ended": "Ended",
+        "uses": "Transport declaration on file",
+        "waives": "Transport benefit declined",
+        "renew_transport": "Your transport declaration needs renewal",
+        "declare_transport": "Declare or renew transport",
+        "submit_declaration": "Continue with declaration",
+        "effective_date": "Effective date",
+        "address_required": "Add your residential address in My data to declare that you use transport.",
+        "onsite_days": "On-site days (Monday = 1)",
+        "operator": "Transport operator or line",
+        "fare": "Fare per trip",
+        "trips": "Trips per on-site day",
+        "add_line": "Add line",
+        "remove_line": "Remove line",
+        "signature_pending": "Review and sign the document in your Inbox. Then return here and submit again to apply it.",
+        "sign_inbox": "Open Inbox"
+      },
+      "nav": {
+        "my_benefits": "My benefits",
+        "my_benefits_description": "Enrolments and options, covered dependants, this month's contribution, offers to answer and the transport declaration.",
+        "group": "Benefits",
+        "overview": "Benefits overview",
+        "overview_description": "Benefit plans and what needs attention.",
+        "enrolments": "Enrolments",
+        "enrolments_description": "Enrolments, requests and changes.",
+        "eligibility": "Eligibility",
+        "eligibility_description": "Who is eligible for each plan, and the exceptions.",
+        "providers": "Providers",
+        "providers_description": "Instructions, files and invoices of benefit providers.",
+        "continuations": "Continuation offers",
+        "continuations_description": "Offers to keep a plan after the relationship ends.",
+        "settings": "Benefits",
+        "settings_description": "Plans and versions, eligibility rules and providers."
+      },
+      "breadcrumbs": {
+        "plan": "Benefit plan"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Benefits will appear here as soon as it is ready."
+      }
+    }
+  }
+}

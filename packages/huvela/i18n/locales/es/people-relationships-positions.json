@@ -1,0 +1,36 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_positions": {
+        "fields": {
+          "position": "Posición",
+          "position_help": "El área y el puesto siguen a la posición."
+        },
+        "settings": {
+          "title": "Posiciones",
+          "description": "Controle la plantilla con posiciones: plazas con área, puesto, establecimiento y capacidad, que existen aunque nadie las ocupe.",
+          "switch": "Gestión de posiciones",
+          "on": "Activada. Toda asignación apunta a una posición.",
+          "off": "Desactivada. El área y el puesto de cada persona se registran directamente.",
+          "turn_on": "Activar",
+          "open_page": "Abrir posiciones",
+          "confirm_title": "¿Activar la gestión de posiciones?",
+          "confirm_description": "Se crea una posición por cada asignación actual y se vincula a ella. Desde entonces toda asignación nueva necesita una posición. No se puede desactivar aquí.",
+          "enabled": "Gestión de posiciones activada; no se necesitó ninguna posición | Gestión de posiciones activada; una posición creada | Gestión de posiciones activada; {count} posiciones creadas",
+          "backfill_title": "Lo que hizo la activación",
+          "backfill_created": "Ninguna posición creada | Una posición creada | {count} posiciones creadas",
+          "backfill_linked": "Ninguna asignación vinculada | Una asignación vinculada a su posición | {count} asignaciones vinculadas a sus posiciones",
+          "backfill_skipped": "Ninguna asignación quedó sin posición | Una asignación quedó sin posición: no hay establecimiento registrado para ella | {count} asignaciones quedaron sin posición: no hay establecimiento registrado para ellas"
+        },
+        "usage": {
+          "holders": "Personas en la posición"
+        },
+        "errors": {
+          "assignment_already_linked": "Una asignación ya apunta a otra posición.",
+          "assignment_without_origin": "Una asignación no tiene movimiento ni importación de origen y no puede vincularse.",
+          "holder_movement_refused": "El movimiento de alguien que ocupa la posición fue rechazado; no se guardó nada."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huvela": { "recruiting": {
+    "publication": {
+      "title": "Lista de comprobación para publicar",
+      "legal_entity": "Entidad legal cuyo paquete se aplica",
+      "brazil_pending": "La validación de la lista brasileña por especialistas está pendiente. Las comprobaciones que siguen son provisionales y no constituyen orientación específica para Brasil.",
+      "job_related": "Todas las preguntas son pertinentes al puesto y se basan en evidencias relacionadas con el trabajo.",
+      "necessary_data": "El material solicita solo la información necesaria para esta selección.",
+      "confirm": "Comprobé esta versión según los puntos anteriores."
+    },
+    "evaluation_policy": {
+      "title": "Política de evaluación",
+      "right": "Quién decide",
+      "right_help": "Cambiar esta política exige nuevas decisiones. Las decisiones anteriores se conservan en el historial.",
+      "hiring_manager": "Responsable de la vacante",
+      "lead_recruiter": "Responsable de selección",
+      "both": "El responsable de la vacante y el de selección deben estar de acuerdo",
+      "save_right": "Guardar política de decisión",
+      "stage": "Etapa",
+      "binding_help": "Cada ronda nueva usa la versión vinculada aquí. Las rondas ya abiertas conservan su guion y sus criterios.",
+      "kit_version": "Versión del guion de entrevista",
+      "criterion": "Criterio de selección para esta valoración",
+      "bind": "Vincular versión del guion"
+    },
+    "openings": { "errors": {
+      "publication_checklist_required": "Confirma la lista de comprobación antes de publicar.",
+      "publication_checklist_changed": "La lista de comprobación cambió. Revisa la versión actual y vuelve a confirmar.",
+      "opening_not_live": "Esta vacante ya no está activa.",
+      "decision_right_invalid": "Elige una política de decisión válida."
+    } },
+    "evaluation": { "errors": {
+      "kit_criteria_invalid": "Asocia cada pregunta valorada a un criterio de selección.",
+      "kit_criterion_not_active": "Selecciona un criterio activo en esta vacante.",
+      "kit_checklist_not_for_opening": "Antes de vincularlo, publica el guion con la lista del paquete de país de la vacante.",
+      "stage_kit_not_bound": "Vincula una versión del guion a esta etapa antes de solicitar evaluaciones.",
+      "opening_not_live": "Esta vacante ya no está activa."
+    } }
+  } }
+}

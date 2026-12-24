@@ -1,0 +1,44 @@
+name: Country rule · Regra trabalhista ou de folha
+description: A labour, payroll, tax or privacy rule is wrong or missing. · Uma regra legal está errada ou faltando.
+labels: [country-rule, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you: this is the report we need most. You do not need to know how to code.
+        *Obrigado: é o relato de que mais precisamos. Não é preciso saber programar. Pode escrever em português.*
+  - type: input
+    id: country
+    attributes:
+      label: Country · País
+      placeholder: Brasil
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: What does Huvela do, and what should it do?
+      description: O que o Huvela faz hoje e qual é a regra correta?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Legal source · Fonte
+      description: Law and article, official manual, or court precedent, with a link if you have it. Lei e artigo, manual oficial ou súmula.
+      placeholder: CLT, art. 130, § 1º
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: A worked example · Um exemplo com números
+      description: Dates, amounts and the expected result, with fictional data. It becomes a test.
+  - type: dropdown
+    id: agreement
+    attributes:
+      label: Does it depend on a collective agreement? · Depende de convenção coletiva?
+      options:
+        - 'No · Não'
+        - 'Yes · Sim'
+        - 'I do not know · Não sei'

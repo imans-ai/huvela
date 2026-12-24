@@ -1,0 +1,267 @@
+{
+  "huvela": {
+    "intranet": {
+      "announcements": {
+        "notice": {
+          "shared": "Sua liderança e a equipe que publicou veem se você abriu e confirmou este comunicado, sem data nem hora.",
+          "confirmed_only": "Sua liderança e a equipe que publicou veem se você confirmou este comunicado, sem data nem hora.",
+          "policy": "Também veem se você aceitou a política vinculada.",
+          "continue": "Continuar para o comunicado"
+        },
+        "card": {
+          "confirm_by": "Confirmar até {date}"
+        },
+        "feed": {
+          "title": "Aguardando sua confirmação",
+          "more": "Mais {count} para confirmar | Mais {count} para confirmar"
+        },
+        "home": {
+          "title": "Aguardando sua confirmação",
+          "due": "Confirmar até {date}",
+          "more": "Mais {count} | Mais {count}"
+        },
+        "inbox": {
+          "open": "Ler e confirmar"
+        },
+        "reader": {
+          "title": "Confirmação de leitura",
+          "due": "Leia e confirme até {date}.",
+          "confirmed": "Você confirmou a leitura da versão {number}.",
+          "closed": "Este comunicado não pede mais a sua confirmação.",
+          "working_time": "Leia e confirme durante o seu horário de trabalho.",
+          "attested": "Sua liderança registrou que você foi informado pessoalmente em {date}. Você ainda pode confirmar aqui.",
+          "attested_link": "Se não estiver correto, conteste em Confirmações.",
+          "policy": {
+            "accepted": "Você já aceitou a política vinculada.",
+            "pending": "A política vinculada aguarda o seu aceite.",
+            "not_required": "A política vinculada não pede o seu aceite."
+          },
+          "policy_link": "Abrir minhas políticas",
+          "confirm": "Li e confirmo",
+          "as_seen": "O que sua liderança e a equipe que publicou veem: {state}."
+        },
+        "follow_up": {
+          "title": "Acompanhamento de confirmações",
+          "purpose": "Esta lista serve para acompanhar as confirmações de leitura. Não é um registro de conduta e não alimenta mais nada.",
+          "detail_on": "Mostra se cada pessoa abriu o comunicado só enquanto a confirmação está pendente, nunca quando abriu.",
+          "detail_off": "Mostra se cada pessoa confirmou, não se abriu.",
+          "expired": "O comunicado expirou: a lista mostra como cada pedido terminou.",
+          "bar_label": "Pessoas por situação",
+          "list_all": "Todas as pessoas, por nome",
+          "list_state": "{state}, por nome",
+          "nobody": "Ninguém nesta situação.",
+          "manager_description": "Seus liderados diretos de hoje a quem este comunicado pediu confirmação, cada um com uma situação.",
+          "not_found_title": "Nada a acompanhar aqui",
+          "not_found_description": "Este comunicado não pede confirmação de leitura, ou você não tem acesso a ele.",
+          "no_reports_title": "Nenhum liderado seu recebeu este pedido",
+          "no_reports_description": "A lista mostra só os seus liderados diretos de hoje a quem este comunicado pediu confirmação.",
+          "states": {
+            "not_opened": "Ainda não abriu",
+            "opened_not_confirmed": "Abriu e não confirmou",
+            "pending": "Ainda não confirmou",
+            "paused": "Acompanhamento pausado",
+            "no_sign_in": "Sem acesso ao sistema",
+            "kiosk_only": "Só pelo quiosque",
+            "told_in_person": "Informado pessoalmente",
+            "confirmed": "Confirmou",
+            "not_applicable": "Não se aplica"
+          },
+          "acceptance": {
+            "accepted": "Política aceita",
+            "pending": "Política pendente",
+            "not_required": "Política não exigida"
+          }
+        },
+        "attest": {
+          "title": "Informado pessoalmente",
+          "open": "Registrar informação pessoal",
+          "submit": "Registrar",
+          "intro": "Registre que você informou estas pessoas pessoalmente sobre “{title}”. O pedido de cada uma continua aberto: ela ainda pode confirmar por conta própria, é avisada e pode contestar.",
+          "held_on": "Dia",
+          "place": "Local",
+          "place_help": "Onde você as informou, como uma linha ou uma sala de reunião.",
+          "language": "Idioma em que foi informado",
+          "people": "Pessoas informadas",
+          "people_help": "Marque cada pessoa que estava presente. Nunca você mesmo.",
+          "nobody": "Todos já confirmaram ou já foram informados.",
+          "page_description": "Escolha um comunicado para registrar quem você informou pessoalmente."
+        },
+        "attestation_states": {
+          "standing": "Informado pessoalmente",
+          "disputed": "Contestado",
+          "withdrawn": "Retirado"
+        },
+        "mine": {
+          "description": "O que pediram para você confirmar, o que você confirmou e quando alguém registrou que você foi informado pessoalmente.",
+          "empty_title": "Nada para confirmar",
+          "empty_description": "Quando um comunicado pedir que você confirme a leitura, ele aparece aqui.",
+          "pending": "Para confirmar",
+          "nothing_pending": "Nada aguarda a sua confirmação.",
+          "done": "Confirmados e encerrados",
+          "confirmed_at": "Você confirmou a versão {number} em {date}.",
+          "expired": "O comunicado expirou antes da sua confirmação.",
+          "closed": "Este comunicado não pede mais a sua confirmação.",
+          "attestations": "Informado pessoalmente",
+          "attestations_help": "Um registro de que sua liderança falou com você pessoalmente sobre um comunicado. Não é uma confirmação sua.",
+          "attested_on": "Informado pessoalmente em {date}",
+          "your_dispute": "Sua contestação: {text}",
+          "dispute": "Contestar",
+          "dispute_title": "Contestar este registro",
+          "dispute_intro": "Diga por que o registro sobre “{title}” não está correto. Ele deixa de valer.",
+          "dispute_text": "O que não está correto",
+          "dispute_submit": "Enviar contestação"
+        },
+        "team": {
+          "description": "Comunicados que pediram confirmação aos seus liderados diretos de hoje. Abra um para acompanhar.",
+          "empty_title": "Nada para acompanhar",
+          "empty_description": "Quando um comunicado pedir confirmação aos seus liderados diretos, ele aparece aqui.",
+          "counts": "{confirmed} de {asked} confirmaram · {pending} para confirmar"
+        },
+        "readership": {
+          "description": "Os totais do público inteiro são atualizados na hora. Os detalhamentos são congelados em datas fixas, e grupos pequenos ficam ocultos.",
+          "totals": "Totais",
+          "columns": {
+            "addressed": "Público",
+            "signIn": "Com acesso ao sistema",
+            "opened": "Abriram",
+            "confirmedPersonal": "Confirmaram pessoalmente",
+            "confirmedKiosk": "Confirmaram no quiosque",
+            "attested": "Informados pessoalmente",
+            "pending": "Ainda não confirmaram",
+            "notApplicable": "Não se aplica"
+          },
+          "breakdowns": "Detalhamentos nas datas fixas",
+          "no_breakdown": "Ainda não há detalhamento. Ele é congelado no 3º dia, no 7º dia, no prazo e na expiração, nunca para menos de dez pessoas.",
+          "checkpoint": "{checkpoint}, por {dimension}",
+          "checkpoints": {
+            "day_3": "3º dia",
+            "day_7": "7º dia",
+            "due": "Prazo",
+            "expiry": "Expiração"
+          },
+          "dimensions": {
+            "legal_entity": "empresa",
+            "establishment": "estabelecimento",
+            "unit": "unidade"
+          },
+          "cell": "Grupo {number}",
+          "cell_counts": "{addressed} no público · {opened} abriram · {confirmed} confirmaram · {attested} informados pessoalmente",
+          "suppressed": "Menos de 5 pessoas: oculto",
+          "remind": "Enviar o lembrete",
+          "reminded": "Lembrete enviado a {count} pessoa. | Lembrete enviado a {count} pessoas."
+        },
+        "notice_page": {
+          "title": "Aviso para impressão",
+          "open": "Aviso para impressão",
+          "not_found_title": "Sem aviso para impressão",
+          "not_found_description": "Só comunicados marcados para áreas comuns têm aviso para impressão.",
+          "meta": "{issuer} · {date} · versão {number}",
+          "link": "Leia no sistema: {link}",
+          "print": "Imprimir"
+        },
+        "settings": {
+          "description": "Como a intranet funciona na sua organização.",
+          "title": "Acompanhamento de confirmações",
+          "help": "“Mostrar quem abriu” permite que a liderança e a equipe que publicou vejam, enquanto a confirmação está pendente, se cada pessoa abriu o comunicado. Nunca veem data nem hora. Desligar oculta na hora; ligar vale só para comunicados publicados depois. Com menos de dez pessoas, nunca aparece.",
+          "organization": "Mostrar quem abriu",
+          "organization_help": "Ligado por padrão. Cada empresa abaixo pode desligar para as suas pessoas.",
+          "entity": "Mostrar quem abriu nesta empresa",
+          "forced_off": "Desligado: exigência das regras do país",
+          "turned_on": "Mostrar quem abriu está ligado para comunicados publicados a partir de agora.",
+          "turned_off": "Mostrar quem abriu está desligado."
+        },
+        "editor": {
+          "title": "O que pede aos leitores",
+          "help": "A confirmação de leitura pede a cada pessoa do público que confirme que leu. Não é aceite nem consentimento: para algo que precisa vincular a pessoa, vincule uma Política.",
+          "required": "Pedir confirmação de leitura",
+          "required_help": "Escolhida antes de publicar; não pode ser ligada nem desligada depois. Sempre passa por revisão e exige pelo menos três pessoas no público.",
+          "required_fixed": "Fixa depois de publicado. Para mudar, publique um novo comunicado.",
+          "due_days": "Dias úteis para confirmar",
+          "due_days_help": "Contados no calendário de trabalho de cada leitor.",
+          "enrolment_label": "Quem entra no público depois recebe o pedido",
+          "enrolment": {
+            "due_date": "Até o prazo",
+            "expiry": "Até o comunicado expirar"
+          },
+          "follow_up_note": "Os leitores são avisados de que a liderança e a equipe que publicou veem se abriram e confirmaram, sem data nem hora.",
+          "policy": "Política vinculada",
+          "policy_help": "Quem está na política vê o próprio aceite, e o acompanhamento mostra o aceite ao lado da confirmação.",
+          "no_policy": "Nenhuma",
+          "common_area": "Para áreas comuns",
+          "common_area_help": "Ganha um aviso para impressão com um link para quem lê no papel."
+        },
+        "notifications": {
+          "requested": {
+            "label": "Confirmações de leitura",
+            "label_quiet": "Confirmações de leitura (sem mostrar quem abriu)",
+            "title": "Confirme a leitura: {title}",
+            "body_shared": "De {issuer}, até {dueOn}. Sua liderança e a equipe que publicou veem se você abriu e confirmou este comunicado, sem data nem hora.",
+            "body_confirmed_only": "De {issuer}, até {dueOn}. Sua liderança e a equipe que publicou veem se você confirmou este comunicado, sem data nem hora."
+          },
+          "reminder": {
+            "label": "Lembretes de confirmação de leitura",
+            "title": "Lembrete: {title}",
+            "body": "Este comunicado pede que você confirme a leitura até {dueOn}."
+          },
+          "attestation": {
+            "label": "Informado pessoalmente",
+            "title": "Registrado: informado pessoalmente sobre {title}",
+            "body": "Sua liderança registrou que você foi informado pessoalmente em {heldOn}. Se não estiver correto, conteste em Confirmações."
+          },
+          "safety_alert": {
+            "label": "Alertas urgentes de segurança",
+            "title": "Alerta urgente de segurança: {title}",
+            "body": "De {issuer}. Abra agora."
+          }
+        },
+        "privacy": {
+          "reading_confirmation": "Confirmações de leitura: pedidos, confirmações, primeira abertura como data e registros de informação pessoal",
+          "follow_up": "Acompanhamento de confirmações: a situação de cada pessoa mostrada à equipe que publicou e à liderança atual enquanto está pendente"
+        },
+        "ports": {
+          "conduct": "Regras de conduta da intranet",
+          "br_conduct": "Brasil: mostrar quem abriu é permitido; confirmar durante o horário de trabalho (CLT art. 4º, Súmula 428 do TST)",
+          "generic_conduct": "Núcleo internacional: mostrar quem abriu é permitido; sem aviso de horário de trabalho"
+        },
+        "errors": {
+          "notice_not_shown": "Mostre o aviso antes de abrir este comunicado.",
+          "confirmation_fixed": "A confirmação de leitura é escolhida antes de publicar e não muda depois. Publique um novo comunicado.",
+          "deadline_fixed": "O prazo de uma confirmação de leitura publicada não muda.",
+          "not_on_board": "Um mural dos representantes não pode pedir confirmação de leitura.",
+          "due_days_out_of_range": "Escolha entre 1 e {max} dias úteis.",
+          "unknown_policy": "Essa política não existe.",
+          "fewer_than_three": "A confirmação de leitura exige pelo menos três pessoas no público. Para menos, use um documento com aceite.",
+          "confirmation_not_required": "Este comunicado não pede confirmação de leitura.",
+          "not_asked": "Este comunicado não pediu confirmação a esta pessoa.",
+          "already_confirmed": "Você já confirmou.",
+          "request_closed": "Este comunicado não pede mais confirmação.",
+          "version_changed": "O comunicado mudou. Leia a versão atual e confirme de novo.",
+          "unknown_variant": "Essa versão de idioma não existe.",
+          "people_required": "Marque pelo menos uma pessoa.",
+          "too_many_people": "Marque no máximo {max} pessoas por registro.",
+          "held_in_future": "O dia não pode estar no futuro.",
+          "unknown_locale": "Escolha um idioma do comunicado.",
+          "not_pending": "Esta pessoa já confirmou, ou o pedido está encerrado.",
+          "attestation_not_standing": "Este registro não vale mais.",
+          "dispute_text_required": "Diga o que não está correto.",
+          "attestation_withdrawn": "Este registro já foi retirado.",
+          "announcement_expired": "O comunicado expirou.",
+          "already_reminded": "O lembrete desta versão já foi enviado.",
+          "reason_required": "Informe o motivo do alerta urgente.",
+          "alert_needs_published_safety": "Só um comunicado de segurança publicado pode enviar alerta urgente.",
+          "already_alerted": "O alerta urgente já foi enviado.",
+          "not_a_publisher": "Só a equipe que publicou vê esta lista.",
+          "not_your_report": "Você só pode registrar isso para os seus liderados diretos de hoje.",
+          "not_your_request": "Este pedido não é seu.",
+          "not_your_attestation": "Este registro não é sobre você.",
+          "not_the_attester": "Só quem registrou pode retirar.",
+          "not_for_yourself": "Você não pode registrar isso para você mesmo."
+        },
+        "nav": {
+          "team_confirmations": "Confirmações",
+          "team_confirmations_description": "Comunicados que pediram confirmação aos seus liderados."
+        }
+      }
+    }
+  }
+}

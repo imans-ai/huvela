@@ -1,0 +1,377 @@
+{
+  "huvela": {
+    "people": {
+      "identity_personal_data": {
+        "ports": {
+          "personal_data": "Personal data: change policies and statutory groups"
+        },
+        "purposes": {
+          "contact_address": "Reach the person and know where they live and may work: personal e-mail and phones, addresses and residence or work permits, which the employment relationship and its filings need.",
+          "profile": "Show colleagues the profile the person chose to share in the Directory: preferred name, pronouns, about, languages and links.",
+          "emergency_contacts": "Call someone the person named when something happens to them at work.",
+          "change_requests": "Keep every change of personal data and every request to change it, with who decided and why."
+        },
+        "tab": "Contact and profile",
+        "worklists": {
+          "immigration_expiring": "Permits expiring"
+        },
+        "request_type": "Personal data change",
+        "stages": {
+          "personal_identity": "HR (personal data)",
+          "directory": "HR (profile)"
+        },
+        "notifications": {
+          "changed": {
+            "label": "Your personal data changed",
+            "description": "When someone changes your personal data, so you can check it.",
+            "title": "Your personal data was changed",
+            "body": "Open your record to see what changed and who changed it."
+          },
+          "decided": {
+            "label": "Your change request was decided",
+            "description": "When a change you asked for in your personal data is decided.",
+            "title": "Your change request has an answer",
+            "body": "Open your record to see the decision."
+          }
+        },
+        "settings": {
+          "policies": "Change policies of personal data",
+          "title": "Changing personal data",
+          "description": "For each group of personal data, whether people change it themselves, ask HR, or only HR changes it. Options a Country Pack does not allow are not offered.",
+          "default_label": "{policy} (default)",
+          "evidence_required": "a supporting document is required",
+          "policy_of": "{group}: how it changes"
+        },
+        "policies": {
+          "direct": "The person changes it",
+          "request": "The person asks HR",
+          "hr_only": "Only HR changes it"
+        },
+        "policy_help": {
+          "direct": "You change this yourself",
+          "request": "You ask, HR checks it",
+          "hr_only": "Only HR changes this"
+        },
+        "classes": {
+          "directory": "Profile data",
+          "personal_identity": "Personal data"
+        },
+        "sections": {
+          "identity": "Who you are",
+          "contact": "Contact and address",
+          "emergency": "Emergency contacts",
+          "immigration": "Residence and work permit",
+          "profile": "Profile"
+        },
+        "groups": {
+          "profile": {
+            "title": "About me"
+          },
+          "preferred_name": {
+            "title": "Preferred name"
+          },
+          "pronouns": {
+            "title": "Pronouns"
+          },
+          "personal_phone": {
+            "title": "Personal phone"
+          },
+          "emergency_contacts": {
+            "title": "Emergency contacts"
+          },
+          "address": {
+            "title": "Address"
+          },
+          "names": {
+            "title": "Names"
+          },
+          "marital_status": {
+            "title": "Marital status"
+          },
+          "education": {
+            "title": "Education level"
+          },
+          "nationality": {
+            "title": "Nationality"
+          },
+          "personal_email": {
+            "title": "Personal e-mail"
+          },
+          "immigration": {
+            "title": "Residence or work permit"
+          },
+          "sex": {
+            "title": "Sex as in documents"
+          },
+          "birth": {
+            "title": "Birth"
+          }
+        },
+        "fields": {
+          "personal_phone": "Personal phone",
+          "other_phone": "Other phone",
+          "personal_email": "Personal e-mail",
+          "address_type": "Kind of address",
+          "line1": "Street and number",
+          "line2": "Complement",
+          "district": "District",
+          "city": "City",
+          "region": "State or region",
+          "postal_code": "Postal code",
+          "country": "Country",
+          "immigration_status": "Status",
+          "permit_country": "Country of the permit",
+          "permit_number": "Permit number",
+          "valid_from": "Valid from",
+          "valid_to": "Valid until",
+          "social_name": "Social name",
+          "social_name_help": "The name you use, shown everywhere instead of the name in your civil documents.",
+          "legal_name": "Name in civil documents",
+          "legal_name_help": "As in your identity document. Used only where the law requires it.",
+          "sex_help": "As in your civil documents. Gender identity is not recorded here.",
+          "birth_date": "Date of birth",
+          "birth_place": "Place of birth",
+          "preferred_name": "Preferred name",
+          "preferred_name_help": "What colleagues call you day to day.",
+          "pronouns": "Pronouns",
+          "pronouns_help": "Shown only if you publish them in My privacy.",
+          "about": "About",
+          "languages": "Languages",
+          "language_code": "Language (e.g. pt, en)",
+          "language_level": "Level",
+          "links": "Links",
+          "link_label": "Name of the link",
+          "link_url": "Address of the link",
+          "contact_number": "Contact {number}",
+          "contact_name": "Name",
+          "contact_relation": "Relation to you",
+          "contact_phone": "Phone"
+        },
+        "relations": {
+          "spouse": "Spouse",
+          "partner": "Partner",
+          "parent": "Parent",
+          "child": "Child",
+          "sibling": "Sibling",
+          "relative": "Other relative",
+          "friend": "Friend",
+          "other": "Other"
+        },
+        "immigration_statuses": {
+          "permanent_residence": "Permanent residence",
+          "temporary_residence": "Temporary residence",
+          "work_visa": "Work visa",
+          "refugee": "Refugee status",
+          "other": "Other"
+        },
+        "language_levels": {
+          "basic": "Basic",
+          "intermediate": "Intermediate",
+          "advanced": "Advanced",
+          "native": "Native"
+        },
+        "address_types": {
+          "residential": "Home address",
+          "correspondence": "Mailing address"
+        },
+        "relationship_kinds": {
+          "employee": "Employee",
+          "intern": "Intern",
+          "officer": "Officer",
+          "contractor": "Contractor",
+          "external_worker": "External worker"
+        },
+        "kinds": {
+          "change": "Change",
+          "change_help": "The fact changed from a date (you moved, you married).",
+          "correction": "Correction",
+          "correction_help": "What was recorded was wrong from the start."
+        },
+        "form": {
+          "intro_direct": "Your change applies as soon as you save it. You get a notice of every change to your data.",
+          "intro_request": "HR checks this change before it applies. Add a photo of a document that proves it, and a note if it helps.",
+          "intro_staff": "Your edit applies at once and the person is told. Say why you made it.",
+          "submit_request": "Send to HR",
+          "save": "Save",
+          "returned_with": "HR returned this request:",
+          "values": "New values",
+          "optional": "Optional",
+          "remove": "Remove",
+          "add_language": "Add a language",
+          "add_link": "Add a link",
+          "add_contact": "Add a contact",
+          "when": "When",
+          "kind": "What happened",
+          "from_change": "From",
+          "from_correction": "Wrong since",
+          "support": "Supporting information",
+          "evidence": "Photo or scan of a document",
+          "evidence_required": "Required: a photo or scan of a document that proves the change.",
+          "evidence_help": "A photo of a document that proves the change helps HR decide.",
+          "evidence_drop": "Take a photo or choose a file",
+          "evidence_drop_help": "Images or PDF, up to 5 MB each",
+          "reason": "Reason",
+          "note": "Message to HR"
+        },
+        "address_next": "From {date}: {city}",
+        "permit_until": "Valid {from} to {to}",
+        "permit_since": "Valid since {from}",
+        "not_recorded": "Not recorded",
+        "hidden": "You do not have access to this data.",
+        "actions": {
+          "edit": "Edit",
+          "change": "Change",
+          "request": "Request a change",
+          "resubmit": "Change and send again",
+          "withdraw": "Withdraw the request"
+        },
+        "states": {
+          "draft": "Draft",
+          "submitted": "Waiting for HR",
+          "returned": "Returned to you",
+          "applied": "Applied",
+          "rejected": "Refused",
+          "withdrawn": "Withdrawn"
+        },
+        "pending": {
+          "sent": "Sent {date}",
+          "waiting": "HR will check it. You will get a notice with the answer.",
+          "returned_comment": "HR said:"
+        },
+        "missing_pack_fields": "No missing fields | One field the Country Pack requires is missing | {count} fields the Country Pack requires are missing",
+        "history": {
+          "title": "Changes and requests",
+          "description": "Every change to this person's data and every request, with the outcome.",
+          "description_mine": "Every change to your data, whoever made it, and every request you sent.",
+          "empty": "No changes yet.",
+          "by_you": "By you",
+          "by_person": "By the person",
+          "by_hr": "By HR",
+          "decider_said": "Decision:"
+        },
+        "queue": {
+          "effective": "From {date}",
+          "current": "Now",
+          "proposed": "Requested",
+          "note": "Message from the person:",
+          "evidence": "No evidence | Evidence | Evidence ({count} documents)",
+          "evidence_item": "Document {number}",
+          "decide": "Your decision",
+          "record_as": "Record as",
+          "comment": "Comment",
+          "comment_help": "Required to return or refuse: the person reads it.",
+          "approve": "Approve and apply",
+          "return": "Return to the person",
+          "reject": "Refuse",
+          "not_yours": "This request waits for another person's decision. A request is never decided by the person, the requester or the line manager.",
+          "see_personal_tab": "See the Personal tab of the record",
+          "filters": {
+            "open": "Open",
+            "applied": "Applied",
+            "rejected": "Refused",
+            "withdrawn": "Withdrawn"
+          },
+          "columns": {
+            "person": "Person",
+            "group": "Data",
+            "state": "State",
+            "sent": "Sent"
+          },
+          "open": "Open",
+          "open_named": "Open the request from {name}",
+          "detail": "Change request",
+          "empty": {
+            "title": "No requests waiting",
+            "description": "When someone asks to change their address, name or other personal data, the request appears here for a decision."
+          },
+          "waiting_for_you": "Waiting for your decision",
+          "search": "Search by name",
+          "filters_title": "Filter requests",
+          "clear_filters": "Clear filters",
+          "menu": "Actions for the request from {name}",
+          "open_record": "Open the Person Record"
+        },
+        "mine": {
+          "intro": "This is the personal data the company holds about you. Each item says whether you change it yourself, ask HR, or only HR changes it.",
+          "returned": "No requests returned | HR returned one of your requests | HR returned {count} of your requests",
+          "returned_help": "Read HR's comment on the item, change it and send it again, or withdraw it.",
+          "relationships": "Your work",
+          "relationships_help": "Your employment relationships with the companies of the group.",
+          "no_relationships": "No employment relationship recorded yet.",
+          "registration": "Registration number {number}",
+          "period": "{from} to {to}",
+          "since": "Since {from}",
+          "documents": "My documents",
+          "documents_help": "Your contracts, certificates and the documents you sent.",
+          "privacy": "My privacy",
+          "privacy_help": "Choose what colleagues see about you in the Directory."
+        },
+        "withdraw": {
+          "title": "Withdraw this request?",
+          "description": "HR will not decide it. You can send a new one later.",
+          "confirm": "Withdraw",
+          "done": "Request withdrawn."
+        },
+        "saved": {
+          "applied": "Saved. Your data is up to date.",
+          "requested": "Sent to HR. You will get a notice with the answer."
+        },
+        "privacy": {
+          "saved": "Saved.",
+          "always_title": "Always shown to colleagues",
+          "always_description": "The Directory always shows these, so colleagues can find and reach you at work.",
+          "always": {
+            "name": "Your name (your social name, if you have one)",
+            "photo": "Your photo, if you added one (you may remove it)",
+            "job": "Your job and unit",
+            "manager": "Your manager",
+            "work_contact": "Your work e-mail, phone and city"
+          },
+          "optional_title": "Shown only if you choose",
+          "optional_description": "Each switch publishes one item in the Directory. You can turn it off at any time.",
+          "fields": {
+            "pronouns": "Pronouns",
+            "birthday": "Birthday (day and month only)",
+            "personalPhone": "Personal phone",
+            "about": "About me",
+            "languages": "Languages",
+            "links": "Links",
+            "photo": "Profile photo"
+          },
+          "photo_on_file": "You have a profile photo",
+          "nothing_yet": "Nothing recorded yet",
+          "edit_values": "To change these values, go to",
+          "to_record": "My record",
+          "never_title": "Never shown to colleagues",
+          "never_description": "The name in your civil documents when you have a social name, your birth year, address, identifiers, family, emergency contacts and anything about your health or protected characteristics."
+        },
+        "errors": {
+          "unknown_group": "This group of personal data does not exist.",
+          "field_not_in_group": "This field does not belong to this group of personal data.",
+          "invalid_value": "Check this value.",
+          "pack_data_not_declared": "The Country Pack does not ask for this field.",
+          "pack_data_invalid": "This value is not valid for the Country Pack.",
+          "valid_to_before_from": "The end date is before the start date.",
+          "civil_identity_unknown": "The civil identity is not recorded yet. HR records it first.",
+          "hr_only": "Only HR changes this data.",
+          "reason_required": "Say why you made this change.",
+          "note_too_long": "The message is too long.",
+          "stale_revision": "This data changed since you opened it. Close the form, check the values and try again.",
+          "evidence_required": "Add a photo or scan of a document that proves the change.",
+          "no_decider": "Nobody can decide this request yet. Ask HR.",
+          "not_linked": "Your user is not linked to a person record yet. Ask HR to link it.",
+          "no_record": "There is no person record for you yet.",
+          "outside_population": "You do not have access to this person.",
+          "not_the_requester": "Only the person who sent the request may do this.",
+          "not_submitted": "This request is not waiting for a decision.",
+          "comment_required": "Write a comment: the person reads it.",
+          "unknown_kind": "Choose Change or Correction.",
+          "not_a_decider": "You are not the one deciding this request.",
+          "not_open": "This request is already closed.",
+          "not_returned": "Only a returned request can be sent again.",
+          "outside_pack_bounds": "A Country Pack of your companies does not allow this option."
+        }
+      }
+    }
+  }
+}

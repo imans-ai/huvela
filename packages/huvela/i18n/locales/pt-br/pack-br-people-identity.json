@@ -1,0 +1,68 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "schemes": {
+            "cpf": "CPF",
+            "pis": "PIS/PASEP (NIS)",
+            "rg": "RG",
+            "cnh": "CNH",
+            "rnm": "RNM",
+            "passport": "Passaporte"
+          },
+          "fields": {
+            "birth_municipality": "Município de nascimento (código IBGE)",
+            "cep": "CEP",
+            "municipality": "Município (código IBGE)",
+            "uf": "UF"
+          },
+          "errors": {
+            "field_unknown": "O pacote do Brasil não tem este campo.",
+            "birthMunicipality_invalid": "Informe o código IBGE do município, com sete dígitos.",
+            "cep_invalid": "Informe o CEP com oito dígitos.",
+            "municipality_invalid": "Informe o código IBGE do município, com sete dígitos.",
+            "uf_invalid": "Informe a sigla de uma unidade da federação."
+          },
+          "relations": {
+            "relation_01": "Cônjuge",
+            "relation_02": "Companheiro(a) com o(a) qual tenha filho ou viva há mais de 5 (cinco) anos ou possua declaração de união estável",
+            "relation_03": "Filho(a) ou enteado(a)",
+            "relation_04": "Filho(a) ou enteado(a), universitário(a) ou cursando escola técnica de 2º grau",
+            "relation_06": "Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, do(a) qual detenha a guarda judicial",
+            "relation_07": "Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, universitário(a) ou cursando escola técnica de 2° grau, do(a) qual detenha a guarda judicial",
+            "relation_09": "Pais, avós e bisavós",
+            "relation_10": "Menor pobre do qual detenha a guarda judicial",
+            "relation_11": "A pessoa absolutamente incapaz, da qual seja tutor ou curador",
+            "relation_12": "Ex-cônjuge",
+            "relation_99": "Agregado/Outros"
+          },
+          "declarations": {
+            "racaCor": "Raça/cor",
+            "race_1": "Branca",
+            "race_2": "Preta",
+            "race_3": "Parda",
+            "race_4": "Amarela",
+            "race_5": "Indígena",
+            "race_6": "Não informado",
+            "defFisica": "Deficiência física",
+            "defVisual": "Deficiência visual",
+            "defAuditiva": "Deficiência auditiva",
+            "defMental": "Deficiência mental",
+            "defIntelectual": "Deficiência intelectual",
+            "reabReadap": "Reabilitado ou readaptado",
+            "answer_S": "Sim",
+            "answer_N": "Não"
+          },
+          "datasets": {
+            "dependant_relations": "eSocial, Tabela 07 — Tipos de Dependente",
+            "declaration_codes": "eSocial, S-2200 — raça/cor e deficiência"
+          },
+          "notes": {
+            "identity_layout_only": "O CPF e o PIS/PASEP têm os dígitos verificadores conferidos; RG, CNH, RNM e passaporte, só o formato."
+          }
+        }
+      }
+    }
+  }
+}

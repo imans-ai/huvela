@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "payroll": {
+      "permissions": {
+        "view": "Ver nóminas",
+        "prepare": "Preparar nóminas",
+        "exchange": "Intercambiar paquetes y resultados con el procesador",
+        "publish": "Publicar recibos de pago",
+        "approve": "Aprobar nóminas",
+        "waive": "Dispensar observaciones de la nómina",
+        "reopen": "Reabrir nóminas",
+        "configure": "Configurar la nómina",
+        "switch_engine": "Cambiar el procesador de la nómina por el motor del paquete"
+      },
+      "nav": {
+        "my_statements": "Mis recibos",
+        "my_statements_description": "Tus recibos de pago, por año y tipo.",
+        "my_statement": "Recibo",
+        "runs": "Nómina",
+        "runs_description": "Nóminas por entidad legal y período, con observaciones y plazos.",
+        "run": "Nómina",
+        "run_person": "Persona en la nómina",
+        "late_inputs": "Insumos tardíos",
+        "questions": "Consultas sobre recibos",
+        "settings": "Configuración de nómina",
+        "settings_description": "Procesadores, mapeo de insumos, umbrales de revisión y acuse."
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. La nómina aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

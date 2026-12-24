@@ -1,0 +1,49 @@
+{
+  "huvela": {
+    "timeclock": {
+      "permissions": {
+        "punch": "Record time punches",
+        "manage": "Manage time recorders",
+        "inspect": "Export time records for an inspection",
+        "register": "Manage the time recorder's program registration"
+      },
+      "nav": {
+        "my_time": "Time",
+        "my_time_description": "Punch in and out, see today's marks and your punch confirmations."
+      },
+      "inspection": {
+        "title": "Time records inspection",
+        "establishment": "Establishment",
+        "period": "Time period",
+        "generate": "Prepare inspection bundle",
+        "download": "Download bundle",
+        "draft": "Draft only. This AEJ has no statutory effect.",
+        "warnings": {
+          "establishment_without_formal_recorder": "No active formal recorder is registered in Huvela. Records may be kept outside Huvela.",
+          "control_basis_missing": "An exception or exemption has no supporting evidence.",
+          "program_registration_missing": "The treatment program has no registration."
+        },
+        "exclusions": {
+          "managerial_recorder": "Managerial recorder",
+          "exempt": "Exempt from attendance recording",
+          "no_arrangement": "No working-time arrangement",
+          "sheet_not_closed": "Time sheet not closed",
+          "no_formal_marks": "No formal marks",
+          "identity_missing": "Worker identity unavailable",
+          "recording_incomplete": "Incomplete record"
+        }
+      },
+      "breadcrumbs": {
+        "recorders": "Recorders",
+        "recorder": "Recorder",
+        "attribution": "Unmatched punches",
+        "inspection": "Inspection",
+        "receipts": "Punch confirmations"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show time records here as soon as it is ready."
+      }
+    }
+  }
+}

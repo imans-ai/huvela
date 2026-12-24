@@ -1,0 +1,241 @@
+{
+  "huvela": {
+    "people": {
+      "management": {
+        "unknown_person": "Pessoa sem nome",
+        "privacy": {
+          "management": "Registrar quem chefia cada unidade e quem substitui como gestor(a) interino(a), e manter o histórico de quem geriu cada vínculo."
+        },
+        "sources": {
+          "explicit": "Gestor(a) nomeado(a)",
+          "unit_head": "Chefia da unidade",
+          "inherited": "Pela unidade acima",
+          "acting": "Gestor(a) interino(a)",
+          "none": "Sem gestor(a)"
+        },
+        "roles": {
+          "head": "Chefia",
+          "acting": "Interino(a)"
+        },
+        "states": {
+          "active": "Ativo",
+          "pre_hire": "Começa em breve",
+          "ended": "Encerrado",
+          "cancelled": "Cancelado"
+        },
+        "errors": {
+          "cycle": "Esta mudança faria uma cadeia de gestores voltar a si mesma (a partir de {on}). Altere uma das linhas antes.",
+          "self_appointment": "Você não pode nomear a si mesmo(a). Peça a outra pessoa do RH.",
+          "appointee_not_in_force": "Esta pessoa não tem vínculo em vigor em {on}.",
+          "appointment_outlasts_relationship": "A nomeação iria além do fim do vínculo ({end}).",
+          "may_not_manage": "Este tipo de vínculo não pode gerir pessoas.",
+          "until_before_from": "O último dia é anterior ao primeiro.",
+          "unit_not_open": "A unidade não está aberta em {on}.",
+          "unit_closes_before_until": "A unidade já não está aberta em {on}.",
+          "headship_taken": "A unidade já tem chefia neste período (desde {from}). Encerre essa nomeação antes.",
+          "target_required": "Escolha o que a pessoa interina cobre: a unidade ou um(a) gestor(a).",
+          "until_required": "Uma nomeação interina precisa de um último dia.",
+          "cover_self": "Um(a) gestor(a) não pode substituir a si mesmo(a).",
+          "covered_not_in_force": "O vínculo da pessoa a substituir não está em vigor em {on}.",
+          "cover_taken": "Alguém já substitui neste período (desde {from}).",
+          "pack_refused": "As regras do país não permitem esta nomeação.",
+          "already_cancelled": "Esta nomeação já foi cancelada.",
+          "already_ends": "Esta nomeação já termina em {until}. Escolha um último dia anterior.",
+          "manager_required": "Indique o(a) gestor(a).",
+          "manager_self": "Uma pessoa não pode responder a si mesma.",
+          "manager_not_in_force": "O vínculo do(a) gestor(a) não está em vigor nessa data."
+        },
+        "notifications": {
+          "report_incoming": {
+            "label": "Alguém passa a responder a você",
+            "description": "Quando alguém está para passar a se reportar a você.",
+            "title": "{name} responde a você a partir de {startsOn}",
+            "body": "Abra Minha equipe para ver quem está chegando."
+          },
+          "report_leaving": {
+            "label": "Alguém deixa de responder a você",
+            "description": "Quando alguém está para deixar de se reportar a você.",
+            "title": "{name} responde a você até {endsOn}",
+            "body": "Depois desse dia você não vê mais os dados do vínculo."
+          },
+          "acting_started": {
+            "label": "Você foi nomeado(a) gestor(a) interino(a)",
+            "description": "Quando você é designado para gerir uma equipe por um período.",
+            "title": "Você é gestor(a) interino(a) de {fromOn} a {untilOn}",
+            "body": "Nesse período você vê a equipe e decide suas aprovações."
+          },
+          "acting_ending": {
+            "label": "Sua nomeação interina está terminando",
+            "description": "Quando o período em que você gere uma equipe interinamente está para terminar.",
+            "title": "Sua nomeação interina termina em {untilOn}",
+            "body": "Depois desse dia a equipe volta à sua chefia."
+          }
+        },
+        "diff": {
+          "title": "Quem vê quem",
+          "intro": "Em {on}, esta mudança passa as pessoas abaixo de uma chefia para outra.",
+          "none": "Ninguém muda de gestor(a).",
+          "nobody": "Ninguém",
+          "change": "Antes: {before}. Depois: {after}.",
+          "hidden": "Mais {count} mudança sobre pessoas fora do que você pode ver: contada, não nomeada. | Mais {count} mudanças sobre pessoas fora do que você pode ver: contadas, não nomeadas.",
+          "capability": {
+            "manager": "Acesso de gestor(a)",
+            "manager_help": "O que a chefia vê e decide sobre as pessoas que respondem a ela, entre as pessoas que esta mudança afeta."
+          },
+          "before": "Antes",
+          "after": "Depois",
+          "count": "{count} pessoa | {count} pessoas",
+          "gained": "+{count} pessoa a mais | +{count} pessoas a mais",
+          "lost": "−{count} pessoa a menos | −{count} pessoas a menos",
+          "gained_label": "Ganhas",
+          "lost_label": "Perdidas",
+          "by_manager": "Por gestor(a)",
+          "holder": "{name}: {gained}, {lost}",
+          "unmanaged": "Sem gestor(a)",
+          "people": "Pessoas",
+          "as": {
+            "unit_head": "Como chefia da unidade",
+            "acting": "Como gestor(a) interino(a)",
+            "explicit": "Como gestor(a) nomeado(a)",
+            "inherited": "Por uma unidade abaixo sem chefia",
+            "none": "Sem gestor(a)"
+          },
+          "show_names": "Mostrar nomes",
+          "hide_names": "Ocultar nomes",
+          "named_title": "Pessoas que mudam de gestor(a)"
+        },
+        "forms": {
+          "head": {
+            "title": "Nomear a chefia da unidade",
+            "submit": "Nomear",
+            "intro": "Todos na unidade que respondem à chefia passam a responder a esta pessoa a partir do primeiro dia."
+          },
+          "acting": {
+            "title": "Nomear gestor(a) interino(a)",
+            "submit": "Nomear",
+            "intro": "A pessoa interina substitui a chefia no período: vê a equipe e decide suas aprovações. A chefia continua registrada."
+          },
+          "end": {
+            "title": "Encerrar a nomeação",
+            "submit": "Encerrar",
+            "intro": "Escolha o último dia. Um dia anterior ao primeiro cancela a nomeação.",
+            "who": "{name}, desde {from}."
+          },
+          "check": "Verificar a mudança",
+          "check_first": "Verifique a mudança para ver quem ganha e perde gestor(a) antes de confirmar.",
+          "records_only": "As regras do país desta empresa ainda não estão disponíveis: apenas os registros são verificados."
+        },
+        "fields": {
+          "head": "Chefia",
+          "acting": "Gestor(a) interino(a)",
+          "person_help": "Digite parte do nome.",
+          "from": "Primeiro dia",
+          "until": "Último dia",
+          "optional": "Opcional",
+          "until_acting_help": "Uma nomeação interina sempre termina.",
+          "last_day": "Último dia",
+          "last_day_help": "A nomeação vale até o fim deste dia.",
+          "reason": "Motivo"
+        },
+        "unit": {
+          "panel": "Chefia e membros",
+          "head": "Chefia",
+          "vacant": "Vaga",
+          "acting": "Interino(a)",
+          "members_report_to": "Os membros respondem a",
+          "appoint_head": "Nomear chefia",
+          "appoint_acting": "Nomear interino(a)",
+          "appointments": "Nomeações",
+          "no_appointments": "Nenhuma nomeação ainda. Nomeie uma chefia para a unidade ter gestor(a).",
+          "current": "Agora",
+          "end": "Encerrar",
+          "period": "De {from} a {until}",
+          "period_open": "Desde {from}",
+          "members": "{count} membro | {count} membros",
+          "members_hidden": "Com acesso ao cadastro de pessoas, você vê quem são os membros."
+        },
+        "team": {
+          "not_linked": {
+            "title": "Seu usuário ainda não está ligado a uma pessoa",
+            "description": "Minha equipe mostra quem responde a você assim que o RH ligar seu usuário ao seu cadastro."
+          },
+          "nobody": {
+            "title": "Ninguém responde a você hoje",
+            "description": "As pessoas aparecem aqui quando você chefia uma unidade, alguém o(a) indica como gestor(a) ou você é nomeado(a) interino(a)."
+          },
+          "reports": "{count} pessoa responde a você | {count} pessoas respondem a você",
+          "reports_description": "Em {on}.",
+          "leaving_on": "Até {on}",
+          "covered_by": "Substituição: {name}",
+          "covering": "Você substitui: {name}",
+          "incoming": "Chegando à sua equipe",
+          "incoming_description": "Você vê os dados a partir do primeiro dia.",
+          "starts_on": "A partir de {on}",
+          "acting": "Períodos de interinidade",
+          "acting_description": "Quando você substitui uma chefia, ou alguém substitui você.",
+          "acting_holding": "Você substitui: {target}, de {from} a {until}",
+          "acting_covered": "{name} substitui você de {from} a {until}",
+          "acting_now": "Agora",
+          "acting_upcoming": "Em breve",
+          "coverage": {
+            "label": "Presença hoje",
+            "in": "Presentes hoje",
+            "away": "Ausentes hoje",
+            "not_started": "Ainda não começaram"
+          },
+          "filter_status": "Mostrando {shown} de {total}",
+          "filtered_empty": "Ninguém neste grupo hoje.",
+          "grid_label": "Sua equipe ao seu redor",
+          "card": {
+            "you": "Você",
+            "reports": "{count} pessoa | {count} pessoas",
+            "away_until": "Ausente até {on}",
+            "away_until_estimate": "Ausente até cerca de {on}",
+            "away_open": "Ausente, sem data de retorno registrada",
+            "leaving": "Último dia na sua equipe: {on}",
+            "acting_for_you": "Substitui você de {from} a {until}",
+            "not_started": "Ainda não começou",
+            "starts": "Primeiro dia na sua equipe: {on}"
+          }
+        },
+        "member": {
+          "not_found": {
+            "title": "Esta pessoa não está na sua equipe",
+            "description": "Ela pode ter mudado de equipe ou o link está errado.",
+            "action": "Voltar para Minha equipe"
+          },
+          "reports_to": "Responde a: {name}",
+          "no_manager": "Ninguém gere este vínculo hoje.",
+          "covering_for": "Em substituição: {name}",
+          "fields": {
+            "legal_entity": "Empresa",
+            "unit": "Unidade",
+            "job": "Cargo",
+            "start": "Início",
+            "end": "Fim",
+            "state": "Situação",
+            "work_email": "E-mail profissional",
+            "work_phone": "Telefone profissional"
+          },
+          "hidden": "Alguns dados não são mostrados a você."
+        },
+        "settings": {
+          "title": "Linha de reporte",
+          "description": "A quem os novos vínculos respondem por padrão. Mudar isto nunca altera vínculos já registrados.",
+          "default_mode": "Padrão para novos vínculos",
+          "modes": {
+            "unit_head": "Chefia da unidade",
+            "unit_head_help": "A chefia é a da unidade da pessoa; uma chefia vaga passa para a unidade acima.",
+            "explicit": "Gestor(a) nomeado(a)",
+            "explicit_help": "O RH indica a chefia em cada admissão; se essa pessoa sair, ninguém a substitui sem o RH."
+          },
+          "save": "Salvar",
+          "saved": "Salvo."
+        },
+        "list": {
+          "manager_missing": "Sem gestor(a)"
+        }
+      }
+    }
+  }
+}

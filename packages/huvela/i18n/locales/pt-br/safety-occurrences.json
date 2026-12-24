@@ -1,0 +1,25 @@
+{
+  "huvela": { "safety": { "occurrence_referral": { "title": "Uma atualização sobre seu relato", "body": "Abra a página de relatos para saber como prosseguir." } }, "safetyOccurrences": {
+    "choice": "O que aconteceu?", "site": "Estabelecimento", "account": "Conte o que aconteceu com suas próprias palavras",
+    "unattributed": "Seu nome não é armazenado com este relato", "ethics": "Em caso de assédio, procure o canal de ética.",
+    "send": "Enviar relato", "receipt": "Relato recebido. Guarde a referência: {id}", "mine": "Meus relatos",
+    "consent": "Enviar meu relato e minha identidade ao canal de ética", "handedOver": "Seu relato foi encaminhado ao canal de ética.",
+    "classification": "Classificação", "severity": "Gravidade potencial", "classify": "Salvar classificação",
+    "onBehalf": "Relatar em nome de alguém da minha equipe direta", "worker": "Pessoa da equipe", "onBehalfDefault": "Será usada a pessoa indicada no relato, a menos que você selecione outra.",
+    "injuredWorker": "Pessoa lesionada", "addInjuredWorker": "Adicionar pessoa lesionada", "consequence": "Consequência real",
+    "consequences": { "none": "Nenhuma", "first_aid": "Primeiros socorros", "medical_treatment": "Tratamento médico", "restricted_work": "Trabalho restrito", "lost_time": "Afastamento", "permanent": "Lesão permanente", "fatal": "Fatal" },
+    "codes": { "accidentType": "Código do tipo de acidente", "generatingSituation": "Código da situação geradora", "causingAgent": "Código do agente causador", "placeType": "Código do tipo de local", "bodyPart": "Código da parte do corpo", "side": "Código da lateralidade", "nature": "Código da natureza da lesão" },
+    "investigation": "Investigação", "investigate": { "open": "Abrir investigação", "conclude": "Concluir investigação", "waive": "Dispensar investigação" },
+    "investigationNeeds": { "required": "Investigação obrigatória", "recommended": "Investigação recomendada", "optional": "Investigação opcional" },
+    "investigator": "Pessoa responsável pela investigação", "addInvestigator": "Adicionar integrante", "method": "Método (opcional)", "waiverReason": "Motivo da dispensa", "factDate": "Data do fato", "fact": "Fato observado", "addFact": "Adicionar fato",
+    "causeLevel": "Nível da causa", "levels": { "immediate": "Imediata", "underlying": "Subjacente", "organisational": "Organizacional" },
+    "barrier": "Barreira que falhou (nível de controle)", "factor": "Fator causal", "causeText": "Descreva a causa", "addCause": "Adicionar causa", "noBlame": "Descreva as condições e as barreiras que falharam. Não identifique pessoas como causas.",
+    "factors": { "equipment_design": "Projeto do equipamento", "maintenance": "Manutenção", "work_organization": "Organização do trabalho", "environment": "Ambiente", "procedure": "Procedimento", "training": "Treinamento", "communication": "Comunicação" },
+    "conclusion": "Conclusão", "measures": "Medidas de prevenção", "remove": "Remover", "save": "Salvar", "close": "Encerrar ocorrência", "duplicateOf": "Referência da ocorrência original", "markDuplicate": "Marcar como duplicada",
+    "dismissReason": "Motivo do descarte", "dismiss": "Descartar relato", "refer": "Selar e encaminhar ao canal de ética",
+    "severities": { "low": "Baixa", "medium": "Média", "high": "Alta" },
+    "choices": { "hurt": "Alguém se machucou", "near_miss": "Quase aconteceu", "hazard": "Vi uma situação de risco", "damage": "Algo foi danificado", "commuting": "No trajeto de ida ou volta do trabalho", "work_refusal": "Interrompi o trabalho" },
+    "kinds": { "accident": "Acidente", "commuting_accident": "Acidente de trajeto", "near_miss": "Quase acidente", "unsafe_condition": "Condição insegura", "property_damage": "Dano material", "work_refusal": "Recusa ao trabalho", "occupational_disease": "Doença ocupacional" },
+    "states": { "reported": "Relatada", "triaged": "Classificada", "closed": "Encerrada", "dismissed": "Descartada", "duplicate": "Duplicada", "referred": "Encaminhada" }
+  } }
+}

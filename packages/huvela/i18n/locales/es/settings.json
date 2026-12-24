@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "settings": {
+      "permissions": {
+        "view": "Abrir Configuración"
+      },
+      "nothing": {
+        "title": "Todavía no hay configuración para ti",
+        "description": "Cada área añade aquí su página de configuración. Ninguna está disponible para ti todavía."
+      }
+    }
+  }
+}

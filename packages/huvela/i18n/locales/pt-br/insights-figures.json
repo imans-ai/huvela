@@ -1,0 +1,15 @@
+{
+  "huvela": { "insights": { "figures": {
+    "intro": "Consulte os números da área responsável por cada obrigação. Congele a memória de cálculo só quando precisar de um registro.",
+    "empty": "Não há números oficiais aplicáveis no seu escopo de acesso",
+    "explain": "Detalhes do cálculo",
+    "freeze": "Congelar registro",
+    "stored": "Resultado de análise armazenado",
+    "owner": "Abrir a lista da área responsável",
+    "breakdown": "Detalhamento por estabelecimento",
+    "labels": { "obligations_disability_quota": "Cota para pessoas com deficiência", "obligations_apprentice_quota": "Cota de aprendizes", "compensation_equal_pay_cycle": "Ciclo de transparência salarial" },
+    "states": { "available": "Disponível", "unsupported": "Sem suporte", "not_applicable": "Não se aplica", "needs_review": "Requer revisão" },
+    "facts": { "employeeBase": "Base de empregados", "apprentices": "Aprendizes", "unassigned": "Sem estabelecimento", "required": "Vagas exigidas", "filled": "Vagas preenchidas", "source": "Fonte", "establishment": "Estabelecimento", "period": "Ciclo", "eligibility": "Elegibilidade", "publication": "Publicação", "actionPlanDueOn": "Prazo do plano de ação" },
+    "values": { "required": "Obrigatório", "not_required": "Não obrigatório", "needs_review": "Requer revisão", "published": "Publicado", "received": "Relatório recebido", "pending": "Pendente" }
+  } } }
+}

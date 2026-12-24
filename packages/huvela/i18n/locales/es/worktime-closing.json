@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "worktime": {
+      "closing": {
+        "permissions": { "review": "Revisar hojas de tiempo del equipo" },
+        "document_types": {
+          "time_statement": "Registro de jornada (espelho de ponto)"
+        },
+        "purposes": {
+          "closing": "Cierre de las hojas de tiempo y conservación de lo que usó cada versión cerrada"
+        },
+        "notifications": {
+          "statement_available": {
+            "label": "Mi registro de jornada está disponible",
+            "title": "Su registro del {fromOn} al {toOn} está disponible",
+            "body": "Ábralo para dar conformidad de que lo vio, o para impugnarlo."
+          },
+          "sheet_reopened": {
+            "label": "Mi hoja de tiempo fue reabierta",
+            "title": "Su hoja del {fromOn} al {toOn} fue reabierta",
+            "body": "Se emitirá una nueva versión del registro cuando vuelva a cerrarse."
+          }
+        },
+        "states": {
+          "open": "Abierta",
+          "ready": "Lista",
+          "blocked": "Bloqueada",
+          "reviewed": "Revisada",
+          "closed": "Cerrada",
+          "accepted": "Aceptada por nómina",
+          "superseded": "Reemplazada por una nueva versión",
+          "discarded": "Descartada"
+        },
+        "period_states": {
+          "open": "Abierto",
+          "in_review": "En revisión",
+          "closed": "Cerrado"
+        },
+        "responses": {
+          "pending": "Esperando conformidad",
+          "acknowledged": "Con conformidad",
+          "contested": "Impugnado",
+          "not_acknowledged": "Sin conformidad"
+        },
+        "gates": {
+          "period_ended": "Período terminado",
+          "manager_review": "Revisión del responsable",
+          "acquisition": "Llegaron todas las marcaciones",
+          "blocking_findings": "Inconsistencias que bloquean el cierre",
+          "pending_treatment": "Pedidos esperando decisión",
+          "open_contest": "Impugnaciones abiertas"
+        },
+        "sheets": {
+          "person": "Persona",
+          "dates": "Fechas",
+          "state": "Estado",
+          "gates": "Qué la bloquea",
+          "response": "Respuesta del trabajador",
+          "caption": "Hojas de tiempo",
+          "select": "Seleccionar esta hoja",
+          "unnamed": "Sin nombre",
+          "period": "Período",
+          "all_states": "Todos los estados",
+          "mark_reviewed": "Marcar como revisada",
+          "close": "Cerrar seleccionadas",
+          "closed": "{closed} cerradas, {refused} aún bloqueadas",
+          "failed": "No se pudo completar",
+          "empty": {
+            "title": "Sin hojas de tiempo",
+            "description": "Las hojas se abren cuando hay un calendario de períodos y las personas tienen jornada definida."
+          }
+        },
+        "team": {
+          "mark_reviewed": "Marcar como revisada",
+          "reviewed": "Ninguna hoja revisada | Una hoja revisada | {count} hojas revisadas",
+          "failed": "No se pudo completar",
+          "empty": {
+            "title": "No hay hojas para revisar",
+            "description": "Las hojas abiertas de su equipo aparecen aquí desde el final del período."
+          }
+        },
+        "detail": {
+          "heading": "{name} · {from} – {to} · versión {version}",
+          "gates": "Condiciones de cierre",
+          "passed": "Cumplida",
+          "waived": "Dispensada",
+          "blocked": "Bloqueada ({count})",
+          "reason": "Motivo (obligatorio)",
+          "waive_review": "Dispensar la revisión del responsable",
+          "waive_acquisition": "Dispensar las marcaciones pendientes",
+          "reopen": "Reabrir como nueva versión",
+          "versions": "Versiones",
+          "version_line": "Versión {version}: {state}",
+          "carried": "Diferencias traídas de períodos cerrados",
+          "statement": "Registro provisional",
+          "failed": "No se pudo completar"
+        },
+        "progress": {
+          "no_establishment": "Sin establecimiento",
+          "acquisition_gaps": "Hojas con marcaciones pendientes",
+          "links": "Páginas de la jornada",
+          "go": {
+            "sheets": "Hojas de tiempo",
+            "exceptions": "Excepciones",
+            "requests": "Pedidos",
+            "closing": "Cierre",
+            "hour_bank": "Banco de horas",
+            "handoffs": "Envíos a nómina"
+          },
+          "period": "{from} – {to} · competencia {competence}",
+          "impacts": "Impactos",
+          "deadlines": "Revisar hasta {review}, cerrar hasta {closing}",
+          "empty": {
+            "title": "Aún no hay períodos",
+            "description": "Defina un calendario de períodos en la página de cierre para abrir el primer período."
+          }
+        },
+        "page": {
+          "impacts": "Cambios tardíos en hojas cerradas",
+          "impacts_empty": {
+            "title": "Nada cambió después del cierre",
+            "description": "Una marcación, tratamiento o asiento tardío en una hoja cerrada aparece aquí para resolverse."
+          },
+          "impact_line": "{cause} desde {from}",
+          "note": "Nota",
+          "reopen": "Reabrir la hoja",
+          "carry": "Trasladar la diferencia",
+          "no_effect": "Sin efecto",
+          "resolved": "Resuelto",
+          "periods": "Períodos",
+          "periods_empty": {
+            "title": "Sin períodos",
+            "description": "Los períodos se generan con el calendario de abajo."
+          },
+          "calendars": "Calendarios de períodos",
+          "calendar_line": "Desde el día {day}, a partir de {from}; revisar {review} y cerrar {closing} días después del fin",
+          "competence": {
+            "end_month": "Mes en que termina el período",
+            "start_month": "Mes en que empieza el período"
+          },
+          "fields": {
+            "legal_entity": "Empresa",
+            "start_day": "Primer día de cada período",
+            "competence": "Competencia de nómina",
+            "review_days": "Días para revisar",
+            "closing_days": "Días para cerrar",
+            "effective_from": "Vigente desde",
+            "review_gate": "La revisión del responsable es necesaria para cerrar"
+          },
+          "save_calendar": "Guardar el calendario",
+          "saved": "Calendario guardado",
+          "failed": "No se pudo completar"
+        },
+        "my_statement": {
+          "day_hours": "Previstas {expected} h · Trabajadas {worked} h · Diferencia {difference} h",
+          "findings": "Incidencias por revisar",
+          "timeline_unavailable": "No hay una cronología para este día. Consulta los detalles en el registro de abajo.",
+          "contest_for_date": "Impugnar el día {date}",
+          "heading": "{from} – {to} · versión {version}",
+          "provisional": "Provisional",
+          "seeing_title": "Dar conformidad no es estar de acuerdo",
+          "acknowledge": "Lo he visto",
+          "acknowledged": "Conformidad registrada",
+          "contest": "Impugnar",
+          "contest_day": "Día (vacío para todo el registro)",
+          "contest_text": "Qué está mal",
+          "send_contest": "Enviar impugnación",
+          "contested": "Impugnación enviada",
+          "optional": "Opcional",
+          "frame": "Registro de jornada",
+          "others": "Mis registros",
+          "others_empty": {
+            "title": "Aún no hay registros",
+            "description": "Se emite un registro cada vez que su período se cierra."
+          },
+          "failed": "No se pudo completar"
+        },
+        "errors": {
+          "own_review": "No puede revisar su propia hoja de tiempo.",
+          "review_not_started": "La hoja de tiempo aún no está en revisión.",
+          "bulk_size": "Elija entre 1 y 500 hojas.",
+          "calendar_not_found": "Calendario no encontrado.",
+          "choose_relationship": "Elija el contrato.",
+          "close_required": "No puede cerrar hojas de tiempo.",
+          "configure_required": "No puede configurar la jornada.",
+          "day_outside_sheet": "El día está fuera de la hoja.",
+          "gate_not_waivable": "Esa condición no se puede dispensar.",
+          "impact_not_found": "Impacto no encontrado o ya resuelto.",
+          "month_required": "Elija un mes.",
+          "no_open_sheet": "No hay una hoja abierta a la que trasladar la diferencia.",
+          "nothing_to_carry": "Nada cambió en las cantidades.",
+          "not_linked": "Su usuario no está vinculado a una persona.",
+          "not_your_statement": "Este registro no es suyo.",
+          "own_sheet": "Nadie revisa su propia hoja.",
+          "period_not_found": "Período no encontrado.",
+          "reason_required": "Indique un motivo.",
+          "reopen_required": "No puede reabrir hojas de tiempo.",
+          "sheet_not_closed": "La hoja no está cerrada.",
+          "sheet_not_found": "Hoja de tiempo no encontrada.",
+          "sheet_not_open": "La hoja no está abierta.",
+          "statement_not_issued": "El registro aún no se ha emitido.",
+          "start_day_out_of_range": "El primer día está entre 1 y 28.",
+          "review_days_out_of_range": "Entre 0 y 31 días para revisar.",
+          "closing_days_out_of_range": "Cerrar no antes de la revisión, en 45 días como máximo.",
+          "text_too_long": "El texto es demasiado largo."
+        }
+      }
+    }
+  }
+}

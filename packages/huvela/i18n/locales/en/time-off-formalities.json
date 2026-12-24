@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "time_off": {
+      "formalities": {
+        "title": "Formalities",
+        "restricted": "A step",
+        "no_deadline": "No deadline",
+        "due_on": "Due {date}",
+        "filter": "Show",
+        "summary": "{overdue} overdue, {dueSoon} due soon",
+        "record_locally": "Record as done",
+        "waive": "Waive",
+        "filters": {
+          "open": "To do",
+          "overdue": "Overdue",
+          "due_soon": "Due soon"
+        },
+        "columns": {
+          "step": "Step",
+          "due": "Due",
+          "timing": "When"
+        },
+        "timings": {
+          "no_deadline": "No deadline",
+          "upcoming": "Upcoming",
+          "due_soon": "Due soon",
+          "overdue": "Overdue",
+          "closed": "Closed"
+        },
+        "states": {
+          "open": "Open",
+          "done": "Done",
+          "waived": "Waived",
+          "not_applicable": "Not applicable",
+          "needs_rework": "Needs rework"
+        },
+        "responsible": {
+          "hr": "HR",
+          "payroll": "Payroll",
+          "obligations": "Statutory filings",
+          "occupational_health": "Occupational health",
+          "worker": "The person",
+          "manager": "The manager"
+        },
+        "completion": {
+          "authoritative": "Done in Huvela",
+          "recorded_locally": "Recorded outside Huvela"
+        },
+        "empty": {
+          "title": "No formalities",
+          "description": "The steps this absence requires appear here, with their deadlines."
+        },
+        "worklist_empty": {
+          "title": "Nothing to do",
+          "description": "Steps that absences require and are still open appear here, overdue first."
+        },
+        "codes": {
+          "certificate_received": "Medical certificate received",
+          "accident_report": "Work accident report (CAT)",
+          "benefit_request": "Social security benefit request",
+          "benefit_decision": "Social security decision",
+          "parental_evidence": "Evidence of the event",
+          "vacation_notice": "Vacation notice (aviso de férias)",
+          "vacation_payment": "Vacation payment",
+          "vacation_receipt": "Vacation receipt",
+          "suspension_notice": "Written suspension notice",
+          "return_exam": "Return-to-work exam",
+          "leave_filing": "Leave filing (eSocial S-2230)",
+          "collective_authority_notice": "Notice to the labour authority",
+          "collective_union_notice": "Notice to the unions",
+          "collective_posting": "Notice posted at the workplace"
+        },
+        "due_rules": {
+          "none": "No legal deadline",
+          "start": "Counted from the first day",
+          "end": "Counted from the last day",
+          "return": "Counted from the return",
+          "benefit_from": "Counted from the 16th day",
+          "recorded": "Counted from the record"
+        },
+        "agenda": {
+          "family": "Absence formalities"
+        },
+        "ports": {
+          "formalities": "Absence formalities"
+        },
+        "purposes": {
+          "formalities": "Track the steps the law requires after an absence"
+        },
+        "form": {
+          "complete_title": "Record as done: {step}",
+          "waive_title": "Waive: {step}",
+          "complete_intro": "Record a step done outside Huvela. Give a reference or a file as evidence; it shows as recorded outside Huvela.",
+          "waive_intro": "Waive a step that does not apply, with the reason.",
+          "reference": "Reference",
+          "reference_help": "A protocol, a receipt number, the name of who did it.",
+          "file": "Evidence file",
+          "note": "Note",
+          "reason": "Reason",
+          "complete": "Record as done",
+          "waive": "Waive"
+        },
+        "errors": {
+          "manage_required": "You cannot change this step.",
+          "not_open": "This step is no longer open.",
+          "evidence_required": "Give a reference or a file as evidence.",
+          "reason_required": "Give a reason.",
+          "no_completer": "No area in Huvela completes this step."
+        }
+      }
+    }
+  }
+}

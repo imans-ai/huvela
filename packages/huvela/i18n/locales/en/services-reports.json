@@ -1,0 +1,22 @@
+{
+  "huvela": { "services": {
+    "reports": {
+      "title": "Service desk reports",
+      "intro": "Compare requests by the date they were submitted (UTC). The backlog shows requests still open today. Confidential services are excluded.",
+      "measure": "Measure", "group": "Group by", "from": "From", "to": "Through", "apply": "Show results", "empty": "No requests in this period", "suppressed": "Not shown: fewer than five observations in a group or outcome", "p90": "90th percentile: {value}",
+      "measures": { "volume": "Request volume", "backlog": "Backlog", "backlogAge": "Median backlog age (days)", "firstAnswer": "Median time to first answer (business days)", "timeToResolve": "Median time to resolve (business days)", "firstAnswerOnTime": "First answers on time", "resolutionOnTime": "Resolutions on time", "reopenRate": "Requests reopened", "resolutionCodes": "Resolution outcomes", "ratings": "Satisfaction" },
+      "dimensions": { "service": "Service", "category": "Category", "desk": "Desk", "origin": "Request origin", "legalEntity": "Legal entity" },
+      "groups": { "portal": "Portal", "counter": "Counter", "phone": "Phone", "paper": "Paper", "manager": "Manager", "kiosk": "Kiosk", "my_data": "My data", "time_off": "Time off", "pay": "Pay", "documents": "Documents", "equipment": "Equipment", "learning": "Learning", "health_safety": "Health and safety", "team": "Team", "other": "Other" },
+      "codes": { "answered": "Answered", "done": "Completed", "declined": "Declined", "referred": "Referred", "duplicate": "Duplicate" },
+      "misses": { "title": "Searches without results", "intro": "Catalogue searches in the last 90 days. A term only appears after at least three searches without results.", "empty": "No search terms to show" }
+    },
+    "desk": { "errors": { "report_period": "Choose a valid date range of at most one year." } },
+    "accessibility": {
+      "title": "Accessibility statement", "target": "Huvela aims for WCAG 2.2 Level AA. ABNT NBR 17225:2025 and EN 301 549 are reference standards. We do not claim certification or full conformance.",
+      "checks": { "title": "What we check", "body": "Our release checklist covers keyboard navigation, visible focus, desktop and phone screen readers, contrast, 320 px reflow, 200% zoom, and recovering from errors. Design lint checks some interface rules, but cannot replace these checks." },
+      "automated": { "title": "Automated checks", "body": "We plan to check selected pages at phone and desktop widths with fictional data when a browser job is available in CI. The automated accessibility check is not running today." },
+      "gaps": { "title": "Known gaps", "body": "Some App Shell controls have 32 px targets and do not meet our 44 × 44 px product target for worker-facing screens. The checks above are not evidence that every page works with every assistive technology." },
+      "contact": { "title": "Report an accessibility barrier", "body": "Use Talk to HR or contact your HR desk directly if you cannot use the portal. Tell us the page and what you were trying to do. Do not include sensitive information.", "link": "Open Services and help" }
+    }
+  } }
+}

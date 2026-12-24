@@ -1,0 +1,109 @@
+{
+  "huvela": {
+    "pay": {
+      "elements": {
+        "add": "Incluir rubrica",
+        "add_starter": "Incluir o conjunto inicial",
+        "calculation_kinds": {
+          "fixed_amount": "Valor fixo",
+          "quantity_times_unit": "Quantidade vezes valor unitário",
+          "rate_of_base": "Percentual do salário-base",
+          "table_lookup": "Valor de tabela"
+        },
+        "change_channels": {
+          "command": "Alterada pela folha (operacional)",
+          "movement": "Alterada por movimentação (contratual)"
+        },
+        "classification": {
+          "approved": "Aprovada",
+          "missing": "Sem classificação",
+          "not_applicable": "Somente registro",
+          "proposed": "Proposta",
+          "refused": "Recusada"
+        },
+        "code": "Código: {code}",
+        "description": "Os proventos, descontos e linhas informativas da organização e a classificação de cada um por empresa. Uma folha com rubrica sem classificação aprovada não pode ser aprovada onde o país exige.",
+        "empty_description": "Escolha uma empresa e inclua o conjunto inicial, ou inclua suas próprias rubricas.",
+        "empty_title": "Nenhuma rubrica ainda",
+        "errors": {
+          "calculation_kinds": "Escolha cálculos da lista.",
+          "calculation_not_allowed": "Esta rubrica não permite esse cálculo.",
+          "change_channel": "Escolha quem altera.",
+          "classification_approved": "Uma versão aprovada nunca é reescrita; proponha uma a partir de competência posterior.",
+          "classification_not_applicable": "O país desta empresa registra rubricas sem classificação.",
+          "classification_not_proposed": "Só uma classificação proposta pode ser enviada.",
+          "code": "Use letras minúsculas, dígitos e sublinhado (2 a 49).",
+          "code_taken": "Outra rubrica já tem este código.",
+          "fixed_pay_earning": "Só um provento conta como remuneração fixa.",
+          "input_unit": "Escolha a unidade.",
+          "kind": "Escolha a natureza.",
+          "kind_fixed": "A natureza nunca muda; inclua uma nova rubrica.",
+          "movement_earning": "Só um provento é alterado por movimentação.",
+          "name": "Um nome tem no máximo 120 caracteres.",
+          "name_required": "Dê um nome à rubrica.",
+          "operand": "Um valor do cálculo não é um número válido.",
+          "recurrence": "Escolha a recorrência.",
+          "valid_from_period_start": "Uma classificação começa no primeiro dia de uma competência.",
+          "dataset_unavailable": "A tabela usada para conferir esta classificação ({dataset}) não cobre essa data."
+        },
+        "form": {
+          "calculation_kinds": "Cálculos permitidos",
+          "calculation_kinds_help": "O Huvela só calcula uma linha a partir de um fato contratual ou parâmetro fixo.",
+          "change_channel": "Quem altera uma linha recorrente",
+          "code": "Código",
+          "code_help": "Letras minúsculas, dígitos e sublinhado; nunca muda.",
+          "fixed_pay": "Conta como remuneração fixa",
+          "input_unit": "Insumos informados em",
+          "intro": "Um novo significado econômico é uma nova rubrica; a classificação é proposta depois, por empresa.",
+          "kind": "Natureza",
+          "name": "Nome",
+          "recurrence": "Recorrência",
+          "submit": "Incluir rubrica",
+          "title": "Incluir uma rubrica"
+        },
+        "input_units": {
+          "amount": "Valor",
+          "days": "Dias",
+          "hours": "Horas",
+          "rate": "Percentual",
+          "units": "Unidades"
+        },
+        "kinds": {
+          "deduction": "Desconto",
+          "earning": "Provento",
+          "employer_charge": "Encargo do empregador",
+          "informative": "Informativa"
+        },
+        "legal_entity": "Classificação para a empresa",
+        "needs_specialist": "Para um especialista preencher: {fields}",
+        "ports": {
+          "elements": "Classificação de rubricas"
+        },
+        "recurrences": {
+          "both": "Ambos",
+          "one_off": "Eventual",
+          "recurring": "Recorrente"
+        },
+        "request_type": "Classificação de rubrica",
+        "stages": {
+          "classify": "Aprovador da folha"
+        },
+        "starter": {
+          "advance_recovery": "Desconto de adiantamento",
+          "base_salary": "Salário-base",
+          "bonus": "Gratificação",
+          "commission": "Comissão",
+          "expense_reimbursement": "Reembolso de despesas",
+          "other_deduction": "Outro desconto",
+          "other_earning": "Outro provento",
+          "overtime": "Horas extras",
+          "salary_advance": "Adiantamento salarial",
+          "unpaid_absence": "Faltas não remuneradas"
+        },
+        "submit_classification": "Enviar para aprovação",
+        "title": "Rubricas",
+        "validate_with_processor": "As classificações iniciais são só propostas: valide-as com quem processa a sua folha."
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "huvela": {
+    "goals": {
+      "settings": { "defaults": "Valores predeterminados para ciclos nuevos", "defaultsDescription": "Los cambios se aplican solo a ciclos nuevos. El mínimo de personas se aplica a las estadísticas y al mapa de objetivos.", "editDefaults": "Editar valores predeterminados", "minimumGroupSize": "Tamaño mínimo del grupo", "minimumDescription": "Se ocultan los grupos más pequeños para proteger la privacidad.", "approval": "Aprobación del plan", "updateCadence": "Frecuencia de actualización", "secondAssessment": "Evaluación de la jefatura", "personGoalVisibility": "Visibilidad predeterminada de objetivos personales", "lateGoals": "Objetivos añadidos después de la planificación", "goalWeights": "Usar ponderaciones", "notifyManagerOfStale": "Avisar a la jefatura sobre objetivos desactualizados", "managerDeclaresStatus": "La jefatura puede declarar el estado en nombre de otra persona", "graceDays": "Margen de actualización (días)", "save": "Guardar", "templates": "Plantillas de objetivos", "templatesDescription": "Objetivos reutilizables y resultados clave sin valores de llegada.", "newTemplate": "Nueva plantilla", "noTemplates": "Todavía no hay plantillas", "templateVersion": "Versión {version}", "editTemplate": "Editar plantilla", "title": "Título", "description": "Descripción", "ambition": "Ambición", "keyResult": "Resultado clave {number}", "removeResult": "Quitar el resultado clave {number}", "addResult": "Añadir resultado clave", "values": { "none": "Ninguna", "on_activation": "Al activar", "on_activation_and_change": "Al activar y al modificar", "weekly": "Semanal", "biweekly": "Cada dos semanas", "monthly": "Mensual", "required": "Obligatoria", "optional": "Opcional", "restricted": "Restringida", "organization": "Organización", "allow": "Permitir", "steward_only": "Solo responsable del programa", "on": "Activo", "off": "Inactivo", "committed": "Comprometida", "aspirational": "Aspiracional" } },
+      "analytics": {
+        "label": "Estadísticas del programa de objetivos",
+        "rule": "La adopción, la cobertura de actualizaciones y los objetivos desactualizados siguen los grupos fijos y las reglas de supresión del programa de Objetivos.",
+        "scope": "Las estadísticas del programa de objetivos no están disponibles por establecimiento."
+      },
+      "permissions": {
+        "use": "Usar objetivos: los propios, los del equipo y los compartidos",
+        "manage": "Gestionar ciclos de objetivos y listas de trabajo",
+        "indicators": "Mantener indicadores y sus lecturas",
+        "export": "Exportar objetivos",
+        "configure": "Configurar los ajustes y plantillas de objetivos",
+        "reopen": "Reabrir un resultado de objetivo sellado",
+        "confidential": "Leer objetivos confidenciales"
+      },
+      "nav": {
+        "my_goals": "Mis objetivos",
+        "my_goals_description": "Mis planes por ciclo, actualizaciones pendientes y objetivos que esperan mi conformidad.",
+        "team_goals": "Objetivos del equipo",
+        "team_goals_description": "Lo que debo a cada colaborador y lo que requiere atención.",
+        "group": "Objetivos",
+        "goals": "Objetivos de la empresa y de las unidades",
+        "goals_description": "Los objetivos de un ciclo, con lo que requiere atención.",
+        "tree": "Árbol de objetivos",
+        "tree_description": "Cómo se conectan los objetivos de un ciclo.",
+        "map": "Mapa de objetivos",
+        "map_description": "Los objetivos de un ciclo en una página.",
+        "indicators": "Indicadores",
+        "indicators_description": "Indicadores y sus series.",
+        "rituals": "Rituales",
+        "rituals_description": "Revisiones de objetivos hechas con un equipo.",
+        "cycles": "Ciclos de objetivos",
+        "cycles_description": "Ciclos, sus fases, adopción y la lista previa al cierre.",
+        "settings": "Objetivos",
+        "settings_description": "Ajustes predeterminados de los ciclos, plantillas y el tamaño mínimo de grupo."
+      },
+      "breadcrumbs": {
+        "goal": "Objetivo",
+        "indicator": "Indicador",
+        "ritual": "Ritual",
+        "cycle": "Ciclo de objetivos"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. Los objetivos aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

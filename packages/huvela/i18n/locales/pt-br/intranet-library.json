@@ -1,0 +1,16 @@
+{
+  "huvela": { "intranetLibrary": {
+    "items": "Itens da biblioteca", "articles": "Artigos", "folders": "Pastas", "folder": "Pasta", "count": "{count} item | {count} itens",
+    "empty": "Nada para mostrar", "empty_description": "O conteúdo publicado para você aparece aqui.",
+    "title": "Título", "summary": "Resumo", "kind": "Tipo de item", "entity": "ID da entidade legal", "steward": "ID da pessoa responsável", "unit": "ID da unidade responsável", "review_by": "Revisar até", "url": "Endereço HTTPS", "policy": "ID do documento de política", "audience": "Definir um público mais restrito",
+    "new_folder": "Nova pasta", "save_folder": "Editar pasta", "new_item": "Novo item", "edit_draft": "Editar rascunho", "save": "Salvar", "publish": "Publicar rascunho", "move": "Mover para pasta", "archive": "Arquivar item", "archive_description": "Quem lê não verá mais este item nem poderá solicitar o arquivo.",
+    "open_link": "Abrir link externo", "download": "Baixar arquivo", "change_note": "O que mudou?", "version": "Versão {number}", "history": "Versões publicadas",
+    "states": { "draft": "Rascunho", "published": "Publicado", "archived": "Arquivado" },
+    "kinds": { "document": "Arquivo", "link": "Link externo", "policy_reference": "Documento de política" },
+    "acceptance": { "pending": "Aceite pendente", "accepted": "Aceito", "not_required": "Aceite não exigido" },
+    "search": { "publications": "Publicações", "spaces": "Espaços", "events": "Eventos", "library_items": "Itens da biblioteca", "articles": "Artigos" },
+    "tasks": { "review": "Revisar item da biblioteca", "reassign": "Atribuir novo responsável ao item" },
+    "privacy": "Gestão e compartilhamento do conteúdo da biblioteca com o público das entidades legais da organização.",
+    "errors": { "invalid_text": "Informe um título dentro do limite de caracteres.", "invalid_parent": "Escolha uma pasta existente fora deste ramo.", "invalid_position": "Escolha uma posição válida.", "invalid_variants": "Informe um título e um resumo válidos para cada idioma.", "invalid_link": "Informe um link HTTPS válido.", "item_details_required": "Preencha os dados deste tipo de item.", "cannot_edit": "Você não pode editar este item.", "archived": "Este item está arquivado.", "invalid_steward": "Escolha uma pessoa ativa ou uma unidade com liderança ativa na entidade legal.", "file_required": "Adicione um arquivo.", "invalid_policy": "Escolha um documento de política publicado nesta entidade legal.", "no_draft": "Não há rascunho para publicar.", "change_note_required": "Descreva as mudanças antes de publicar uma nova versão." }
+  } }
+}

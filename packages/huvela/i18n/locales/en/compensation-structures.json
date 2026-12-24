@@ -1,0 +1,579 @@
+{
+  "huvela": {
+    "compensation": {
+      "ports": {
+        "pay_basis": "Pay basis and monthly divisor"
+      },
+      "overview": {
+        "no_ranges": {
+          "title": "Ranges are not set up",
+          "description": "Reviews, floors, variable pay and cost still work. Add grades, map Jobs to them and publish a pay structure to compare pay with ranges."
+        },
+        "pay_unsupported": {
+          "title": "Pay is not recorded here yet",
+          "description": "Base pay comes from payroll. Until it is recorded in Huvela, positions in the range and worklists cannot be computed."
+        },
+        "setup": {
+          "title": "Job architecture and pay guidance",
+          "description": "Every step is optional; range features appear once grades, mappings and a structure exist."
+        },
+        "steps": {
+          "families": "No job families | 1 job family | {count} job families",
+          "levels": "No job levels | 1 job level | {count} job levels",
+          "grades": "No pay grades | 1 pay grade | {count} pay grades",
+          "mappings": "{mapped} of {jobs} Jobs mapped to a grade",
+          "structures": "No structure in force | 1 structure in force | {count} structures in force"
+        }
+      },
+      "structures": {
+        "privacy": {
+          "history": "History of grade mappings and pay structures",
+          "placement": "Pay Placement of each employment relationship (Step and exceptional grade)",
+          "off_cycle": "Off-cycle pay change proposals, their justification and review"
+        },
+        "form": {
+          "create": "Create",
+          "save": "Save"
+        },
+        "fields": {
+          "code": "Code",
+          "name": "Name",
+          "active_from": "Active from",
+          "active_until": "No longer active from",
+          "optional": "Optional",
+          "status": "Status",
+          "reason": "Reason"
+        },
+        "active": "Active",
+        "inactive": "Inactive",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "open": "Open",
+        "open_named": "Open {name}",
+        "code_line": "Code: {code}",
+        "not_set": "Not set",
+        "as_of": "As of",
+        "range": {
+          "aria": "Range from {min} to {max}, midpoint {midpoint}"
+        },
+        "ranges": {
+          "title": "Ranges",
+          "none_on": "No version is in force on {date}.",
+          "grade": "Grade",
+          "min": "Minimum",
+          "midpoint": "Midpoint",
+          "max": "Maximum",
+          "steps": "Steps",
+          "steps_placeholder": "One per line: S1=2500.00",
+          "add": "Add a range",
+          "remove": "Remove the range"
+        },
+        "bases": {
+          "monthly": "Monthly",
+          "hourly": "Hourly",
+          "annual": "Annual"
+        },
+        "measures": {
+          "base_only": "Base pay only",
+          "base_plus_fixed": "Base pay and fixed elements"
+        },
+        "enforcements": {
+          "exact": "Pay equals the Step",
+          "envelope": "Pay within the range, Step as landing point"
+        },
+        "kinds": {
+          "employee": "Employees",
+          "intern": "Interns",
+          "officer": "Officers"
+        },
+        "audiences": {
+          "title": "Who sees the ranges of {name}",
+          "intro": "Compensation specialists always see them. Add whoever else should.",
+          "legend": "Audiences",
+          "edit": "Who sees the ranges",
+          "specialists": "Compensation specialists",
+          "specialists_help": "Always.",
+          "managers_for_reports": "Line managers, for their reports",
+          "managers_for_reports_help": "A manager sees the range of each direct report, not their pay.",
+          "own_range": "Each person, their own range",
+          "own_range_help": "Shown on My pay. Proposed for entities in the European Union.",
+          "candidates": "Candidates, in an offer",
+          "candidates_help": "The range of the offered Job, for recruiting.",
+          "everyone": "Everyone",
+          "everyone_help": "Every employee may see every range of this structure."
+        },
+        "versions": {
+          "change": "Change",
+          "change_help": "Reality changed from this date.",
+          "correction": "Correction",
+          "correction_help": "What was recorded was wrong; replaces it.",
+          "kind": "Kind of change",
+          "valid_from": "Takes effect on",
+          "title": "Versions",
+          "description": "Published versions are never edited; a correction replaces one with a reason.",
+          "between": "From {from} to {to}",
+          "since": "Since {from}",
+          "scheduled": "Scheduled",
+          "grade_count": "No ranges | 1 range | {count} ranges"
+        },
+        "grades": {
+          "title": "Pay grades",
+          "description": "Grades group Jobs of similar worth; ranges attach to grades inside a structure.",
+          "new": "New grade",
+          "create_title": "New pay grade",
+          "edit_title": "Edit {name}",
+          "intro": "A grade is the same across the Organization. Its order puts grades from lowest to highest.",
+          "sort": "Order",
+          "sort_help": "Lowest first; unique.",
+          "jobs": "Jobs",
+          "job_count": "No jobs | 1 job | {count} jobs",
+          "empty": {
+            "title": "No pay grades yet",
+            "description": "Create grades, or use a shortcut below to make one grade per level or per Job."
+          }
+        },
+        "mappings": {
+          "title": "Jobs and their grades",
+          "description": "A Job with no grade has no range. A row for one Legal Entity wins over the Organization row there.",
+          "job": "Job",
+          "level": "Level",
+          "whole_organization": "Whole organisation",
+          "by_entity": "By legal entity",
+          "legal_entity": "Applies to",
+          "grade": "Grade",
+          "no_grade": "No grade",
+          "unmapped": "Not mapped",
+          "entity_count": "No entity rows | 1 entity row | {count} entity rows",
+          "map": "Map",
+          "map_named": "Map {job}",
+          "form_title": "Grade of {job}",
+          "intro": "Changing a mapping changes comparisons and worklists from that date, never anyone's pay.",
+          "evidence": "Job evaluation",
+          "method": "Method",
+          "methods": {
+            "none": "Not evaluated",
+            "ranking": "Ranking",
+            "classification": "Classification",
+            "point_factor": "Point factor",
+            "market_pricing": "Market pricing"
+          },
+          "result": "Result",
+          "result_help": "Points or class, as the method gives it.",
+          "evaluated_on": "Evaluated on",
+          "note": "Note",
+          "shortcut_per_level": "One grade per level",
+          "shortcut_per_job": "One grade per Job",
+          "empty": {
+            "title": "No Jobs yet",
+            "description": "Jobs are created under Structure › Jobs."
+          }
+        },
+        "pay_plans": {
+          "title": "Pay plans",
+          "description": "The record of a job-and-salary plan your Organization adopted. It is evidence, never a shield for a difference in pay.",
+          "new": "Record a pay plan",
+          "create_title": "New pay plan record",
+          "edit_title": "Edit {name}",
+          "intro": "Record how the plan was adopted, what it covers and how people are promoted.",
+          "instrument": "Adopted by",
+          "instruments": {
+            "internal_rule": "Internal rule",
+            "collective_agreement": "Collective agreement clause"
+          },
+          "clause": "Agreement clause",
+          "clause_help": "The clause of the collective agreement that adopts the plan.",
+          "adopted_on": "Adopted on",
+          "adopted_line": "adopted on {date}",
+          "promotion_criteria": "Promotion criteria",
+          "criteria": {
+            "merit": "Merit",
+            "seniority": "Seniority",
+            "both": "Merit and seniority",
+            "either": "Merit or seniority"
+          },
+          "structures": "Structures covered",
+          "visible": "Employees may read it",
+          "visible_help": "Shown on My pay to the people it covers.",
+          "visible_badge": "Visible to employees",
+          "note": "Note",
+          "evidence_note": "Evidence of a plan; it does not by itself settle any equal-pay question.",
+          "empty": {
+            "title": "No pay plan recorded",
+            "description": "Record your job-and-salary plan here if you have one. It is optional."
+          }
+        },
+        "structures": {
+          "new": "New structure",
+          "create_title": "New pay structure",
+          "edit_title": "Edit {name}",
+          "intro": "A structure holds the ranges of one currency for a scope. Where two could apply, the more specific one wins.",
+          "currency": "Currency",
+          "currency_help": "Fixed once the structure exists.",
+          "scope": "Scope",
+          "legal_entities": "Legal entities",
+          "establishments": "Establishments",
+          "work_locations": "Work locations",
+          "any_when_empty": "Leave empty for all.",
+          "kinds": "Who it covers",
+          "kinds_help": "Employees when empty. Contractors and external workers never get a range.",
+          "basis_section": "Basis",
+          "basis": "Pay basis",
+          "weekly_hours": "Full-time weekly hours",
+          "monthly_divisor": "Monthly divisor",
+          "monthly_divisor_help": "Hours in a month. Left empty, the country pack proposes one where it can.",
+          "payments_per_year": "Payments a year",
+          "payments_per_year_help": "Left empty, the country pack's number.",
+          "measure": "Compare pay as",
+          "measure_help": "What is compared with the range, at full-time equivalent.",
+          "step_enforcement": "Steps",
+          "step_enforcement_help": "Only matters for ranges with Steps.",
+          "show_retired": "Show retired",
+          "version": "Version in force",
+          "audiences": "Who sees the ranges",
+          "in_force_since": "Since {date}, no ranges | Since {date}, 1 range | Since {date}, {count} ranges",
+          "no_version": "No version in force",
+          "next_from": "Next version from {date}",
+          "retire": "Retire",
+          "empty": {
+            "title": "No pay structures yet",
+            "description": "A structure holds the salary ranges of a currency for a place and kind of work. Reviews, floors and cost work without one."
+          },
+          "not_found": {
+            "title": "Structure not found",
+            "description": "It may have been removed, or the link is wrong."
+          },
+          "retire_confirm": {
+            "title": "Retire {name}?",
+            "description": "From today the structure applies to nobody. Its versions stay as history."
+          }
+        },
+        "drafts": {
+          "new": "New draft",
+          "new_title": "New draft of {name}",
+          "new_intro": "A draft is a scenario: nothing applies until it is published.",
+          "mode": "Start from",
+          "mode_copy": "The version in force",
+          "mode_copy_help": "A copy of the ranges in force on the draft's date.",
+          "mode_derive": "Another structure × a factor",
+          "mode_derive_help": "The values are copied, so later changes to the source do not move them.",
+          "valid_from": "Takes effect on",
+          "valid_from_help": "The date the version starts when published.",
+          "choose_source": "Choose a structure",
+          "source": "Source structure",
+          "source_on": "Version on",
+          "factor": "Factor",
+          "factor_help": "For example 0.88 for 12% lower.",
+          "title": "Open drafts",
+          "empty": {
+            "title": "No open drafts",
+            "description": "Start a draft to revise the ranges."
+          },
+          "takes_effect": "Would take effect on {date}",
+          "not_found": {
+            "title": "Draft not found",
+            "description": "It may have been discarded, or the link is wrong."
+          },
+          "header": "{structure} · from {date}",
+          "save": "Save draft",
+          "simulate": "Simulate",
+          "publish": "Publish",
+          "discard": "Discard",
+          "closed_published": "This draft was published.",
+          "closed_discarded": "This draft was discarded.",
+          "publish_note": "Publishing changes nobody's pay. It changes comparisons and worklists from its date.",
+          "settings": "Draft",
+          "ranges_help": "Minimum, midpoint and maximum per grade; Steps are optional, the first equal to the minimum and the last to the maximum.",
+          "choose_grade": "Choose a grade",
+          "uplift_title": "Raise every range",
+          "uplift_help": "By a percentage, with a different one per grade if you need; values are rounded once at the end.",
+          "percent": "Percentage",
+          "places": "Rounding",
+          "places_cents": "To cents",
+          "places_units": "To whole units",
+          "multiple": "Round to a multiple of",
+          "apply_uplift": "Apply",
+          "overrides": "Different percentage per grade",
+          "comparison": "Compared with the version in force before",
+          "delta": "Minimum {min} · midpoint {midpoint} · maximum {max}",
+          "change_changed": "Changed",
+          "change_unchanged": "Unchanged",
+          "change_added": "New range",
+          "change_removed": "Range removed",
+          "minimum_falls": "Minimum falls",
+          "discard_confirm": {
+            "title": "Discard {name}?",
+            "description": "The draft is kept as history and can no longer be published."
+          }
+        },
+        "simulation": {
+          "title": "Impact simulation",
+          "unsupported": "Pay is not recorded in Huvela yet: the people this structure would apply to are counted, but nobody could be compared with the ranges.",
+          "no_establishment": "No establishment",
+          "people": "No people | 1 person | {count} people",
+          "below": "none below the minimum | 1 below the minimum | {count} below the minimum",
+          "above": "none above the maximum | 1 above the maximum | {count} above the maximum",
+          "missing": "no missing data | 1 without a grade, a range or pay | {count} without a grade, a range or pay",
+          "cost": "{monthly} a month to bring everyone to the minimum ({annual} a year)"
+        },
+        "errors": {
+          "required": "Fill this in.",
+          "code_format": "Letters, digits, dot, hyphen and underscore only, up to 32.",
+          "active_dates": "The end must be after the start.",
+          "grade_sort": "The order is a whole number from 1 to 999.",
+          "duplicate_grade_code": "Another grade already uses the code {code}.",
+          "duplicate_grade_sort": "Another grade already has this order.",
+          "grade_in_use": "1 Job is still mapped to this grade on that day. | {count} Jobs are still mapped to this grade on that day.",
+          "grade_unknown": "This grade does not exist.",
+          "grade_inactive": "This grade is not active on {on}.",
+          "evaluation_method": "Choose a method.",
+          "reason_required": "A correction needs a reason.",
+          "instrument_unknown": "Choose how the plan was adopted.",
+          "criteria_unknown": "Choose the promotion criteria.",
+          "clause_required": "Name the agreement clause.",
+          "structure_unknown": "One of the structures does not exist.",
+          "scope_needs_legal_entity": "Choose at least one legal entity.",
+          "scope_kind": "Contractors and external workers never get a range.",
+          "scope_currency": "{entity} pays in {currency}: a structure has one currency.",
+          "scope_establishment_entity": "An establishment belongs to another legal entity.",
+          "scope_work_location_establishment": "A work location belongs to another establishment.",
+          "amount_positive": "An amount above zero.",
+          "currency_unknown": "Not a currency code.",
+          "currency_immutable": "The currency of a structure never changes.",
+          "basis_unknown": "Choose a pay basis.",
+          "measure_unknown": "Choose how pay is compared.",
+          "step_enforcement_unknown": "Choose how Steps apply.",
+          "divisor_required": "An hourly structure needs the monthly divisor.",
+          "payments_per_year": "Payments a year: 1 to 16.",
+          "duplicate_structure_code": "Another structure already uses the code {code}.",
+          "scope_ambiguous": "This scope overlaps \"{other}\" and neither contains the other: someone would have two ranges.",
+          "audience_unknown": "Unknown audience.",
+          "structure_retired": "This structure is retired.",
+          "draft_closed": "This draft was already published or discarded.",
+          "draft_structure": "This draft belongs to another structure.",
+          "rounding_places": "Round to 0 to 4 places.",
+          "rounding_multiple": "The multiple is an amount above zero.",
+          "percent_format": "A percentage such as 4.5.",
+          "derive_currency": "The source structure has another currency.",
+          "factor_format": "A factor above zero, such as 0.88.",
+          "source_has_no_version": "The source structure has no version on {on}.",
+          "no_version_from": "No version starts on {on}.",
+          "grade_twice": "A grade has two ranges.",
+          "range_order": "The midpoint must be between the minimum and the maximum.",
+          "steps_at_least_two": "A range with Steps has at least two.",
+          "step_code": "A Step code is up to 16 letters or digits.",
+          "step_code_twice": "Two Steps have the same code.",
+          "steps_ascending": "Each Step is higher than the one before.",
+          "first_step_minimum": "The first Step equals the minimum.",
+          "last_step_maximum": "The last Step equals the maximum.",
+          "shortcut_nothing_to_do": "Every Job already has a grade: the shortcut has nothing to do.",
+          "amount_required": "Enter the new base pay as an amount.",
+          "off_cycle_not_draft": "This pay change is no longer a draft.",
+          "off_cycle_other_relationship": "A draft cannot move to another employment relationship.",
+          "justification_required": "Enter a justification.",
+          "justification_long": "The justification is too long (2,000 characters at most).",
+          "off_cycle_not_coverable": "Nobody can approve this pay change: the approval route has no approver for it.",
+          "off_cycle_closed": "This pay change is already decided or withdrawn.",
+          "step_without_range": "No range applies, so there is no Step to choose.",
+          "step_unknown": "Step {step} is not a Step of grade {grade}.",
+          "placement_shape": "The pay placement is not valid.",
+          "step_code_format": "Use letters, digits, dots or dashes for the Step (16 at most).",
+          "override_reason_required": "Say why the person is on an exceptional grade.",
+          "override_reason_long": "The reason is too long (500 characters at most)."
+        },
+        "nav": {
+          "pay_changes": "Off-cycle pay changes",
+          "pay_changes_description": "Pay changes proposed outside a pay review, on their own approval route"
+        },
+        "profiles": {
+          "compensation_specialist": "Compensation specialist"
+        },
+        "placement": {
+          "group": "Pay placement",
+          "intro": "Leave empty to take the grade from the job, with no Step.",
+          "step": "Step",
+          "step_help": "The code of a Step of the range that applies, such as A or 3.",
+          "grade": "Exceptional grade",
+          "grade_help": "Only when the person is paid on another grade than their job’s.",
+          "grade_from_job": "The job’s grade",
+          "reason": "Reason for the exceptional grade"
+        },
+        "review": {
+          "title": "Pay against the range",
+          "hidden": "Pay figures are hidden: your access does not cover pay for this person.",
+          "unavailable": "The pay review could not be read.",
+          "loading": "Reading the range…",
+          "no_value": "No pay to place",
+          "value_step": "{pay}, Step {step}",
+          "position_line": "{pay} · position {position} · compa-ratio {compa}",
+          "bar_label": "Range of grade {grade}",
+          "range": "Range",
+          "range_line": "{grade}, {structure}, {basis}",
+          "grade_overridden": "(exceptional grade)",
+          "before": "Now",
+          "after": "Proposed",
+          "increase": "Increase",
+          "range_changed": "The range changes: the person was on grade {grade}.",
+          "range_new": "No range applied before this change.",
+          "fte_note": "Amounts at full-time equivalent, in the structure’s currency and basis.",
+          "warnings_label": "Pay review warnings",
+          "no_warnings": "Inside the range and the pay policies.",
+          "never_blocks": "These warnings never stop the change; approvers see them.",
+          "status": {
+            "no_range": "No range applies to this proposal.",
+            "no_pay": "No base pay is proposed or recorded.",
+            "pay_unsupported": "Pay is not recorded yet, so there is nothing to place on the range.",
+            "commission_only": "Pay that is only variable has no position in a range.",
+            "not_comparable": "This pay unit cannot be compared with the range."
+          },
+          "warnings": {
+            "below_minimum": "The proposed pay ({currency} {pay} at full time) is below the minimum of grade {grade} ({currency} {min}).",
+            "above_maximum": "The proposed pay ({currency} {pay} at full time) is above the maximum of grade {grade} ({currency} {max}).",
+            "step_not_in_range": "Step {step} is not one of the Steps of grade {grade}.",
+            "step_value_mismatch": "The proposed pay ({currency} {pay}) differs from the value of Step {step} ({currency} {value}).",
+            "pay_not_on_step": "Grade {grade} pays on Steps and the proposed pay ({currency} {pay}) matches none of them.",
+            "hire_above_policy": "The hire lands at {position}% of the range, above the policy limit of {limit}%.",
+            "promotion_increase_below_policy": "The promotion increase of {increase}% is below the policy minimum of {limit}%.",
+            "promotion_increase_above_policy": "The promotion increase of {increase}% is above the policy maximum of {limit}%.",
+            "promotion_below_new_minimum": "The promotion lands below the minimum of the new grade ({currency} {min}); the policy asks for at least the minimum.",
+            "increase_above_threshold": "The increase of {increase}% is above the exception threshold of {limit}%; the budget authority also decides it.",
+            "grade_changed_without_pay": "The grade changes from {before} to {grade} and the proposal does not change base pay."
+          },
+          "no_range": {
+            "not_configured": "No salary range applies.",
+            "no_mapping": "The job has no grade, so no range applies.",
+            "currency_mismatch": "The pay and the range are in different currencies.",
+            "kind_not_covered": "Ranges do not cover this kind of contract."
+          }
+        },
+        "off_cycle": {
+          "request_type": "Off-cycle pay change",
+          "stages": {
+            "specialist": "Compensation specialist",
+            "budget_authority": "Budget authority"
+          },
+          "no_reason": "No reason",
+          "create_title": "Propose a pay change for {name}",
+          "edit_title": "Pay change for {name}",
+          "save_draft": "Save draft",
+          "intro": "A pay change outside a pay review. The draft is checked against the range; send it for approval from the list.",
+          "amount": "New base pay",
+          "amount_help": "The full new amount in the person’s pay unit, not the increase.",
+          "effective_date": "Effective date",
+          "reason": "Reason",
+          "justification": "Justification",
+          "justification_help": "Why this change, for the approvers. Do not record health or other sensitive facts.",
+          "withdraw_title": "Withdraw the pay change for {name}",
+          "withdraw": "Withdraw",
+          "withdraw_intro": "A pending change leaves its approval route; nothing is applied.",
+          "withdraw_reason": "Reason for withdrawing",
+          "filter_open": "Open",
+          "filter_all": "All",
+          "hidden": "Hidden",
+          "no_warnings": "No warnings",
+          "warnings": "No warnings | 1 warning | {count} warnings",
+          "state": "State",
+          "review": "Review",
+          "detail_label": "Pay change for {name}",
+          "states": {
+            "draft": "Draft",
+            "pending": "Awaiting approval",
+            "approved": "Approved and applied",
+            "rejected": "Rejected",
+            "withdrawn": "Withdrawn"
+          },
+          "open_record": "Open the person’s record",
+          "submit": "Send for approval",
+          "empty": {
+            "title": "No off-cycle pay changes",
+            "description": "Propose one from a worklist on the Compensation overview."
+          }
+        },
+        "worklists": {
+          "title": "Pay outside the ranges",
+          "description": "Computed today from recorded pay at full-time equivalent. Only people whose pay you may see are listed.",
+          "below_minimum": {
+            "title": "Below the minimum",
+            "empty": {
+              "title": "Nobody below the minimum",
+              "description": "Everyone you may see is paid at or above their range minimum."
+            }
+          },
+          "outside_range": {
+            "title": "Outside the range",
+            "empty": {
+              "title": "Nobody outside the range",
+              "description": "Everyone you may see is paid inside their range."
+            }
+          },
+          "side": {
+            "below": "below the minimum",
+            "above": "above the maximum"
+          },
+          "person": "Person",
+          "grade": "Grade",
+          "range": "Range",
+          "pay": "Pay at full time",
+          "position": "Position",
+          "gap": "To the minimum",
+          "propose": "Propose a pay change",
+          "propose_named": "Propose a pay change for {name}",
+          "card_line": "{pay} · position {position}, {side}"
+        }
+      },
+      "policies": {
+        "parameters": {
+          "hire_max_range_position": "Highest range position at hire",
+          "promotion_min_increase": "Smallest promotion increase",
+          "promotion_max_increase": "Largest promotion increase without an exception",
+          "promotion_lands_at_range_minimum": "A promotion lands at least at the new minimum",
+          "red_circle_treatment": "Pay above the maximum",
+          "exception_increase_threshold": "Increase that needs the budget authority"
+        },
+        "help": {
+          "hire_max_range_position": "0% is the minimum, 50% the midpoint, 100% the maximum.",
+          "promotion_min_increase": "A promotion below it is flagged, not blocked.",
+          "promotion_max_increase": "Above it the change needs an exception stage.",
+          "promotion_lands_at_range_minimum": "When on, the proposed pay is raised to the new range's minimum.",
+          "red_circle_treatment": "What a review proposes for someone above the maximum.",
+          "exception_increase_threshold": "An off-cycle change above it adds the budget authority to the route."
+        },
+        "not_set": "Not set: not applied",
+        "yes": "Yes",
+        "no": "No",
+        "red_circle": {
+          "allow": "Increases allowed",
+          "freeze": "Frozen until the range catches up",
+          "lump_sum": "Paid as a lump sum"
+        },
+        "where_set": "These values are Company Policies set per legal entity in Settings › Policies, where their history and source are kept. A collective agreement clause can also set them.",
+        "open_settings": "Open policies",
+        "since": "since {date}"
+      },
+      "me": {
+        "range_line": "Grade {grade} · {structure}",
+        "not_shared": "Your Organization does not share salary ranges with employees.",
+        "no_range": {
+          "not_configured": "No salary range applies to you.",
+          "no_mapping": "Your Job has no grade, so no range applies.",
+          "currency_mismatch": "Your pay and the range are in different currencies.",
+          "kind_not_covered": "Ranges do not cover your kind of contract."
+        },
+        "empty": {
+          "title": "No current contract",
+          "description": "Your pay appears here while you have a contract with the Organization."
+        },
+        "no_job": "No Job recorded",
+        "title": "My salary range",
+        "description": "The range of your grade, where your Organization shares it with you."
+      },
+      "team": {
+        "nothing": {
+          "title": "Nobody reports to you",
+          "description": "Your reports' ranges appear here when people report to you."
+        },
+        "pay_needs_grant": "Pay is shown to managers only when the Organization grants it.",
+        "pay_not_recorded": "Pay is not recorded in Huvela yet; ranges are shown where your Organization shares them with managers."
+      }
+    }
+  }
+}

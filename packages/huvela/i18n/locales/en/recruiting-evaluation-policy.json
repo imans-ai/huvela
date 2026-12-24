@@ -1,0 +1,39 @@
+{
+  "huvela": { "recruiting": {
+    "publication": {
+      "title": "Publication checklist",
+      "legal_entity": "Legal Entity whose pack applies",
+      "brazil_pending": "Specialist validation of the Brazil checklist is pending. The checks below are interim and do not constitute Brazil-specific guidance.",
+      "job_related": "Every question is relevant to the role and uses job-related evidence.",
+      "necessary_data": "The material asks for only the information needed for this selection.",
+      "confirm": "I checked this version against the items above."
+    },
+    "evaluation_policy": {
+      "title": "Evaluation policy",
+      "right": "Who decides",
+      "right_help": "Changing this policy requires fresh decisions. Earlier decisions remain in the record.",
+      "hiring_manager": "Hiring manager",
+      "lead_recruiter": "Lead recruiter",
+      "both": "Hiring manager and lead recruiter must agree",
+      "save_right": "Save decision policy",
+      "stage": "Stage",
+      "binding_help": "A new round uses the version bound here. Rounds already opened keep their kit and criteria.",
+      "kit_version": "Interview kit version",
+      "criterion": "Selection criterion for this rating",
+      "bind": "Bind kit version"
+    },
+    "openings": { "errors": {
+      "publication_checklist_required": "Confirm the publication checklist before publishing.",
+      "publication_checklist_changed": "The checklist has changed. Review the current checklist and confirm again.",
+      "opening_not_live": "This Opening is no longer active.",
+      "decision_right_invalid": "Choose a valid decision policy."
+    } },
+    "evaluation": { "errors": {
+      "kit_criteria_invalid": "Map each rated question to one Selection Criterion.",
+      "kit_criterion_not_active": "Select a criterion that is active on this Opening.",
+      "kit_checklist_not_for_opening": "Publish this kit with the checklist for the Opening’s Country Pack before binding it.",
+      "stage_kit_not_bound": "Bind an interview kit version to this stage before requesting scorecards.",
+      "opening_not_live": "This Opening is no longer active."
+    } }
+  } }
+}

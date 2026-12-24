@@ -1,0 +1,234 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_external": {
+        "title": "Entidades externas",
+        "description": "Agencias, proveedores de servicios, empresas de contratistas, escuelas y entidades formadoras que participan en un contrato sin ser una de sus empresas.",
+        "roles": {
+          "agency": "Agencia de trabajo",
+          "provider": "Proveedor de servicios",
+          "contractor_company": "Empresa del contratista",
+          "school": "Centro educativo",
+          "training_entity": "Entidad formadora",
+          "training_provider": "Proveedor de formación",
+          "occupational_clinic": "Clínica de salud laboral",
+          "safety_consultancy": "Consultoría de seguridad laboral",
+          "assistance_provider": "Proveedor de asistencia"
+        },
+        "types": {
+          "organization": "Organización",
+          "natural_person": "Persona física"
+        },
+        "parties": {
+          "new": "Nueva entidad externa",
+          "edit": "Editar",
+          "edit_named": "Editar {name}",
+          "archive_named": "Archivar {name}",
+          "restore_named": "Restaurar {name}",
+          "edit_title": "Editar entidad externa",
+          "archive": "Archivar",
+          "restore": "Restaurar",
+          "archived": "Archivada",
+          "search": "Buscar por nombre o identificación fiscal",
+          "role_filter": "Función",
+          "any_role": "Cualquier función",
+          "include_archived": "Mostrar archivadas",
+          "count": "Ninguna entidad externa | Una entidad externa | {count} entidades externas",
+          "empty_title": "Aún no hay entidades externas",
+          "empty_description": "Registre las agencias, proveedores, escuelas y empresas que nombran sus contratos.",
+          "empty_search": "Ninguna entidad externa coincide con la búsqueda.",
+          "saved": "Entidad externa guardada.",
+          "archived_notice": "Entidad externa archivada. Los contratos que la nombran la conservan.",
+          "restored_notice": "Entidad externa restaurada.",
+          "columns": {
+            "name": "Nombre",
+            "type": "Tipo",
+            "roles": "Funciones",
+            "tax_id": "Identificación fiscal",
+            "country": "País",
+            "actions": "Acciones"
+          },
+          "form": {
+            "intro": "Una entidad externa se nombra en las condiciones del contrato: la agencia o el proveedor de un trabajador externo, la empresa de un contratista, la escuela de un becario, la entidad formadora de un aprendiz.",
+            "type": "Tipo",
+            "name": "Nombre",
+            "country": "País",
+            "country_help": "Código de dos letras, como BR o PT. La identificación fiscal se comprueba con las reglas de ese país.",
+            "tax_id_kind": "Tipo de identificación fiscal",
+            "tax_id": "Identificación fiscal",
+            "roles": "Funciones",
+            "roles_help": "Al menos una. No se puede quitar una función en la que se apoya un contrato.",
+            "contact_email": "Correo de contacto",
+            "contact_phone": "Teléfono de contacto",
+            "optional": "Opcional",
+            "submit_new": "Guardar entidad externa",
+            "submit_edit": "Guardar cambios"
+          },
+          "picker": {
+            "placeholder": "Elija una entidad externa",
+            "none": "Ninguna entidad externa con esta función. Regístrela en la página Entidades externas."
+          }
+        },
+        "engagement": {
+          "title": "Partes del contrato",
+          "description": "Quién participa en este contrato además de la empresa.",
+          "external_party": "Entidad externa",
+          "supervisor": "Tutor en el centro educativo",
+          "coordinator": "Responsable del contrato",
+          "coordinator_help": "El contacto dentro de la organización. No es un responsable jerárquico: no aprueba, no tiene equipo ni acceso a registros.",
+          "service": "Descripción del servicio",
+          "none": "No registrado",
+          "guardrails_title": "Cómo se trata este tipo de contrato",
+          "guardrails": "Nunca entra en nómina, no acumula vacaciones, no participa en evaluaciones de desempeño ni en procesos disciplinarios, no dirige a nadie, no recibe número de la serie y no tiene responsable jerárquico: el responsable del contrato es el contacto. Ninguna configuración lo cambia."
+        },
+        "draft": {
+          "open": "Registrar prestación",
+          "title": "Registrar contratista o trabajador externo",
+          "intro": "Un borrador aún no registra nada como hecho. Confírmelo en la pestaña de relaciones para registrar el inicio. No se asigna número de referencia ni responsable jerárquico.",
+          "kind": "Tipo",
+          "kind_help": {
+            "contractor": "Persona contratada directamente o a través de su propia empresa.",
+            "external_worker": "Trabajador de una agencia o un proveedor que presta servicios en la empresa."
+          },
+          "legal_entity": "Empresa contratante",
+          "start": "Inicio de la prestación",
+          "external_party": "Entidad externa",
+          "external_party_help": {
+            "contractor": "La empresa del contratista, cuando se le contrata a través de ella.",
+            "external_worker": "La agencia o el proveedor al que pertenece el trabajador. Obligatoria."
+          },
+          "coordinator": "Responsable del contrato",
+          "coordinator_placeholder": "Busque una persona de esta empresa",
+          "coordinator_none": "Nadie de esta empresa coincide.",
+          "contract_type": "Plazo",
+          "indefinite": "Sin fecha de fin",
+          "fixed_term": "Hasta una fecha",
+          "planned_end": "Último día",
+          "service": "Descripción del servicio",
+          "service_help": "Qué se entrega, tal como lo describe el contrato.",
+          "submit": "Guardar borrador",
+          "saved": "Borrador guardado. Confírmelo en la pestaña de relaciones."
+        },
+        "review": {
+          "title": "Revisión de la naturaleza de la relación",
+          "description": "Una evaluación humana y confidencial de indicios de relación laboral encubierta. Visible solo para quien tiene el permiso; nunca para el responsable del contrato.",
+          "default_questions": "Estas preguntas son un estándar documentado pendiente de validación por un especialista. No son asesoramiento jurídico y nada se concluye a partir de las respuestas: la conclusión es suya.",
+          "open": "Iniciar revisión",
+          "continue": "Continuar la revisión",
+          "save": "Guardar respuestas",
+          "conclude": "Concluir revisión",
+          "saved": "Respuestas guardadas.",
+          "concluded_notice": "Revisión concluida. Ya no se puede cambiar.",
+          "due": "Hay una revisión pendiente.",
+          "not_due": "Próxima revisión el {date}.",
+          "empty_title": "Aún no hay revisiones",
+          "empty_description": "Registre una revisión al inicio de la prestación y siempre que cambie la forma de trabajo.",
+          "indicators": "Ninguna respuesta afirmativa | Una respuesta afirmativa | {count} respuestas afirmativas",
+          "unanswered": "Todas las preguntas respondidas | Una pregunta sin respuesta | {count} preguntas sin respuesta",
+          "reviewer": "Revisor(a): {name}",
+          "reviewed_on": "Revisada el {date}",
+          "history": "Revisiones anteriores ({count})",
+          "note": "Hechos que sustentan la respuesta",
+          "conclusion": "Conclusión",
+          "conclusion_help": "Con sus palabras, incluyendo lo que comprobó.",
+          "outcome": "Resultado",
+          "next_review": "Próxima revisión",
+          "next_review_help": "Por defecto: un año a partir de hoy.",
+          "states": {
+            "open": "Abierta",
+            "concluded": "Concluida"
+          },
+          "answers": {
+            "yes": "Sí",
+            "no": "No",
+            "unknown": "Se desconoce"
+          },
+          "outcomes": {
+            "no_action": "No se requiere acción",
+            "adjust_engagement": "Ajustar la forma de trabajo",
+            "refer_to_specialist": "Derivar a un especialista jurídico",
+            "end_or_reclassify": "Terminar o reclasificar el contrato"
+          },
+          "elements": {
+            "personal_service": "Carácter personal",
+            "continuity": "Continuidad",
+            "pay": "Retribución",
+            "subordination": "Subordinación",
+            "integration": "Integración en la organización"
+          },
+          "questions": {
+            "cannot_be_substituted": "¿Debe hacer el trabajo esta persona, sin que otra pueda sustituirla?",
+            "works_continuously": "¿Trabaja la persona para la empresa de forma continua, y no solo en encargos ocasionales?",
+            "fixed_monthly_pay": "¿El pago es un importe mensual fijo, con independencia de lo entregado?",
+            "paid_for_time_not_deliverables": "¿Se paga a la persona por el tiempo dedicado y no por resultados?",
+            "takes_orders_on_how_and_when": "¿Alguien de la empresa decide cómo y cuándo se hace el trabajo?",
+            "schedule_set_or_controlled": "¿La empresa fija o controla el horario de trabajo?",
+            "reports_to_a_manager": "¿Rinde cuentas la persona a un responsable jerárquico como el equipo?",
+            "same_tasks_as_employees": "¿Hace la persona las mismas tareas que quienes tienen contrato de trabajo?",
+            "core_activity_of_the_entity": "¿Forma parte el trabajo de la actividad principal de la empresa?",
+            "uses_entity_tools_and_identity": "¿Usa la persona herramientas, uniforme, credencial o correo de la empresa como el equipo?",
+            "operational_exclusivity": "¿En la práctica, la persona no puede trabajar para otros?"
+          }
+        },
+        "list": {
+          "reviews_due": "Revisiones de la naturaleza de la relación pendientes",
+          "external_party_filter": "Entidad externa",
+          "any_party": "Cualquier entidad externa"
+        },
+        "privacy": {
+          "classification_review": "Evaluar, de forma confidencial, si contratistas y trabajadores externos presentan indicios de relación laboral encubierta, y registrar la conclusión de quien revisó.",
+          "external_party": "Registrar a las personas físicas que participan en un contrato sin ser una de las empresas, como el tutor de un becario en el centro educativo."
+        },
+        "errors": {
+          "tax_id_format": "Esta identificación fiscal no tiene un formato válido.",
+          "tax_id_check_digits": "Los dígitos de control de esta identificación fiscal no coinciden.",
+          "tax_id_kind_required": "Elija el tipo de identificación fiscal.",
+          "tax_id_kind_unknown": "Este país no usa el tipo de identificación fiscal {kind}.",
+          "tax_id_taken": "Otra entidad externa ya tiene esta identificación fiscal.",
+          "party_type": "Elija organización o persona física.",
+          "party_name": "Indique un nombre de hasta 200 caracteres.",
+          "party_country": "Indique un código de país de dos letras.",
+          "party_roles": "Elija al menos una función.",
+          "contact_email": "Indique un correo válido.",
+          "contact_phone": "Indique un teléfono válido.",
+          "party_exists": "Esta entidad externa ya existe.",
+          "party_archived": "Esta entidad externa está archivada.",
+          "party_not_archived": "Esta entidad externa no está archivada.",
+          "party_type_in_use": "Hay contratos que nombran esta entidad externa, así que su tipo no puede cambiar.",
+          "party_role_in_use": "Hay contratos que dependen de estas funciones: {roles}.",
+          "external_party_required": "Este contrato debe nombrar una entidad externa.",
+          "external_party_required_external_worker": "Un trabajador externo necesita la agencia o el proveedor al que pertenece.",
+          "external_party_unknown": "Esta entidad externa no existe.",
+          "external_party_archived": "Esta entidad externa está archivada y no puede nombrarse en un contrato nuevo.",
+          "external_party_not_organization": "Elija una organización, no una persona física.",
+          "external_party_role_contractor": "Para un contratista, elija una empresa del contratista.",
+          "external_party_role_external_worker": "Para un trabajador externo, elija una agencia de trabajo o un proveedor de servicios.",
+          "external_party_role_intern": "Para un becario, elija un centro educativo o una agencia.",
+          "external_party_role_employee": "Esta entidad externa no tiene una función adecuada.",
+          "external_party_role_officer": "Esta entidad externa no tiene una función adecuada.",
+          "supervisor_not_for_kind": "Solo un becario tiene tutor en el centro educativo.",
+          "supervisor_not_natural_person": "El tutor debe ser una persona física.",
+          "coordinator_required": "Elija el responsable del contrato.",
+          "coordinator_not_for_kind": "Solo los contratistas y los trabajadores externos tienen responsable del contrato.",
+          "coordinator_unknown": "Este responsable del contrato no existe.",
+          "coordinator_self": "Una persona no puede ser responsable de su propio contrato.",
+          "coordinator_other_legal_entity": "El responsable del contrato debe pertenecer a la misma empresa.",
+          "coordinator_kind": "El responsable del contrato debe tener una relación laboral, de prácticas o de cargo.",
+          "coordinator_not_in_force": "La relación del responsable del contrato no está vigente en la fecha de inicio.",
+          "group_refused_for_kind": "Los contratistas y los trabajadores externos no tienen línea jerárquica; registre un responsable del contrato.",
+          "coordinator_no_review": "El responsable del contrato nunca ve la revisión de la naturaleza de la relación que coordina.",
+          "review_about_self": "Una revisión de la naturaleza de la relación nunca se muestra a la propia persona.",
+          "review_only_non_employee": "Las revisiones de la naturaleza de la relación son solo para contratistas y trabajadores externos.",
+          "review_relationship_cancelled": "Este contrato fue cancelado.",
+          "review_answer": "Esta respuesta no es válida.",
+          "review_already_open": "Ya hay una revisión abierta de este contrato.",
+          "review_concluded": "Esta revisión está concluida y no puede cambiar.",
+          "review_unanswered": "Responda todas las preguntas antes de concluir (faltan {count}).",
+          "review_conclusion_required": "Escriba la conclusión.",
+          "review_outcome_required": "Elija el resultado.",
+          "next_review_before_review": "La próxima revisión debe ser posterior a hoy."
+        }
+      }
+    }
+  }
+}

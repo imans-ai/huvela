@@ -1,0 +1,274 @@
+{
+  "huvela": {
+    "agreements": {
+      "nav": {
+        "agreements": "Collective agreements",
+        "agreements_description": "Collective agreements (CCT and ACT), their clauses and where they apply."
+      },
+      "permissions": {
+        "view": "View collective agreements and where they apply",
+        "manage": "Manage collective agreements, their clauses and individual agreements",
+        "confirm": "Confirm where collective agreements apply"
+      },
+      "port": "Collective agreements",
+      "privacy": {
+        "applicability": "Record which collective agreement covers each employment relationship, with the evidence a person relied on, so that rule values can be explained.",
+        "individual": "Keep the values agreed in writing with one person, with the acceptance that proves them."
+      },
+      "sources": {
+        "collective_agreement": "Collective agreement",
+        "individual_agreement": "Individual agreement"
+      },
+      "instruments": {
+        "collective": "Collective agreement",
+        "unknown": "Unknown instrument"
+      },
+      "parties": {
+        "worker_union": "Workers' union",
+        "employer_union": "Employers' union",
+        "employer": "Employer"
+      },
+      "statuses": {
+        "upcoming": "Upcoming",
+        "in_force": "In force",
+        "expired": "Expired"
+      },
+      "outcomes": {
+        "applies": "Applies",
+        "does_not_apply": "Does not apply",
+        "uncertain": "Uncertain",
+        "conflict": "Conflict"
+      },
+      "triggers": {
+        "proposal": "Proposed",
+        "context_change": "Employment context changed",
+        "new_agreement": "New agreement"
+      },
+      "reasons": {
+        "outside_term": "The date is outside the agreement's term.",
+        "legal_entity_not_in_scope": "The agreement does not cover this legal entity.",
+        "establishment_not_in_scope": "The agreement does not cover this establishment.",
+        "work_setting_unknown": "The place of work on this date is not known.",
+        "establishment_in_scope": "The establishment is in the agreement's scope.",
+        "category_needs_review": "The agreement declares a professional category; a person must check it."
+      },
+      "errors": {
+        "required": "Fill in this field.",
+        "party_role": "Choose who this party is.",
+        "worker_union_required": "Name the workers' union that signed the agreement.",
+        "term_order": "The end of the term cannot come before its start.",
+        "scope_country": "An agreement covers legal entities of one country ({country}).",
+        "establishment_of_another_entity": "This establishment belongs to another legal entity.",
+        "addendum_of_addendum": "An addendum is added to the principal agreement, not to another addendum.",
+        "renewal_of_addendum": "A renewal follows a principal agreement, not an addendum.",
+        "addendum_outside_principal": "An addendum must lie inside the principal agreement's term.",
+        "scope_required": "Choose at least one legal entity the agreement covers.",
+        "addendum_scope": "An addendum has the scope of its principal agreement.",
+        "scope_duplicate": "The agreement already covers this place.",
+        "value_without_parameter": "A clause on no rule parameter takes no value.",
+        "effect_order": "The end of the effect cannot come before its start.",
+        "effect_outside_term": "The economic effect must lie inside the agreement's term.",
+        "below_floor": "This is below the legal minimum ({reference}). Record the clause without a value so that a person reviews it.",
+        "above_maximum": "This is above the legal limit ({reference}).",
+        "already_approved": "This version is already approved and cannot change.",
+        "decide_on_principal": "Applicability is decided on the principal agreement.",
+        "establishment_not_in_scope": "The agreement does not cover this establishment.",
+        "outcome": "Choose an outcome.",
+        "evidence_required": "Say what you relied on: the outcome differs from the proposal.",
+        "nothing_to_confirm": "Choose at least one decision.",
+        "unsupported_parameter": "The country pack cannot check this rule parameter.",
+        "acceptance_of_another_person": "This acceptance was given by another person.",
+        "acceptance_without_value": "This acceptance carries no agreed value.",
+        "acceptance_value_type": "The agreed value does not fit this rule parameter.",
+        "before_acceptance": "An individual agreement cannot start before it was accepted.",
+        "before_relationship": "The date is before the employment relationship started.",
+        "unknown_instrument": "Choose an instrument the country pack knows.",
+        "unit_mismatch": "The legal limit is stated in another currency or unit, so this value cannot be checked ({reference}). Record the clause without a value so that a person reviews it."
+      },
+      "fields": {
+        "legal_entity": "Legal entity",
+        "establishment": "Establishment",
+        "category": "Professional category",
+        "instrument": "Instrument",
+        "title": "Title",
+        "registration": "Registration number",
+        "tax_id": "Registration (tax id)",
+        "valid_from": "Term starts",
+        "valid_to": "Term ends",
+        "signed_on": "Signed on",
+        "principal": "Addendum to",
+        "predecessor": "Renews",
+        "optional": "Optional"
+      },
+      "form": {
+        "create_title": "New collective agreement",
+        "intro": "Record the agreement as signed. The country pack checks the instrument and the term; clauses are added on the agreement's page.",
+        "save": "Save",
+        "every_establishment": "Every establishment",
+        "category_help": "When the agreement covers only one professional category, a person checks each case before it applies.",
+        "not_addendum": "Not an addendum",
+        "principal_help": "An addendum alters or completes a principal agreement and shares its scope.",
+        "no_predecessor": "Not a renewal",
+        "predecessor_help": "A renewal asks again where the earlier agreement applied.",
+        "valid_to_help": "The last day the agreement is in force. Nothing carries over after it."
+      },
+      "list": {
+        "intro": "The collective agreements recorded for the organization, with their term and where they may apply. Only a person's confirmed decision makes an agreement apply.",
+        "new": "New agreement",
+        "term": "Term",
+        "scope": "Scope",
+        "between": "{from} to {until}",
+        "from": "From {from}",
+        "since": "Since",
+        "addendum": "Addendum",
+        "details": "Details",
+        "details_named": "Details: {name}",
+        "empty": {
+          "title": "No collective agreements yet",
+          "description": "Register the agreements that cover your employees; the country pack will propose where they apply."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Agreement",
+        "summary": "Agreement",
+        "related": "Related instruments",
+        "principal": "Principal agreement",
+        "predecessor": "Renews",
+        "successor": "Renewed by",
+        "addendum": "Addendum",
+        "new_addendum": "New addendum",
+        "back": "Back to the agreements",
+        "not_found": {
+          "title": "Agreement not found",
+          "description": "It may have been registered in another organization."
+        }
+      },
+      "scope": {
+        "add": "Add scope",
+        "add_title": "Add to the scope",
+        "intro": "Choose a legal entity of the same country and, if the agreement covers only one, an establishment."
+      },
+      "clauses": {
+        "title_plural": "Clauses",
+        "description": "Each clause keeps its literal text. A clause on a rule parameter carries the typed value; without one it forces a person to review.",
+        "add": "Add clause",
+        "empty": "No clauses yet.",
+        "create_title": "New clause",
+        "version_title": "New version of the clause",
+        "intro": "The version is saved as a draft. Once approved it never changes; a change is a new version.",
+        "save_draft": "Save draft",
+        "editing": "{number} · {title}",
+        "number": "Number",
+        "title": "Title",
+        "parameter": "Rule parameter",
+        "parameter_help": "The rule the clause sets, if any.",
+        "no_parameter": "No rule parameter",
+        "text": "Text as signed",
+        "text_help": "Copy the clause from the signed instrument.",
+        "value": "Typed value",
+        "value_hint": "Leave empty if the text cannot be typed",
+        "value_help": {
+          "fraction": "A percentage, such as 75.",
+          "month": "A number of months.",
+          "week": "A number of weeks.",
+          "day": "A number of days.",
+          "count": "A whole number.",
+          "second": "A number of seconds.",
+          "none": "true or false."
+        },
+        "effect_from": "Economic effect from",
+        "effect_to": "Economic effect until",
+        "effect_help": "Empty: from the start of the term. It may be earlier than today: past closed periods then show an impact instead of being recalculated.",
+        "note": "Note",
+        "narrative": "Text only",
+        "forces_review": "Needs review",
+        "retroactive": "Retroactive",
+        "effect_term": "For the whole term",
+        "effect_between": "Effect {from} to {until}",
+        "term_start": "the start of the term",
+        "term_end": "the end of the term",
+        "none_in_effect": "No approved version is in effect today.",
+        "draft": "Draft, version {revision}",
+        "edit_draft": "Change the draft",
+        "new_version": "New version",
+        "new_version_named": "New version: {number}",
+        "history": "{count} version | {count} versions",
+        "revision": "Version {revision}",
+        "approved_at": "approved {at}",
+        "not_approved": "draft",
+        "approve": {
+          "action": "Approve",
+          "title": "Approve {number}?",
+          "description": "An approved version never changes. If the agreement applies, its value starts to count in the rules.",
+          "confirm": "Approve",
+          "done": "{number} approved"
+        }
+      },
+      "applicability": {
+        "title": "Where agreements apply",
+        "description": "The country pack proposes; a person confirms. Only a confirmed \"applies\" counts.",
+        "intro": "For each establishment, the agreements that may cover it and the decision that holds. Confirm the proposals one by one or all of an establishment at once.",
+        "open": "Where they apply",
+        "propose": "Ask the pack to propose",
+        "proposed": "{count} proposal waits for a person | {count} proposals wait for a person",
+        "confirmed": "{count} decision confirmed | {count} decisions confirmed",
+        "pending": "{count} decision waits for confirmation | {count} decisions wait for confirmation",
+        "confirm_all": "Confirm the proposals",
+        "confirm_all_named": "Confirm the proposals: {name}",
+        "waiting": "Waiting for a person",
+        "not_proposed": "Not proposed yet",
+        "own_decisions": "{count} own decision | {count} own decisions",
+        "relationships": "Decisions for one person",
+        "relationships_help": "A person's own decision prevails over the establishment's.",
+        "empty": {
+          "title": "Nothing to decide yet",
+          "description": "Register an agreement with its scope and ask the pack to propose where it applies."
+        }
+      },
+      "decide": {
+        "title": "Decide applicability",
+        "intro": "Record the outcome and what you relied on. It is kept with its date and author.",
+        "save": "Record decision",
+        "action": "Decide",
+        "action_named": "Decide: {name}",
+        "proposed": "The pack proposed: {outcome}",
+        "outcome": "Outcome",
+        "evidence": "Evidence",
+        "evidence_help": "Required when the outcome differs from the proposal."
+      },
+      "individual": {
+        "title": "Individual agreements",
+        "description": "Values agreed in writing with one person, each backed by the acceptance that carries it.",
+        "person": "Person",
+        "hidden": "Not shown to you",
+        "unnamed": "Unnamed person",
+        "empty": {
+          "title": "No individual agreements",
+          "description": "An individual agreement is recorded from an acceptance that carries the agreed value."
+        }
+      },
+      "grid": {
+        "title": "Decisions by establishment and agreement",
+        "keys": "Move between cells and open one with its basis.",
+        "caption": "Applicability decisions: establishments in rows, agreements in columns",
+        "cell_title": "Applicability decision",
+        "waiting_title": "Proposals waiting for a person",
+        "waiting_help": "Confirm what the country pack proposed for an establishment all at once, or open a cell to decide one by one.",
+        "waiting_count": "{count} proposal | {count} proposals",
+        "evidence_hidden": "not shown to you, because it may reveal union-related data.",
+        "not_proposed_help": "The country pack has not proposed anything here yet. Ask it to propose on the agreement's page.",
+        "states": {
+          "applies": "Applies",
+          "does_not_apply": "Does not apply",
+          "uncertain": "Uncertain",
+          "conflict": "Conflict",
+          "waiting_applies": "Proposed: applies",
+          "waiting_does_not_apply": "Proposed: does not apply",
+          "waiting_uncertain": "Proposed: uncertain",
+          "not_proposed": "Not proposed yet",
+          "out_of_scope": "Outside the scope"
+        }
+      }
+    }
+  }
+}

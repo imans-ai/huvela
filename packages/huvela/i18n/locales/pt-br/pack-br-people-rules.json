@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "rules": {
+            "datasets": {
+              "movement_rules": "Regras de movimentações, vínculos encadeados e prazos (CLT e Lei 6.019/1974)"
+            },
+            "findings": {
+              "term_too_long": "O término previsto passa do prazo máximo deste contrato, contado do primeiro dia ({source}).",
+              "first_term_too_long": "O primeiro período do trabalho temporário passa do limite; só uma prorrogação pode ir além ({source}).",
+              "extension_not_allowed": "Este contrato não admite prorrogação ({source}).",
+              "too_many_extensions": "Este contrato já foi prorrogado uma vez; uma segunda prorrogação o torna por prazo indeterminado ({source}).",
+              "indefinite_to_fixed": "Um contrato por prazo indeterminado passa a ter prazo determinado: verifique se a alteração não traz prejuízo à pessoa (CLT, art. 468).",
+              "pay_reduction": "O salário diminui: o salário é irredutível, salvo por convenção ou acordo coletivo (Constituição, art. 7º, VI).",
+              "demotion": "O rebaixamento é uma alteração em prejuízo da pessoa e exige a sua concordância (CLT, art. 468).",
+              "trust_differential_unchecked": "Cargo de confiança: a remuneração deve ser pelo menos {percent}% superior ao salário efetivo (CLT, art. 62, II). O salário ainda não é registrado no Huvela, então isso não pôde ser verificado.",
+              "trust_differential_short": "Cargo de confiança: o novo salário fica menos de {percent}% acima do salário efetivo (CLT, art. 62, II).",
+              "domicile_unknown": "O município do local de trabalho atual ou do novo não está registrado, então a anuência da pessoa à transferência é pedida (CLT, art. 469).",
+              "transfer_exception_trust": "A pessoa exerce função de confiança: a transferência pode ser feita sem a sua anuência se houver real necessidade de serviço (CLT, art. 469, § 1º). A anuência é pedida mesmo assim.",
+              "signature_after_start": "A alteração já está em vigor: é registrada sem esperar a assinatura, que continua pendente.",
+              "substitution_pay": "Salário substituição: salvo substituição meramente eventual, o gestor interino tem direito ao salário de quem substitui (TST, Súmula 159; CLT, art. 450).",
+              "temporary_client_unknown": "Trabalho temporário: a tomadora de um dos dois contratos não está registrada, então o intervalo de {days} dias antes de voltar à mesma tomadora não pôde ser verificado (Lei 6.019/1974, art. 10, § 5º).",
+              "temporary_return": "Trabalho temporário: a pessoa só pode voltar à mesma tomadora depois de {days} dias do término do contrato anterior (Lei 6.019/1974, art. 10, § 5º).",
+              "fixed_term_succession": "Um contrato por prazo determinado que começa dentro de {months} meses de outro com o mesmo empregador passa a ser por prazo indeterminado, salvo exceção legal (CLT, art. 452).",
+              "outsourcing_quarantine": "Quem foi empregado não pode prestar serviços ao mesmo empregador por meio de empresa terceirizada antes de {months} meses da saída (Lei 6.019/1974, art. 5º-D).",
+              "number_transmitted": "A admissão com esta matrícula deve ser enviada antes da data de início, então é considerada enviada ao eSocial: a matrícula não pode mais ser corrigida aqui.",
+              "rules_not_in_force": "Nenhuma regra brasileira está em vigor nesta data: nada foi verificado."
+            },
+            "acceptances": {
+              "amendment": "o aditivo contratual (CLT, art. 468)",
+              "transfer_consent": "a anuência à transferência no aditivo contratual (CLT, art. 469)"
+            },
+            "deadlines": {
+              "s2206": "eSocial, alteração contratual (S-2206)",
+              "s2205": "eSocial, alteração de dados cadastrais (S-2205)"
+            },
+            "notes": {
+              "review": "Movimentações, vínculos encadeados e prazos são revisados conforme a CLT e a Lei 6.019/1974.",
+              "pay_rules_wait": "A gratificação do cargo de confiança e a redução de salário só são verificadas quando um grupo de fatos de salário for registrado.",
+              "filings_wait": "O prazo do S-2206 é informado; as obrigações do eSocial são criadas pela área de folha.",
+              "number_presumed": "A matrícula é considerada enviada ao eSocial a partir da data de início, até que as transmissões sejam registradas.",
+              "quarantine_settings_wait": "Os controles de quarentena definidos pela organização ainda não são verificados.",
+              "requirements": "Tipos de documento brasileiros, documentos proibidos (Lei 9.029/1995) e a certidão de antecedentes criminais só com justificativa. Os documentos de saúde ocupacional chegam depois."
+            },
+            "requirements": {
+              "types": {
+                "identity_document": "Documento de identidade (RG, CNH ou RNM)",
+                "proof_of_address": "Comprovante de residência",
+                "education_certificate": "Comprovante de escolaridade",
+                "work_permit": "Autorização de residência ou de trabalho",
+                "employment_contract": "Contrato de trabalho",
+                "contract_amendment": "Aditivo contratual",
+                "internship_agreement": "Termo de compromisso de estágio",
+                "service_contract": "Contrato de prestação de serviços",
+                "criminal_record_certificate": "Certidão de antecedentes criminais",
+                "pregnancy_certificate": "Atestado de gravidez",
+                "sterilisation_certificate": "Atestado de esterilização"
+              },
+              "fields": {
+                "legal_name": "Nome civil",
+                "start_date": "Data de início",
+                "birth_date": "Data de nascimento",
+                "nationality": "Nacionalidade",
+                "cpf": "CPF",
+                "work_setting": "Local de trabalho",
+                "assignment": "Cargo"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "huvela": {
+    "intranet": {
+      "analytics": {
+        "readership": "Pontos de medição do alcance dos comunicados",
+        "rule": "Só aparecem medições em momentos fixos. As contagens ocultadas pelas regras de alcance continuam ocultas.",
+        "fixedScope": "As medições de alcance não podem ser recalculadas para outro escopo."
+      },
+      "permissions": {
+        "view": "Ler a intranet",
+        "post": "Publicar e comentar na intranet",
+        "attest": "Registrar que um liderado foi informado pessoalmente",
+        "events_manage": "Gerir eventos da empresa",
+        "announce": "Publicar comunicados oficiais",
+        "spaces_manage": "Gerir espaços",
+        "library_manage": "Gerir a biblioteca",
+        "moderate": "Moderar o conteúdo da intranet",
+        "readership_view": "Ver leitura e o acompanhamento das confirmações",
+        "configure": "Configurar a intranet",
+        "boards_manage": "Gerir os murais dos representantes",
+        "alert": "Enviar alertas urgentes de segurança",
+        "moderation_access": "Decidir acessos de moderação"
+      },
+      "nav": {
+        "intranet": "Intranet",
+        "intranet_description": "Novidades, comunicados oficiais, espaços, eventos e biblioteca.",
+        "my_confirmations": "Confirmações",
+        "my_confirmations_description": "O que me pediram para confirmar e o que confirmei.",
+        "group": "Intranet",
+        "planning": "Planejamento",
+        "planning_description": "Itens agendados, em revisão, publicados e a expirar.",
+        "moderation": "Moderação",
+        "moderation_description": "Denúncias, casos e restrições de publicação.",
+        "moderation_access": "Acessos de moderação",
+        "moderation_access_description": "Pedidos para ler conteúdo em moderação.",
+        "spaces": "Espaços",
+        "spaces_description": "Todos os espaços, pedidos e espaços sem responsável.",
+        "boards": "Murais dos representantes",
+        "boards_description": "Murais dos representantes dos trabalhadores e suas nomeações.",
+        "library": "Biblioteca",
+        "library_description": "Pastas, curadores e revisões pendentes.",
+        "settings": "Intranet",
+        "settings_description": "Quem publica onde, diretrizes, motivos de denúncia, regras de revisão e retenção."
+      },
+      "breadcrumbs": {
+        "publication": "Publicação",
+        "spaces": "Espaços",
+        "space": "Espaço",
+        "events": "Eventos",
+        "event": "Evento",
+        "library": "Biblioteca",
+        "library_item": "Item da biblioteca",
+        "team_confirmations": "Acompanhamento de confirmações",
+        "attest": "Informado pessoalmente",
+        "new_announcement": "Novo comunicado",
+        "announcement": "Comunicado",
+        "readership": "Leitura",
+        "case": "Caso de moderação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. A intranet aparecerá aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

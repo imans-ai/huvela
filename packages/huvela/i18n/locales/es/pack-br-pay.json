@@ -1,0 +1,88 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "pay": {
+          "datasets": {
+            "element_natures": "Naturalezas de los conceptos de pago (eSocial Tabela 03, Natureza das Rubricas)",
+            "social_security_incidences": "Códigos de incidencia de seguridad social de un concepto de pago (eSocial S-1010, codIncCP)",
+            "income_tax_incidences": "Códigos de incidencia del impuesto sobre la renta de un concepto de pago (eSocial Tabela 21, codIncIRRF)",
+            "fgts_incidences": "Códigos de incidencia del FGTS de un concepto de pago (eSocial S-1010, codIncFGTS)",
+            "minimum_wage": "Salario mínimo nacional, por mes de la semana de 44 horas (decretos anuales)"
+          },
+          "elements": {
+            "errors": {
+              "incidence": "Este código no está en la tabla de eSocial vigente en esa fecha.",
+              "nature": "Esta naturaleza no está en la Tabla 03 de eSocial en esa fecha.",
+              "rubric_table": "El identificador de la tabla de rúbricas tiene como máximo 8 caracteres.",
+              "insured_only": "Los códigos previsionales 15 y 16 solo se aplican a naturalezas que admiten la incidencia exclusiva del asegurado (Tabla 03 de eSocial)."
+            },
+            "fields": {
+              "fgts": "Incidencia FGTS",
+              "income_tax": "Incidencia de impuesto a la renta",
+              "nature": "Naturaleza eSocial",
+              "social_security": "Incidencia de seguridad social"
+            },
+            "starter": {
+              "alimony": "Pensión alimenticia",
+              "assistential_contribution": "Contribución asistencial",
+              "award": "Premio (prêmio)",
+              "daily_allowance": "Viáticos (diárias)",
+              "danger_premium": "Adicional de peligrosidad (periculosidade)",
+              "fgts_informative": "FGTS (informativo)",
+              "function_premium": "Gratificación de función",
+              "health_plan_contribution": "Aporte al plan de salud",
+              "hour_bank_payout": "Pago de banco de horas",
+              "income_tax_withheld": "Impuesto a la renta retenido (IRRF)",
+              "internship_stipend": "Beca de pasantía",
+              "maternity_pay": "Salario de maternidad",
+              "night_premium": "Adicional nocturno",
+              "notice_in_lieu": "Preaviso indemnizado",
+              "officer_fee": "Honorarios de administrador (pró-labore)",
+              "overtime_100": "Horas extra al 100 %",
+              "profit_sharing": "Participación en beneficios (PLR)",
+              "rest_day_on_absences": "Descanso semanal por ausencias (DSR)",
+              "rest_day_on_overtime": "Descanso semanal sobre horas extra (DSR)",
+              "salary_in_kind": "Salario en especie",
+              "seniority_premium": "Adicional por antigüedad",
+              "social_security_employee": "Seguridad social del empleado (INSS)",
+              "thirteenth_salary": "13.º salario",
+              "transfer_allowance": "Adicional por traslado",
+              "transport_voucher_share": "Descuento de vale de transporte",
+              "unhealthiness_premium": "Adicional de insalubridad (insalubridade)",
+              "union_dues": "Cuota sindical",
+              "vacation_days_sold": "Días de vacaciones vendidos (abono)",
+              "vacation_one_third": "Tercio constitucional de vacaciones",
+              "vacation_pay": "Vacaciones",
+              "worker_credit_instalment": "Préstamo descontado en nómina (Crédito do Trabalhador)"
+            },
+            "validate_with_processor": "Las clasificaciones iniciales son propuestas: valídelas con quien procesa su nómina."
+          },
+          "schemes": {
+            "br_bank": "Cuenta bancaria",
+            "br_pix": "Clave Pix"
+          },
+          "records": {
+            "tax_profile": "Perfil tributario",
+            "concurrent_employment": "Tiene otros vínculos (múltiples vínculos)",
+            "contribution_indicator": "Indicador de descuento de la contribución (indMV)",
+            "other_employers_remuneration": "Remuneración en otros empleadores",
+            "employer_tax_id": "CNPJ del otro empleador",
+            "category": "Categoría del trabajador",
+            "remuneration": "Remuneración",
+            "employer_legal_entity": "Datos del empleador",
+            "tax_classification": "Clasificación tributaria (Tabla 08)",
+            "employer_establishment": "Datos del establecimiento",
+            "cnae": "CNAE",
+            "fpas": "FPAS",
+            "third_party_code": "Código de terceros",
+            "rat": "RAT",
+            "fap": "FAP",
+            "fap_year": "Año del FAP",
+            "tax_allocation": "Asignación tributaria"
+          }
+        }
+      }
+    }
+  }
+}

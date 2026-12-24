@@ -1,0 +1,241 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_core": {
+        "tab": "Employment",
+        "title": "Employment relationships",
+        "description": "Each relationship with a legal entity of the group, current and ended.",
+        "entity": "Employment relationship",
+        "ports": {
+          "relationship": "Employment relationships: worker categories, contract types and numbering"
+        },
+        "catalogs": {
+          "movement_reason": "Movement reason"
+        },
+        "groups": {
+          "status": "Status",
+          "contract_terms": "Contract terms"
+        },
+        "privacy": {
+          "personnel_record": "Keep the personnel record: each employment relationship, its status and contract terms, and the decisions (movements) that changed them."
+        },
+        "reasons": {
+          "promotion": "Promotion",
+          "lateral": "Lateral move",
+          "demotion": "Demotion",
+          "reorganization": "Reorganization",
+          "merit": "Merit",
+          "adjustment": "Adjustment",
+          "extension": "Extension",
+          "conversion": "Conversion",
+          "collective_adjustment": "Collective adjustment",
+          "equity": "Pay equity",
+          "retention": "Retention"
+        },
+        "kinds": {
+          "employee": "Employee",
+          "intern": "Intern",
+          "officer": "Officer",
+          "contractor": "Contractor",
+          "external_worker": "External worker"
+        },
+        "states": {
+          "active": "Active",
+          "pre_hire": "Starting soon",
+          "draft": "Not confirmed",
+          "ended": "Ended",
+          "cancelled": "Cancelled"
+        },
+        "words": {
+          "start": {
+            "employee": "Hire date",
+            "intern": "Internship start",
+            "officer": "Term start",
+            "engagement": "Engagement start"
+          },
+          "number": {
+            "employee": "Registration number",
+            "intern": "Registration number",
+            "officer": "Registration number",
+            "engagement": "Reference number"
+          },
+          "relationship": {
+            "employee": "Employment",
+            "intern": "Internship",
+            "officer": "Office",
+            "engagement": "Engagement"
+          }
+        },
+        "traits": {
+          "title": "Takes part in",
+          "onPayroll": "Payroll",
+          "countsAsHeadcount": "Headcount",
+          "tracksTime": "Time tracking",
+          "accruesLeave": "Leave accrual",
+          "mayManage": "May manage others",
+          "performance": "Performance reviews",
+          "disciplinary": "Disciplinary processes"
+        },
+        "row_kinds": {
+          "change": "Change",
+          "correction": "Correction"
+        },
+        "period": {
+          "between": "{from} to {to}",
+          "since": "Since {from}",
+          "until": "Until {to}"
+        },
+        "switcher": "Relationship ({count})",
+        "not_recorded": "Not recorded",
+        "number_on_confirmation": "Given on confirmation",
+        "no_employment_class": "You can see that this relationship exists, but not its contract details.",
+        "cancelled_because": "Cancelled: {reason}",
+        "terms_history": "Contract terms history ({count})",
+        "ends_on": "ends {date}",
+        "hours_per_week": "{hours} h per week",
+        "custom_fields": "Additional fields",
+        "custom_fields_description": "Fields your organization records about this relationship.",
+        "empty": {
+          "title": "No relationship yet",
+          "description": "Draft a relationship with a legal entity to record a hire, an internship or an office.",
+          "description_view": "There is no relationship you can see for this person."
+        },
+        "draft": {
+          "open": "Draft a relationship",
+          "title": "Draft a relationship",
+          "intro": "A draft records nothing as fact yet. Confirm it to record the start and give it its number.",
+          "submit": "Save draft",
+          "blocked": "This draft cannot be confirmed yet:",
+          "ready": "This draft is ready to be confirmed."
+        },
+        "actions": {
+          "confirm_open": "Confirm",
+          "confirm_title": "Confirm the relationship",
+          "confirm_intro": "Confirming records the start on its date and allocates the number from the legal entity's series.",
+          "confirm_submit": "Confirm",
+          "typed_number_help": "Only when the number already exists elsewhere; the series continues above it.",
+          "cancel_open": "Cancel",
+          "cancel_title": "Cancel the relationship",
+          "cancel_intro": "For a relationship that has not started, or whose worker never came in, within the days the country allows after the start. The history keeps it as cancelled.",
+          "cancel_submit": "Cancel relationship",
+          "correct_open": "Correct number",
+          "correct_title": "Correct the number",
+          "correct_intro": "Only for a number recorded wrongly. The old number stays in the history and is never reused.",
+          "correct_submit": "Correct",
+          "contact_open": "Edit work contact",
+          "contact_title": "Work contact",
+          "contact_intro": "The work e-mail and phone colleagues see in the directory.",
+          "contact_submit": "Save"
+        },
+        "form": {
+          "optional": "Optional"
+        },
+        "fields": {
+          "legal_entity": "Legal entity",
+          "kind": "Kind",
+          "kind_help": "Contractors and external workers are recorded with “Record an engagement”.",
+          "start_help": "It may be in the past (a late registration) or in the future.",
+          "category": "Worker category",
+          "contract_type": "Contract type",
+          "planned_end": "Planned last day",
+          "planned_end_help": "The last day of the fixed term.",
+          "weekly_hours": "Contracted hours per week",
+          "work_email": "Work e-mail",
+          "work_phone": "Work phone",
+          "last_day": "Last day",
+          "reason": "Reason"
+        },
+        "list": {
+          "status_filter": "Relationship status",
+          "legal_entity_filter": "Legal entity",
+          "any_status": "Any status",
+          "any_legal_entity": "Any legal entity",
+          "status_column": "Status",
+          "legal_entity_column": "Legal entity",
+          "state_at": "{state} · {entity}",
+          "unconfirmed_starts": "Unconfirmed starts",
+          "terms_ending": "Terms ending"
+        },
+        "settings": {
+          "title": "Employment relationships",
+          "description": "How registration numbers are written in each legal entity, and how early ending terms show on the worklist.",
+          "registration_formats": "Registration number format",
+          "registration_formats_help": "Text around {token}, or {padded} to pad the number to six digits.",
+          "format_invalid": "Use exactly one {token}, at most 40 characters.",
+          "format_preview": "Example: {number}",
+          "save_formats": "Save formats",
+          "term_ending_lead_days": "Days of notice before a term ends",
+          "term_ending_lead_days_help": "Empty: the country's default.",
+          "save_lead_days": "Save"
+        },
+        "errors": {
+          "already_cancelled": "This relationship is already cancelled.",
+          "already_started": "This relationship started on {start}; it can no longer be cancelled.",
+          "group_not_registered": "This change cannot be applied here.",
+          "hire_has_findings": "Fix what the draft lists before confirming it.",
+          "legal_entity_inactive": "This legal entity is no longer in use.",
+          "movement_not_applicable": "This change can no longer be applied.",
+          "movement_stale": "The facts this change was based on changed meanwhile. Review it again.",
+          "no_registration_for_kind": "This kind of relationship gets no registration number.",
+          "no_registration_number": "Only a confirmed relationship with a number can have it corrected.",
+          "not_a_draft": "Only a draft can be confirmed.",
+          "number_correction_vetoed": "The country's rules no longer allow this number to be corrected.",
+          "primary_identifier_required": "Add the person's {schemes} before confirming.",
+          "reason_required": "Give a reason.",
+          "registration_number_format": "Type a number of up to 40 characters.",
+          "registration_number_taken": "{number} is already used in this legal entity.",
+          "registration_series_exhausted": "No free number was found in the series. Check the numbers typed by hand.",
+          "relationship_exists": "This relationship already exists.",
+          "same_registration_number": "That is the number already recorded.",
+          "unknown_kind": "Choose a kind of relationship.",
+          "unknown_reason": "Choose a reason from the list.",
+          "work_email": "Type a valid e-mail address.",
+          "work_phone": "Type a valid phone number.",
+          "unknown_category": "Choose a worker category the country offers for this kind.",
+          "no_category": "The country offers no worker category for this kind yet.",
+          "contract_type": "Choose a contract type the country offers.",
+          "group_not_allowed": "This kind of change does not include this information.",
+          "group_required": "Some required information is missing.",
+          "planned_end_before_start": "The planned last day is before the start.",
+          "planned_end_indefinite": "A contract without a fixed term has no planned last day.",
+          "planned_end_required": "A fixed term needs its planned last day.",
+          "required_by_category": "The worker category requires this information.",
+          "status_for_type": "This status does not fit this kind of change.",
+          "term_too_long": "The term is longer than the country allows.",
+          "weekly_hours": "Type the weekly hours as a number up to 168.",
+          "full_time_equivalent": "Type a fraction between 0 and 1.",
+          "cancel_the_successor_first": "This relationship is followed by another one. Cancel the following relationship first.",
+          "no_show_window_passed": "This relationship started on {start}. A worker who never came in could be cancelled until {until}; now record a termination.",
+          "cancellation_objected": "Records about this relationship already exist elsewhere, so it cannot be cancelled. Record a termination instead.",
+          "handover_unavailable": "Hiring and offboarding cases are not available here."
+        },
+        "headcount": {
+          "title": "Active relationships",
+          "description": "Employment relationships active at each month end over the last twelve months.",
+          "latest": "active today",
+          "change": "{amount} over twelve months",
+          "change_none": "No change over twelve months",
+          "series": "Active relationships",
+          "month": "Month",
+          "so_far": "{month} (to date)",
+          "table_caption": "Active employment relationships by month",
+          "info": {
+            "measures": "Confirmed employment relationships that had started and not ended on the last day of each month, people on leave included. One person with two relationships counts twice.",
+            "period": "The last twelve months; the current month is counted today.",
+            "excludes": "Drafts, cancelled relationships, starts after the day counted, and relationships outside the legal entities and units you look after."
+          }
+        },
+        "objections": {
+          "movements_applied": "A later change to this relationship was already applied."
+        },
+        "handover": {
+          "hiring_title": "Hiring",
+          "hiring_description": "The hiring case prepares the contract, the documents and the first day.",
+          "hiring_switch": "Start a hiring case for this person",
+          "hiring_submit": "Create and start hiring",
+          "hiring_failed": "The person was created, but the hiring case could not be opened."
+        }
+      }
+    }
+  }
+}

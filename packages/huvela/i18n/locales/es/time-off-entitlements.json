@@ -1,0 +1,129 @@
+{
+  "huvela": {
+    "time_off_entitlements": {
+      "units": {
+        "calendar_days": "{n} días | {n} día | {n} días",
+        "working_days": "{n} días laborables | {n} día laborable | {n} días laborables",
+        "hours": "{n} horas | {n} hora | {n} horas"
+      },
+      "balance": {
+        "unnamed": "Ausencia",
+        "unsupported": "Este saldo no se calcula aquí: las reglas del país para él no están disponibles. Tus registros y solicitudes siguen funcionando.",
+        "unknown": "Tu saldo aún no se conoce: aparece cuando se cargue el saldo inicial.",
+        "to_take": "Tienes {quantity} para disfrutar.",
+        "use_by": "Usa {quantity} antes del {date}.",
+        "reserved": "{quantity} reservados por solicitudes pendientes de decisión.",
+        "scheduled": "{quantity} ya programados.",
+        "estimate": "Unos {quantity} más se están generando y aún no se pueden reservar.",
+        "details": "Detalles",
+        "lot_period": "Generado del {from} al {to}"
+      },
+      "figures": {
+        "earned": "Generado",
+        "taken": "Disfrutado",
+        "scheduled": "Programado",
+        "reserved": "Reservado",
+        "available": "Disponible",
+        "deadline": "Usar antes del"
+      },
+      "lot_sources": {
+        "policy": "Política de la empresa",
+        "regime": "Legal",
+        "opening": "Saldo inicial",
+        "manual": "Manual"
+      },
+      "lot_states": {
+        "accruing": "En generación",
+        "vested": "Disponible",
+        "forfeited": "Perdido",
+        "expired": "Caducado",
+        "closed": "Cerrado",
+        "needs_review": "Requiere revisión"
+      },
+      "basis": {
+        "policy": "Política de la empresa, versión {version}",
+        "carry_over": "Arrastrado del periodo del {from} al {to}",
+        "opening": "Saldo inicial de una importación"
+      },
+      "reasons": {
+        "policy_version": "Ajustado por una nueva versión de la política",
+        "remap_needed": "Los días ya disfrutados ya no caben en este periodo; RR. HH. debe revisarlo.",
+        "period_gone": "El cálculo legal ya no devuelve este periodo; RR. HH. debe revisarlo.",
+        "import_undone": "La importación que lo creó se deshizo."
+      },
+      "notifications": {
+        "balance_changed": {
+          "label": "Saldo de ausencias modificado",
+          "description": "Cuando cambia tu saldo de ausencias, por ejemplo tras una acumulación o un ajuste.",
+          "title": "Una novedad sobre tus ausencias",
+          "body": "Tu saldo cambió el {effectiveOn}."
+        }
+      },
+      "parameters": {
+        "workday_nominal_duration": "Jornada nominal diaria"
+      },
+      "ports": {
+        "regimes": "Derecho legal a vacaciones y descansos"
+      },
+      "privacy": {
+        "entitlement_accounting": "Control del derecho a ausencias: saldos, su historial y las políticas asignadas"
+      },
+      "import": {
+        "sheet": "Saldos iniciales de ausencias",
+        "columns": {
+          "legal_entity_country": "País de la empresa",
+          "legal_entity_tax_id": "Identificación fiscal de la empresa",
+          "registration_number": "Número de legajo",
+          "absence_type_code": "Código del tipo de ausencia",
+          "quantity": "Cantidad",
+          "earned_from": "Generado desde",
+          "earned_to": "Generado hasta",
+          "use_by": "Usar antes del",
+          "expires_on": "Caduca el"
+        },
+        "issues": {
+          "legal_entity_unknown": "Ninguna empresa con este país e identificación fiscal.",
+          "relationship_unknown": "Ninguna relación de esta entidad legal tiene este número de legajo.",
+          "type_unknown": "Ningún tipo de ausencia con el código {code}.",
+          "type_not_policy": "El tipo {code} no toma su saldo de una política de la empresa.",
+          "quantity_invalid": "La cantidad debe ser un número con hasta cuatro decimales.",
+          "earning_period": "El periodo de generación termina antes de empezar.",
+          "relationship_not_in_force": "Esta relación no está vigente en la fecha de corte ({cutover})."
+        }
+      },
+      "errors": {
+        "earning_period": "El periodo de generación termina antes de empezar.",
+        "insufficient_balance": "Saldo insuficiente: faltan {missing} (disponible: {available}).",
+        "name_required": "Pon un nombre a la política.",
+        "opening_in_use": "Algo ya usó este saldo inicial; no se puede deshacer.",
+        "policy_not_for_type": "Esta política no es una política activa de este tipo.",
+        "quantity_invalid": "La cantidad debe ser un número con hasta cuatro decimales.",
+        "reason_required": "Indica el motivo.",
+        "type_is_fixed": "Una política mantiene su tipo de ausencia; crea otra política para otro tipo.",
+        "type_not_policy": "Este tipo de ausencia no toma su saldo de una política de la empresa.",
+        "unit_mismatch": "La política debe contar en la unidad del tipo.",
+        "unknown_legal_entity": "Una de las empresas no existe.",
+        "unknown_type": "Este tipo de ausencia no existe.",
+        "version_before_previous": "Una nueva versión no puede empezar antes de la anterior ({previous}).",
+        "carry_over_cap": "El tope de arrastre no puede ser negativo.",
+        "carry_over_expiry": "Los días arrastrados caducan tras 1 a 60 meses.",
+        "cycle_anchor": "Elige cómo empieza el ciclo.",
+        "cycle_date": "El ciclo empieza un día del 1 al 28 de un mes.",
+        "frequency_required": "Elige con qué frecuencia se genera.",
+        "negative_limit": "El límite negativo no puede ser menor que cero.",
+        "quantity_required": "Indica la cantidad de un ciclo completo.",
+        "rate_required": "Indica la cantidad generada por hora trabajada.",
+        "rounding_mode": "Elige cómo redondear.",
+        "rounding_step": "El paso de redondeo debe ser mayor que cero.",
+        "seniority_extra": "Cada tramo de antigüedad suma más que cero.",
+        "seniority_tiers": "Los tramos de antigüedad empiezan tras años completos, una vez cada uno.",
+        "unknown_method": "Elige uno de los métodos de política.",
+        "unknown_unit": "Elige una unidad.",
+        "waiting_days": "El periodo de espera es de 0 a 730 días."
+      },
+      "profiles": {
+        "leave_administrator": "Administrador de ausencias"
+      }
+    }
+  }
+}

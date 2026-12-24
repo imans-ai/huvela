@@ -1,0 +1,15 @@
+{
+  "huvela": { "insights": { "figures": {
+    "intro": "Consulta las cifras del área responsable de cada obligación. Congela el cálculo solo si necesitas un registro.",
+    "empty": "No hay cifras oficiales aplicables en tu ámbito de acceso",
+    "explain": "Detalles del cálculo",
+    "freeze": "Congelar registro",
+    "stored": "Resultado de análisis guardado",
+    "owner": "Abrir la lista del área responsable",
+    "breakdown": "Desglose por establecimiento",
+    "labels": { "obligations_disability_quota": "Cuota de personas con discapacidad", "obligations_apprentice_quota": "Cuota de aprendices", "compensation_equal_pay_cycle": "Ciclo de transparencia salarial" },
+    "states": { "available": "Disponible", "unsupported": "Sin soporte", "not_applicable": "No aplica", "needs_review": "Requiere revisión" },
+    "facts": { "employeeBase": "Base de empleados", "apprentices": "Aprendices", "unassigned": "Sin establecimiento", "required": "Puestos requeridos", "filled": "Puestos cubiertos", "source": "Fuente", "establishment": "Establecimiento", "period": "Ciclo", "eligibility": "Elegibilidad", "publication": "Publicación", "actionPlanDueOn": "Plazo del plan de acción" },
+    "values": { "required": "Obligatorio", "not_required": "No obligatorio", "needs_review": "Requiere revisión", "published": "Publicado", "received": "Informe recibido", "pending": "Pendiente" }
+  } } }
+}

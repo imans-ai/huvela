@@ -1,0 +1,122 @@
+{
+  "huvela": {
+    "recruiting": {
+      "configuration": {
+        "profiles": {
+          "lead": "Recruiting lead"
+        },
+        "stage_kinds": {
+          "sourcing": "Sourcing",
+          "application": "Application",
+          "screening": "Screening",
+          "assessment": "Assessment",
+          "interview": "Interview",
+          "decision": "Decision",
+          "offer": "Offer"
+        },
+        "outcomes": {
+          "hired": "Hired",
+          "rejected": "Not selected",
+          "withdrawn": "Withdrew"
+        },
+        "reason_classes": {
+          "person": "About the person and the requirements",
+          "process": "About the process",
+          "candidate": "The candidate’s own choice"
+        },
+        "close_reasons": {
+          "requirements_not_met": "Does not meet the requirements",
+          "other_candidate_chosen": "Another candidate was chosen",
+          "opening_filled": "Opening filled",
+          "opening_cancelled": "Opening cancelled",
+          "hired": "Hired",
+          "offer_declined": "Declined the offer",
+          "accepted_other_job": "Accepted another job",
+          "no_reply": "Did not reply",
+          "withdrew": "Withdrew from the selection"
+        },
+        "settings": {
+          "description": "Whether a requisition needs approval, the stage templates Openings start from, and why a Candidacy closes.",
+          "approval_title": "Approval of requisitions",
+          "approval_description": "When approval is required, every requisition goes to the recruiting lead’s Inbox. Otherwise a recruiter authorises it directly and the requisition records who did.",
+          "approval_required": "Requisitions need approval",
+          "approval_not_required": "A recruiter authorises requisitions directly",
+          "saved": "Settings saved"
+        },
+        "templates": {
+          "title": "Stage templates",
+          "description": "An Opening copies the stages of a template when it opens; changing a template never changes a running Opening.",
+          "add": "New template",
+          "inactive": "Not offered",
+          "empty_title": "No stage template yet",
+          "empty_description": "Create a template before opening the first Opening: it needs one application stage and ends with the offer."
+        },
+        "reasons": {
+          "title": "Close reasons",
+          "description": "Why a Candidacy closes. Its outcome and class are fixed once created; retire a reason instead of changing it.",
+          "add": "New reason",
+          "inactive": "Retired"
+        },
+        "stages": {
+          "add": "Add a stage",
+          "move_up": "Move the stage up",
+          "move_down": "Move the stage down",
+          "remove": "Remove the stage"
+        },
+        "template_form": {
+          "create_title": "New stage template",
+          "edit_title": "Edit the stage template",
+          "intro": "One application stage, where applications land, and one offer stage, the last. Sourcing, when used, comes first.",
+          "stages": "Stages"
+        },
+        "reason_form": {
+          "create_title": "New close reason",
+          "edit_title": "Edit the close reason",
+          "intro": "A reason about the person rejects; the candidate’s own reason means they withdrew; a process reason may close either way.",
+          "code_help": "Lower case letters, digits and underscores; it never changes."
+        },
+        "form": {
+          "create": "Create",
+          "save": "Save"
+        },
+        "fields": {
+          "template_name": "Name",
+          "description": "Description",
+          "template_active": "Offered for new Openings",
+          "stage_kind": "Kind",
+          "stage_name": "Name",
+          "expected_days": "Expected business days",
+          "code": "Code",
+          "reason_name": "Name",
+          "outcome": "Outcome",
+          "reason_class": "About",
+          "requires_note": "Ask for a note",
+          "reason_active": "Offered"
+        },
+        "errors": {
+          "requisition_approval_invalid": "Choose whether requisitions need approval.",
+          "stage_kind_unknown": "Choose the kind of the stage.",
+          "expected_days_invalid": "The expected days are a whole number from 1 to 365.",
+          "stages_too_few": "A pipeline has at least two stages.",
+          "stages_too_many": "A pipeline has at most twenty stages.",
+          "stage_name_required": "Give every stage a name.",
+          "stage_name_repeated": "Two stages have the same name.",
+          "application_stage_count": "A pipeline has exactly one application stage.",
+          "offer_stage_count": "A pipeline has exactly one offer stage.",
+          "offer_not_last": "The offer stage is the last.",
+          "sourcing_not_first": "A sourcing stage comes first.",
+          "template_name_required": "Give the template a name.",
+          "reason_name_too_long": "The name is too long.",
+          "reason_fixed_once_created": "A reason’s code, outcome and class do not change; retire it and create another.",
+          "reason_name_required": "Give the reason a name.",
+          "reason_code_invalid": "The code uses lower case letters, digits and underscores.",
+          "reason_outcome_required": "Choose the outcome.",
+          "reason_class_required": "Choose what the reason is about.",
+          "outcome_class_mismatch": "A reason about the person rejects; the candidate’s own reason means they withdrew.",
+          "reason_code_taken": "Another reason has this code.",
+          "nothing_to_confirm": "No recruiting activity has a retention period to confirm at this company yet."
+        }
+      }
+    }
+  }
+}

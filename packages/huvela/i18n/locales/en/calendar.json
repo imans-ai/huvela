@@ -1,0 +1,191 @@
+{
+  "huvela": {
+    "calendar": {
+      "permissions": {
+        "view": "View calendars and holidays",
+        "manage": "Manage the organization's days in calendars"
+      },
+      "nav": {
+        "calendars": "Calendars",
+        "calendars_description": "Holidays of each establishment and the days your organization adds"
+      },
+      "datasets": {
+        "day_kinds": "Day kinds (business days by purpose)"
+      },
+      "errors": {
+        "unknown_day_kind": "The day kind \"{dayKind}\" does not exist.",
+        "no_business_day": "There is no \"{dayKind}\" business day within reach of this rule.",
+        "whole_days": "Count whole days.",
+        "rule_amount": "The rule's number of days must be a whole number, not negative.",
+        "rule_day_kind": "This rule needs a day kind.",
+        "rule_day": "The day of the month goes from 1 to 31.",
+        "rule_months": "The month offset is out of the accepted range.",
+        "rule_empty": "An \"earliest of\" or \"latest of\" rule needs at least one rule.",
+        "establishment_not_open": "The establishment only opens on {openedOn}.",
+        "scope_required": "Choose a legal entity or an establishment.",
+        "establishment_of_another_legal_entity": "This establishment belongs to another legal entity.",
+        "label_required": "Give the day a name.",
+        "duplicate_day": "This day is already in the calendar.",
+        "already_a_pack_holiday": "This holiday already ships with the product for this place.",
+        "already_removed": "This day was already removed."
+      },
+      "remove": {
+        "title": "Remove \"{name}\"?",
+        "description": "Deadlines computed from now on no longer pass over this day. Deadlines already computed keep what they used.",
+        "confirm": "Remove",
+        "done": "\"{name}\" was removed."
+      },
+      "form": {
+        "title": "Add a day",
+        "add": "Add",
+        "intro": "The day applies to {place}. Add the holidays the product does not ship for this country, municipal ones and the days your organization gives.",
+        "source_help": "The law or decision that makes the day a holiday, such as the municipal law."
+      },
+      "fields": {
+        "kind": "Kind",
+        "date": "Date",
+        "name": "Name",
+        "source": "Source",
+        "scope": "Scope",
+        "legal_entity": "Legal entity",
+        "establishment": "Establishment",
+        "year": "Year"
+      },
+      "day_kinds_organization": {
+        "public_holiday": "Public holiday (municipal, or another the product does not ship)",
+        "employer_observed": "Day observed by the employer"
+      },
+      "day_kinds": {
+        "labour": "labour",
+        "banking": "banking"
+      },
+      "stale": {
+        "title": "This release does not have the holidays of {year} yet",
+        "description": "Release {release} covers until {until}. Upgrade Huvela to see this year and compute deadlines in it."
+      },
+      "coverage": {
+        "unknown": {
+          "national": {
+            "title": "National holidays unknown",
+            "description": "The product ships no holidays for this country. Add the holidays of {place} as your organization's days; until then, deadlines do not consider them."
+          },
+          "subdivision": {
+            "title": "State or regional holidays unknown",
+            "description": "The product does not ship the holidays of the region of {place}. Add them as your organization's days; until then, deadlines do not consider them."
+          },
+          "municipal": {
+            "title": "Municipal holidays unknown",
+            "description": "The product does not ship the municipal holidays of {place} and none was added for this year. Deadlines do not consider municipal holidays until you add them."
+          }
+        },
+        "organization": {
+          "national": {
+            "title": "Holidays entered by your organization",
+            "description": "The product ships no holidays for this country: those of {place} are only the ones your organization added."
+          },
+          "subdivision": {
+            "title": "Regional holidays entered by your organization",
+            "description": "The regional holidays of {place} are only the ones your organization added."
+          },
+          "municipal": {
+            "title": "Municipal holidays entered by your organization",
+            "description": "The product does not ship the municipal holidays of {place}: those listed are the ones your organization added. Check that they are complete."
+          }
+        }
+      },
+      "page": {
+        "intro": "Each holiday shows its source: the country pack, with the law behind it, where the product ships that country's calendar, or the organization, which adds the other holidays and the days it gives. Every area computes its deadlines with this calendar.",
+        "holidays_title": "Holidays of {place} in {year}",
+        "holidays_description": "Each holiday with where it comes from: the country pack, citing the law, or your organization.",
+        "add": "Add day",
+        "unconfirmed": "Not confirmed: {note}",
+        "remove": "Remove",
+        "remove_named": "Remove {name}",
+        "empty": {
+          "title": "No holiday known this year",
+          "description": "Add the holidays and the days your organization gives so that deadlines consider them."
+        },
+        "versions": "Data used: {versions} (pack {pack}, release {release}).",
+        "no_structure": {
+          "title": "No legal entity yet",
+          "description": "Calendars appear once the employer structure is set up under Settings, Legal entities."
+        },
+        "whole_legal_entity": "The whole legal entity"
+      },
+      "weekdays": {
+        "1": "Monday",
+        "2": "Tuesday",
+        "3": "Wednesday",
+        "4": "Thursday",
+        "5": "Friday",
+        "6": "Saturday",
+        "7": "Sunday"
+      },
+      "scopes": {
+        "national": "National",
+        "subdivision": "State or regional",
+        "municipal": "Municipal",
+        "employer": "Employer"
+      },
+      "origins": {
+        "pack": "Country pack",
+        "organization": "Your organization"
+      },
+      "explanation": {
+        "rules": {
+          "relative_calendar_days_after": "{amount} calendar days after the reference date",
+          "relative_calendar_days_before": "{amount} calendar days before the reference date",
+          "relative_business_days_after": "{amount} business days ({dayKind}) after the reference date",
+          "relative_business_days_before": "{amount} business days ({dayKind}) before the reference date",
+          "day_of_month_none": "Day {day} of the month, {months} month(s) after the reference month",
+          "day_of_month_earlier": "Day {day} of the month, {months} month(s) after the reference month; brought forward when not a business day ({dayKind})",
+          "day_of_month_later": "Day {day} of the month, {months} month(s) after the reference month; postponed when not a business day ({dayKind})",
+          "last_business_day": "Last business day ({dayKind}) of the month, {months} month(s) after the reference month",
+          "earliest_of": "Whichever of {count} rules comes first",
+          "latest_of": "Whichever of {count} rules comes last"
+        },
+        "rest_day": "weekly rest day ({weekday})",
+        "holiday": "holiday: {name}",
+        "holiday_with_source": "holiday: {name} ({source})",
+        "anchor": "Reference date",
+        "start": "Date by the rule",
+        "date": "Deadline",
+        "skipped": "Days passed over",
+        "chosen": "Chosen",
+        "unknown": {
+          "national": "The national holidays of {year} are not known; the deadline does not consider them.",
+          "subdivision": "The state holidays of {year} are not known; the deadline does not consider them.",
+          "municipal": "The municipal holidays of {year} are not known; the deadline does not consider them."
+        },
+        "versions": "Data used: {versions}."
+      },
+      "grid": {
+        "view_label": "Show as",
+        "view_grid": "Year",
+        "view_list": "List",
+        "key_title": "What the days mean",
+        "layers_title": "Show in the year",
+        "layers": {
+          "national": "National holidays ({count})",
+          "subdivision": "State holidays ({count})",
+          "municipal": "City holidays ({count})",
+          "employer": "Employer's days off ({count})"
+        },
+        "kinds": {
+          "working": "Working day",
+          "rest": "Weekly rest day",
+          "holiday": "Public holiday",
+          "day_off": "Employer's day off"
+        },
+        "rest_source": "weekly rest: {source}",
+        "today": "today",
+        "previous_month": "Previous month",
+        "next_month": "Next month",
+        "keys_days": "move between days and weeks,",
+        "keys_months": "between months,",
+        "keys_open": "opens the day form.",
+        "open_day": "Add or remove a day"
+      }
+    }
+  }
+}

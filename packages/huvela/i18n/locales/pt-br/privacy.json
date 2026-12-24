@@ -1,0 +1,65 @@
+{
+  "huvela": {
+    "privacy": {
+      "permissions": {
+        "view": "Ver o registro das operações de tratamento, os bloqueios legais e os lotes de descarte",
+        "manage": "Gerir o registro das operações de tratamento e exportar os dados de uma pessoa",
+        "disposal_approve": "Aprovar o descarte de dados pessoais",
+        "holds_manage": "Aplicar e retirar bloqueios legais",
+        "restricted_view": "Ler registros conservados com acesso restrito, com justificativa"
+      },
+      "privacy": {
+        "governance": "Governança de privacidade: guarda, bloqueios legais e descarte de dados pessoais, mantidos para comprovar o que foi descartado, quando e por quê."
+      },
+      "retention_states": {
+        "active": "Ativo",
+        "retained_restricted": "Conservado, acesso restrito",
+        "disposed": "Descartado"
+      },
+      "disposal_batch_states": {
+        "proposed": "Proposto",
+        "approved": "Aprovado",
+        "executed": "Executado"
+      },
+      "disposal_outcomes": {
+        "pending": "Pendente",
+        "disposed": "Descartado",
+        "held": "Mantido por bloqueio legal",
+        "deferred": "Ainda não vencido",
+        "no_handler": "Nada pode eliminá-lo"
+      },
+      "legal_bases": {
+        "consent": "Consentimento",
+        "contract": "Execução de contrato",
+        "legal_obligation": "Cumprimento de obrigação legal ou regulatória",
+        "legitimate_interest": "Legítimo interesse",
+        "exercise_of_rights": "Exercício regular de direitos em processo",
+        "vital_interest": "Proteção da vida",
+        "health_protection": "Tutela da saúde",
+        "credit_protection": "Proteção do crédito",
+        "fraud_prevention": "Prevenção à fraude e segurança",
+        "public_interest": "Administração pública",
+        "research": "Estudos por órgão de pesquisa"
+      },
+      "errors": {
+        "reason_required": "Informe uma justificativa.",
+        "unknown_activity": "Nenhum módulo declara esta operação de tratamento.",
+        "below_minimum": "O prazo de guarda não pode ser menor que o mínimo legal de {minimum} meses.",
+        "not_whole_months": "Informe o prazo de guarda em meses inteiros.",
+        "already_disposed": "Este registro já foi descartado.",
+        "hold_already_lifted": "Este bloqueio legal já foi retirado.",
+        "batch_not_proposed": "Só um lote proposto pode ser aprovado.",
+        "batch_not_approved": "Só um lote aprovado pode ser executado.",
+        "unknown_instance_kind": "Nenhum módulo registrou este tipo de instância de registro.",
+        "nothing_to_confirm": "Esta operação não tem prazo de guarda a confirmar: os registros são guardados sem prazo final.",
+        "not_counted_in_statistics": "Esta atividade não conta seus registros em estatísticas.",
+        "objected_to_statistics": "Esta pessoa se opôs a ser contada em estatísticas.",
+        "unknown_item_clock": "Nenhum módulo registrou este prazo de guarda.",
+        "wrong_item_kind": "Este prazo de guarda é de outro tipo de item.",
+        "unknown_trigger": "Este prazo de guarda não tem esse marco.",
+        "item_not_tracked": "Este item ainda não tem prazo de guarda.",
+        "item_clock_ended": "A guarda deste item já terminou."
+      }
+    }
+  }
+}

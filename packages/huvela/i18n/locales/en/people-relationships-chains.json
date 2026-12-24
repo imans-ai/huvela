@@ -1,0 +1,211 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_chains": {
+        "title": "Ends and chain",
+        "description": "How this relationship ends, and the relationships it follows or is followed by.",
+        "period": {
+          "between": "{from} to {to}",
+          "since": "Since {from}"
+        },
+        "chain": {
+          "after_external": "{kind}, after: {name}",
+          "alone": "This relationship follows no other.",
+          "not_visible": "Nothing to show for this relationship.",
+          "empty_title": "No relationships to show",
+          "empty_description": "The ends and chains of this person's relationships will appear here."
+        },
+        "succession": {
+          "rehire": "Rehire",
+          "group_transfer": "Transfer within the group",
+          "succession": "Succession of employer",
+          "conversion": "Conversion"
+        },
+        "succession_help": {
+          "rehire": "The person comes back after leaving. The new relationship gets a new registration number.",
+          "conversion": "The relationship changes kind in the same company, such as an internship becoming employment.",
+          "succession": "Another company takes over the employer, and the relationship continues there."
+        },
+        "ending": {
+          "ahead_title": "Last day: {date}",
+          "ahead_description": "The end is approved. Until that day the relationship stays active, and the end can still be cancelled.",
+          "ended_title": "Ended after {date}",
+          "ended_description": "It stays in the record, marked as ended. A reinstatement reopens the same relationship; a rehire starts a new one.",
+          "termination_pending": "End waiting for approval (last day {date})",
+          "termination_returned": "End returned for changes (last day {date})",
+          "reinstatement_pending": "Reinstatement waiting for approval",
+          "reinstatement_returned": "Reinstatement returned for changes",
+          "transfer_pending": "Part of a transfer to another company of the group: HR of both companies decide."
+        },
+        "fields": {
+          "recognised_service_from": "Recognised service from",
+          "recognised_service_help": "The seniority agreed with the person. Leave empty to use the default of the option chosen.",
+          "last_day": "Last day worked",
+          "last_day_help": "Included. The relationship ends from the next day.",
+          "reason": "Reason",
+          "reason_placeholder": "Choose a reason",
+          "why": "Why",
+          "succession_kind": "Option",
+          "destination": "Company of destination",
+          "transfer_start": "First day at the destination",
+          "transfer_start_help": "The relationship here ends the day before.",
+          "transfer_reason_help": "Default: transfer within the group.",
+          "transfer_recognised_help": "Leave empty to carry over the seniority of the relationship here."
+        },
+        "actions": {
+          "terminate": "Record the end",
+          "transfer": "Transfer to another company",
+          "cancel": "Cancel the end",
+          "reinstate": "Reinstate",
+          "succeed": "Rehire or convert",
+          "resubmit": "Send again",
+          "withdraw": "Withdraw",
+          "withdraw_transfer": "Withdraw the transfer",
+          "correct": "Correct recognised service"
+        },
+        "forms": {
+          "terminate": {
+            "title": "Record the end",
+            "intro": "Say the last day worked and why. It goes to its approver; once approved, the relationship ends after that day. Final documents and amounts come later.",
+            "submit": "Send for approval",
+            "handover_intro": "Say the last day worked and why. This opens an offboarding case, where the ending is planned, decided and communicated.",
+            "handover_submit": "Open offboarding case"
+          },
+          "reinstate": {
+            "title": "Reinstate",
+            "intro": "Removes the end: the same relationship continues, with the same registration number. The end stays in the history.",
+            "submit": "Send for approval"
+          },
+          "cancel": {
+            "title": "Cancel the end",
+            "intro": "The last day has not passed yet. Cancelling keeps the relationship going as if no end had been decided; the decision stays in the history.",
+            "submit": "Cancel the end"
+          },
+          "withdraw": {
+            "title": "Withdraw the request",
+            "intro": "The request stops waiting for a decision. Nothing changes in the relationship.",
+            "submit": "Withdraw"
+          },
+          "withdraw_transfer": {
+            "title": "Withdraw the transfer",
+            "intro": "The transfer stops waiting for a decision: the relationship here continues and the draft at the destination is cancelled.",
+            "submit": "Withdraw"
+          },
+          "resubmit": {
+            "title": "Send again",
+            "intro": "The approver returned the request. Send it again as it is, or withdraw it and record a new one.",
+            "submit": "Send again"
+          },
+          "successor": {
+            "title": "Rehire or convert",
+            "intro": "Starts a new relationship for the same person, linked to the one that ended. Nothing is copied from the old relationship; it gets its own registration number when confirmed.",
+            "submit": "Save draft"
+          },
+          "transfer": {
+            "title": "Transfer to another company of the group",
+            "intro": "The relationship here ends and a new one starts at the destination, with its own registration number. HR of both companies approve once; nothing happens until then.",
+            "submit": "Send for approval",
+            "prefill_title": "Filled in from the relationship here",
+            "prefill_description": "What you leave untouched is taken from today's facts, as new values for the destination. Choose where the person works at the destination; the history stays here."
+          },
+          "correct": {
+            "title": "Correct recognised service",
+            "intro": "Only a correction changes it after the start. The previous value stays in the trail.",
+            "submit": "Save correction"
+          }
+        },
+        "form": {
+          "optional": "Optional"
+        },
+        "list": {
+          "leaving": "Leaving soon",
+          "succession_filter": "Follows another relationship",
+          "all_relationships": "All relationships",
+          "any_succession": "Any kind of succession"
+        },
+        "home": {
+          "title": "Leaving your team",
+          "description": "Nobody | One person has a last day ahead | {count} people have a last day ahead",
+          "last_day": "Last day {date}"
+        },
+        "rehire": {
+          "title": "This person worked here before",
+          "description": "Their last relationship ended after {date}. Rehire the same person instead of registering someone new.",
+          "action": "Rehire"
+        },
+        "badges": {
+          "former_worker": "Former worker",
+          "leaving": "Last day {date}"
+        },
+        "request_types": {
+          "termination": "End of a relationship",
+          "reinstatement": "Reinstatement",
+          "entity_transfer": "Transfer between companies of the group",
+          "stages": {
+            "hr": "HR",
+            "hr_both": "HR of both companies"
+          }
+        },
+        "reasons": {
+          "resignation": "Resignation",
+          "dismissal_without_cause": "Dismissal without cause",
+          "dismissal_for_cause": "Dismissal for cause",
+          "mutual_agreement": "Mutual agreement",
+          "end_of_term": "End of term",
+          "retirement": "Retirement",
+          "death": "Death",
+          "group_transfer": "Transfer within the group"
+        },
+        "chain_rules": {
+          "gap_after_predecessor": "It does not start the day after the previous relationship ended.",
+          "conversion_same_kind": "A conversion usually changes the kind of relationship.",
+          "rehire_without_gap": "It starts right after the end in the same company: perhaps a reinstatement or a conversion."
+        },
+        "errors": {
+          "reason_required": "Say why.",
+          "unknown_reason": "Choose a reason from the list.",
+          "not_confirmed": "Only a confirmed relationship can end or be reinstated.",
+          "already_ended": "This relationship already has an end.",
+          "last_day_before_start": "The last day cannot be before the start ({start}).",
+          "ending_pending": "An end or a reinstatement is already waiting for a decision.",
+          "termination_has_findings": "The end cannot be recorded as it is ({count} problems).",
+          "not_an_applied_termination": "Only an approved end can be cancelled.",
+          "termination_in_effect": "The last day ({lastDay}) has passed: reinstate instead.",
+          "not_ended": "This relationship has not ended.",
+          "termination_not_in_effect": "The last day has not passed yet: cancel the end instead.",
+          "reinstatement_has_findings": "The reinstatement cannot be recorded as it is ({count} problems).",
+          "not_open": "This request is no longer waiting for a decision.",
+          "not_returned": "Only a returned request can be sent again.",
+          "no_route": "Nobody can approve this request. Ask an administrator to check the approval routes.",
+          "person_required": "Choose the person.",
+          "predecessor_required": "Name exactly one previous relationship: one recorded here, or one outside the system.",
+          "person_differs": "The previous relationship belongs to another person.",
+          "predecessor_has_successor": "Another relationship already follows that one.",
+          "unknown_succession_kind": "Choose an option from the list.",
+          "recognised_after_start": "Recognised service cannot start after the relationship does.",
+          "chain_blocked": "The country's rules do not allow this sequence of relationships.",
+          "predecessor_not_confirmed": "The previous relationship was never confirmed.",
+          "predecessor_not_ended": "The previous relationship has not ended. Record its end first.",
+          "overlaps_predecessor": "It must start after the previous relationship's last day.",
+          "same_legal_entity": "Choose another company of the group.",
+          "conversion_other_entity": "A conversion stays in the same company.",
+          "relationship_cancelled": "This relationship was cancelled.",
+          "succession_kind_required": "Say how it follows the previous relationship.",
+          "own_predecessor": "A relationship cannot follow itself.",
+          "nothing_to_correct": "Nothing changed.",
+          "legal_entity_inactive": "That company is not active.",
+          "transfer_has_findings": "Some values for the destination need changing.",
+          "transfer_destination_missing": "The destination's draft is missing; withdraw the transfer and record it again.",
+          "destination_required": "Choose the company of destination.",
+          "gap_after_predecessor": "It does not start the day after the previous relationship ended.",
+          "conversion_same_kind": "A conversion usually changes the kind of relationship.",
+          "rehire_without_gap": "It starts right after the end in the same company: perhaps a reinstatement or a conversion.",
+          "has_successor": "Another relationship follows this one, so its end stays. Cancel the following relationship first.",
+          "route_not_coverable": "Nobody can approve this request. Ask an administrator to review the approval route.",
+          "transfer_stale": "The relationship changed after the transfer was requested. Withdraw it and request it again.",
+          "unknown_termination_fact": "This value is not accepted for the end of a relationship."
+        }
+      }
+    }
+  }
+}

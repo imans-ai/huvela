@@ -1,0 +1,72 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "types": {
+            "vacation": "Férias",
+            "intern_recess": "Recesso de estágio",
+            "sickness": "Afastamento por doença",
+            "work_accident": "Afastamento por acidente de trabalho",
+            "maternity": "Licença-maternidade",
+            "paternity": "Licença-paternidade",
+            "bereavement": "Licença nojo (falecimento)",
+            "marriage": "Licença gala (casamento)",
+            "blood_donation": "Doação de sangue",
+            "electoral_registration": "Alistamento eleitoral",
+            "military_service": "Serviço militar",
+            "prenatal_appointment": "Consultas pré-natais",
+            "child_medical_followup": "Acompanhamento de filho em consulta",
+            "partner_prenatal": "Acompanhamento de gestante em consulta",
+            "cancer_screening": "Exames preventivos de câncer",
+            "paid_leave": "Licença remunerada",
+            "unpaid_leave": "Licença não remunerada",
+            "unjustified": "Falta injustificada",
+            "disciplinary_suspension": "Suspensão disciplinar",
+            "officer_suspension": "Suspensão por eleição a diretor",
+            "union_mandate": "Mandato sindical"
+          },
+          "datasets": {
+            "absence_types": "Tipos de ausência legais (Tabela 18 do eSocial)",
+            "absence_types_incomplete": "A maioria dos códigos de motivo do eSocial ainda está vazia: apenas férias (15) e licença remunerada (16) foram conferidos na tabela oficial.",
+            "absence_types_checked": "A suspensão por eleição a diretor ainda não tem código de motivo do eSocial, e os motivos da Tabela 18 sem tipo próprio (adoção, aborto não criminoso, prorrogações da licença-maternidade) ainda não estão no pacote."
+          },
+          "errors": {
+            "health_type_is_statutory": "Doença ou acidente de trabalho usam o tipo legal, cujo tratamento a lei define.",
+            "fraction_between_zero_and_one": "A parte paga é um número entre 0 e 1."
+          },
+          "notes": {
+            "motive_codes_incomplete": "Os tipos legais têm os códigos de motivo da Tabela 18 do eSocial, exceto a suspensão por eleição a diretor; os motivos sem tipo próprio ainda não estão no pacote.",
+            "treatment_needs_validation": "O tratamento de cada tipo precisa de validação de especialista.",
+            "collisions_needs_validation": "O que acontece quando duas ausências se sobrepõem precisa de validação de especialista."
+          },
+          "treatment": {
+            "vacation": "Férias são pagas e contam como tempo de serviço.",
+            "maternity": "O empregador paga o salário-maternidade e o compensa nas contribuições previdenciárias.",
+            "paternity": "A licença-paternidade é paga pelo empregador.",
+            "justified_absence": "Uma ausência que a lei permite: paga, sem perda do descanso semanal, das férias ou do 13º.",
+            "military_service": "O serviço militar suspende o contrato; conta como tempo de serviço e os depósitos continuam devidos.",
+            "paid_leave": "A licença remunerada interrompe o contrato. Mais de 30 dias em um período aquisitivo podem fazê-lo ser perdido.",
+            "unpaid_leave": "A licença não remunerada suspende o contrato: sem salário e sem tempo de serviço.",
+            "unjustified": "A falta injustificada não é paga e reduz os dias de férias por faixa.",
+            "disciplinary_suspension": "A suspensão disciplinar não é paga; mais de 30 dias não é permitido.",
+            "officer_suspension": "O empregado eleito diretor tem o contrato suspenso, salvo se a subordinação continuar.",
+            "union_mandate": "O mandato sindical fora do trabalho é licença não remunerada, salvo acordo diferente.",
+            "unknown_type": "O pacote ainda não tem regra para este tipo: o tratamento precisa de revisão.",
+            "sickness_employer_paid": "O empregador paga os primeiros 15 dias da doença.",
+            "accident_employer_paid": "O empregador paga os primeiros 15 dias após o acidente de trabalho.",
+            "sickness_benefit_pending": "A partir do 16º dia a previdência paga, se conceder o benefício. Até a decisão, o pagador está pendente.",
+            "accident_benefit_pending": "A partir do 16º dia a previdência paga o benefício acidentário, se concedido; tempo de serviço e depósitos continuam.",
+            "organization_paid": "Pago pelo empregador, como sua organização declarou para este tipo.",
+            "organization_unpaid": "Não remunerado, como sua organização declarou para este tipo."
+          },
+          "collisions": {
+            "birth_during_vacation": "Um nascimento durante as férias encerra as férias no dia anterior; os dias não usados voltam.",
+            "sickness_during_vacation": "Uma doença durante as férias não as suspende no Brasil: fica como registro.",
+            "overlap": "Duas ausências não podem cobrir o mesmo dia."
+          }
+        }
+      }
+    }
+  }
+}

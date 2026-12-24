@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "org": {
+      "permissions": {
+        "view": "View the organisation structure",
+        "manage": "Manage the organisation structure"
+      },
+      "nav": {
+        "structure": "Structure",
+        "units": "Units",
+        "jobs": "Jobs",
+        "job_families": "Job families",
+        "job_levels": "Job levels",
+        "cost_centres": "Cost centres",
+        "positions": "Positions",
+        "company_values": "Company values",
+        "company_values_description": "The principles your organization declares, which competencies and recognitions cite."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show the organisation structure here as soon as it is ready."
+      }
+    }
+  }
+}

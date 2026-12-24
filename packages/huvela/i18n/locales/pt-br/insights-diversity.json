@@ -1,0 +1,25 @@
+{
+  "huvela": { "insights": { "diversity": {
+    "intro": "Veja a composição da força de trabalho publicada para toda a organização. As divulgações são programadas para cinco dias após o fim do trimestre.",
+    "period": "Trimestre",
+    "steward": "Responsável por diversidade",
+    "latest": "Último trimestre elegível",
+    "dimension": "Detalhamento",
+    "dimensions": { "race": "Raça ou cor", "gender_identity": "Identidade de gênero", "sexual_orientation": "Orientação sexual", "disability": "Deficiência" },
+    "category": "Categoria",
+    "count": "Pessoas",
+    "total": "Total",
+    "declined": "Prefere não informar",
+    "not_asked": "Sem resposta registrada",
+    "minimum": "Uma categoria precisa de pelo menos {minimum} pessoas para aparecer. Outros números também podem ser ocultados para proteger a privacidade.",
+    "not_published": "Nenhuma divulgação foi publicada para este trimestre.",
+    "withdrawn": "Os números foram removidos após a retirada de consentimento.",
+    "withheld": "Esta divulgação foi retida para proteger a privacidade.",
+    "insufficient": "Não há pessoas suficientes para mostrar o detalhamento.",
+    "stands_small_change": "A divulgação de {period} continua válida. A população mudou pouco para uma nova divulgação.",
+    "stands_unchanged": "A divulgação de {period} continua válida. A população não mudou.",
+    "below_minimum": "— Abaixo do mínimo",
+    "complementary": "— Ocultado para proteger outra categoria",
+    "membership_change": "— Pouca mudança desde a última divulgação"
+  } } }
+}

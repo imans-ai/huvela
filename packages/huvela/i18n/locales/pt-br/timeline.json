@@ -1,0 +1,16 @@
+{
+  "huvela": {
+    "timeline": {
+      "errors": {
+        "nothing_to_correct": "Não há nada registrado em {date} para retificar. Registre uma alteração.",
+        "no_change_on_date": "Nenhuma alteração começa a valer em {date}.",
+        "not_in_future": "A alteração de {date} já está em vigor e não pode ser cancelada. Retifique-a.",
+        "two_origins": "Um valor vem de uma movimentação ou de uma importação, não das duas.",
+        "origin_required": "Este valor precisa indicar a movimentação ou a importação de onde vem.",
+        "value_required": "Informe o valor a registrar.",
+        "reason_required": "Informe por que o valor é retificado ou a alteração é cancelada.",
+        "reading_superseded": "Um valor usado neste período mudou depois de lido. Leia os valores de novo e tente outra vez."
+      }
+    }
+  }
+}

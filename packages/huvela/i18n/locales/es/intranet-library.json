@@ -1,0 +1,16 @@
+{
+  "huvela": { "intranetLibrary": {
+    "items": "Elementos de la biblioteca", "articles": "Artículos", "folders": "Carpetas", "folder": "Carpeta", "count": "{count} elemento | {count} elementos",
+    "empty": "Nada que mostrar", "empty_description": "El contenido publicado para ti aparece aquí.",
+    "title": "Título", "summary": "Resumen", "kind": "Tipo de elemento", "entity": "ID de la entidad legal", "steward": "ID de la persona responsable", "unit": "ID de la unidad responsable", "review_by": "Revisar antes del", "url": "Dirección HTTPS", "policy": "ID del documento de política", "audience": "Definir un público más restringido",
+    "new_folder": "Nueva carpeta", "save_folder": "Editar carpeta", "new_item": "Nuevo elemento", "edit_draft": "Editar borrador", "save": "Guardar", "publish": "Publicar borrador", "move": "Mover a una carpeta", "archive": "Archivar elemento", "archive_description": "Los lectores ya no verán este elemento ni podrán solicitar su archivo.",
+    "open_link": "Abrir enlace externo", "download": "Descargar archivo", "change_note": "¿Qué cambió?", "version": "Versión {number}", "history": "Versiones publicadas",
+    "states": { "draft": "Borrador", "published": "Publicado", "archived": "Archivado" },
+    "kinds": { "document": "Archivo", "link": "Enlace externo", "policy_reference": "Documento de política" },
+    "acceptance": { "pending": "Aceptación pendiente", "accepted": "Aceptado", "not_required": "Aceptación no requerida" },
+    "search": { "publications": "Publicaciones", "spaces": "Espacios", "events": "Eventos", "library_items": "Elementos de la biblioteca", "articles": "Artículos" },
+    "tasks": { "review": "Revisar elemento de la biblioteca", "reassign": "Reasignar elemento de la biblioteca" },
+    "privacy": "Gestión y difusión del contenido de la biblioteca al público de las entidades legales de la organización.",
+    "errors": { "invalid_text": "Escribe un título dentro del límite de caracteres.", "invalid_parent": "Elige una carpeta existente fuera de esta rama.", "invalid_position": "Elige una posición válida.", "invalid_variants": "Indica un título y un resumen válidos para cada idioma.", "invalid_link": "Introduce un enlace HTTPS válido.", "item_details_required": "Completa los datos de este tipo de elemento.", "cannot_edit": "No puedes editar este elemento.", "archived": "Este elemento está archivado.", "invalid_steward": "Elige una persona activa o una unidad con un responsable activo en la entidad legal.", "file_required": "Añade un archivo.", "invalid_policy": "Elige un documento de política publicado en esta entidad legal.", "no_draft": "No hay borrador que publicar.", "change_note_required": "Describe los cambios antes de publicar una nueva versión." }
+  } }
+}

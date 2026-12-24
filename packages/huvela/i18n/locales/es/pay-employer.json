@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "pay": {
+      "employer": {
+        "privacy": {
+          "overrides": "Asignación tributaria propia de una relación laboral",
+          "settings": "Mantener la configuración legal de nómina del empleador"
+        },
+        "errors": {
+          "allocation_code": "El código tiene hasta 30 letras, números, punto, guion o guion bajo.",
+          "allocation_code_taken": "Ya hay una asignación con este código en esta empresa.",
+          "allocation_inactive": "La asignación no está en uso en esa fecha.",
+          "allocation_kind": "Tipo de asignación no aceptado por el paquete del país.",
+          "allocation_name": "Indique el nombre.",
+          "allocation_other_entity": "La asignación es de otra empresa.",
+          "default_needs_establishment": "Una asignación por defecto indica su establecimiento.",
+          "establishment_other_entity": "El establecimiento es de otra empresa.",
+          "no_override": "No hay asignación propia que quitar en esa fecha.",
+          "reason_required": "Indique el motivo.",
+          "validity": "El fin debe ser posterior al inicio."
+        }
+      }
+    }
+  }
+}

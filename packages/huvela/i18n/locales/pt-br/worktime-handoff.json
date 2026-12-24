@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "worktime": {
+      "handoff": {
+        "purposes": {
+          "handoff": "Envio das quantidades de tempo à folha"
+        },
+        "page": {
+          "revision": "Competência {competence} · revisão {revision}",
+          "sheets": "Nenhuma apuração | Uma apuração | {count} apurações",
+          "accepted_on": "Aceita em {date}",
+          "awaiting": "Aguardando a folha",
+          "accept": "Registrar aceite",
+          "accepted": "Aceite registrado",
+          "export": "Baixar CSV (não é arquivo legal)",
+          "failed": "Não foi possível concluir",
+          "empty": {
+            "title": "Nenhum envio ainda",
+            "description": "Uma revisão é emitida a cada fechamento de apurações de um período."
+          }
+        },
+        "errors": {
+          "code_invalid": "Os códigos usam letras, dígitos, pontos, hífens e sublinhado.",
+          "different_periods": "Compare duas revisões do mesmo período.",
+          "export_required": "Você não pode enviar o ponto à folha.",
+          "handoff_not_found": "Envio não encontrado.",
+          "name_required": "Informe um nome.",
+          "too_many_mappings": "Mapeamentos demais.",
+          "text_too_long": "O texto é longo demais."
+        }
+      }
+    }
+  }
+}

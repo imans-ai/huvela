@@ -1,0 +1,107 @@
+{
+  "huvela": {
+    "catalog": {
+      "nav": {
+        "catalogs": "Catálogos",
+        "catalogs_description": "Las listas codificadas que usan los formularios: ítems oficiales de los paquetes de país y los ítems que agrega su organización."
+      },
+      "permissions": {
+        "view": "Ver catálogos",
+        "manage": "Gestionar ítems de catálogo"
+      },
+      "kinds": {
+        "education_level": "Nivel educativo"
+      },
+      "errors": {
+        "unknown_kind": "Este catálogo no existe.",
+        "unknown_item": "Este ítem no está en el catálogo en esa fecha.",
+        "stale_table": "La tabla oficial solo cubre fechas hasta {coverageUntil}. Actualice Huvela para usar esta fecha.",
+        "mapping_required": "Este ítem no tiene código oficial en el paquete de país {pack}, que lo exige. Haga la correspondencia primero.",
+        "invalid_code": "Use minúsculas, dígitos, guiones o guiones bajos, empezando por letra o dígito.",
+        "official_code": "{code} es un código oficial de este catálogo. Elija un código propio.",
+        "code_taken": "Este catálogo ya tiene un ítem con el código {code}.",
+        "label_required": "Escriba el nombre en al menos un idioma.",
+        "label_locale": "Un nombre necesita el código del idioma, como es.",
+        "label_length": "Un nombre tiene como máximo 200 caracteres.",
+        "unknown_pack": "Ninguna entidad legal de su organización usa el paquete de país {pack}.",
+        "no_official_table": "El paquete de país {pack} no tiene tabla oficial para este catálogo en esa fecha.",
+        "unknown_official_code": "{code} no está en la tabla oficial.",
+        "deactivate_before_start": "El ítem solo empieza el {activeFrom}. Elija una fecha posterior.",
+        "already_inactive": "El ítem ya está inactivo desde el {activeUntil}."
+      },
+      "list": {
+        "intro": "Cada lista mantiene sus ítems oficiales, que vienen de los paquetes de país y no se pueden cambiar, aparte de los ítems que agrega su organización.",
+        "kind": "Catálogo",
+        "official": "Ítems oficiales",
+        "organization_items": "Sus ítems",
+        "example": "Ejemplo",
+        "official_yes": "De los paquetes de país",
+        "official_no": "Ninguno",
+        "open": "Abrir",
+        "open_named": "Abrir {name}",
+        "empty": {
+          "title": "Aún no hay catálogos",
+          "description": "Los catálogos aparecen aquí a medida que se instalan las áreas que los usan."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Catálogo",
+        "organization_items": "Ítems de su organización",
+        "organization_items_help": "Ítems que ustedes agregan, renombran, hacen corresponder con un código oficial y desactivan. Nunca se eliminan.",
+        "add": "Agregar ítem",
+        "no_items": "Su organización aún no agregó ítems a este catálogo.",
+        "mapped": "{pack} {code} (tabla {version})",
+        "unmapped": "Sin código oficial",
+        "needs_mapping": "Necesita un código {pack}",
+        "active": "Activo",
+        "inactive": "Inactivo",
+        "until": "Hasta el {date}",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "deactivate": "Desactivar",
+        "deactivate_named": "Desactivar {name}",
+        "official_items": "Ítems oficiales: {pack}",
+        "mapping_required": "Este paquete de país exige que cada ítem propio corresponda a uno de estos códigos antes de ofrecerse a sus entidades legales.",
+        "table_version": "Versión de la tabla: {version}. Los ítems oficiales no se pueden renombrar, cambiar ni reutilizar.",
+        "table_stale": "La tabla oficial solo cubre fechas hasta {date}. Actualice Huvela.",
+        "table_none": "El paquete de país no tiene tabla oficial en esta fecha.",
+        "not_found": {
+          "title": "Catálogo no encontrado",
+          "description": "Este catálogo no existe o ya no está instalado."
+        },
+        "back": "Volver a los catálogos"
+      },
+      "fields": {
+        "code": "Código",
+        "label": "Nombre",
+        "labels": "Nombre",
+        "mapping": "Código oficial",
+        "active": "Activo",
+        "active_from": "Activo desde",
+        "optional": "Opcional"
+      },
+      "form": {
+        "create_title": "Agregar ítem",
+        "edit_title": "Editar ítem",
+        "save": "Guardar",
+        "intro": "Sus ítems están junto a los oficiales. Sus códigos son propios y nunca son un código oficial.",
+        "code_help": "Un código corto que nunca cambia, como curso_tecnico.",
+        "labels_help": "Escriba el nombre en cada idioma que se usa; uno basta.",
+        "active_from_help": "Déjelo vacío para activarlo desde hoy.",
+        "mapping_help": "El código oficial que este ítem representa en un paquete de país, para los archivos del gobierno.",
+        "no_mapping": "Sin código oficial"
+      },
+      "locales": {
+        "pt_br": "Nombre en portugués",
+        "en": "Nombre en inglés",
+        "es": "Nombre en español"
+      },
+      "deactivate": {
+        "title": "¿Desactivar {name}?",
+        "description": "Desde hoy deja de ofrecerse en los formularios. Los registros que ya lo usan lo conservan.",
+        "confirm": "Desactivar",
+        "done": "{name} se desactivó."
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "huvela": { "goals_alignment": {
+    "cycle": "Ciclo de metas", "empty": "Nenhum alinhamento para mostrar", "progress": "{value} de progresso · {coverage} de cobertura",
+    "restricted": "Uma contribuição restrita | {count} contribuições restritas", "restricted_parent": "Meta superior restrita",
+    "unaligned": "Metas coletivas sem vínculo principal", "organization": "Metas da organização", "closed": "Unidade encerrada",
+    "adoption": "{withPlan} de {eligible} vínculos elegíveis com metas · {stale} sem atualização",
+    "links": "Vínculos de alinhamento", "contributes_to": "{from} contribui para {to}", "depends_on": "{from} depende de {to}",
+    "notice": "Um vínculo de alinhamento com sua meta mudou", "privacy": "Registrar quem cria e remove vínculos de alinhamento de metas"
+  }, "goals": { "errors": {
+    "alignment_input": "Confira os dados do vínculo.", "cannot_link_goal": "Você não pode vincular esta meta.", "alignment_cancelled": "Não é possível vincular metas canceladas.",
+    "alignment_cycle_window": "Escolha uma meta do mesmo ciclo ou de um ciclo que o abranja.", "alignment_cycle": "Este vínculo criaria um ciclo.",
+    "alignment_exists": "Este vínculo já existe.", "alignment_primary_exists": "Esta meta já possui um vínculo principal.",
+    "goal_source_person": "Uma meta individual não pode ser fonte de medição.", "goal_source_audience": "A fonte precisa ser visível para todo o público desta meta.",
+    "goal_source_cycle": "Esta fonte criaria uma dependência circular.", "unknown_goal_source": "Escolha uma meta fonte que você possa ver."
+  } } }
+}

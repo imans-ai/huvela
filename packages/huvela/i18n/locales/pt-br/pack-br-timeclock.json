@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "timeclock": {
+          "classifications": {
+            "managerial": "Registro gerencial (não é REP)",
+            "rep_c": "REP-C (relógio convencional)",
+            "rep_a": "REP-A (sistema alternativo)",
+            "rep_p": "REP-P (programa registrado)"
+          },
+          "receipt_notices": {
+            "managerial": "Registro gerencial: esta confirmação não é comprovante de REP (Portaria MTP 671/2021).",
+            "external": "Marcação feita em relógio externo, que emite o próprio comprovante.",
+            "rep_p": "Comprovante de REP-P registrado. Sem a assinatura qualificada, é um rascunho sem efeito legal."
+          },
+          "coverage": {
+            "no_registration": "O Huvela não traz Registro de Programa: os registradores próprios são registros gerenciais até que um esteja completo."
+          },
+          "layouts": {
+            "afd": "AFD (Arquivo Fonte de Dados)"
+          }
+        }
+      }
+    }
+  }
+}

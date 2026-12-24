@@ -1,0 +1,60 @@
+{
+  "huvela": {
+    "worktime": {
+      "settings": {
+        "resultSettings": "Acquisition and findings", "resultEdit": "Edit acquisition and findings", "resultSummary": "Up to {hours} hours of acquisition grace · {count} severity overrides", "resultConfirm": "These settings apply to open time results. Closed results retain their original settings.", "graceHours": "Acquisition grace (hours)", "graceHelp": "The review deadline can end this wait sooner.", "findingSeverity": "Finding severity", "severityHelp": "You can raise a severity. The core and Country Pack minimums always apply.",
+        "noPrograms": "No registered program releases",
+        "reasonCatalog": "Justification reasons in Catalogs", "approvalRoutes": "Approval routes",
+        "programs": "Program Registrations", "registerProgram": "Register program release", "confirmProgram": "Registration records release evidence. It does not activate a REP-P claim.", "programKind": "Program kind", "treatment": "Treatment", "recorder": "Recorder", "program_name": "Program name", "program_release": "Release", "program_developerName": "Developer name", "developerKind": "Developer identifier type", "developerNumber": "Developer identifier (digits only)", "developerEmail": "Developer email", "cpf": "CPF", "cnpj": "CNPJ", "inpiNumber": "INPI registration number", "buildFingerprint": "Build fingerprint",
+        "editPunch": "Configure Punch Policy", "establishment": "Establishment", "confirmPunch": "Apply this new Punch Policy version immediately?", "confirmCalendar": "Apply this calendar from {date}?", "methods": "Punch methods", "web": "Web", "mobile": "Mobile", "kiosk": "Kiosk", "import": "Import", "location": "Location capture", "photo": "Photo capture", "off": "Off", "zone_only": "Zone result only", "coordinates": "Coordinates", "noticeText": "Notice to workers", "assessmentNote": "Impact assessment reference", "evidenceRetentionMonths": "Keep evidence (months)", "zones": "Punch zones", "zoneName": "Zone name", "workLocation": "Work Location", "latitude": "Latitude", "longitude": "Longitude", "radius": "Radius (metres)", "addZone": "Add zone", "removeZone": "Remove zone",
+        "calendars": "Time Period Calendars", "add": "Add calendar version", "empty": "No period calendars", "entity": "Legal Entity", "effective": "Effective from",
+        "calendarSummary": "From {from} · Starts on day {start} · Review in {review} days · Close in {close} days",
+        "punchPolicies": "Punch Policies", "noPunches": "No configured Punch Policies", "punchSummary": "Version {version} · Punch zones: {zones}",
+        "startDay": "Start day of month", "competence": "Reference month", "startMonth": "Month the period starts", "endMonth": "Month the period ends",
+        "reviewDays": "Days to review", "closingDays": "Days to close", "managerGate": "Require manager review"
+      },
+      "permissions": {
+        "rosters_plan": "Plan rosters",
+        "rosters_publish": "Publish rosters",
+        "time_view": "View time sheets and results",
+        "time_treat": "Treat time records (include, disregard, justify)",
+        "time_close": "Close time sheets",
+        "time_export": "Export time to payroll",
+        "time_reopen": "Reopen closed time sheets",
+        "time_configure": "Configure time tracking",
+        "hour_bank_adjust": "Post manual hour-bank entries"
+      },
+      "nav": {
+        "team_time": "Time",
+        "team_time_description": "Who is in today, days that need attention and your team's time sheets.",
+        "time_tracking": "Time tracking",
+        "time_tracking_description": "Closing progress, time sheets, exceptions, recorders and hand-offs to payroll.",
+        "settings": "Time",
+        "settings_description": "Time periods, punch policies, deadlines and justification reasons."
+      },
+      "breadcrumbs": {
+        "day": "Day",
+        "statement": "Time statement",
+        "sheet": "Time sheet",
+        "my_requests": "My requests",
+        "my_bank": "Hour bank",
+        "my_roster": "My roster",
+        "attention": "Needs attention",
+        "report": "Report",
+        "sheets": "Time sheets",
+        "planning": "Planning",
+        "exceptions": "Exceptions",
+        "requests": "Requests",
+        "closing": "Closing",
+        "hour_bank": "Hour bank",
+        "rosters": "Rosters",
+        "schedules": "Schedules",
+        "handoffs": "Payroll hand-offs"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show working time here as soon as it is ready."
+      }
+    }
+  }
+}

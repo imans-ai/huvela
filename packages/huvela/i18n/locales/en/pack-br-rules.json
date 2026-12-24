@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "rules": {
+          "datasets": {
+            "examples": "Overtime and hour-bank (banco de horas) limits, examples"
+          }
+        }
+      }
+    }
+  }
+}

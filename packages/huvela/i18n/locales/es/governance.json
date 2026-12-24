@@ -1,0 +1,714 @@
+{
+  "huvela": {
+    "governance": {
+      "permissions": {
+        "view": "Ver Gobernanza: solicitudes de titulares, consentimientos e incidentes",
+        "requests_manage": "Registrar, exportar y cerrar solicitudes de titulares; registrar y retirar consentimientos",
+        "incidents_manage": "Registrar, evaluar y cerrar registros de incidentes",
+        "audit_view": "Leer la pista de auditoría y el registro de accesos, verificar la cadena de evidencias",
+        "ethics_handle": "Atender el canal de denuncias: configurarlo, leer las derivaciones de otras áreas y asumirlas"
+      },
+      "nav": {
+        "overview": "Resumen de gobernanza",
+        "overview_description": "Lo que requiere atención: plazos, bloqueos legales y eliminaciones pendientes de aprobación.",
+        "requests": "Solicitudes de titulares",
+        "requests_description": "Solicitudes basadas en los derechos del titular, con su protocolo, plazo y respuesta.",
+        "incidents": "Registros de incidentes",
+        "incidents_description": "Incidentes de seguridad con datos personales y las comunicaciones que exigen.",
+        "ethics": "Canal de denuncias",
+        "ethics_description": "Lo que otras áreas derivaron al canal, y dónde las personas denuncian.",
+        "consents": "Consentimientos",
+        "consents_description": "Consentimiento a tratamientos opcionales, probado por una aceptación, hasta su retiro.",
+        "registry": "Registro de actividades de tratamiento",
+        "registry_description": "Qué datos personales trata cada área, para qué, con qué base legal y por cuánto tiempo.",
+        "holds": "Bloqueos legales",
+        "holds_description": "Registros preservados de la eliminación mientras dure un litigio o una inspección.",
+        "disposal": "Eliminación",
+        "disposal_description": "Registros con conservación vencida, propuestos en lotes para aprobación.",
+        "audit": "Pista de auditoría",
+        "audit_description": "Quién hizo qué en qué registro, cuándo y por qué.",
+        "access_log": "Registro de accesos",
+        "access_log_description": "Quién leyó datos sensibles de quién, con qué autorización y por qué.",
+        "health": "Integridad y salud",
+        "health_description": "La cadena de evidencias y las entregas internas que fallaron.",
+        "break_glass": "Acceso de emergencia",
+        "break_glass_description": "Episodios de acceso de emergencia y su revisión."
+      },
+      "nothing": {
+        "title": "Aún no hay nada de Gobernanza para usted",
+        "description": "Gobernanza muestra solicitudes de titulares, incidentes, conservación y auditoría a las personas responsables. Pida a un propietario el permiso que necesita."
+      },
+      "overview": {
+        "intro": "Privacidad y auditoría en un solo lugar: solicitudes e incidentes frente a sus plazos, bloqueos legales, eliminación e integridad de los registros.",
+        "attention": "Lo que requiere atención",
+        "requests": "Solicitudes de titulares abiertas",
+        "incidents": "Incidentes abiertos",
+        "holds": "Bloqueos legales vigentes",
+        "disposal": "Lotes de eliminación pendientes de aprobación",
+        "deliveries": "Entregas internas fallidas",
+        "overdue": "{count} con plazo vencido | {count} con plazo vencido"
+      },
+      "privacy": {
+        "data_subject_requests": "Solicitudes de titulares: responder a quien ejerce un derecho de privacidad y probar la respuesta.",
+        "consents": "Registros de consentimiento: prueba del consentimiento a tratamientos opcionales y de su retiro.",
+        "incident_records": "Registros de incidentes: incidentes de seguridad con datos personales, conservados como exige la ley.",
+        "ethics_referrals": "Canal de denuncias: derivaciones de conductas indebidas desde otras áreas y, solo con su consentimiento, quien informó, guardado aparte."
+      },
+      "rights": {
+        "confirmation": "Confirmación de que hay tratamiento",
+        "access": "Acceso a los datos",
+        "correction": "Rectificación",
+        "anonymisation": "Anonimización, bloqueo o eliminación de datos innecesarios",
+        "portability": "Portabilidad",
+        "erasure": "Eliminación de datos tratados con consentimiento",
+        "sharing_information": "Información sobre comunicaciones a terceros",
+        "consent_information": "Información sobre la posibilidad de no consentir",
+        "consent_revocation": "Retiro del consentimiento",
+        "opposition": "Oposición",
+        "automated_review": "Revisión de una decisión automatizada"
+      },
+      "channels": {
+        "in_person": "En persona",
+        "email": "Correo electrónico",
+        "letter": "Carta",
+        "phone": "Teléfono",
+        "app": "En la aplicación",
+        "other": "Otro"
+      },
+      "outcomes": {
+        "fulfilled": "Atendida",
+        "partially_fulfilled": "Atendida en parte",
+        "refused": "Denegada",
+        "withdrawn": "Desistida por el titular"
+      },
+      "request_states": {
+        "open": "Abierta",
+        "in_progress": "En curso",
+        "closed": "Cerrada"
+      },
+      "standings": {
+        "closed": "Cerrada",
+        "overdue": "Plazo vencido",
+        "due_soon": "Vence pronto",
+        "on_time": "En plazo",
+        "no_deadline": "Sin plazo legal"
+      },
+      "incident_states": {
+        "open": "Pendiente de evaluación",
+        "assessed": "Evaluado",
+        "closed": "Cerrado"
+      },
+      "duties": {
+        "authority": "Autoridad de protección de datos",
+        "subjects": "Personas afectadas"
+      },
+      "duty_standings": {
+        "done": "Comunicado",
+        "overdue": "Plazo vencido",
+        "due": "Pendiente",
+        "awaiting_assessment": "Pendiente de evaluación"
+      },
+      "consent_states": {
+        "given": "Otorgado",
+        "withdrawn": "Retirado",
+        "expired": "Vencido"
+      },
+      "access_kinds": {
+        "read": "Lectura",
+        "download": "Descarga",
+        "export": "Exportación",
+        "link_issued": "Enlace de descarga",
+        "aggregate": "Agregado"
+      },
+      "fields": {
+        "person": "Persona",
+        "person_help": "Escriba un nombre para buscar.",
+        "right": "Derecho",
+        "channel": "Canal",
+        "received_on": "Recibida el",
+        "legal_entity": "Entidad legal",
+        "legal_entity_help": "La empresa que recibió la solicitud es quien responde.",
+        "legal_entities": "Entidades legales",
+        "other_legal_entities": "Otras entidades legales afectadas",
+        "details": "Lo que pidió el titular",
+        "optional": "Opcional",
+        "protocol": "Protocolo",
+        "due_on": "Plazo",
+        "standing": "Estado del plazo",
+        "state": "Estado",
+        "outcome": "Resultado",
+        "answer": "Respuesta dada",
+        "answer_help": "Lo que se respondió y, cuando algo se conserva, en virtud de qué obligación.",
+        "purpose": "Finalidad",
+        "purpose_help": "Solo tratamientos opcionales: lo que exige la ley nunca depende del consentimiento.",
+        "proof": "Prueba",
+        "proof_help": "La aceptación que la persona dio al texto del consentimiento.",
+        "title": "Título",
+        "description": "Qué ocurrió",
+        "description_help": "Describa el incidente sin nombrar a las personas afectadas.",
+        "detected_at": "Detectado el",
+        "aware_on": "El responsable tuvo conocimiento el",
+        "aware_on_help": "Los plazos de comunicación cuentan desde este día.",
+        "data_classes": "Datos afectados",
+        "subjects_affected": "Personas afectadas (aproximadamente)",
+        "relevant_risk": "Riesgo para las personas afectadas",
+        "assessment": "Evaluación y medidas",
+        "assessment_help": "Por qué el riesgo es o no relevante y qué se hizo para contenerlo.",
+        "communicated_on": "Comunicado el",
+        "activity": "Actividad de tratamiento",
+        "reason": "Motivo",
+        "effective_from": "Vigente desde",
+        "controller": "Responsable del tratamiento",
+        "controller_help": "Déjelo en blanco cuando la propia entidad legal decide sobre el tratamiento.",
+        "privacy_officer": "Contacto del delegado de protección de datos (encarregado)",
+        "recipients": "Destinatarios",
+        "recipients_help": "Uno por línea: gestoría de nóminas, proveedor de beneficios, etc.",
+        "legal_basis_notes": "Notas sobre la base legal",
+        "legal_basis": "Base legal",
+        "retention_months": "Conservación en meses"
+      },
+      "unknown_person": "Persona sin nombre",
+      "hidden": "Oculto por su acceso",
+      "deadline": {
+        "source": "Plazo legal: {source} ({entity}).",
+        "awaiting_validation": "Esta regla está pendiente de validación por un especialista."
+      },
+      "requests": {
+        "intro": "Solicitudes basadas en los derechos del titular, con su protocolo y plazo legal. Las abiertas van primero, el plazo más cercano arriba.",
+        "new": "Registrar solicitud",
+        "no_deadline": "Sin plazo legal",
+        "protocol_line": "Protocolo {protocol}",
+        "empty": {
+          "title": "No hay solicitudes",
+          "description": "Las solicitudes que las personas presentan en ejercicio de sus derechos aparecen aquí, con sus plazos. Registre cada una cuando llegue, por cualquier canal."
+        },
+        "form": {
+          "title": "Registrar solicitud de titular",
+          "submit": "Registrar",
+          "intro": "Registre la solicitud tal como se recibió. Recibe un número de protocolo y, cuando la ley lo fija, su plazo."
+        },
+        "close": {
+          "title": "Cerrar la solicitud {protocol}",
+          "submit": "Cerrar solicitud",
+          "intro": "Registre el resultado y la respuesta dada al titular. Una solicitud cerrada no se reabre; una nueva solicitud recibe un nuevo protocolo."
+        },
+        "detail": {
+          "breadcrumb": "Solicitud",
+          "title": "Solicitud {protocol}",
+          "request": "Solicitud",
+          "deadline": "Plazo",
+          "no_deadline": "La ley no fija plazo para este derecho aquí; siga la política de la organización.",
+          "answer": "Respuesta",
+          "export": "Reunir y descargar los datos",
+          "exported": "Los datos se reunieron y descargaron. La exportación consta en el registro de accesos.",
+          "exported_at": "Datos reunidos el {at}.",
+          "not_exported": "Aún no se reunieron los datos del titular.",
+          "close": "Cerrar",
+          "closed_by": "Cerrada el {at} por {name}.",
+          "not_found": {
+            "title": "Solicitud no encontrada",
+            "description": "No existe o se refiere a alguien a quien usted no puede ver."
+          }
+        },
+        "search": "Buscar por protocolo o persona",
+        "menu": "Acciones de la solicitud {protocol}"
+      },
+      "consents": {
+        "intro": "Consentimiento solo para tratamientos opcionales, cada uno probado por una aceptación de la persona. El retiro no se deshace; un nuevo consentimiento es un nuevo registro.",
+        "new": "Registrar consentimiento",
+        "purpose_kind": "Finalidades de tratamiento opcional",
+        "purposes": {
+          "internal_communication_image": "Uso de la imagen en la comunicación interna",
+          "internal_community": "Participación en la comunidad interna",
+          "partner_offers": "Ofertas de empresas asociadas",
+          "talent_pool": "Conservar el currículum en la bolsa de talento"
+        },
+        "columns": {
+          "given_at": "Otorgado el"
+        },
+        "empty": {
+          "title": "No hay consentimientos",
+          "description": "Los consentimientos a tratamientos opcionales aparecen aquí. Registre cada uno con la aceptación que lo prueba."
+        },
+        "form": {
+          "title": "Registrar consentimiento",
+          "submit": "Registrar",
+          "intro": "El consentimiento solo se registra para tratamientos opcionales, y solo con la aceptación que la persona dio al texto del consentimiento.",
+          "proof": "{title}, aceptado el {date}",
+          "untitled": "Documento",
+          "no_proof": "Esta persona no aceptó ningún documento que pruebe un consentimiento. Pida primero su aceptación."
+        },
+        "withdraw": {
+          "action": "Retirar",
+          "named": "Retirar el consentimiento de {name}",
+          "title": "Retirar el consentimiento de {name}",
+          "intro": "El retiro es gratuito y surte efecto desde ahora. Registre cómo lo pidió la persona.",
+          "submit": "Retirar",
+          "done": "Consentimiento retirado."
+        },
+        "search": "Buscar por persona o finalidad",
+        "menu": "Acciones del consentimiento de {name}",
+        "open_named": "Abrir el consentimiento de {name}: {purpose}",
+        "detail": {
+          "by_guardian": "Dado por el tutor legal {name}",
+          "means": "Cómo se dio",
+          "expires_on": "Vence el",
+          "withdrawn_at": "Retirado el"
+        },
+        "means": {
+          "acceptance": "Aceptación del texto de consentimiento",
+          "recorded_by_staff": "Registrado por el personal",
+          "guest_link": "Enlace de invitado",
+          "public_form": "Formulario público"
+        }
+      },
+      "incidents": {
+        "intro": "Todo incidente de seguridad con datos personales, comunicado o no, con la evaluación de su riesgo y las comunicaciones que exige.",
+        "new": "Registrar incidente",
+        "none_owed": "No se exige ninguna comunicación",
+        "columns": {
+          "communications": "Comunicaciones",
+          "nearest": "Plazo más cercano"
+        },
+        "empty": {
+          "title": "No hay incidentes",
+          "description": "Registre todo incidente con datos personales, incluso el que no exige comunicación."
+        },
+        "form": {
+          "title": "Registrar incidente",
+          "submit": "Registrar",
+          "intro": "Registre lo que se sabe ahora; la evaluación viene después. Los plazos de comunicación cuentan desde el día en que el responsable tuvo conocimiento."
+        },
+        "assess": {
+          "action": "Evaluar",
+          "again": "Evaluar de nuevo",
+          "title": "Evaluar el incidente {protocol}",
+          "submit": "Guardar evaluación",
+          "intro": "Si hay riesgo o daño relevante para las personas afectadas, la autoridad y las personas deben ser informadas en plazo. Si no, el registro guarda el porqué.",
+          "relevant": "Puede causar riesgo o daño relevante",
+          "not_relevant": "Sin riesgo ni daño relevante"
+        },
+        "communication": {
+          "title_authority": "Comunicación a la autoridad",
+          "title_subjects": "Comunicación a las personas afectadas",
+          "action_authority": "Anotar la comunicación a la autoridad",
+          "action_subjects": "Anotar la comunicación a las personas afectadas",
+          "submit": "Guardar",
+          "intro": "El día en que se hizo la comunicación."
+        },
+        "close": {
+          "action": "Cerrar incidente",
+          "title": "¿Cerrar el incidente {protocol}?",
+          "description": "El registro se conserva durante el plazo que exige la ley. Un incidente cerrado no se puede modificar.",
+          "confirm": "Cerrar",
+          "done": "Incidente cerrado."
+        },
+        "detail": {
+          "breadcrumb": "Incidente",
+          "subtitle": "{protocol} · {state}",
+          "what": "Qué ocurrió",
+          "assessment": "Evaluación",
+          "not_assessed": "Aún sin evaluar. Los plazos de comunicación ya corren.",
+          "assessed_by": "Evaluado el {at} por {name}.",
+          "communications": "Comunicaciones",
+          "notified_on": "Comunicado el {date}.",
+          "due_on": "Plazo hasta el {date}.",
+          "no_deadline": "No se conoce ningún plazo legal para esta entidad legal.",
+          "not_found": {
+            "title": "Incidente no encontrado",
+            "description": "No existe en esta organización."
+          }
+        },
+        "search": "Buscar por protocolo, título o descripción",
+        "menu": "Acciones del incidente {protocol}"
+      },
+      "ethics": {
+        "intro": "Donde se denuncian conductas indebidas, acoso y discriminación. Otras áreas derivan casos aquí; solo quienes atienden el canal los leen.",
+        "channel": {
+          "heading": "El canal",
+          "title": "Configurar el canal de denuncias",
+          "submit": "Guardar el canal",
+          "form_intro": "Un solo canal atiende a todas las empresas de la Organización. Toda área que orienta a una persona hacia el canal muestra esta dirección.",
+          "address": "Dónde denuncian las personas",
+          "address_help": "Un enlace, un correo o un teléfono, tal como las personas deben leerlo.",
+          "receiving": "Recibiendo derivaciones de otras áreas",
+          "receiving_help": "Desactivado, las áreas muestran la dirección en lugar de derivar el caso aquí.",
+          "configure": "Configurar",
+          "change": "Cambiar",
+          "not_configured": "El canal aún no está configurado. Hasta entonces, ninguna área puede derivar casos aquí.",
+          "state": "Derivaciones",
+          "receiving_on": "Recibiendo",
+          "receiving_off": "No está recibiendo",
+          "updated": "Último cambio el {date} por {name}"
+        },
+        "worklist": {
+          "heading": "Derivaciones",
+          "description": "Las aún no asumidas aparecen primero. El texto se abre en la página de cada derivación; quien informó y aceptó identificarse se guarda aparte y nunca aparece aquí."
+        },
+        "fields": {
+          "received_at": "Recibida",
+          "source": "Derivada por",
+          "carries": "Contiene",
+          "record": "Registro de origen",
+          "reporter": "Quien informó",
+          "text": "Lo que se informó",
+          "taken_up": "Asumida"
+        },
+        "carries": {
+          "record": "Registro",
+          "text": "Texto",
+          "reporter_shared": "Con identificación",
+          "reporter_not_shared": "Sin identificación"
+        },
+        "sources": {
+          "services": "Atención de RR. HH.",
+          "intranet": "Moderación de la intranet",
+          "climate": "Revisión de comentarios de encuestas",
+          "safety": "Incidentes de seguridad"
+        },
+        "states": {
+          "received": "Recibida",
+          "taken_up": "Asumida"
+        },
+        "empty": {
+          "title": "Aún no hay derivaciones",
+          "description": "Cuando la atención de RR. HH., la moderación de la intranet, la revisión de comentarios de encuestas o seguridad deriven un caso al canal, aparecerá aquí."
+        },
+        "take_up": {
+          "action": "Asumir",
+          "title": "¿Asumir la derivación {protocol}?",
+          "description": "Sale de la lista de derivaciones en espera y pasa al procedimiento propio del canal. No se puede deshacer.",
+          "confirm": "Asumir",
+          "done": "Derivación asumida."
+        },
+        "detail": {
+          "breadcrumb": "Derivación",
+          "title": "Derivación {protocol}",
+          "subtitle": "{source} · {state}",
+          "where": "De dónde vino",
+          "record_kept": "El área de origen conserva el registro.",
+          "no_record": "Sin registro: solo se derivó el texto.",
+          "reporter_shared": "Aceptó identificarse. Su identidad se guarda aparte y solo se revela mediante el procedimiento propio del canal.",
+          "reporter_not_shared": "No se identificó.",
+          "taken_up_by": "El {date}, por {name}",
+          "no_text": "No se derivó ningún texto. Consulta el registro de origen en el área que lo conserva.",
+          "not_found": {
+            "title": "Derivación no encontrada",
+            "description": "No existe en esta Organización."
+          }
+        }
+      },
+      "registry": {
+        "intro": "Toda actividad de tratamiento que el sistema declara, con su finalidad, datos, base legal y conservación, y lo que cada entidad legal registró sobre ella.",
+        "code": "Código: {code}",
+        "handlers": "Herramientas del titular",
+        "exportable": "Se exporta en las solicitudes de acceso",
+        "not_exportable": "No exportable por persona",
+        "erasable": "Se elimina al vencer",
+        "not_erasable": "Nunca se elimina",
+        "no_article": "Sin artículo en el paquete de este país",
+        "minimum": "Mínimo legal: {count} mes | Mínimo legal: {count} meses",
+        "organization_retention": "Conservación de {count} mes | Conservación de {count} meses",
+        "no_minimum": "Sin mínimo legal: se conserva",
+        "default_retention": "Conservación de {count} mes (valor predeterminado del paquete) | Conservación de {count} meses (valor predeterminado del paquete)",
+        "awaiting_confirmation": "El plazo de conservación predeterminado aún no se confirmó para esta entidad legal.",
+        "overlay_line": "Responsable: {controller} · Delegado: {officer} · Destinatarios: {recipients}",
+        "edit": "Editar",
+        "edit_named": "Editar el registro de {entity}",
+        "empty": {
+          "title": "No hay actividades de tratamiento",
+          "description": "El registro lista lo que declara cada módulo; no hay nada declarado."
+        },
+        "form": {
+          "title": "{activity} · {entity}",
+          "submit": "Guardar",
+          "intro": "Lo que esta entidad legal registra sobre la actividad desde una fecha. La conservación no puede ser menor que el mínimo legal."
+        },
+        "search": "Buscar por finalidad, código, módulo o base legal",
+        "columns": {
+          "entities": "Entidades legales"
+        },
+        "entity_count": "{count} entidad legal | {count} entidades legales",
+        "awaiting_short": "Pendiente de validación o confirmación",
+        "open_named": "Abrir {purpose}",
+        "filters": {
+          "module": "Módulo",
+          "awaiting": "Solo lo pendiente de validación o confirmación"
+        }
+      },
+      "holds": {
+        "intro": "Un bloqueo legal impide eliminar lo que cubre mientras dure un litigio o una inspección. Se levanta con un motivo; nunca se edita ni se borra.",
+        "new": "Aplicar bloqueo legal",
+        "everything": "Todos los registros de la organización",
+        "in_force": "Vigente",
+        "lifted": "Levantado",
+        "columns": {
+          "scope": "Cubre",
+          "placed": "Aplicado"
+        },
+        "empty": {
+          "title": "No hay bloqueos legales vigentes",
+          "description": "Aplique uno cuando un litigio o una inspección exija conservar registros más allá de su plazo."
+        },
+        "form": {
+          "title": "Aplicar bloqueo legal",
+          "submit": "Aplicar bloqueo",
+          "intro": "Indique una persona, una entidad legal, una actividad de tratamiento o cualquier combinación. Sin indicar nada, se bloquean todos los registros de la organización.",
+          "reason_help": "El litigio o la inspección, con su referencia."
+        },
+        "lift": {
+          "action": "Levantar",
+          "named": "Levantar el bloqueo: {scope}",
+          "title": "Levantar un bloqueo legal",
+          "intro": "Lo que cubría podrá eliminarse cuando venza su conservación. Indique por qué ya no aplica.",
+          "submit": "Levantar bloqueo",
+          "done": "Bloqueo legal levantado.",
+          "title_named": "Levantar el bloqueo: {scope}"
+        },
+        "search": "Buscar por persona, entidad legal o motivo",
+        "menu": "Acciones del bloqueo: {scope}",
+        "open_named": "Abrir el bloqueo: {scope}",
+        "filters": {
+          "legal_entity": "Entidad legal"
+        }
+      },
+      "disposal": {
+        "intro": "Registros con conservación vencida que ningún bloqueo legal cubre, propuestos en lotes. Un lote aprobado se ejecuta enseguida; los bloqueos y los plazos se vuelven a verificar registro por registro.",
+        "propose": "Proponer lo que vence ahora",
+        "proposed": "Se propuso un lote.",
+        "nothing_due": "No hay nada que eliminar ahora.",
+        "batch_title": "Lote del {date}",
+        "by_sweep": "Propuesto por la verificación diaria",
+        "by_person": "Propuesto por {name}",
+        "awaiting_validation": "Algunos registros dependen de un mínimo legal pendiente de validación por un especialista.",
+        "approved_by": "Aprobado el {at} por {name}. Motivo: {reason}",
+        "due_since": "Vencido desde el {date}",
+        "empty": {
+          "title": "No hay lotes de eliminación",
+          "description": "Cuando los registros llegan al final de su conservación, el sistema los propone aquí para aprobación."
+        },
+        "approve": {
+          "action": "Aprobar",
+          "title": "Aprobar la eliminación",
+          "intro": "Se borrará definitivamente {count} registro. | Se borrarán definitivamente {count} registros.",
+          "submit": "Aprobar y eliminar",
+          "done": "Lote aprobado; la eliminación está en curso."
+        },
+        "search": "Buscar por persona o entidad legal",
+        "columns": {
+          "proposed": "Propuesto",
+          "records": "Registros"
+        },
+        "open_named": "Abrir {title}",
+        "menu": "Acciones de {title}",
+        "record_count": "{count} registro | {count} registros",
+        "awaiting_short": "Pendiente de validación"
+      },
+      "audit": {
+        "intro": "Quién hizo qué en qué registro, cuándo y por qué. Los campos modificados se nombran; nunca se guardaron valores de datos sensibles.",
+        "machine": "Sistema",
+        "no_person": "Sin persona",
+        "reason": "Motivo: {reason}",
+        "subject_kind": "Registro: {kind}",
+        "columns": {
+          "when": "Cuándo",
+          "actor": "Quién",
+          "action": "Acción",
+          "subject": "Sobre",
+          "changes": "Campos modificados"
+        },
+        "filters": {
+          "person": "Sobre la persona",
+          "actor": "Por",
+          "action": "Acción",
+          "action_help": "Marque un módulo para todas sus acciones."
+        },
+        "empty": {
+          "title": "No hay eventos",
+          "description": "Ningún evento de auditoría coincide con estos filtros."
+        },
+        "search": "Buscar acciones y motivos",
+        "open_named": "Abrir {action}, {when}",
+        "field_count": "Ningún campo | {count} campo | {count} campos",
+        "detail": {
+          "acting_as": "Actuando como otro usuario",
+          "technical": "Para soporte",
+          "operation": "Operación: {operation}",
+          "correlation": "Id de correlación: {id}"
+        }
+      },
+      "access_log": {
+        "intro": "Quién leyó, descargó o exportó datos sensibles de quién, con qué concesión o regla, y por qué. Leer este registro también queda registrado en él.",
+        "reason": "¿Por qué lee el registro de accesos?",
+        "reason_help": "Obligatorio. Se guarda en el registro de accesos con su lectura.",
+        "reader": "Por quién leyó",
+        "read": "Leer el registro",
+        "ask": {
+          "title": "Indique primero el motivo",
+          "description": "El registro de accesos muestra quién vio los datos de quién. Indique el motivo para leerlo."
+        },
+        "columns": {
+          "when": "Cuándo",
+          "reader": "Quién leyó",
+          "persons": "Sobre",
+          "data": "Qué",
+          "allowed_by": "Autorizado por",
+          "reason": "Motivo"
+        },
+        "subjects": "{count} registro | {count} registros",
+        "by_grant": "Una concesión",
+        "by_rule": "Regla {rule}",
+        "entry_point": "Mediante {entry}",
+        "empty": {
+          "title": "No hay accesos",
+          "description": "Ningún acceso coincide con estos filtros."
+        },
+        "search": "Buscar puntos de entrada, reglas y motivos",
+        "change_reason": "Cambiar el motivo",
+        "reading_because": "Leyendo porque: {reason}",
+        "open_named": "Abrir la lectura de {name}, {when}",
+        "filters": {
+          "access": "Tipo de acceso"
+        }
+      },
+      "health": {
+        "intro": "Si los registros están íntegros, y las entregas internas que el sistema abandonó.",
+        "attempts": "{count} intento | {count} intentos",
+        "chain": {
+          "title": "Cadena de evidencias",
+          "verify": "Verificar de nuevo",
+          "valid": "La cadena de evidencias está íntegra.",
+          "valid_detail": "{count} eslabón verificado; cabeza {head}. | {count} eslabones verificados; cabeza {head}.",
+          "broken": "La cadena de evidencias está rota.",
+          "problems": {
+            "entry_missing": "Falta un eslabón en la posición {sequence}.",
+            "link_broken": "El eslabón en la posición {sequence} no sigue al anterior.",
+            "head_mismatch": "La cabeza no coincide con el último eslabón ({sequence}).",
+            "content_changed": "El evento de auditoría encadenado en la posición {sequence} fue modificado."
+          }
+        },
+        "deliveries": {
+          "title": "Entregas internas fallidas",
+          "description": "Eventos que un módulo no pudo procesar tras todos los reintentos. Sus efectos no ocurrieron.",
+          "empty": {
+            "title": "No hay entregas fallidas",
+            "description": "Todos los eventos internos se entregaron."
+          }
+        },
+        "columns": {
+          "event": "Evento",
+          "subscriber": "Receptor",
+          "attempts": "Intentos",
+          "failed_at": "Abandonada el",
+          "error": "Último error"
+        }
+      },
+      "errors": {
+        "received_in_future": "El día de recepción no puede estar en el futuro.",
+        "unknown_person": "Elija una persona conocida por el sistema.",
+        "answer_required": "Escriba la respuesta dada al titular.",
+        "export_required": "Reúna los datos del titular antes de responder esta solicitud con ellos.",
+        "request_closed": "Esta solicitud está cerrada.",
+        "reason_required": "Indique un motivo.",
+        "purpose_required": "Elija una finalidad.",
+        "consent_not_the_basis": "Este tratamiento tiene otra base legal; no se registra consentimiento para él.",
+        "unknown_purpose": "Elija una finalidad de la lista de la organización.",
+        "acceptance_not_of_person": "La prueba debe ser una aceptación dada por esta persona.",
+        "consent_already_given": "Esta persona ya consintió esta finalidad en esta entidad legal.",
+        "consent_already_withdrawn": "Este consentimiento ya fue retirado.",
+        "title_required": "Dé un título al incidente.",
+        "legal_entity_required": "Elija al menos una entidad legal.",
+        "detected_in_future": "La detección no puede estar en el futuro.",
+        "aware_in_future": "El día en que el responsable tuvo conocimiento no puede estar en el futuro.",
+        "aware_before_detection": "El responsable no pudo tener conocimiento antes de la detección.",
+        "subjects_affected_invalid": "Indique un número entero de personas.",
+        "incident_closed": "Este incidente está cerrado.",
+        "assessment_required": "Evalúe primero el incidente.",
+        "communication_in_future": "La comunicación no puede estar en el futuro.",
+        "communication_before_awareness": "La comunicación no puede ser anterior al conocimiento del responsable.",
+        "communication_already_noted": "Esta comunicación ya fue anotada.",
+        "communications_pending": "Anote las comunicaciones exigidas antes de cerrar.",
+        "no_communication_owed": "No se exige ninguna comunicación: el incidente se evaluó sin riesgo relevante.",
+        "means_not_available": "Esta forma de dar el consentimiento aún no está disponible.",
+        "acceptance_required": "Elija la aceptación que prueba el consentimiento.",
+        "evidence_required": "Adjunte el documento que muestra que se dio el consentimiento.",
+        "text_version_required": "Elija la versión del texto que la persona aceptó.",
+        "acceptance_given_by_subject": "Una aceptación la da siempre la propia persona, nunca su representante legal.",
+        "guardian_required": "Indique el nombre del representante legal que consintió.",
+        "expiry_not_in_future": "El vencimiento debe ser posterior a hoy.",
+        "text_version_not_accepted": "La versión del texto debe ser la que la persona aceptó.",
+        "evidence_not_of_person": "La evidencia debe ser un documento sobre esta persona.",
+        "evidence_not_issued": "Emita el documento de evidencia antes de registrar el consentimiento.",
+        "given_in_future": "El consentimiento no puede haberse dado en el futuro.",
+        "consent_expired": "Este consentimiento venció.",
+        "contact_required": "Indique un correo electrónico o un teléfono.",
+        "ethics_unknown_source": "Esta área no puede derivar casos al canal de denuncias.",
+        "ethics_source_record_invalid": "El registro de origen no es una referencia válida.",
+        "ethics_text_too_long": "El texto es demasiado largo para una derivación.",
+        "ethics_record_or_text_required": "Una derivación necesita el registro de origen o un texto.",
+        "ethics_reporter_required": "Indica quién informó y aceptó identificarse.",
+        "ethics_reporter_without_consent": "Quien informó solo puede identificarse con su consentimiento.",
+        "ethics_channel_not_receiving": "El canal de denuncias no está recibiendo derivaciones. Indica a la persona la dirección del canal.",
+        "ethics_already_taken_up": "Esta derivación ya fue asumida.",
+        "ethics_address_required": "Indica dónde denuncian las personas: un enlace, un correo o un teléfono.",
+        "ethics_address_too_long": "La dirección es demasiado larga."
+      },
+      "list": {
+        "clear_filters": "Borrar filtros",
+        "filters_title": "Filtros",
+        "period": "Período",
+        "open": "Abrir",
+        "details": "Detalles"
+      },
+      "countdown": {
+        "left": "Queda {count} día | Quedan {count} días",
+        "due_soon": "Vence pronto · queda {count} día | Vence pronto · quedan {count} días",
+        "today": "Vence hoy",
+        "overdue": "Plazo vencido · {count} día de retraso | Plazo vencido · {count} días de retraso",
+        "on": "Plazo: {date}"
+      },
+      "chain_status": {
+        "intact": "Cadena de Evidencias íntegra",
+        "broken": "Cadena de Evidencias rota",
+        "verified_at": "Última verificación: {at}.",
+        "see": "Ver la verificación"
+      },
+      "timeline": {
+        "count": "{count} evento | {count} eventos",
+        "view_label": "Vista",
+        "table": "Tabla",
+        "timeline": "Línea de tiempo",
+        "audit": "Registro de auditoría por día",
+        "access_log": "Registro de accesos por día"
+      },
+      "track": {
+        "request_title": "Dónde está la solicitud",
+        "incident_title": "Dónde está el incidente",
+        "request": {
+          "received": "Recibida",
+          "in_progress": "En curso",
+          "answered": "Respondida",
+          "closed": "Cerrada",
+          "gathered": "Datos reunidos",
+          "not_gathered": "Cerrada sin reunir los datos"
+        },
+        "incident": {
+          "recorded": "Registrado",
+          "assessed": "Evaluado",
+          "communicated": "Comunicado",
+          "closed": "Cerrado",
+          "made": "{made} de {of} hechas"
+        },
+        "help": {
+          "received": "La solicitud se registra con su protocolo. El plazo legal corre desde el día en que se recibió.",
+          "in_progress": "Lo que Huvela guarda sobre la persona se reúne y se entrega. La extracción queda en el registro de accesos.",
+          "answered": "La solicitud se cierra con su resultado y la respuesta dada a la persona. Una solicitud cerrada nunca se reabre.",
+          "recorded": "El incidente se registra con lo que se sabe. Los plazos de comunicación corren desde el día en que el responsable tuvo conocimiento.",
+          "assessed": "Si el incidente puede causar un riesgo o daño relevante a las personas afectadas, y por qué.",
+          "communicated": "Con riesgo relevante, se comunica a la autoridad y a las personas afectadas dentro de sus plazos.",
+          "closed": "Se cierra cuando se hicieron todas las comunicaciones debidas. El registro se conserva el plazo que exige la ley."
+        }
+      }
+    }
+  }
+}

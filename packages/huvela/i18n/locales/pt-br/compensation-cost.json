@@ -1,0 +1,13 @@
+{
+  "huvela": { "compensation": { "cost": {
+    "plan_view": "Ver planos de pessoal", "plan_manage": "Editar planos de pessoal", "cost_viewer": "Consulta de custos de pessoal", "employer_cost": "Custo patronal",
+    "budget_approval": "Enviar orçamento para aprovação", "snapshot_purpose": "Preservar os custos de pessoal conhecidos no fechamento do mês", "budget_purpose": "Planejar o quadro e os custos de pessoal",
+    "invalid": "Confira o valor informado.", "invalid_state": "Não é possível alterar ou enviar esta versão.", "empty": "Nenhum registro para esta seleção",
+    "all": "Todas as entidades acessíveis", "entity": "Entidade legal", "month": "Mês", "basis": "Base de custo", "group": "Grupo", "component": "Componente", "value": "Valor", "status": "Situação",
+    "contractual": "Estimativa contratual", "actual": "Realizado na folha", "unit": "Unidade", "cost_centre": "Centro de custo", "organization": "Total da entidade legal", "unassigned": "Sem alocação",
+    "estimated": "Estimado", "needs_review": "Revisão necessária", "unavailable": "Indisponível", "suppressed": "Oculto para proteger a remuneração individual", "not_budgeted": "Não orçado",
+    "draft": "Rascunho", "in_approval": "Aguardando aprovação", "approved": "Aprovado", "superseded": "Substituído", "existing": "Existente", "addition": "Acréscimo", "reduction": "Redução",
+    "kind": "Tipo de linha", "planned_fte": "FTE planejado", "budget": "Orçamento", "stock_hint": "FTE planejado no fim do mês, com as reduções subtraídas.", "missing_fte": "Linhas sem FTE planejado não entram no cálculo.", "edit": "Editar FTE", "save": "Salvar", "cancel": "Cancelar",
+    "components": { "base_pay": "Salário-base", "employer_loading": "Encargos patronais", "extra_payments": "Pagamentos salariais adicionais", "fte": "FTE no fim do mês", "thirteenth": "Décimo terceiro salário", "vacation_premium": "Adicional de férias", "fgts": "FGTS", "cpp": "Contribuição previdenciária patronal", "rat_fap": "Contribuição de risco ocupacional", "third_parties": "Contribuições a terceiros", "actual": "Realizado na folha", "payroll": "Realizado na folha" }
+  } } }
+}

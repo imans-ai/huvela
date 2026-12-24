@@ -1,0 +1,255 @@
+{
+  "huvela": {
+    "people": {
+      "movements_reorganizations": {
+        "request_type": "Reorganization",
+        "stages": {
+          "hr": "HR",
+          "approver": "Reorganization approver"
+        },
+        "privacy": {
+          "plans": "Reorganization plans: the people they move and the heads they appoint"
+        },
+        "states": {
+          "draft": "Draft",
+          "pending": "Waiting for approval",
+          "applied": "Applied",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn",
+          "cancelled": "Cancelled"
+        },
+        "operations": {
+          "create": "Create a unit",
+          "rename": "Rename a unit",
+          "move": "Move a unit",
+          "close": "Close a unit"
+        },
+        "changes": {
+          "created": "New",
+          "renamed": "Renamed",
+          "moved": "Moved",
+          "closed": "Closed"
+        },
+        "issues": {
+          "duplicate_ref": "Two new units have the same reference.",
+          "unknown_parent_ref": "A unit is placed under a new unit that the plan does not create.",
+          "parent_not_open": "A unit is placed under a unit that is not open on the date.",
+          "name_required": "A unit has no name.",
+          "unit_not_open": "An operation names a unit that is not open on the date.",
+          "unit_already_closing": "A unit is changed after the plan closes it.",
+          "unit_moved_twice": "A unit is moved twice.",
+          "cycle": "A unit would end up under itself.",
+          "closing_unit_has_children": "A closing unit still has {child} under it.",
+          "one_root": "The structure would have more than one top unit.",
+          "move_into_closing_unit": "Someone is moved into a unit that closes.",
+          "move_into_unknown_unit": "Someone is moved into a unit that is not open on the date.",
+          "moved_twice": "Someone is moved twice.",
+          "head_of_closing_unit": "A head is appointed to a unit that closes.",
+          "head_of_unknown_unit": "A head is appointed to a unit that is not open on the date.",
+          "two_heads": "A unit gets two heads.",
+          "people_left_in_closing_unit": "No one is left in a closing unit | One person would be left in a closing unit | {count} people would be left in a closing unit",
+          "move_keeps_unit": "Someone is moved without changing unit; a plan moves people to another unit.",
+          "date_not_future": "The date has come; plan a later one.",
+          "unit_in_other_plan": "Units of this plan are in “{plan}”, which is waiting for approval.",
+          "plan_empty": "The plan changes nothing yet."
+        },
+        "fields": {
+          "name": "Name of the plan",
+          "effective_date": "Effective date",
+          "note": "Note",
+          "operation": "Step {number}",
+          "unit": "Unit",
+          "new_unit_name": "Name of the new unit",
+          "new_name": "New name",
+          "parent": "Under",
+          "move_people_to": "Move its people to",
+          "head": "Head",
+          "withdraw_reason": "Why withdraw this plan?",
+          "cancel_reason": "Why cancel this plan?"
+        },
+        "form": {
+          "title": "New reorganization plan",
+          "edit_title": "Change the plan",
+          "intro": "Everything in the plan takes effect on one future date. It stays a draft until you submit it; nothing changes before it is approved and its date comes.",
+          "edit_intro": "Change the plan’s name, date, note and the heads appointed. Its steps stay as they are; change them on the chart.",
+          "submit": "Save draft",
+          "date_help": "A future date.",
+          "operations": "Changes to units, in order",
+          "add_operation": "Add a step",
+          "remove_operation": "Remove this step",
+          "move_people_help": "Everyone assigned to the closing unit on the date moves there, keeping their job.",
+          "heads": "Heads appointed",
+          "add_head": "Appoint a head",
+          "remove_head": "Remove this head",
+          "incomplete_operation": "Complete or remove the unfinished steps.",
+          "optional": "Optional"
+        },
+        "list": {
+          "new": "New plan",
+          "state_filter": "State",
+          "all_states": "All states",
+          "no_results": "No plan in this state.",
+          "operations": "no unit changes | one unit change | {count} unit changes",
+          "people": "no people moved | one person moved | {count} people moved",
+          "empty": {
+            "title": "No reorganization plans yet",
+            "description": "Plan changes to the structure and the people in it for a future date, see the chart before and after and every consequence, and apply it all at once."
+          },
+          "choose": {
+            "title": "Choose a plan",
+            "description": "Its preview shows the chart before and after, the people moved, manager changes and who gains or loses access."
+          }
+        },
+        "preview": {
+          "summary": "Takes effect on {date}",
+          "edit": "Edit",
+          "submit": "Submit for approval",
+          "submitted": "Submitted for approval.",
+          "withdraw": "Withdraw",
+          "withdraw_confirm": "Withdraw the plan",
+          "cancel": "Cancel before its date",
+          "cancel_confirm": "Cancel the plan",
+          "keep": "Keep it",
+          "open_case": "Open the approval",
+          "open_batch": "Open the people batch",
+          "returned": "The plan came back to draft",
+          "issues": "Nothing blocks the plan | One thing blocks the plan | {count} things block the plan",
+          "before": "Before",
+          "after": "After",
+          "closed": "Closing: {units}",
+          "moves": "No people move | One person moves | {count} people move",
+          "move": "{name}: {from} → {to}",
+          "people_left": "Nobody is left behind | Left in a closing unit: {names} | {count} people left in a closing unit: {names}",
+          "managers": "Manager changes",
+          "managers_none": "Nobody’s manager changes.",
+          "managers_unavailable": "Manager changes appear once managers are set up.",
+          "manager_change": "{name}: {before} → {after}",
+          "nobody": "nobody",
+          "reresolved": "No approvals are affected | Approvals waiting on one person’s manager will go to the new manager on the date | Approvals waiting on {count} people’s managers will go to the new managers on the date",
+          "access": "Who gains or loses access",
+          "access_hidden": "Only someone who can see access grants sees this.",
+          "access_none": "Nobody gains or loses access.",
+          "access_change": "{user} · newly in view: {gained} · no longer in view: {lost}",
+          "access_closing": "{user} has access through {units}, which closes; proposed: point it to {proposal} in Access",
+          "someone": "Someone",
+          "conflicts": "Other plans waiting for approval on the same units",
+          "conflict": "“{name}”: {units}",
+          "approver_named": "Approved by {name}, as set in People settings.",
+          "approver_hr": "Approved by HR: no reorganization approver is named in People settings.",
+          "unit_unknown": "A unit"
+        },
+        "settings": {
+          "title": "Reorganizations",
+          "description": "Who approves a reorganization plan.",
+          "approver": "Reorganization approver",
+          "approver_help": "Plans submitted from now on go to this person; with nobody named, HR approves them.",
+          "hr": "HR (nobody named)",
+          "search": "Type a name",
+          "save": "Save approver",
+          "someone": "The person named"
+        },
+        "errors": {
+          "name_required": "Give the plan a name.",
+          "date_not_future": "Choose a future date.",
+          "outside_population": "Some of these people are outside your access.",
+          "relationship_not_confirmed": "Only confirmed relationships can be moved.",
+          "plan_not_editable": "Only a draft plan can be changed.",
+          "plan_not_draft": "Only a draft plan can be submitted.",
+          "plan_has_issues": "Resolve what blocks the plan before submitting it.",
+          "plan_not_coverable": "Nobody can approve this plan.",
+          "plan_concerns_nobody": "This plan changes no one’s unit, head or team; make structure-only changes in the structure screens.",
+          "plan_not_withdrawable": "This plan can no longer be withdrawn.",
+          "plan_not_applied": "Only an applied plan can be cancelled.",
+          "plan_already_effective": "The plan took effect on {date}; change the structure and the people directly instead.",
+          "moves_have_errors": "Some people cannot be moved as planned; check the plan.",
+          "reason_required": "Say why."
+        },
+        "planner": {
+          "back": "All plans",
+          "edit_details": "Edit details and heads",
+          "locked": "Only a draft can be changed; this plan is “{state}”.",
+          "conflicts_title": "Units already in another plan waiting for approval",
+          "conflict": "“{plan}”: {units}. A unit may be in only one submitted plan at a time, so this plan cannot be submitted while it holds them.",
+          "chart": "The chart of the plan",
+          "show_chart": "Show chart",
+          "hide_chart": "Hide chart",
+          "mode_label": "How to show the chart",
+          "mode_proposed": "Proposed",
+          "mode_compare": "Compare",
+          "canvas": "The proposed structure on {date}",
+          "canvas_before": "The structure before {date}",
+          "canvas_after": "The structure on {date}, as the plan leaves it",
+          "legend": "The current structure shows faintly under the proposed one: a removed unit stays in its old place with a dashed edge, and a dashed line joins a moved unit to its old parent. Drag a unit onto another, open its menu or press Enter to add a step.",
+          "no_verbs": "The plan removes {name}; undo or remove that step to change it.",
+          "refused": {
+            "itself": "{name} cannot go under itself.",
+            "not_movable": "The plan creates or removes {name}; change that step instead.",
+            "target_removed": "The plan closes {parent}.",
+            "inside": "{parent} is under {name}; a unit cannot go under its own sub-unit.",
+            "same_parent": "{name} is already under {parent}.",
+            "already_moved": "The plan moves {name} already; undo or remove that step first."
+          },
+          "changes": {
+            "added": "Added",
+            "removed": "Removed",
+            "moved": "Moved",
+            "renamed": "Renamed"
+          },
+          "was_named": "Was “{name}”",
+          "was_under": "Was under {name}",
+          "menu": "Steps for {name}",
+          "verbs": {
+            "create": "Add a unit under it",
+            "rename": "Rename",
+            "move": "Move to…",
+            "close": "Close"
+          },
+          "tree_label": "Units of the plan",
+          "steps": {
+            "title": "Steps of the plan",
+            "description": "In the order they apply on the date. Each step is saved to the draft; nothing changes before the plan is approved and its date comes.",
+            "empty": "No steps yet. Choose a unit on the chart and press Enter, or open its menu.",
+            "none": "This plan changes no units.",
+            "undo": "Undo",
+            "redo": "Redo",
+            "show": "Show on the chart: {step}",
+            "remove": "Remove the step: {step}",
+            "create": "Create {name} under {parent}",
+            "rename": "Rename {unit} to {name}",
+            "move": "Move {unit} under {parent}",
+            "close": "Close {unit}",
+            "close_to": "Close {unit}; its people move to {target}"
+          },
+          "sheet": {
+            "choose": "Change {name}",
+            "create": "Add a unit under {name}",
+            "rename": "Rename {name}",
+            "move": "Move {name}",
+            "close": "Close {name}",
+            "intro": "The step is added to the draft plan. Nothing changes before the plan is approved and its date comes.",
+            "verb": "What to do",
+            "submit": "Add to the plan",
+            "type": "Type of unit",
+            "move_later": "Decide later",
+            "name_required": "Give the unit a name.",
+            "parent_required": "Choose where the unit goes."
+          },
+          "consequences": {
+            "title": "Consequences",
+            "people": "People",
+            "access": "Access",
+            "approvals": "Approvals",
+            "left": "Nobody would be left in a closing unit | One person would be left in a closing unit | {count} people would be left in a closing unit",
+            "left_item": "{name}, in {unit}",
+            "left_none": "Nobody would be left in a closing unit.",
+            "gained": "Newly in view: {names}",
+            "lost": "No longer in view: {names}",
+            "people_count": "nobody | one person | {count} people",
+            "and_more": "and nobody else | and one more | and {count} more",
+            "approvals_none": "No open approval changes approver."
+          }
+        }
+      }
+    }
+  }
+}

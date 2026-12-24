@@ -1,0 +1,282 @@
+{
+  "huvela": {
+    "intranet": {
+      "publications": {
+        "catalogs": {
+          "category": "Categoria de comunicado"
+        },
+        "categories": {
+          "general": "Geral",
+          "people": "Pessoas",
+          "benefits": "Benefícios",
+          "safety": "Segurança",
+          "operations": "Operações",
+          "event": "Evento"
+        },
+        "profiles": {
+          "communicator": "Comunicação interna"
+        },
+        "privacy": {
+          "official_communication": "Comunicação oficial: comunicados, suas versões e idiomas, e quem os escreveu"
+        },
+        "review": {
+          "request_type": "Revisão de comunicado",
+          "stage": "Equipe de comunicação"
+        },
+        "notifications": {
+          "important": {
+            "label": "Comunicados importantes",
+            "title": "Importante: {title}",
+            "body": "Publicado por {issuer}."
+          }
+        },
+        "byline": {
+          "colleague": "um colega"
+        },
+        "locales": {
+          "en": "Portuguese (Brazil)",
+          "pt-br": "Português (Brasil)",
+          "es": "Portugués (Brasil)"
+        },
+        "priorities": {
+          "normal": "Normal",
+          "normal_help": "Aparece no feed e na lista de Oficiais.",
+          "important": "Importante",
+          "important_help": "Aviso que não pode ser silenciado, destaque na Página inicial e possibilidade de fixar. Passa pela revisão de outra pessoa da comunicação."
+        },
+        "lifecycles": {
+          "draft": "Rascunho",
+          "in_review": "Em revisão",
+          "scheduled": "Agendado",
+          "published": "Publicado",
+          "archived": "Retirado"
+        },
+        "issuer_kinds": {
+          "organization": "Todo o grupo",
+          "legal_entity": "Empresa",
+          "establishment": "Estabelecimento",
+          "unit": "Unidade organizacional"
+        },
+        "change_kinds": {
+          "material": "Mudança relevante",
+          "material_help": "As pessoas são avisadas de que mudou.",
+          "minor": "Correção",
+          "minor_help": "Um ajuste pequeno: quem lê vê que há versões."
+        },
+        "warnings": {
+          "audience_size": "Alcança {count} pessoas hoje. Confira o público antes de publicar.",
+          "outside_working_hours": "A publicação cai fora do horário de trabalho (antes das 8h, depois das 18h ou no fim de semana).",
+          "collision": "Outros {count} comunicados para o mesmo público saem no mesmo dia.",
+          "outside_space": "{count} pessoas do público estão fora deste espaço e não vão ver (como a equipe da agência, fora do espaço da empresa).",
+          "missing_variant": "Alcança pessoas de {countries} países e está escrito em um idioma só.",
+          "fewer_than_three": "Pede confirmação de leitura e alcança menos de três pessoas: não pode ser publicado. Use um documento com aceite.",
+          "needs_policy_document": "Pede confirmação de leitura sobre segurança ou pessoas. Precisa de um aceite formal? Então vincule uma Política.",
+          "missing_alternative_text": "Imagens sem descrição: {count}. Escreva o que cada imagem mostra, para quem não consegue vê-la."
+        },
+        "fields": {
+          "space": "Espaço",
+          "issuer": "Em nome de",
+          "issuer_kind": "Fala por",
+          "issuer_name": "Nome exibido",
+          "review_all": "Todo comunicado passa por revisão",
+          "category": "Categoria",
+          "priority": "Prioridade",
+          "title": "Título",
+          "body": "Texto",
+          "authoritative": "Idioma de referência",
+          "expires_at": "Expira em",
+          "publish_at": "Publicar em",
+          "pinned_until": "Fixado até",
+          "reason": "Motivo",
+          "change_kind": "O que mudou",
+          "change_note": "Nota sobre a mudança"
+        },
+        "editor": {
+          "description": "Escreva um comunicado oficial. Salvar guarda um rascunho; a publicação é feita na página dele.",
+          "where": "Onde e em nome de quem",
+          "what": "O que diz",
+          "who": "Para quem",
+          "when": "Até quando",
+          "space_help": "O comunicado fica no espaço escolhido; ele não muda de espaço.",
+          "allow_comments": "Permitir comentários",
+          "allow_comments_help": "As pessoas podem comentar e anexar imagens ou arquivos PDF. Fechar os comentários mantém os comentários existentes visíveis.",
+          "in_space": "Espaço: {space}",
+          "issuer_help": "A assinatura mostra isso junto com o seu nome. Você só fala em nome de quem o seu acesso cobre.",
+          "unit_issuer": "Como responsável por este espaço, você fala em nome da unidade dele.",
+          "remove_language": "Remover este idioma",
+          "add_language": "Adicionar {language}",
+          "authoritative_help": "Quem usa um idioma sem texto recebe este, com um aviso.",
+          "expires_help": "Depois disso sai do feed e fica na lista de Oficiais por 24 meses.",
+          "save": "Salvar",
+          "create": "Salvar rascunho",
+          "open_reader": "Ver como leitor"
+        },
+        "audience": {
+          "keep": "Manter o público atual",
+          "default": "O padrão de quem fala (uma empresa: as pessoas dela)",
+          "everyone": "Todos do espaço",
+          "custom": "Escolher por critérios",
+          "change": "Mudar o público",
+          "empty": "Escolha pelo menos um critério ou uma pessoa.",
+          "never_authorises": "O público só indica a quem se dirige; ele nunca abre o espaço para quem está fora."
+        },
+        "issuer_form": {
+          "title": "Novo emissor",
+          "create": "Criar",
+          "intro": "Escolha o grupo, uma empresa, um estabelecimento ou uma unidade que o seu acesso cobre.",
+          "name_help": "Como as pessoas vão ver na assinatura.",
+          "review_all_help": "Comunicados importantes sempre passam por revisão; isto estende a revisão a todos."
+        },
+        "actions": {
+          "state": "Situação",
+          "approved": "Aprovado",
+          "in_review": "Em revisão",
+          "review_required": "Precisa de revisão",
+          "version_line": "Versão {current}; quem lê vê a versão {published}.",
+          "scheduled_for": "Agendado para {date}.",
+          "withdrawn_because": "Retirado: {reason}",
+          "before": "Antes de publicar",
+          "addressed": "Não se dirige a ninguém hoje. | Dirige-se a {count} pessoa hoje. | Dirige-se a {count} pessoas hoje.",
+          "acknowledge": "Marque cada aviso que você leu:",
+          "no_warnings": "Nenhum aviso.",
+          "publish_at_help": "Vazio: agora. Um comunicado agendado que ainda precisa de revisão espera.",
+          "submit": "Enviar para revisão",
+          "publish_now": "Publicar agora",
+          "schedule": "Agendar",
+          "pin": "Fixar",
+          "pin_help": "Até 30 dias, e não depois da expiração. No máximo três fixados por espaço.",
+          "pin_save": "Fixar",
+          "unpin": "Desafixar",
+          "withdraw": "Retirar",
+          "withdraw_intro": "Um comunicado retirado sai de todas as listas. Diga o motivo, para o registro."
+        },
+        "reader": {
+          "questions": "Tem dúvidas sobre este comunicado?",
+          "byline": "Publicado por {issuer}",
+          "fallback": "Exibido em {language}: não há texto no seu idioma.",
+          "expires_on": "Expira em {date}.",
+          "expired_on": "Expirou em {date}; continua na lista de Oficiais.",
+          "versions": "Versões",
+          "version_line": "Versão {number}, {date}",
+          "edit": "Editar",
+          "not_found_title": "Comunicado não encontrado",
+          "not_found_description": "Ele foi retirado, expirou ou não é dirigido a você.",
+          "opening": "Abrindo o comunicado…"
+        },
+        "planning": {
+          "when": "Quando",
+          "state": "Situação",
+          "collision": "Mesmo público no dia",
+          "empty_title": "Nada planejado",
+          "empty_description": "Os comunicados em seu nome aparecem aqui quando estão em revisão, agendados, publicados ou expirando."
+        },
+        "errors": {
+          "child_image_authorization_required": "Registre a referência da autorização do responsável ou vincule o Documento correspondente.",
+          "image_authorization_required": "Confirme que há autorização das pessoas que aparecem nas imagens.",
+          "image_authorization_reference_too_long": "Use no máximo 500 caracteres para a referência da autorização.",
+          "remove_child_images_first": "Remova as imagens já sinalizadas antes de desmarcar a presença de crianças.",
+          "issuer_not_covered": "Seu acesso não cobre essa empresa, estabelecimento ou unidade, então você não pode falar em nome dela.",
+          "not_space_owner": "Só o responsável por este espaço, ou a equipe de comunicação, publica aqui.",
+          "not_author": "Só quem escreveu pode fazer isto.",
+          "already_approved": "Esta versão já foi aprovada.",
+          "already_published": "Esta versão já está publicada.",
+          "audience_required": "Escolha quem participa: uma unidade ou um público.",
+          "authoritative_variant_missing": "O idioma de referência precisa ser um dos textos.",
+          "body_required": "Escreva o texto.",
+          "body_too_long": "O texto é longo demais (no máximo {max} caracteres).",
+          "duplicate_locale": "Este idioma aparece duas vezes.",
+          "expiry_in_past": "A expiração precisa ser no futuro.",
+          "expiry_before_publication": "Ele expiraria antes de ser publicado.",
+          "schedule_in_past": "Escolha um horário a partir de agora.",
+          "invalid_cursor": "Esta página do feed não vale mais. Recarregue.",
+          "issuer_ended": "Ninguém fala mais neste nome.",
+          "issuer_exists": "Este emissor já existe.",
+          "issuer_fixed_once_published": "Um comunicado publicado mantém o emissor.",
+          "issuer_reference_fixed": "Não é possível mudar por quem o emissor fala.",
+          "issuer_required": "Escolha em nome de quem.",
+          "name_required": "Escreva um nome.",
+          "name_too_long": "O nome é longo demais.",
+          "description_too_long": "A descrição é longa demais.",
+          "no_reviewer": "Ninguém pode revisar este comunicado.",
+          "organization_has_no_reference": "O grupo todo não precisa de empresa, estabelecimento ou unidade.",
+          "publication_withdrawn": "Este comunicado foi retirado.",
+          "reason_required": "Diga o motivo.",
+          "reference_required": "Escolha a empresa, o estabelecimento ou a unidade.",
+          "review_pending": "Ele precisa de revisão aprovada antes de ser publicado. Envie para revisão ou agende.",
+          "space_archived": "Este espaço está arquivado.",
+          "space_built_in": "O espaço da empresa não pode ser editado.",
+          "space_fixed": "Um comunicado nunca muda de espaço.",
+          "space_not_supported": "Comunicados vão para o espaço da empresa ou para um espaço automático.",
+          "title_required": "Escreva um título.",
+          "title_too_long": "O título é longo demais (no máximo {max} caracteres).",
+          "too_many_pins": "Este espaço já tem {max} fixados.",
+          "pin_not_important": "Só comunicados importantes podem ser fixados.",
+          "pin_not_published": "Só um comunicado publicado pode ser fixado.",
+          "pin_in_past": "Escolha um fim no futuro.",
+          "pin_too_long": "Um fixado dura no máximo 30 dias e termina até a expiração.",
+          "unacknowledged_warnings": "Marque os avisos que você leu antes de publicar: {codes}.",
+          "unknown_category": "Escolha uma categoria da lista.",
+          "unknown_locale": "Este idioma não é oferecido.",
+          "unknown_unit": "Esta unidade não existe.",
+          "unknown_legal_entity": "Esta empresa não existe.",
+          "unknown_establishment": "Este estabelecimento não existe.",
+          "variant_required": "Escreva o texto em pelo menos um idioma.",
+          "too_many_attachments": "Anexe no máximo {max} arquivos.",
+          "attachment_unknown": "Este anexo não faz parte desta publicação.",
+          "attachment_unsupported_file": "O arquivo {file} não pode ser anexado: use imagens JPEG, PNG ou WebP, ou PDF.",
+          "attachment_image_unreadable": "Não foi possível ler a imagem {file}.",
+          "attachment_image_too_large": "A imagem {file} é grande demais. Reduza o tamanho e envie de novo.",
+          "attachment_location_metadata": "A imagem {file} ainda guarda o local onde foi tirada. Envie pelo formulário, que remove essa informação.",
+          "attachment_renditions_required": "A imagem {file} chegou sem as versões de exibição. Envie pelo formulário.",
+          "attachment_renditions_for_images": "Só imagens têm versões de exibição.",
+          "attachment_rendition_too_large": "Uma versão de exibição da imagem {file} é grande demais.",
+          "attachment_alt_text_too_long": "Descreva a imagem em até {max} caracteres.",
+          "alt_text_too_long": "Descreva a imagem em até {max} caracteres.",
+          "attachment_no_legal_entity": "Não foi possível guardar os anexos: quem publica não tem vínculo com nenhuma empresa.",
+          "too_many_links": "Peça no máximo {max} arquivos por vez."
+        },
+        "image_policy": {
+          "identifiable": "As imagens mostram pessoas identificáveis",
+          "children": "As imagens mostram crianças identificáveis",
+          "children_help": "Exige autorização do responsável e revisão editorial. O comunicado fica fora dos painéis e avisos para impressão. As imagens são mantidas por 12 meses, salvo ordem de preservação.",
+          "authorized": "Confirmo que há autorização registrada para este uso oficial",
+          "reference": "Referência da autorização",
+          "document_id": "ID do Documento de autorização (opcional)",
+          "object": "Contestar o uso da minha imagem",
+          "object_named": "Contestar o uso da minha imagem: {name}",
+          "object_help": "Informe à moderação a qual imagem ou dado pessoal você se opõe. Seu nome não é compartilhado com o autor.",
+          "sensitive_text": "Este texto pode revelar dados de saúde de alguém. A pessoa concorda com o compartilhamento?"
+        },
+        "attachments": {
+          "title": "Imagens e arquivos",
+          "editor_help": "As imagens aparecem em galeria, abaixo do texto. Diga o que cada uma mostra, para quem não consegue vê-la.",
+          "add": "Adicionar imagens ou arquivos",
+          "kinds_help": "Imagens JPEG, PNG ou WebP e arquivos PDF, até {max} por vez. As fotos são preparadas no seu aparelho, sem o local onde foram tiradas.",
+          "colleagues_notice": "Publique fotos de colegas só com a concordância deles. Não publique imagens de crianças identificáveis.",
+          "alt_text": "O que a imagem mostra",
+          "alt_text_help": "Opcional. Ajuda quem não consegue ver a imagem.",
+          "alt_text_required": "Obrigatório em comunicados oficiais, para quem não consegue ver a imagem.",
+          "move_up": "Subir",
+          "move_down": "Descer",
+          "remove": "Remover",
+          "too_many": "Cabem no máximo {max} anexos.",
+          "refused": {
+            "unsupported": "O arquivo {file} não pode ser anexado: use imagens JPEG, PNG ou WebP, ou PDF.",
+            "too_large": "O arquivo {file} passa de 5 MB.",
+            "unreadable": "Não foi possível ler a imagem {file}."
+          },
+          "gallery": "Imagens",
+          "open_image": "Abrir imagem: {name}",
+          "image_position": "Imagem {current} de {total}",
+          "previous_image": "Imagem anterior",
+          "next_image": "Próxima imagem",
+          "unavailable": "Esta imagem não está mais disponível para você.",
+          "more_images": "Mais uma imagem | Mais {count} imagens",
+          "files_count": "Nenhum arquivo | Um arquivo anexo | {count} arquivos anexos",
+          "download": "Baixar",
+          "download_failed": "Não foi possível baixar o arquivo. Tente de novo."
+        }
+      }
+    }
+  }
+}

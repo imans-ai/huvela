@@ -1,0 +1,146 @@
+{
+  "huvela": {
+    "pay": {
+      "recurring": {
+        "group": "Recurring elements",
+        "privacy": {
+          "recurring": "Recurring pay elements and deductions of an employment relationship"
+        },
+        "kinds": {
+          "fixed_amount": "Fixed amount",
+          "rate_of_base": "Percentage of base pay",
+          "quantity_times_unit": "Quantity × unit value",
+          "table_lookup": "Country pack table"
+        },
+        "element_kinds": {
+          "earning": "Earning",
+          "deduction": "Deduction",
+          "informative": "Informative",
+          "employer_charge": "Employer charge"
+        },
+        "origins": {
+          "movement": "Movement (contractual)",
+          "manual": "Manual entry",
+          "enrolment": "Benefit enrolment",
+          "collective_clause": "Collective clause",
+          "court_order": "Court order",
+          "government_instruction": "Government instruction"
+        },
+        "statuses": {
+          "active": "In force",
+          "scheduled": "Scheduled",
+          "ended": "Ended"
+        },
+        "terms": {
+          "rate_of_base": "{percent}% of base pay",
+          "quantity_times_unit": "{quantity} × {value}",
+          "table_lookup": "Table: {parameter}"
+        },
+        "fields": {
+          "person": "Person",
+          "element": "Pay element",
+          "origin": "Origin",
+          "kind": "Calculation",
+          "amount": "Amount",
+          "amount_help": "In the legal entity's currency, with a point or comma for cents.",
+          "percent": "Percentage",
+          "percent_help": "Of base pay; 40 for 40%.",
+          "quantity": "Quantity",
+          "unit_value": "Unit value",
+          "parameter": "Table parameter",
+          "parameter_help": "The code of the parameter the country pack resolves.",
+          "authorisation": "Deduction authorisation",
+          "decision_ref": "Decision it executes",
+          "decision_ref_help": "The case number, the enrolment, the clause or the government's report.",
+          "from": "From",
+          "ends_from": "Last day",
+          "reason": "Reason"
+        },
+        "step": {
+          "intro": "The whole set of contractual elements after this Movement. An element taken off the list ends on the Movement's date; a new one starts on it.",
+          "none": "No contractual elements.",
+          "add_label": "Add a pay element",
+          "add_placeholder": "Choose a pay element",
+          "add": "Add",
+          "remove": "Remove",
+          "remove_named": "Remove {name}",
+          "unknown_element": "Pay element not available"
+        },
+        "list": {
+          "intro": "The recurring elements of each employment relationship: contractual ones change through a Movement; the others through an entry with the decision they execute.",
+          "filter": "Show",
+          "filter_active": "In force and scheduled",
+          "filter_ended": "Ended",
+          "person": "Person",
+          "element": "Pay element",
+          "terms": "Terms",
+          "terms_hidden": "Outside what your access covers",
+          "origin": "Origin",
+          "period": "Period",
+          "period_open": "Since {from}",
+          "period_closed": "{from} to {to}",
+          "status": "Status",
+          "empty_title": "No recurring elements",
+          "empty_description": "Elements appear here when a hire or a Movement carries them, or when you start an entry."
+        },
+        "start": {
+          "open": "Start an element",
+          "title": "Start a recurring element",
+          "intro": "An entry that executes a decision: a deduction needs an active deduction authorisation of the same person, with a fitting legal basis.",
+          "element_help": "Only pay elements changed by entries; contractual ones change through a Movement.",
+          "authorisation_help": "The chosen person's active authorisations.",
+          "no_authorisation": "None",
+          "submit": "Start"
+        },
+        "change": {
+          "open": "Change",
+          "open_named": "Change {name}",
+          "title": "Change a recurring element",
+          "intro": "{name} · {person}. The days before keep the current terms.",
+          "submit": "Save the change"
+        },
+        "end": {
+          "open": "End",
+          "open_named": "End {name}",
+          "title": "End a recurring element",
+          "intro": "{name} · {person}. The element is no longer paid or deducted after the last day.",
+          "submit": "End it"
+        },
+        "records": {
+          "empty_title": "No pay records",
+          "empty_description": "Recurring elements, deduction authorisations and the payment account appear here."
+        },
+        "mine": {
+          "title": "My recurring elements",
+          "description": "What is paid or deducted every month, where it comes from and since when."
+        },
+        "errors": {
+          "authorisation_inactive": "The deduction authorisation is not active on that date.",
+          "authorisation_not_for_earning": "An earning does not rest on a deduction authorisation.",
+          "authorisation_other": "The authorisation belongs to another employment relationship.",
+          "authorisation_required": "A deduction needs an active deduction authorisation.",
+          "decision_required": "Enter the decision this entry executes.",
+          "element_archived": "This pay element is archived.",
+          "movement_channel": "This pay element is contractual: it changes through a Movement.",
+          "command_channel": "This pay element changes through an entry, not a Movement.",
+          "nothing_changes": "The terms entered are the same as the current ones.",
+          "not_in_force": "The element is not in force on that date.",
+          "not_recurring": "This pay element is one-off, not recurring.",
+          "origin": "Choose where the entry comes from.",
+          "origin_basis_mismatch": "The origin does not fit the authorisation's legal basis.",
+          "reason_required": "Enter the reason.",
+          "elements": "Enter the list of elements.",
+          "element_twice": "This pay element is already on the list.",
+          "element_unknown": "Unknown pay element.",
+          "calculation_kind": "Choose how it is calculated.",
+          "calculation_not_allowed": "This pay element does not allow that calculation.",
+          "amount": "Enter an amount greater than zero.",
+          "rate": "Enter a percentage between 0 and 100.",
+          "quantity": "Enter the quantity.",
+          "unit_value": "Enter the unit value.",
+          "parameter": "Enter the parameter code."
+        }
+      }
+    }
+  }
+}

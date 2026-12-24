@@ -1,0 +1,12 @@
+{
+  "huvela": { "payroll": { "analytics": {
+    "label": "Actual payroll cost",
+    "formula": "Sum of earnings and employer charges from accepted Result Lines, by Pay Period and currency.",
+    "initial": "Initial definition of actual payroll cost.",
+    "component": "Pay Element class",
+    "currency": "Currency",
+    "coverage": "Covers only monetary Result Lines accepted from the Payroll Processor. Periods with only documents, quantities or unaccepted results are not covered.",
+    "exclusions": "Excludes deductions, informational lines, advance runs, restricted records and amounts absent from the processor return.",
+    "noCoverage": "No accepted monetary Result Lines cover this payroll cost selection."
+  } } }
+}

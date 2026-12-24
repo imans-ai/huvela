@@ -1,0 +1,35 @@
+{
+  "huvela": {
+    "services": {
+      "device_capabilities": { "self_service": "HR self-service" },
+      "requests": { "origins": { "kiosk": "At a kiosk" } },
+      "kiosk": {
+        "title": "HR self-service",
+        "description": "Find a service or check a request at this kiosk.",
+        "setting": "Available at a kiosk",
+        "setting_help": "For non-confidential employment requests workers can file for themselves, without attachments or questions about other people.",
+        "code": "Registration number or badge",
+        "pin": "Worker PIN",
+        "repeat_pin": "Enter your PIN again to send the request",
+        "continue": "Continue",
+        "finish": "Finish and clear the screen",
+        "back": "Back to services",
+        "submit": "Send request",
+        "alternative": "If you cannot use a PIN, you can ask at the HR desk instead.",
+        "services": "Available services",
+        "no_services": "No services are available here for you right now.",
+        "requests": "Your recent requests",
+        "no_requests": "You have no requests you can view here.",
+        "status": "Request {protocol}: {state}",
+        "submitted": "Request {protocol} received. Keep this number if you need to follow up with HR.",
+        "collect_letter": "An issued letter is available to collect through HR.",
+        "errors": {
+          "kiosk_not_allowed": "This service cannot be published for kiosk use. Check its data class, confidentiality, openers and form.",
+          "kiosk_answer": "Check the answers and fill in the required fields.",
+          "kiosk_service_changed": "This service changed. Finish this session and sign in again to see the current form.",
+          "kiosk_no_replay": "Kiosk requests do not accept replay or version headers."
+        }
+      }
+    }
+  }
+}

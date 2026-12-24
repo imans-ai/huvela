@@ -1,0 +1,136 @@
+{
+  "huvela": {
+    "analytics": {
+      "cell_states": {
+        "suppressed": "Suppressed",
+        "unavailable": "Unavailable",
+        "not_applicable": "Not applicable",
+        "timeout": "Took too long"
+      },
+      "tiers": {
+        "open": "Open",
+        "sensitive": "Sensitive",
+        "protected": "Protected"
+      },
+      "tiers_help": {
+        "open": "Open tier: every row is within your own access, so nothing is suppressed for privacy.",
+        "sensitive": "Sensitive tier: if you cannot read the underlying records, aggregates must meet the minimum group size. Suppression cannot prevent every inference from outside data, prior knowledge or comparisons across periods."
+      },
+      "reasons": {
+        "below_minimum": "Too few people to show",
+        "dominance": "One or two people would dominate this figure",
+        "membership_change": "Too few people changed since the last figure",
+        "complementary": "Hidden to protect another figure",
+        "before_cutover": "Before the history in Huvela is complete",
+        "not_closed": "The period is not closed yet",
+        "currency_mix": "Amounts in different currencies cannot be added",
+        "no_coverage": "No source covers this cell",
+        "zero_denominator": "Nothing to divide by",
+        "timeout": "The calculation took too long"
+      },
+      "errors": {
+        "join_cardinality": "A fact matched more than one record ({what}), so it would be counted twice.",
+        "too_many_cells": "This question gives {count} cells; the limit is {cap}. Choose fewer dimensions or a coarser period.",
+        "finer_than_source": "The source {source} records whole periods longer than the buckets chosen. Choose a coarser granularity.",
+        "too_many_dimensions": "A question breaks a figure down by {max} dimensions at most.",
+        "dimension_not_allowed": "This figure cannot be broken down by {dimension}.",
+        "too_many_filters": "A question takes {max} filters at most.",
+        "filter_not_allowed": "This figure cannot be filtered by {dimension}.",
+        "granularity": "Choose a month, quarter, year or the whole period.",
+        "period": "The period ends before it starts.",
+        "guarded_metric": "This figure cannot be combined with a guarded breakdown.",
+        "guarded_filter": "This guarded breakdown cannot be filtered at your current level of access.",
+        "freeze_reason": "Enter a reason of up to 500 characters to store this result.",
+        "no_spine": "The workforce data this figure needs is not available yet.",
+        "no_source": "The source {source} this figure needs is not available.",
+        "source_version": "The source {source} has changed since this figure was defined.",
+        "subject_not_joined": "The source {source} cannot be counted against the workforce yet.",
+        "no_dimension": "The dimension {dimension} is not available.",
+        "as_known_at_unsupported": "These sources cannot answer as of a past moment: {sources}.",
+        "no_released_cells": "These released figures are not available."
+      },
+      "privacy": {
+        "results": "Keep the figures that were delivered or stored, with the information needed to explain them.",
+        "query_log": "Record who ran or opened an analytics query, without recording the figures or contributors."
+      },
+      "dimensions": {
+        "legal_entity": "Legal entity",
+        "establishment": "Establishment",
+        "unit": "Unit"
+      },
+      "granularities": {
+        "month": "Month",
+        "quarter": "Quarter",
+        "year": "Year",
+        "total": "Whole period"
+      },
+      "buckets": {
+        "total": "Whole period",
+        "quarter": "Q{quarter} {year}"
+      },
+      "scope": {
+        "label": "Scope",
+        "search": "Search scopes",
+        "kinds": {
+          "organization": "Whole organization",
+          "legal_entity": "Legal entity",
+          "establishment": "Establishment",
+          "unit": "Unit and the units below it"
+        },
+        "groups": {
+          "legal_entity": "Legal entities",
+          "establishment": "Establishments",
+          "unit": "Units"
+        }
+      },
+      "period": {
+        "from": "From month",
+        "to": "To month",
+        "granularity": "Cut by"
+      },
+      "explanation": {
+        "title": "How this figure is calculated",
+        "unknown_value": "Not recorded",
+        "numerator": "Numerator",
+        "denominator": "Denominator",
+        "days": "Days in the period",
+        "scope": "{kind}. Only the people you have access to are counted.",
+        "scope_named": "{kind}: {name}. Only the people you have access to are counted.",
+        "current_knowledge": "Current knowledge, including corrections up to now",
+        "as_known_at": "As known on {at}",
+        "provisional": "Provisional",
+        "components": "Components",
+        "what_was_counted": "What was counted",
+        "period": "Period",
+        "period_value": "{from} to {to}, by {granularity}",
+        "reference_date": "Reference date",
+        "bucket_end": "Stocks are counted on the last day of each period",
+        "scope_label": "Scope",
+        "knowledge": "Data",
+        "exclusions": {
+          "restricted_records": "{count} restricted record was left out. | {count} restricted records were left out."
+        },
+        "sources": "Sources",
+        "source": "{code}, version {version}",
+        "closed_through": "Final up to {date}",
+        "not_closed": "No period is final yet",
+        "complete_since": "History complete from {date}",
+        "definition": "Definition",
+        "version": "Version {version}",
+        "minimum": "Cells with fewer than {minimum} people are not shown.",
+        "calculated_at": "Calculated on {at}",
+        "open_catalogue": "See the definition in the catalogue"
+      },
+      "tile": {
+        "total": "Total",
+        "period": "{from} to {to}",
+        "excludes_nothing": "Nothing is left out beyond what the definition says.",
+        "explain_value": "How {metric} is calculated",
+        "compared": "Compared period: {value}",
+        "bucket": "Period",
+        "explain_bucket": "How the figure for {bucket} is calculated",
+        "explain_row": "How the figure for {row} is calculated"
+      }
+    }
+  }
+}

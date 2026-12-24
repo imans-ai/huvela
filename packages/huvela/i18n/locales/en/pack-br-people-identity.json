@@ -1,0 +1,68 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "schemes": {
+            "cpf": "Individual taxpayer number (CPF)",
+            "pis": "Social integration number (PIS/PASEP (NIS))",
+            "rg": "Identity card (RG)",
+            "cnh": "Driving licence (CNH)",
+            "rnm": "National migration registration (RNM)",
+            "passport": "Passport"
+          },
+          "fields": {
+            "birth_municipality": "Municipality of birth, IBGE code",
+            "cep": "Postal code (CEP)",
+            "municipality": "Municipality, IBGE code",
+            "uf": "State (UF)"
+          },
+          "errors": {
+            "field_unknown": "The Brazil pack has no such field.",
+            "birthMunicipality_invalid": "Enter the municipality's seven-digit IBGE code.",
+            "cep_invalid": "Enter the eight-digit postal code (CEP).",
+            "municipality_invalid": "Enter the municipality's seven-digit IBGE code.",
+            "uf_invalid": "Enter the abbreviation of a Brazilian state."
+          },
+          "relations": {
+            "relation_01": "Spouse (Cônjuge)",
+            "relation_02": "Partner with a child, more than five years together or a declared stable union (Companheiro(a) com o(a) qual tenha filho ou viva há mais de 5 (cinco) anos ou possua declaração de união estável)",
+            "relation_03": "Child or stepchild (Filho(a) ou enteado(a))",
+            "relation_04": "Child or stepchild at university or technical school (Filho(a) ou enteado(a), universitário(a) ou cursando escola técnica de 2º grau)",
+            "relation_06": "Sibling, grandchild or great-grandchild under judicial custody (Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, do(a) qual detenha a guarda judicial)",
+            "relation_07": "Sibling, grandchild or great-grandchild under judicial custody, at university or technical school (Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, universitário(a) ou cursando escola técnica de 2° grau, do(a) qual detenha a guarda judicial)",
+            "relation_09": "Parent, grandparent or great-grandparent (Pais, avós e bisavós)",
+            "relation_10": "Minor in need under judicial custody (Menor pobre do qual detenha a guarda judicial)",
+            "relation_11": "Person lacking capacity under guardianship (A pessoa absolutamente incapaz, da qual seja tutor ou curador)",
+            "relation_12": "Former spouse (Ex-cônjuge)",
+            "relation_99": "Other dependant (Agregado/Outros)"
+          },
+          "declarations": {
+            "racaCor": "Race (Raça/cor)",
+            "race_1": "White (Branca)",
+            "race_2": "Black (Preta)",
+            "race_3": "Mixed race (Parda)",
+            "race_4": "East Asian descent (Amarela)",
+            "race_5": "Indigenous (Indígena)",
+            "race_6": "Not informed (Não informado)",
+            "defFisica": "Physical disability (Deficiência física)",
+            "defVisual": "Visual impairment (Deficiência visual)",
+            "defAuditiva": "Hearing impairment (Deficiência auditiva)",
+            "defMental": "Mental disability (Deficiência mental)",
+            "defIntelectual": "Intellectual disability (Deficiência intelectual)",
+            "reabReadap": "Rehabilitated or reassigned (Reabilitado ou readaptado)",
+            "answer_S": "Yes",
+            "answer_N": "No"
+          },
+          "datasets": {
+            "dependant_relations": "eSocial table 07, dependant types (eSocial, Tabela 07 — Tipos de Dependente)",
+            "declaration_codes": "eSocial S-2200, race and disability codes (eSocial, S-2200 — raça/cor e deficiência)"
+          },
+          "notes": {
+            "identity_layout_only": "CPF and PIS/PASEP check digits are verified; the RG, CNH, RNM and passport are checked for their layout only."
+          }
+        }
+      }
+    }
+  }
+}

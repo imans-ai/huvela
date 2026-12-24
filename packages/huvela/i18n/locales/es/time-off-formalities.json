@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "time_off": {
+      "formalities": {
+        "title": "Formalidades",
+        "restricted": "Un paso",
+        "no_deadline": "Sin plazo",
+        "due_on": "Plazo {date}",
+        "filter": "Mostrar",
+        "summary": "{overdue} vencidas, {dueSoon} por vencer",
+        "record_locally": "Registrar como hecha",
+        "waive": "Dispensar",
+        "filters": {
+          "open": "Pendientes",
+          "overdue": "Vencidas",
+          "due_soon": "Por vencer"
+        },
+        "columns": {
+          "step": "Paso",
+          "due": "Plazo",
+          "timing": "Cuándo"
+        },
+        "timings": {
+          "no_deadline": "Sin plazo",
+          "upcoming": "Próxima",
+          "due_soon": "Vence pronto",
+          "overdue": "Vencida",
+          "closed": "Cerrada"
+        },
+        "states": {
+          "open": "Abierta",
+          "done": "Hecha",
+          "waived": "Dispensada",
+          "not_applicable": "No aplica",
+          "needs_rework": "Hay que rehacerla"
+        },
+        "responsible": {
+          "hr": "RR. HH.",
+          "payroll": "Nómina",
+          "obligations": "Obligaciones legales",
+          "occupational_health": "Salud laboral",
+          "worker": "La persona",
+          "manager": "El responsable"
+        },
+        "completion": {
+          "authoritative": "Hecha en Huvela",
+          "recorded_locally": "Registrada fuera de Huvela"
+        },
+        "empty": {
+          "title": "Ninguna formalidad",
+          "description": "Los pasos que exige esta ausencia aparecen aquí, con sus plazos."
+        },
+        "worklist_empty": {
+          "title": "Nada pendiente",
+          "description": "Los pasos que exigen las ausencias y siguen abiertos aparecen aquí, primero los vencidos."
+        },
+        "codes": {
+          "certificate_received": "Certificado médico recibido",
+          "accident_report": "Comunicación de accidente de trabajo (CAT)",
+          "benefit_request": "Solicitud de la prestación a la seguridad social",
+          "benefit_decision": "Decisión de la seguridad social",
+          "parental_evidence": "Comprobante del hecho",
+          "vacation_notice": "Aviso de vacaciones (aviso de férias)",
+          "vacation_payment": "Pago de las vacaciones",
+          "vacation_receipt": "Recibo de vacaciones",
+          "suspension_notice": "Comunicación escrita de la suspensión",
+          "return_exam": "Examen de reincorporación",
+          "leave_filing": "Declaración de la baja (eSocial S-2230)",
+          "collective_authority_notice": "Comunicación a la autoridad laboral",
+          "collective_union_notice": "Comunicación a los sindicatos",
+          "collective_posting": "Aviso colocado en el lugar de trabajo"
+        },
+        "due_rules": {
+          "none": "Sin plazo legal",
+          "start": "Contado desde el primer día",
+          "end": "Contado desde el último día",
+          "return": "Contado desde el regreso",
+          "benefit_from": "Contado desde el día 16",
+          "recorded": "Contado desde el registro"
+        },
+        "agenda": {
+          "family": "Formalidades de ausencias"
+        },
+        "ports": {
+          "formalities": "Formalidades de ausencias"
+        },
+        "purposes": {
+          "formalities": "Seguir los pasos que la ley exige tras una ausencia"
+        },
+        "form": {
+          "complete_title": "Registrar como hecha: {step}",
+          "waive_title": "Dispensar: {step}",
+          "complete_intro": "Registre un paso hecho fuera de Huvela. Indique una referencia o un archivo como comprobante; aparece como registrado fuera de Huvela.",
+          "waive_intro": "Dispense un paso que no aplica, con el motivo.",
+          "reference": "Referencia",
+          "reference_help": "Un protocolo, un número de recibo, el nombre de quien lo hizo.",
+          "file": "Archivo de comprobación",
+          "note": "Observación",
+          "reason": "Motivo",
+          "complete": "Registrar como hecha",
+          "waive": "Dispensar"
+        },
+        "errors": {
+          "manage_required": "No puede cambiar este paso.",
+          "not_open": "Este paso ya no está abierto.",
+          "evidence_required": "Indique una referencia o un archivo como comprobante.",
+          "reason_required": "Indique un motivo.",
+          "no_completer": "Ninguna área de Huvela completa este paso."
+        }
+      }
+    }
+  }
+}

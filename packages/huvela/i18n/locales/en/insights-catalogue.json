@@ -1,0 +1,36 @@
+{
+  "huvela": { "insights": { "catalogue": {
+    "intro": "See how each metric is calculated, which facts it uses, and how its definition has changed.",
+    "metric": "Metric",
+    "formula": "Formula",
+    "changelog": "Changelog",
+    "version": "Version {version}",
+    "owner": "Owner",
+    "sources": "Fact sources",
+    "tier": "Disclosure tier",
+    "tiers": { "open": "Open", "sensitive": "Sensitive" },
+    "initial_definition": "Initial workforce definition.",
+    "separation_class": "Separation class",
+    "separation_unavailable": "Separation classes require organization-wide access.",
+    "span_size": "Number of direct reports",
+    "fte_exclusions": "Contracts without a recorded FTE are excluded; their FTE is not estimated.",
+    "metrics": {
+      "headcount": { "title": "Headcount", "formula": "Active employment relationships that count as headcount, including people on leave." },
+      "workforce": { "title": "Workforce", "formula": "All active relationships, shown by relationship kind." },
+      "persons": { "title": "People", "formula": "Distinct people with at least one active relationship." },
+      "fte": { "title": "Full-time equivalents", "formula": "Sum of recorded contract FTE for relationships counted in headcount." },
+      "average_headcount": { "title": "Average headcount", "formula": "Headcount relationship-days divided by calendar days in the period." },
+      "hires": { "title": "Hires", "formula": "Confirmed starts, including rehires and excluding transfers, successions and conversions." },
+      "exits": { "title": "Exits", "formula": "Last active days of headcount relationships, excluding transfers, successions and conversions." },
+      "turnover_rate": { "title": "Turnover rate", "formula": "Exits divided by average headcount for the same period, multiplied by 100." },
+      "transfers_out": { "title": "Transfers out", "formula": "Last active days of relationships ending in a group transfer." },
+      "transfers_in": { "title": "Transfers in", "formula": "First active days of relationships starting in a group transfer." },
+      "new_hire_retention_90d": { "title": "90-day new-hire retention", "formula": "Share of hires continuously active through day 90, including through a successor relationship. Still-maturing cohorts are excluded." },
+      "new_hire_retention_12m": { "title": "12-month new-hire retention", "formula": "Share of hires continuously active through the first anniversary, including through a successor relationship. Still-maturing cohorts are excluded." },
+      "span_of_control": { "title": "Span of control", "formula": "Median active direct reports among managers with at least one, using the acting reporting line where applicable." },
+      "management_layers": { "title": "Management layers", "formula": "Number of relationships along the longest active reporting path within the scope." },
+      "internal_mobility_rate": { "title": "Internal mobility rate", "formula": "Qualifying job changes and transfers divided by average headcount, multiplied by 100. Group transfers count at organization scope." },
+      "promotion_rate": { "title": "Promotion rate", "formula": "Applied promotions divided by average headcount, multiplied by 100." }
+    }
+  } } }
+}

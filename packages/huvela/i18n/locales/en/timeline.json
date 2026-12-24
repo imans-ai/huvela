@@ -1,0 +1,16 @@
+{
+  "huvela": {
+    "timeline": {
+      "errors": {
+        "nothing_to_correct": "Nothing is recorded on {date}, so there is nothing to correct. Record a change instead.",
+        "no_change_on_date": "No change takes effect on {date}.",
+        "not_in_future": "The change of {date} has already taken effect, so it cannot be cancelled. Correct it instead.",
+        "two_origins": "A value comes from either a movement or an import, not both.",
+        "origin_required": "This value must name the movement or the import it comes from.",
+        "value_required": "Enter the value to record.",
+        "reason_required": "Say why the value is corrected or the change is cancelled.",
+        "reading_superseded": "A value used for this period changed after it was read. Read the values again and retry."
+      }
+    }
+  }
+}

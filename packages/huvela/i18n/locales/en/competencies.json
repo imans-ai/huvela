@@ -1,0 +1,423 @@
+{
+  "huvela": {
+    "competencies": {
+      "permissions": {
+        "view": "View the competency library",
+        "manage": "Manage the competency library",
+        "assess": "Assess competencies directly"
+      },
+      "nav": {
+        "competencies": "Competencies",
+        "library": "Library",
+        "library_description": "Competencies, their behaviours and versions.",
+        "profiles": "Expected levels",
+        "profiles_description": "The level each Job, family, level or leadership role expects.",
+        "scales": "Proficiency scales",
+        "scales_description": "The levels and their behavioural anchors.",
+        "my_competencies": "My competencies",
+        "my_competencies_description": "What your job expects, what was assessed, and what you declared.",
+        "team_competencies": "Team competencies",
+        "team_competencies_description": "Your reports against the knowledge and skills of their jobs."
+      },
+      "breadcrumbs": {
+        "competency": "Competency"
+      },
+      "tab": {
+        "label": "Competencies",
+        "empty": {
+          "title": "No competencies expected yet",
+          "description": "Competencies appear here when the job or role of this person expects them, and assessed levels after a review result is released or a direct assessment."
+        }
+      },
+      "groups": {
+        "kind": "Competency groups",
+        "values": "Values",
+        "behavioural": "Behavioural",
+        "technical": "Technical",
+        "leadership": "Leadership"
+      },
+      "kinds": {
+        "none": "No kind",
+        "knowledge": "Knowledge",
+        "knowledge_help": "What the person knows.",
+        "skill": "Skill",
+        "skill_help": "What the person knows how to do.",
+        "attitude": "Attitude",
+        "attitude_help": "How the person chooses to act."
+      },
+      "states": {
+        "retired": "Retired"
+      },
+      "scopes": {
+        "organization": "Whole organisation",
+        "organization_help": "Expected of everyone.",
+        "leadership": "Leadership",
+        "leadership_help": "Expected of everyone who leads others on the date.",
+        "job_family": "Job family",
+        "job_family_help": "Expected of every job in the family.",
+        "job_level": "Job level",
+        "job_level_help": "Expected of every job at the level.",
+        "family_level": "Family and level",
+        "family_level_help": "Expected of the jobs of one family at one level.",
+        "job": "Job",
+        "job_help": "Expected of one job; it wins over every other scope."
+      },
+      "levels": {
+        "numbered": "{level}. {name}"
+      },
+      "picker": {
+        "placeholder": "Choose a competency"
+      },
+      "library": {
+        "search": "Search by name or code",
+        "show_retired": "Show retired",
+        "new": "New competency",
+        "caption": "Competency library",
+        "code": "Code: {code}",
+        "scale_value": "{family}, version {number}",
+        "version_value": "Version {number}",
+        "columns": {
+          "name": "Competency",
+          "group": "Group",
+          "kind": "Kind",
+          "scale": "Scale",
+          "version": "Version"
+        },
+        "empty": {
+          "title": "No competencies yet",
+          "description": "The competencies your organisation describes will appear here.",
+          "description_manage": "Describe the first competency: its behaviours and the scale it is assessed on.",
+          "description_no_scale": "A competency is assessed on a proficiency scale. Publish a scale first.",
+          "action": "Create a competency",
+          "action_scale": "Go to scales"
+        },
+        "no_company_value": "No Company Value"
+      },
+      "detail": {
+        "not_found": "This competency does not exist",
+        "edit": "Write a new version",
+        "retire": "Retire",
+        "retire_title": "Retire {name}?",
+        "retire_description": "It will no longer be offered in profiles or reviews. Its versions and the levels already assessed are kept.",
+        "version": "Version shown",
+        "version_item": "Version {number}, published {date}",
+        "old_version": "You are reading version {number}, an earlier wording. Closed reviews that used it keep it.",
+        "behaviours": "Behaviours",
+        "no_behaviours": "No behaviours described.",
+        "levels": "Levels ({name}, version {number})",
+        "own_anchor": "Anchor written for this competency",
+        "company_value": "Company Value: {value}"
+      },
+      "form": {
+        "create_title": "New competency",
+        "edit_title": "New version: {name}",
+        "create_intro": "Texts are saved in the language you are using. Every later change is a new version.",
+        "edit_intro": "Saving writes a new version. Reviews that already used the current one keep its wording.",
+        "create": "Create",
+        "save": "Save version"
+      },
+      "fields": {
+        "name": "Name",
+        "code": "Code",
+        "code_help": "Letters, digits, dot, dash and underscore; unique in the library.",
+        "description": "Description",
+        "optional": "Optional",
+        "group": "Group",
+        "kind": "Kind (CHA)",
+        "kind_help": "Knowledge, skill or attitude; leave it out for values.",
+        "scale": "Scale",
+        "scale_help": "The levels this competency is assessed on.",
+        "behaviours": "Behaviours",
+        "behaviours_help": "What someone who shows the competency does, in observable words. They guide the rating.",
+        "behaviour": "Behaviour {number}",
+        "add_behaviour": "Add behaviour",
+        "remove_behaviour": "Remove behaviour {number}",
+        "anchors": "Anchors for this competency",
+        "anchors_help": "Optional: what each level looks like for this competency, in place of the scale's general description.",
+        "company_value": "Company Value",
+        "company_value_help": "The value of the organisation this competency describes. Only active values can be chosen.",
+        "company_value_none": "No Company Value",
+        "company_value_missing": "This value competency cites no Company Value. Choose the one it describes."
+      },
+      "scales": {
+        "new": "New scale",
+        "next_version": "Publish next version",
+        "family_line": "Family code: {family}",
+        "version_line": "Version {number}, published {date}",
+        "version_label": "{name}, version {number}",
+        "latest": "Latest",
+        "comparable_badge": "Comparable with the previous version",
+        "not_comparable_badge": "Not comparable with the previous version",
+        "empty": {
+          "title": "No scales yet",
+          "description": "The proficiency scales competencies are assessed on will appear here.",
+          "description_manage": "Publish the first scale: two to seven levels, each with a name and what it looks like."
+        },
+        "form": {
+          "create_title": "New scale",
+          "next_title": "Next version of {family}",
+          "intro": "A published version never changes. Competencies keep the version they were written with until their next version.",
+          "publish": "Publish"
+        },
+        "fields": {
+          "name": "Name",
+          "family": "Family code",
+          "family_help": "Lowercase letters, digits and dashes; the versions of a scale share it.",
+          "comparable": "Comparable with the previous version",
+          "comparable_help": "Turn it on when the levels mean the same as before (only reworded). Trends then join levels assessed on both versions.",
+          "level": "Level {level}",
+          "level_name": "Name",
+          "level_anchor": "What it looks like",
+          "level_anchor_help": "Observable behaviour at this level.",
+          "add_level": "Add level",
+          "remove_level": "Remove last level"
+        }
+      },
+      "profiles": {
+        "as_of": "As of",
+        "new": "New profile",
+        "edit": "Change",
+        "since": "In force since {date}",
+        "not_yet": "Not in force on this date",
+        "changes_on": "Changes on {date}",
+        "no_rows": "No competency expected on this date.",
+        "empty": {
+          "title": "No expected levels yet",
+          "description": "Say which competencies the organisation, its leaders and each job expect, and at what level."
+        },
+        "resolved": {
+          "title": "What a job expects",
+          "description": "Every scope that applies, joined; the most specific level wins.",
+          "leads": "As someone who leads others",
+          "pick_job": "Choose a job to see its profile.",
+          "empty": "Nothing is expected of this job on this date.",
+          "overrides": "Replaces level {level} from {scope}"
+        },
+        "form": {
+          "create_title": "New profile",
+          "edit_title": "Change expected levels",
+          "intro": "List every competency the scope expects. From the date chosen, this list replaces the previous one; the past is kept.",
+          "scope": "Who it applies to",
+          "job": "Job",
+          "kind": "Kind of change",
+          "change": "Change from a date",
+          "change_help": "The new list holds from the date on; before it, the old one.",
+          "correction": "Correction",
+          "correction_help": "What was recorded was wrong: it is replaced, with a reason.",
+          "valid_from": "From",
+          "valid_from_help": "The first day the list holds.",
+          "rows": "Expected competencies",
+          "competency": "Competency",
+          "expected_level": "Expected level",
+          "add_row": "Add competency",
+          "remove_row": "Remove",
+          "reason": "Reason",
+          "save": "Save",
+          "family": "Job family",
+          "family_placeholder": "Choose a job family",
+          "level": "Job level",
+          "level_placeholder": "Choose a job level"
+        }
+      },
+      "standing": {
+        "expected": "Expected: {level}. {name}",
+        "assessed": "Assessed: {level}. {name} (on {date})",
+        "not_assessed": "Not assessed yet",
+        "not_expected": "No longer expected",
+        "gap_none": "At the expected level",
+        "gap_above": "One level above expected | {n} levels above expected",
+        "gap_below": "One level below expected | {n} levels below expected",
+        "incomparable": "Assessed on a scale that cannot be compared with the expected one",
+        "hidden_title": "Assessed levels are not shown",
+        "hidden_description": "Your access shows what is expected but not the levels assessed in reviews.",
+        "source_direct": "Direct assessment by {author}",
+        "source_review": "Review result",
+        "author_unknown": "the line manager",
+        "response": "Answer: {response}"
+      },
+      "privacy": {
+        "assessments": "Competency levels assessed in released performance reviews or directly by the line manager, compared with what the job expects.",
+        "library_history": "Who published each version of the competency library, scales and expected levels.",
+        "observations": "Evidence of competencies a person declared or that training, projects and hiring recorded, with no level, and the Reference Person labels a person sets."
+      },
+      "errors": {
+        "required": "Fill this in.",
+        "code_format": "Use letters, digits, dot, dash or underscore, up to 32.",
+        "family_format": "Use lowercase letters, digits and dashes.",
+        "scale_level_count": "A scale has two to seven levels.",
+        "scale_level_order": "Levels are numbered from 1 in order.",
+        "scale_level_name_required": "Every level needs a name.",
+        "scale_level_anchor_required": "Every level needs a description of what it looks like.",
+        "group_unknown": "Choose one of the groups offered.",
+        "scale_unknown": "This scale does not exist.",
+        "anchor_level_unknown": "This level is not on the chosen scale.",
+        "duplicate_code": "Another competency already uses the code {code}.",
+        "competency_retired": "This competency is retired.",
+        "nothing_changed": "Nothing changed: there is no new version to save.",
+        "scope_ref_required": "Choose what this scope applies to.",
+        "scope_ref_not_allowed": "This scope applies to everyone it names; it takes no reference.",
+        "scope_second_ref_required": "Choose the level as well as the family.",
+        "scope_second_ref_not_allowed": "Only a family and level scope takes a level.",
+        "scope_job_unknown": "This job is not offered on that date.",
+        "duplicate_competency": "A competency appears twice.",
+        "level_invalid": "Choose a level.",
+        "competency_unknown": "This competency does not exist.",
+        "level_beyond_scale": "The scale of this competency has {max} levels.",
+        "reason_required": "Say why the record was wrong.",
+        "before_profile_start": "This profile starts on {from}; correct it instead of changing before that.",
+        "source_version_invalid": "The source version must be a positive whole number.",
+        "source_of_another_relationship": "This source recorded levels for another employment relationship.",
+        "source_version_outdated": "A newer version of this source is already recorded.",
+        "competency_version_unknown": "This competency version does not exist.",
+        "company_value_outside_values": "Only a competency of the Values group cites a Company Value.",
+        "scope_family_unknown": "This job family is not offered on that date.",
+        "scope_family_group": "This is a family group. Choose one of the families in it.",
+        "scope_level_unknown": "This job level is not offered on that date.",
+        "note_required": "Write a note that supports the level.",
+        "response_required": "Write your answer.",
+        "note_too_long": "Up to {max} characters.",
+        "date_in_future": "Choose today or an earlier date.",
+        "date_before_relationship": "This date is before the employment relationship began.",
+        "levels_required": "Choose at least one competency.",
+        "relationship_not_in_force": "This employment relationship is not in force today.",
+        "direct_about_oneself": "Nobody assesses their own competencies.",
+        "direct_not_line_manager": "Only the current line manager assesses directly.",
+        "direct_kind_missing": "This competency has no kind, so it is assessed only in reviews.",
+        "direct_kind_not_allowed": "Only knowledge and skills are assessed directly; attitudes are assessed in reviews.",
+        "competency_version_outdated": "This competency has a newer version. Reload the page.",
+        "review_being_concluded": "A review of this person is being concluded. Assess after it is released.",
+        "response_only_direct": "Only a direct assessment can be answered here.",
+        "already_responded": "This assessment was already answered.",
+        "observation_source_not_allowed": "This source cannot record observations.",
+        "observation_ref_invalid": "The record of this observation is not valid.",
+        "tag_invalid": "Write a tag of up to 64 characters.",
+        "tag_not_mapped": "This tag is not mapped.",
+        "reference_kind_not_allowed": "Reference people are marked on knowledge and skills only.",
+        "reference_not_set": "You are not marked as a reference in this competency.",
+        "not_linked": "Your user is not linked to a person in this organisation.",
+        "not_own_team": "This is the matrix of another manager's team."
+      },
+      "notifications": {
+        "direct_assessment": {
+          "label": "Direct assessment of a competency",
+          "description": "When your manager records a level of one of your competencies outside a review.",
+          "title": "Your manager assessed one of your competencies",
+          "body": "Assessment of {assessedOn}. You can read the note and answer it."
+        }
+      },
+      "sources": {
+        "review_result": "Review result",
+        "direct": "Direct assessment",
+        "self_declared": "Declared by the person",
+        "learning_completed": "Training completed",
+        "experience": "Work experience",
+        "selection": "Hiring process"
+      },
+      "observations": {
+        "title": "Observations",
+        "no_level": "Observations record evidence of a competency. They carry no level and do not change what was assessed.",
+        "line": "{source} · {date}",
+        "none": "No observations yet.",
+        "hidden": "There are observations your access does not show.",
+        "empty": {
+          "title": "No observations yet",
+          "description": "Observations appear when the person declares one, completes a training or takes part in a project."
+        }
+      },
+      "declare": {
+        "action": "Declare an observation",
+        "title": "Declare an observation",
+        "intro": "Say which competency you have practised and how. It carries no level: only your manager or a review assesses one.",
+        "competency": "Competency",
+        "note": "What you did",
+        "note_help": "Optional. A course, a project, a task you took on.",
+        "save": "Declare"
+      },
+      "direct": {
+        "action": "Assess",
+        "title": "{name}: {person}",
+        "intro": "A direct assessment sets the current level of this knowledge or skill. The person sees it and your note at once and may answer.",
+        "level": "Level",
+        "note": "Note",
+        "note_help": "Required. What you saw that supports this level.",
+        "save": "Record assessment"
+      },
+      "response": {
+        "action": "Answer",
+        "title": "Answer about {name}",
+        "intro": "Your answer is kept with the assessment and read by whoever reads it. You can answer once.",
+        "field": "Your answer",
+        "save": "Send answer"
+      },
+      "reference": {
+        "title": "Reference person",
+        "description": "Mark yourself as someone colleagues can ask about a knowledge or skill. It is your own statement, carries no level and you can remove it at any time.",
+        "pick": "Competency",
+        "set": "Mark me as a reference",
+        "since": "Since {date}",
+        "stale": "Last confirmed on {date}: confirm it is still true",
+        "confirm": "Confirm",
+        "remove": "Remove",
+        "remove_title": "Stop being a reference person in {name}?",
+        "saved": "Saved",
+        "removed": "Removed"
+      },
+      "matrix": {
+        "intro": "Your current reports on {date}. Rows are in alphabetical order and carry no total.",
+        "caption": "Team competency matrix",
+        "list_caption": "Gaps by person",
+        "view_label": "View",
+        "view_grid": "Matrix",
+        "view_list": "By person",
+        "column_coverage": "{name} · no one at level {level} or above | {name} · {n} at level {level} or above | {name} · {n} at level {level} or above",
+        "column_assessed": "{name} · no one assessed | {name} · {n} assessed | {name} · {n} assessed",
+        "certification_column": "{name} · no one holds it | {name} · {n} holds it | {name} · {n} hold it",
+        "certifications_unavailable": "Certifications appear here once training records are kept in Huvela.",
+        "states": {
+          "met": "At the expected level",
+          "below": "Below the expected level",
+          "not_assessed": "Not assessed",
+          "not_expected": "Not expected by the job",
+          "incomparable": "Scales cannot be compared",
+          "hidden": "Not shown"
+        },
+        "certification_states": {
+          "held": "Held",
+          "expiring": "Expiring",
+          "expired": "Expired",
+          "not_held": "Not held",
+          "unknown": "Unknown"
+        },
+        "hidden_reason": "Your access does not show assessed levels.",
+        "expected": "Expected: {level}. {name}",
+        "latest": "Latest: {level}, {source}, on {date}",
+        "gap_chip": "{name}: {state}",
+        "no_gaps": "No gaps against the job.",
+        "empty": {
+          "title": "No reports today",
+          "description": "The matrix shows the people who report to you today."
+        }
+      },
+      "comparison": {
+        "title": "Compare with another job",
+        "job": "Job",
+        "job_help": "What this job expects, against what was assessed.",
+        "assessed": "Assessed: {level}. {name} ({source})",
+        "empty": "This job expects no competency on this date.",
+        "states": {
+          "met": "Met",
+          "not_met": "Not met",
+          "not_assessed": "Not assessed"
+        }
+      },
+      "mine": {
+        "standing": "Expected and assessed",
+        "observations": "My observations",
+        "empty": {
+          "title": "Nothing here yet",
+          "description": "Competencies appear when your job expects them, and your observations when you declare one."
+        }
+      }
+    }
+  }
+}

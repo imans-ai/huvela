@@ -1,0 +1,212 @@
+{
+  "huvela": {
+    "climate": {
+      "breadcrumbs": {
+        "new_round": "New round"
+      },
+      "privacy": {
+        "participation": "Who was asked in each survey round, how they could be reached, and their invitation; never their answers",
+        "round_design": "Who scheduled each survey round and saved each series"
+      },
+      "rounds": {
+        "new": "New round",
+        "back": "Back to surveys",
+        "not_found": {
+          "title": "Round not found",
+          "description": "It may have been removed, or the link is wrong."
+        },
+        "list": {
+          "title": "Rounds",
+          "description": "Each round asks the survey once, to an audience, and releases its results once, when it closes.",
+          "empty_title": "No rounds yet",
+          "empty_description": "Publish the survey, then schedule a round to ask it."
+        },
+        "states": {
+          "scheduled": "Scheduled",
+          "open": "Collecting answers",
+          "closed": "Closed",
+          "released": "Results released",
+          "insufficient": "Too few answers",
+          "cancelled": "Cancelled"
+        },
+        "steps": {
+          "scheduled": "Scheduled",
+          "open": "Collecting answers",
+          "closed": "Closed"
+        },
+        "progress_label": "Where the round stands",
+        "dates": "{from} to {to}",
+        "share_by": "results shared by {date}",
+        "of_series": "Part of a series",
+        "coverage_short": "{percent}% of the audience could be invited",
+        "coverage_title": "Survey coverage",
+        "coverage_line": "{reachable} of {inScope} people in scope could be invited ({percent}%).",
+        "not_representative": "Not representative: under 70% of the audience could be invited",
+        "collecting": "Collection in progress. Nobody, whatever their access, sees who has or has not answered.",
+        "answered_exact": "{count} answered ({percent}% of those invited).",
+        "answered_range": "Between {from} and {below} answered.",
+        "answered_open": "{from} or more answered.",
+        "answered_none": "Nothing was released: too few people answered for any group to reach its minimum.",
+        "groups_help": "Decided from the number of people invited when the round opened; small teams were merged so that no group is under its minimum.",
+        "cancelled_notice": "This round was cancelled before it opened. Nobody was invited.",
+        "promise": {
+          "anonymous_title": "What respondents are promised",
+          "anonymous": "Your answers are stored without your name or anything that links them to you. Results appear only after the survey closes and only for groups of at least {minimum} answers, shared by {date}. No screen shows an answer as yours, to HR or to administrators.",
+          "identified_title": "Identified form",
+          "identified": "The respondent's name is attached to their answers. They are told who reads them and why."
+        },
+        "open": "Open now",
+        "open_title": "Open this round now?",
+        "open_description": "The audience is frozen now: who is in scope, who can be invited and the groups results are broken down by. Nobody can be added or removed afterwards.",
+        "opened": "The round is open",
+        "close": "Close and release",
+        "close_title": "Close this round?",
+        "close_description": "Answers stop. The results are computed once, for the groups that reach their minimum, and the sealed answers are deleted.",
+        "closes_on": "Closes on {date}",
+        "closed": "The round is closed",
+        "cancel": "Cancel round",
+        "cancel_title": "Cancel this round?",
+        "cancel_description": "It has not opened yet, so nobody has been invited.",
+        "cancelled": "The round was cancelled",
+        "edit": "Change",
+        "modes": {
+          "anonymous": "Anonymous",
+          "anonymous_help": "No name is stored with the answers. Results only after closing, for groups that reach the minimum.",
+          "identified": "Identified form",
+          "identified_help": "The respondent's name is attached to the answers. Only for custom forms."
+        },
+        "dimensions": {
+          "unit_top": "Organisational unit",
+          "unit_top_help": "The unit at the level you choose below.",
+          "reporting_group": "Reporting groups",
+          "reporting_group_help": "The teams under each unit; small teams are merged.",
+          "legal_entity": "Legal entity",
+          "legal_entity_help": "The employing company.",
+          "establishment": "Establishment",
+          "establishment_help": "The site people work at.",
+          "relationship_kind": "Kind of relationship",
+          "relationship_kind_help": "Employee, intern or officer. Needs at least 10 answers per group.",
+          "tenure_band": "Length of service",
+          "tenure_band_help": "Under a year, 1 to 3, 3 to 5, over 5 years. Needs at least 10 answers per group.",
+          "work_arrangement": "Work arrangement",
+          "work_arrangement_help": "On site, hybrid or remote. Needs at least 10 answers per group."
+        },
+        "fields": {
+          "opens_at": "Opens",
+          "closes_at": "Closes",
+          "share_on": "Results shared by",
+          "share_on_help": "The date the invitation promises results will be shared.",
+          "series": "Series",
+          "comparison": "Compare with",
+          "comparison_help": "Choose a released round you can read. Only matching results with at least 10 answers in each round can be compared."
+        },
+        "wizard": {
+          "of_survey": "Round of {survey}, revision {number}.",
+          "who": "Who is asked",
+          "who_help": "The audience is frozen when the round opens. People without access to Huvela are counted in scope but cannot be invited.",
+          "identity_mode": "Identity",
+          "audience": "Audience",
+          "audience_keep": "Keep the current audience",
+          "audience_employees": "Every employee",
+          "audience_custom": "Choose by criteria",
+          "audience_change": "Change the audience",
+          "audience_empty": "The audience addresses nobody.",
+          "breakdowns": "Breakdowns",
+          "breakdowns_help": "At most four. Results are shown for the whole audience, for each breakdown alone and for units with their teams, never crossed in other ways.",
+          "dimensions": "Break results down by",
+          "unit_level": "Unit level",
+          "no_comparison": "No comparison",
+          "comparison_option": "{survey} · {date}",
+          "share_reporting_group": "Share Reporting Group themes with respondents",
+          "share_reporting_group_help": "When results are shared with everyone, respondents can also see their own Reporting Group’s themes, where there are enough answers to show them.",
+          "unit_level_help": "How far below the top of the structure units are counted: 1 is the units right under the top.",
+          "preview": "Coverage and what would be shown",
+          "preview_help": "Drawn from the people who would be invited today. The real results may hide more.",
+          "preview_waiting": "Choose an audience to see the preview.",
+          "when": "When",
+          "when_help": "A round closes at its closing time, never earlier.",
+          "dates_required": "Fill in the opening, the closing and the share date.",
+          "no_series": "No series",
+          "schedule": "Schedule round",
+          "save": "Save changes"
+        },
+        "preview": {
+          "cannot_open": "This round cannot open",
+          "in_scope": "In scope",
+          "reachable": "Can be invited",
+          "minimum": "Minimum answers per group",
+          "group_minimum": "Reporting groups: {minimum}",
+          "no_user": "{count} person in scope has no access to Huvela and cannot be invited | {count} people in scope have no access to Huvela and cannot be invited",
+          "fatigue": "{count} person already had three surveys in 30 days and is skipped | {count} people already had three surveys in 30 days and are skipped",
+          "ambiguous": "{count} person has more than one relationship; the main one is used | {count} people have more than one relationship; the main one is used",
+          "total_only": "Fewer than twice {minimum} people can be invited: results will be shown for the whole audience only.",
+          "participation": "If this share answers",
+          "participation_help": "Move to see how many groups would be hidden for having too few answers.",
+          "forecast": "At {percent}% participation, {hidden} of {cells} group would be hidden. | At {percent}% participation, {hidden} of {cells} groups would be hidden.",
+          "forecast_nothing": "At {percent}% participation, nothing would be released.",
+          "groups": "Reporting groups",
+          "group": "Group",
+          "admitted": "Invited",
+          "admitted_count": "{count} invited | {count} invited",
+          "at_participation": "At {percent}%",
+          "shown": "Shown",
+          "hidden": "Hidden: too few answers",
+          "residual": "Other teams ({unit})",
+          "direct": "{unit} (direct)",
+          "direct_short": "assigned directly",
+          "unit_unnamed": "Unit"
+        },
+        "series": {
+          "title": "Pulse series",
+          "description": "The survey asked again at a fixed interval. A series more frequent than every 90 days needs larger groups.",
+          "every": "Every {count} day | Every {count} days",
+          "states": {
+            "active": "Active",
+            "paused": "Paused"
+          },
+          "pause": "Pause",
+          "resume": "Resume",
+          "cadence": "Interval in days",
+          "cadence_help": "At least 14 days.",
+          "create": "Create series"
+        },
+        "mine": {
+          "title": "Surveys for you",
+          "description": "Answer when it suits you before the closing date. Every question may be skipped.",
+          "empty_title": "No open surveys",
+          "empty_description": "When a survey is open for you, it appears here.",
+          "until": "open until {date}",
+          "anonymous": "Anonymous: your name is not stored with your answers. Results only for groups of at least {minimum}, shared by {date}.",
+          "identified": "Identified: your name is attached to your answers."
+        }
+      },
+      "errors": {
+        "too_many_dimensions": "Choose at most four breakdowns.",
+        "dimension_repeated": "A breakdown is chosen twice.",
+        "dimension_unknown": "This breakdown does not exist.",
+        "reporting_group_needs_unit_top": "Reporting groups need the organisational unit breakdown.",
+        "identified_no_dimensions": "An identified form has no breakdowns.",
+        "identified_custom_only": "Only a custom form can be identified.",
+        "identity_mode_locked": "The identity of a round cannot change once it is scheduled.",
+        "unit_level": "Choose a unit level from 0 to 10.",
+        "closes_after_opening": "The round must close after it opens.",
+        "closes_in_future": "The closing time has passed.",
+        "share_after_close": "Results can only be shared after the round closes.",
+        "comparison_unavailable": "Choose a readable, released round to compare with this standalone anonymous round.",
+        "share_reporting_group_requires_breakdown": "Choose the Reporting Group breakdown in an anonymous round to share group themes.",
+        "survey_not_published": "Publish the survey before scheduling a round.",
+        "series_paused": "The series is paused.",
+        "series_other_survey": "The series belongs to another survey.",
+        "round_other_survey": "The round belongs to another survey.",
+        "round_not_scheduled": "The round is no longer scheduled.",
+        "round_closing_passed": "The round's closing time has passed.",
+        "round_not_open": "The round is not open: its results were already released once.",
+        "round_not_due": "A round closes at its closing time, never earlier.",
+        "round_cancel_before_opening": "A round can only be cancelled before it opens.",
+        "cadence_days": "A series repeats every {minimum} days or more.",
+        "audience_too_small": "Fewer than {minimum} people can be invited ({reachable}): an anonymous survey cannot open for so few.",
+        "differs_from_round": "The audience or a group differs from a recent survey round by fewer than {minimum} people, which could reveal their answers."
+      }
+    }
+  }
+}

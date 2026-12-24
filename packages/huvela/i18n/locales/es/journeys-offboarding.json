@@ -1,0 +1,397 @@
+{
+  "huvela": {
+    "journeys": {
+      "offboarding": {
+        "hidden": "Oculto",
+        "undisclosed": "Aún no comunicado",
+        "disclosed": "Comunicado",
+        "states": {
+          "requested": "Solicitado",
+          "planning": "En planificación",
+          "deciding": "Esperando decisión",
+          "decided": "Decidido",
+          "communicated": "Comunicado",
+          "closed": "Cerrado",
+          "withdrawn": "Retirado",
+          "rejected": "Rechazado"
+        },
+        "modalities": {
+          "resignation": "Renuncia",
+          "dismissal": "Despido sin causa",
+          "dismissal_for_cause": "Despido con causa",
+          "mutual_agreement": "Mutuo acuerdo",
+          "end_of_term": "Fin del contrato a plazo",
+          "early_term_break": "Fin anticipado del contrato a plazo",
+          "death": "Fallecimiento",
+          "engagement_end": "Fin del vínculo"
+        },
+        "initiators": {
+          "worker": "Pedido por la persona",
+          "line_manager": "Pedido por el responsable",
+          "hr": "Abierto por RR. HH.",
+          "trial_review": "De la evaluación del periodo de prueba",
+          "term_end": "Fin del plazo"
+        },
+        "regimes": {
+          "worked": "Preaviso trabajado",
+          "in_lieu": "Preaviso indemnizado",
+          "waived": "Preaviso dispensado",
+          "none": "Sin preaviso"
+        },
+        "regime_help": {
+          "worked": "La persona trabaja hasta el último día.",
+          "in_lieu": "La persona deja de trabajar ahora; el preaviso se paga y cuenta como antigüedad.",
+          "waived": "El preaviso no se cumple ni se paga.",
+          "none": "Esta salida no tiene preaviso."
+        },
+        "reduced_hours": {
+          "none": "No elegida",
+          "two_hours_daily": "Dos horas menos cada día",
+          "seven_days": "Siete días naturales libres al final"
+        },
+        "notice_sources": {
+          "law": "ley",
+          "agreement": "convenio colectivo",
+          "contract": "contrato",
+          "organization": "regla de la organización"
+        },
+        "list": {
+          "page_title": "Casos de salida",
+          "page_description": "Salidas pedidas o abiertas, del plan al cierre. Un caso aún no comunicado solo lo ve su lista de quienes necesitan saber.",
+          "filter": "Filtrar por estado",
+          "all": "Todos los casos",
+          "empty_title": "Ningún caso de salida",
+          "empty_description": "Una renuncia, un pedido del responsable o un caso abierto por RR. HH. aparece aquí.",
+          "last_day": "Último día {date}",
+          "confidential": "Caso confidencial de empleo",
+          "confidential_help": "Ábralo para ver a quién se refiere.",
+          "open": "Abrir el caso"
+        },
+        "case": {
+          "stages_title": "En qué etapa está el caso",
+          "justification": "Motivo: {text}",
+          "statutory_open": "Un paso legal del recorrido sigue abierto. | {count} pasos legales del recorrido siguen abiertos.",
+          "open": {
+            "title": "¿Abrir este caso?",
+            "description": "Usted pasa a ser responsable de planificarlo. No se avisa a la persona ni al equipo.",
+            "submit": "Abrir el caso"
+          },
+          "assess": {
+            "title": "¿Hacer la evaluación de despido?",
+            "description": "Se consulta a cada fuente registrada sobre situaciones protegidas en la ventana del preaviso. Una fuente que no responde queda como desconocida para que usted la certifique.",
+            "submit": "Hacer la evaluación"
+          },
+          "submit": {
+            "title": "¿Enviar a decisión?",
+            "description": "La baja va a sus aprobadores. No se aplica nada ni se avisa a nadie más hasta registrar la comunicación.",
+            "submit": "Enviar a decisión"
+          },
+          "close": {
+            "title": "¿Cerrar este caso?",
+            "description": "Las tareas operativas abiertas siguen con sus responsables.",
+            "submit": "Cerrar el caso"
+          }
+        },
+        "plan": {
+          "title": "Planificar la salida",
+          "revise_title": "Revisar el plan",
+          "submit": "Guardar el plan",
+          "revise_submit": "Guardar la revisión",
+          "intro": "El plan registra una nueva revisión del registro de preaviso y prepara la baja con las mismas fechas.",
+          "modality": "Tipo de salida",
+          "regime": "Preaviso",
+          "last_day": "Último día pedido",
+          "last_day_help": "Déjelo vacío para usar el día que da el preaviso.",
+          "reduced_hours": "Reducción de jornada durante el preaviso",
+          "announce_from": "Se puede avisar al equipo a partir del",
+          "announce_from_help": "Antes de este día, solo quienes ya participan ven la salida.",
+          "restarts": "Un nuevo tipo de salida o de preaviso envía la baja a decisión de nuevo."
+        },
+        "warnings": {
+          "last_day_before_notice": "El último día pedido es anterior al día del preaviso.",
+          "worked_notice_short": "El preaviso trabajado es de {days} días, menos que los {noticeDays} días debidos."
+        },
+        "timeline": {
+          "title": "Línea de tiempo del preaviso",
+          "table": "Fechas del preaviso y su origen",
+          "empty": "Aún sin plan. Planifique la salida para ver sus fechas y plazos legales.",
+          "notice_lane": "Preaviso",
+          "deadlines_lane": "Plazos legales",
+          "given": "Preaviso dado",
+          "last_day": "Último día trabajado",
+          "termination": "Fecha de la baja",
+          "projected_end": "Fin del preaviso indemnizado",
+          "deadline": "Plazo: {code}",
+          "days": "Días de preaviso",
+          "days_value": "{base} + {proportional} proporcionales",
+          "revision": "Registro de preaviso",
+          "revision_value": "Revisión {revision}, por {source}",
+          "sources": {
+            "notice": "Del registro de preaviso",
+            "deadline": "De las reglas del país",
+            "communication": "De la comunicación"
+          }
+        },
+        "assessment": {
+          "title": "Evaluación de despido",
+          "empty": "Aún no evaluado.",
+          "window": "Ventana del {from} al {until}",
+          "not_current": "Desactualizada: el plan cambió",
+          "attested": "Certificado: {text}",
+          "attest_title": "Certificar",
+          "attest_intro": "Esta fuente no pudo responder. Indique qué comprobó y qué encontró; su declaración se guarda con la evaluación.",
+          "attest_submit": "Guardar la declaración",
+          "statement": "Declaración",
+          "statement_help": "Por ejemplo: revisé los registros médicos, sin restricción.",
+          "outcomes": {
+            "none": "Ninguna protección encontrada",
+            "clear": "Sin impedimento",
+            "warn": "Atención",
+            "review": "Requiere revisión jurídica",
+            "block": "Protegido: no se puede despedir",
+            "unknown": "Desconocido"
+          },
+          "sources": {
+            "time_off_protection_facts": "Ausencias",
+            "occupational_health_unfit_at_termination": "Salud laboral",
+            "rules_protection_clauses": "Cláusulas del convenio colectivo",
+            "journeys_representation": "Cargo sindical y representación de los trabajadores"
+          },
+          "codes": {
+            "none_found": "Nada encontrado en la ventana",
+            "source_unavailable": "Esta fuente no está disponible aquí",
+            "not_readable": "Usted no puede consultar esta fuente",
+            "protected": "Una situación protegida",
+            "pregnancy": "Embarazo o maternidad",
+            "work_accident": "Accidente de trabajo",
+            "paternity": "Permiso de paternidad"
+          }
+        },
+        "members": {
+          "title": "Lista de quienes necesitan saber",
+          "help": "Hasta la comunicación, solo estas personas ven el caso.",
+          "added_at": "Añadida el {at}",
+          "add_title": "Añadir a la lista de quienes necesitan saber",
+          "add_intro": "Se le avisa de que un caso confidencial la espera, sin nombre. Solo lo abre con el permiso de ver casos aún no comunicados.",
+          "add_submit": "Añadir",
+          "person": "Persona"
+        },
+        "communication": {
+          "title": "Registrar la comunicación",
+          "recorded_title": "Comunicación",
+          "intro": "Cuándo y cómo se avisó a la persona. Registrarlo abre el recorrido y avisa a quienes necesitan saber.",
+          "intro_applies": "Cuándo y cómo se avisó a la persona. Registrarlo aplica la baja decidida, abre el recorrido y avisa a quienes necesitan saber.",
+          "submit": "Registrar",
+          "communicated_at": "Avisada el",
+          "mode": "Cómo",
+          "modes": {
+            "in_person": "En persona",
+            "remote": "Por vídeo o teléfono",
+            "registered_letter": "Carta certificada"
+          },
+          "acknowledgement": "Acuse de recibo",
+          "acknowledgements": {
+            "acceptance": "Firmó el acuse",
+            "refused_with_witnesses": "Se negó a firmar, ante testigos",
+            "not_reached": "No se pudo localizar"
+          },
+          "witnesses": "Testigos",
+          "witnesses_help": "Un nombre por línea. Obligatorio cuando la persona se negó a firmar.",
+          "witnessed_by": "Testigos: {names}"
+        },
+        "withdraw": {
+          "title": "Retirar el caso",
+          "intro": "La salida no ocurre: la baja en decisión o autorizada se retira con el caso.",
+          "intro_after": "Ya se avisó a la persona. Retirar el caso no deshace la comunicación.",
+          "reason": "Motivo",
+          "submit": "Retirar"
+        },
+        "holdings": {
+          "title": "Lo que la persona tiene a su cargo",
+          "empty": "Nada a su cargo el último día.",
+          "due": "hasta el {date}",
+          "unanswered": "No respondieron, así que es desconocido: {sources}"
+        },
+        "handover": {
+          "title": "Traspaso del trabajo",
+          "progress": "{done} de {total} resueltos",
+          "edit": "Editar el traspaso",
+          "empty": "Ningún tema aún.",
+          "successor_named": "Lo asume {name}",
+          "no_successor": "Nadie indicado aún",
+          "due": "hasta el {date}",
+          "form_title": "Traspaso del trabajo",
+          "form_intro": "Los temas que la persona traspasa y quién asume cada uno. Nada aquí reasigna trabajo en otro módulo.",
+          "item": "Tema {number}",
+          "topic": "Tema",
+          "description": "Detalles",
+          "successor": "Quién lo asume",
+          "state": "Estado",
+          "due_on": "Plazo",
+          "add": "Añadir tema",
+          "remove": "Quitar este tema",
+          "submit": "Guardar el traspaso",
+          "states": {
+            "open": "Abierto",
+            "agreed": "Acordado",
+            "done": "Hecho",
+            "not_needed": "No necesario"
+          }
+        },
+        "exit": {
+          "title": "Entrevista de salida",
+          "help": "Voluntaria e identificada. Nada depende de ella y el responsable directo nunca la lee.",
+          "offer_title": "Ofrecer una entrevista de salida",
+          "offer_description": "La persona puede aceptarla o rechazarla.",
+          "offer_submit": "Ofrecer",
+          "record_title": "Registrar la entrevista",
+          "record_intro": "Solo quienes leen material de salida ven lo que escriba aquí.",
+          "record_submit": "Guardar",
+          "outcome": "Resultado",
+          "outcomes": {
+            "held": "Realizada",
+            "declined": "Rechazada por la persona"
+          },
+          "held_on": "Realizada el",
+          "held_value": "Realizada el {date}",
+          "departure_factors": "Factores de salida",
+          "notes": "Notas",
+          "hidden": "Su contenido solo lo ven quienes leen material de salida.",
+          "states": {
+            "scheduled": "Ofrecida",
+            "held": "Realizada",
+            "declined": "Rechazada",
+            "not_offered": "No ofrecida"
+          },
+          "factors": {
+            "pay_and_benefits": "Salario y beneficios",
+            "career_growth": "Crecimiento profesional",
+            "management": "Gestión",
+            "workload": "Carga de trabajo",
+            "schedule": "Horario de trabajo",
+            "commute": "Desplazamiento",
+            "work_environment": "Ambiente de trabajo",
+            "personal_reasons": "Motivos personales",
+            "relocation": "Cambio de ciudad",
+            "studies": "Estudios",
+            "other": "Otro"
+          }
+        },
+        "rehire": {
+          "section_title": "Nota de recontratación",
+          "title": "Registrar una nota de recontratación",
+          "intro": "Una nota para una futura recontratación, en una de las categorías permitidas. Otra persona autorizada debe confirmarla; caduca.",
+          "category": "Categoría",
+          "categories": {
+            "open_legal_matter": "Asunto jurídico abierto",
+            "dismissal_for_cause": "Despido con causa",
+            "integrity_finding": "Hallazgo de integridad"
+          },
+          "note": "Nota",
+          "note_help": "Solo hechos, hasta 1.000 caracteres.",
+          "submit": "Guardar la nota",
+          "states": {
+            "set": "Esperando confirmación",
+            "confirmed": "Confirmada"
+          },
+          "expires": "Caduca el {date}",
+          "confirm_title": "¿Confirmar esta nota de recontratación?",
+          "confirm_description": "Usted confirma lo que escribió otra persona. Quien la registró no puede confirmarla.",
+          "confirm_submit": "Confirmar"
+        },
+        "notifications": {
+          "need_to_know": {
+            "label": "Caso confidencial de empleo",
+            "description": "Cuando se le añade a la lista de quienes necesitan saber de un caso aún no comunicado.",
+            "title": "Un caso confidencial de empleo le espera",
+            "body": "Abra los casos de salida para verlo."
+          }
+        },
+        "privacy": {
+          "offboarding_cases": "Casos de salida: la solicitud, el plan y el registro de preaviso, la evaluación de despido, la lista de quienes necesitan saber y la comunicación.",
+          "work_handover": "Traspaso del trabajo: los temas que la persona traspasa y quién los asume.",
+          "exit_conversations": "Entrevistas de salida: la conversación identificada, sus notas y factores de salida.",
+          "rehire_notes": "Notas de recontratación: una nota confirmada, en una categoría permitida, que caduca."
+        },
+        "ports": {
+          "offboarding": "Reglas del plan y de la evaluación de salida"
+        },
+        "guard": {
+          "case_required": "Una baja se planifica en un caso de salida.",
+          "assessment_required": "El caso de salida necesita una evaluación de despido vigente."
+        },
+        "errors": {
+          "already_communicated": "El caso ya se comunicó.",
+          "already_member": "Esta persona ya está en la lista.",
+          "assessment_not_current": "La evaluación está desactualizada: hágala de nuevo.",
+          "protection_changed": "La protección detectada cambió después de la decisión. Revise la evaluación y obtenga una nueva decisión antes de registrar la comunicación.",
+          "movement_not_applied": "No se pudo aplicar la desvinculación. Revise el movimiento y las pruebas requeridas antes de registrar la comunicación.",
+          "assessment_required": "Haga primero la evaluación de despido.",
+          "case_closed": "El caso está cerrado.",
+          "case_disclosed": "El caso ya se comunicó.",
+          "case_not_communicated": "El caso aún no se ha comunicado.",
+          "case_not_decided": "La salida aún no se ha decidido.",
+          "case_not_open": "El caso ya no está abierto.",
+          "case_not_planning": "El caso ya no está en planificación.",
+          "case_not_requested": "El caso ya se abrió.",
+          "case_open": "Este vínculo ya tiene un caso de salida abierto.",
+          "communicated_in_future": "La comunicación no puede estar en el futuro.",
+          "confirmer_is_setter": "Quien registró la nota no puede confirmarla.",
+          "date": "Indique una fecha válida.",
+          "departure_factor": "Elija los factores de salida de la lista.",
+          "document": "No se encontró el documento del preaviso.",
+          "exit_before_communication": "La entrevista de salida va después de la comunicación.",
+          "exit_not_after_death": "No hay entrevista de salida tras un fallecimiento.",
+          "exit_not_for_cause": "No hay entrevista de salida tras un despido con causa.",
+          "exit_not_offered": "Ofrezca primero la entrevista de salida.",
+          "exit_offered": "La entrevista de salida ya se ofreció.",
+          "exit_outcome": "Elija el resultado de la entrevista.",
+          "exit_recorded": "La entrevista de salida ya se registró.",
+          "handover_description": "Los detalles son demasiado largos.",
+          "handover_item": "No se encontró un tema del traspaso.",
+          "handover_state": "Elija un estado de la lista.",
+          "handover_too_many": "El traspaso admite hasta {max} temas.",
+          "handover_topic": "Indique el tema, hasta 200 caracteres.",
+          "held_on": "El día de la entrevista no puede ser futuro ni anterior a la comunicación.",
+          "instant": "Indique una fecha y hora válidas.",
+          "interviewer_is_manager": "El responsable directo no puede hacer la entrevista de salida.",
+          "justification_required": "Indique el motivo.",
+          "justification_too_long": "El motivo es demasiado largo (hasta {max} caracteres).",
+          "member_is_subject": "La persona del caso no puede estar en la lista.",
+          "modality_required": "Elija el tipo de salida.",
+          "notes_too_long": "Las notas son demasiado largas (hasta {max} caracteres).",
+          "not_yours": "Solo puede pedir su propia salida o la de alguien de su equipo.",
+          "person": "No se encontró a la persona.",
+          "plan_applied": "La baja ya se aplicó: su plan no puede cambiar.",
+          "plan_communicated": "Después de la comunicación, solo pueden cambiar las fechas.",
+          "plan_required": "Planifique primero la salida.",
+          "reason_code_required": "Indique el código del motivo.",
+          "reason_code_too_long": "El código del motivo es demasiado largo (hasta {max} caracteres).",
+          "reason_required": "Indique el motivo.",
+          "reason_too_long": "El motivo es demasiado largo (hasta {max} caracteres).",
+          "rehire_before_communication": "La nota de recontratación va después de la comunicación.",
+          "rehire_category": "Elija una categoría de la lista.",
+          "rehire_confirmed": "La nota ya se confirmó.",
+          "rehire_expiry": "La caducidad debe ser posterior a hoy.",
+          "rehire_note": "Indique la nota, hasta 1.000 caracteres.",
+          "rehire_note_exists": "Este caso ya tiene una nota de recontratación.",
+          "relationship_ending": "Este vínculo ya tiene fecha de fin.",
+          "relationship_required": "Elija el vínculo.",
+          "source_attested": "Esta fuente ya se certificó.",
+          "source_not_unknown": "Solo se certifica una fuente desconocida.",
+          "statement_required": "Escriba qué comprobó.",
+          "statement_too_long": "La declaración es demasiado larga (hasta {max} caracteres).",
+          "statutory_open": "Aún hay pasos legales del recorrido abiertos.",
+          "unknown_acknowledgement": "Elija un acuse de la lista.",
+          "unknown_initiator": "Elija de la lista quién lo pidió.",
+          "unknown_modality": "Elija un tipo de salida de la lista.",
+          "unknown_mode": "Elija cómo se avisó a la persona.",
+          "unknown_reduced_hours": "Elija una opción de reducción de jornada de la lista.",
+          "unknown_regime": "Elija un preaviso de la lista.",
+          "witnesses": "Hasta cinco testigos, 200 caracteres cada uno.",
+          "witnesses_required": "Indique los testigos de la negativa."
+        }
+      }
+    }
+  }
+}

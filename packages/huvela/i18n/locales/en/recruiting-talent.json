@@ -1,0 +1,142 @@
+{
+  "huvela": {
+    "recruiting": {
+      "talent": {
+        "periods": "Talent pool periods",
+        "pool_consent": "Talent pool consent",
+        "pool": {
+          "search": "Search by name, headline or skill tag",
+          "empty": "No matching active memberships",
+          "review": "Pool and prospect review",
+          "review_empty": "No memberships or prospects to review",
+          "identity_hidden": "Identity unavailable",
+          "active": "Consent recorded by staff",
+          "invited": "Awaiting consent",
+          "renewal": "Consent renewal due",
+          "expiry": "Consent expires on {date}",
+          "version": "Consent text version: {version}",
+          "notice_due": "Notice due by {date}",
+          "silence_due": "Awaiting a reply until {date}",
+          "prospect": "Add prospect",
+          "prospect_help": "Record a sourcing or referral contact. The privacy notice is due before the prospect can join the pool.",
+          "invite": "Record invitation",
+          "invite_help": "Record an invitation sent outside Huvela. It does not add the person to search until you record their consent.",
+          "notice": "Record notice sent",
+          "notice_help": "Choose the issued privacy policy version that was sent outside Huvela. The reply window starts today.",
+          "consent": "Record consent",
+          "consent_help": "Use the issued Document proving consent and the exact policy version the candidate accepted. Renewal requires new evidence.",
+          "withdraw": "Withdraw from pool",
+          "withdraw_help": "This removes the membership from search and starts its retention period.",
+          "suppress": "Suppress contact",
+          "suppress_help": "This prevents proposing the contact again across the Organization.",
+          "save": "Save record",
+          "sourced": "Sourced",
+          "referred": "Referred",
+          "objection": "Objection",
+          "erasure": "Erasure request",
+          "fields": {
+            "legalEntityId": "Legal Entity ID",
+            "personId": "Person ID",
+            "prospectId": "Prospect ID",
+            "origin": "Source",
+            "name": "Name",
+            "email": "Email",
+            "phone": "Phone",
+            "documentId": "Notice Document ID",
+            "versionId": "Notice version ID",
+            "textDocumentId": "Consent text Document ID",
+            "textVersionId": "Consent text version ID",
+            "evidenceDocumentId": "Evidence Document ID",
+            "expiresOn": "Consent expiry",
+            "reason": "Reason"
+          }
+        },
+        "privacy": {
+          "pool": "The candidate’s professional profile: experience, education, languages, skills and the current CV."
+        },
+        "catalogs": {
+          "tag": "Candidate skills"
+        },
+        "document_types": {
+          "cv": "CV"
+        },
+        "tags": {
+          "forklift": "Forklift",
+          "quality_control": "Quality control",
+          "spreadsheets": "Spreadsheets",
+          "customer_service": "Customer service",
+          "english": "English",
+          "spanish": "Spanish",
+          "leadership": "Leadership",
+          "maintenance": "Maintenance"
+        },
+        "levels": {
+          "basic": "Basic",
+          "intermediate": "Intermediate",
+          "advanced": "Advanced",
+          "fluent": "Fluent",
+          "native": "Native"
+        },
+        "fields": {
+          "headline": "Headline",
+          "summary": "Summary",
+          "experience": "Experience",
+          "experience_title": "Role",
+          "organization": "Organization",
+          "from": "From",
+          "to": "Until",
+          "languages": "Languages",
+          "language": "Language",
+          "level": "Level",
+          "tags": "Skills",
+          "cv": "New CV"
+        },
+        "form": {
+          "title": "Professional profile",
+          "submit": "Save",
+          "intro": "What the person told you about their career. Do not record age, marital status, family, religion, a photo, health or criminal records.",
+          "remove": "Remove",
+          "add_experience": "Add experience",
+          "add_language": "Add a language",
+          "cv_help": "PDF or an image, up to 5 MB. It becomes the current CV.",
+          "cv_drop": "Drop the file here",
+          "file_too_large": "The file is over 5 MB."
+        },
+        "section": {
+          "title": "Professional profile",
+          "edit": "Edit the profile",
+          "current": "current",
+          "empty": "No professional details yet.",
+          "open_cv": "Open the CV {file}",
+          "cv_hidden": "The CV appears once the identity is revealed to your role."
+        },
+        "errors": {
+          "contact_required": "Enter an email address or phone number.",
+          "invalid_contact": "Enter a valid contact.",
+          "contact_suppressed": "This contact is suppressed.",
+          "prospect_name_too_long": "Enter a name of up to 160 characters.",
+          "invalid_policy_version": "Use an issued policy version of this Legal Entity.",
+          "notice_unavailable": "The notice was already recorded or its deadline has passed.",
+          "prospect_not_eligible": "The prospect has no matching contact, an unsent notice or a lapsed reply window.",
+          "own_pool_membership": "You cannot manage your own membership.",
+          "minor_pool_unavailable": "A declared minor cannot join the pool through this process.",
+          "already_in_pool": "There is already a current membership for this Legal Entity.",
+          "pool_not_available": "This membership has ended.",
+          "invalid_pool_evidence": "Use an issued evidence Document for this Person at this Legal Entity.",
+          "invalid_pool_expiry": "Choose a future expiry within the consent period.",
+          "renewal_not_due": "The renewal window has not opened yet.",
+          "new_pool_evidence_required": "Record new evidence for the renewal.",
+          "too_many_entries": "There are too many entries in this list.",
+          "text_too_long": "The text is too long.",
+          "entry_title_required": "Fill in the entry’s name.",
+          "month_invalid": "Use a valid month and year.",
+          "months_reversed": "The end comes before the start.",
+          "link_invalid": "Use an https address.",
+          "notice_invalid": "Use a number of days from 0 to 365.",
+          "too_many_tags": "Use at most 30 skills.",
+          "unknown_tag": "This skill is not in the Organization’s list."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "huvela": {
+    "action_plans": {
+      "states": {
+        "draft": "Rascunho",
+        "active": "Em andamento",
+        "completed": "Concluído",
+        "not_pursued": "Não seguido",
+        "cancelled": "Cancelado"
+      },
+      "privacy": {
+        "plans": "Acompanhamento do que a Organização se comprometeu a fazer sobre uma constatação (resultados de pesquisa, análise de equidade salarial, indicador): planos, ações com seus responsáveis e notas de andamento"
+      },
+      "unknown_person": "Alguém",
+      "scopes": {
+        "organization": "Toda a Organização",
+        "legal_entity": "Uma empresa",
+        "unit": "Uma unidade"
+      },
+      "badges": {
+        "overdue": "Atrasado"
+      },
+      "statuses": {
+        "on_track": "No prazo",
+        "on_track_description": "Andando como planejado.",
+        "at_risk": "Em risco",
+        "at_risk_description": "Algo pode atrasar; diga o quê.",
+        "off_track": "Fora do prazo",
+        "off_track_description": "Não vai sair como planejado sem uma mudança."
+      },
+      "outcomes": {
+        "completed": "Concluído",
+        "completed_description": "O que o plano se propôs a fazer foi feito. Todas as ações precisam estar encerradas.",
+        "not_pursued": "Não seguido",
+        "not_pursued_description": "Decidiu-se não agir. O motivo é mostrado junto com o plano.",
+        "cancelled": "Cancelado",
+        "cancelled_description": "O plano deixou de fazer sentido."
+      },
+      "action_badges": {
+        "open": "Aberta",
+        "overdue": "Atrasada",
+        "task_done": "Feita pelo responsável, a confirmar",
+        "done": "Concluída",
+        "dropped": "Descartada"
+      },
+      "fields": {
+        "owner": "Responsável",
+        "scope": "Abrangência",
+        "dates": "Datas",
+        "progress": "Andamento",
+        "title": "Plano",
+        "due_on": "Prazo",
+        "state": "Situação",
+        "origin": "Origem",
+        "status": "Como está indo",
+        "note": "Nota",
+        "no_individuals": "Não cole comentários nem descreva pessoas.",
+        "action": "Ação",
+        "action_owner": "Responsável pela ação",
+        "action_owner_help": "Digite duas letras do nome. A pessoa recebe uma tarefa e vê só o resumo do plano e a própria ação.",
+        "reason": "Motivo",
+        "optional": "Opcional",
+        "outcome": "Desfecho"
+      },
+      "view": {
+        "not_found_title": "Plano não encontrado",
+        "not_found_description": "Ele não existe ou não está aberto para você.",
+        "dates_range": "{from} a {to}",
+        "dates_due": "Prazo: {date}",
+        "no_dates": "Sem datas definidas",
+        "progress": "{done} de {total} ações concluídas",
+        "overdue_count": "nenhuma atrasada | 1 atrasada | {count} atrasadas",
+        "summary_title": "Você vê este plano porque é responsável por uma das ações",
+        "summary_description": "Aparecem só o resumo e as suas ações.",
+        "closed": {
+          "not_pursued": "Decidiu-se não seguir",
+          "cancelled": "Cancelado"
+        }
+      },
+      "activate": {
+        "action": "Ativar",
+        "title": "Ativar \"{title}\"?",
+        "description": "O responsável por cada ação recebe uma tarefa com o prazo.",
+        "confirm": "Ativar",
+        "done": "O plano está em andamento"
+      },
+      "update": {
+        "action": "Registrar atualização",
+        "title": "Registrar atualização",
+        "submit": "Registrar",
+        "intro": "Diga como o plano está indo. A atualização fica registrada como escrita e aparece para todos que veem o plano."
+      },
+      "close": {
+        "action": "Encerrar o plano",
+        "title": "Encerrar \"{title}\"",
+        "submit": "Encerrar",
+        "intro": "Escolha como o plano termina. Um plano encerrado não muda mais.",
+        "drops": "Nenhuma ação aberta é descartada | A ação aberta é descartada e a tarefa cancelada | As {count} ações abertas são descartadas e as tarefas canceladas",
+        "reason_shown": "Obrigatório. Aparece junto com o plano para todos que o veem."
+      },
+      "actions": {
+        "title": "Ações",
+        "mine_only": "Aparecem só as suas ações.",
+        "add": "Adicionar ação",
+        "add_submit": "Adicionar",
+        "add_intro": "O responsável recebe uma tarefa com o prazo.",
+        "add_intro_draft": "O responsável recebe uma tarefa com o prazo quando o plano for ativado.",
+        "you": "Você",
+        "complete": "Marcar como feita",
+        "complete_title": "Marcar \"{title}\" como feita?",
+        "complete_description_mine": "A sua tarefa desta ação também é concluída.",
+        "complete_description": "A tarefa desta ação, de {name}, é encerrada.",
+        "completed": "Ação concluída",
+        "due": "prazo {date}",
+        "first_due": "prazo original {date}",
+        "menu": "Opções de {title}",
+        "none_mine": "Você não é mais responsável por nenhuma ação deste plano.",
+        "empty": "Nenhuma ação ainda. Adicione o que será feito, por quem e até quando."
+      },
+      "updates": {
+        "title": "Atualizações",
+        "empty": "Nenhuma atualização registrada ainda.",
+        "by": "{name} · {date}"
+      },
+      "reschedule": {
+        "action": "Mudar o prazo",
+        "title": "Novo prazo de \"{title}\"",
+        "submit": "Mudar",
+        "intro": "O prazo é {date}. O plano guarda o prazo original, e a tarefa do responsável muda junto."
+      },
+      "drop": {
+        "action": "Descartar a ação",
+        "title": "Descartar \"{title}\"",
+        "submit": "Descartar",
+        "intro": "A ação fica no plano como descartada, com o motivo, e a tarefa do responsável é cancelada."
+      },
+      "list": {
+        "title": "Planos de ação",
+        "search": "Buscar por plano ou responsável",
+        "clear_filters": "Limpar filtros",
+        "empty_title": "Nenhum plano de ação para você ainda",
+        "empty_description": "Planos feitos depois de uma pesquisa, de uma análise de equidade salarial ou de um indicador aparecem aqui quando você pode vê-los, com as ações de segurança abertas para você.",
+        "filters_title": "Filtrar planos de ação",
+        "status_label": "Mostrar",
+        "status": {
+          "open": "Em aberto",
+          "closed": "Encerrados",
+          "all": "Todos"
+        }
+      },
+      "errors": {
+        "origin_kind_unregistered": "Este tipo de plano não está disponível aqui.",
+        "origin_ref_required": "Informe do que trata o plano.",
+        "title_required": "Dê um título.",
+        "too_long": "Este texto está longo demais.",
+        "date": "Esta data não é válida.",
+        "due_before_start": "O prazo é anterior ao início.",
+        "unknown_person": "Esta pessoa não foi encontrada.",
+        "unknown_legal_entity": "Esta empresa não foi encontrada.",
+        "scope": "Escolha a abrangência do plano: a Organização, uma empresa ou uma unidade.",
+        "not_managed": "Só o responsável pelo plano, ou quem gerencia planos deste tipo, pode fazer isso.",
+        "plan_closed": "Este plano está encerrado.",
+        "not_draft": "Este plano já está em andamento.",
+        "not_active": "O plano precisa estar em andamento para isso.",
+        "due_required": "Informe um prazo.",
+        "due_in_past": "O prazo já passou.",
+        "due_unchanged": "Este já é o prazo atual.",
+        "action_closed": "Esta ação já está encerrada.",
+        "reason_required": "Informe o motivo.",
+        "note_required": "Escreva uma nota.",
+        "status": "Escolha como está indo.",
+        "outcome": "Escolha como o plano termina.",
+        "open_actions": "Encerre antes as ações abertas (faltam {count})."
+      }
+    }
+  }
+}

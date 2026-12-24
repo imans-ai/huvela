@@ -1,0 +1,34 @@
+{
+  "huvela": { "insights": { "boards": {
+    "intro": "Explora las tendencias de la fuerza laboral y las definiciones detrás de las cifras.",
+    "hr": "Panel de fuerza laboral de RR. HH.",
+    "executive": "Panel ejecutivo",
+    "executive_intro": "Consulta la plantilla, la rotación y el coste de personal dentro de tu ámbito de acceso, con doce meses de proyecciones.",
+    "turnover_twelve_months": "Rotación · 12 meses",
+    "projections": {
+      "label": "Proyección",
+      "horizon": "Los próximos doce meses naturales completos.",
+      "excludes": "Solo totales por población. No hay predicciones ni puntuaciones individuales.",
+      "unavailable": "No hay una proyección disponible para este historial o ámbito de acceso.",
+      "unsupported": "Este indicador o desglose no admite proyecciones.",
+      "recorded_future": "Futuro registrado",
+      "run_rate": "Estimación por promedio reciente",
+      "same_period_last_year": "Estimación del año anterior",
+      "approved_plan": "Plan de contratación aprobado (objetivo en equivalentes a tiempo completo)",
+      "attrition_assumption": "Plantilla con supuesto de bajas",
+      "explain_recorded_future": "Plantilla actual más altas confirmadas y menos bajas aplicadas, al cierre de cada mes futuro. El objetivo del plan y el supuesto de bajas se muestran por separado.",
+      "explain_run_rate": "Repite el promedio de los últimos tres meses cerrados.",
+      "explain_same_period_last_year": "Cada mes usa el valor del mismo mes del año anterior. Se requieren al menos trece meses cerrados.",
+      "metrics": { "headcount": "Plantilla", "fte": "Equivalentes a tiempo completo", "absence_rate": "Tasa de absentismo" }
+    },
+    "history": "Doce meses de historial de la fuerza laboral dentro de tu ámbito de acceso. El último mes aún puede estar abierto.",
+    "reporting_cycle": "Un ciclo en la jerarquía impide el cálculo.",
+    "kinds": { "employee": "Empleado", "officer": "Directivo", "intern": "Becario", "contractor": "Contratista", "external_worker": "Trabajador externo" },
+    "reconciliation": {
+      "title": "Conciliación de plantilla",
+      "opening": "Inicial", "hires": "Altas", "exits": "Bajas", "inbound": "Traslados de entrada", "outbound": "Traslados de salida", "otherChanges": "Saldo de otros cambios", "closing": "Final",
+      "formula": "Plantilla inicial + altas − bajas + traslados de entrada − traslados de salida + saldo de cambios de inclusión y continuidad de las relaciones = plantilla final. Las salidas reducen la plantilla el día siguiente al último día activo.",
+      "balanced": "La plantilla está conciliada.", "unbalanced": "La plantilla no está conciliada.", "unavailable": "La conciliación no está disponible para este período o ámbito de acceso."
+    }
+  } } }
+}

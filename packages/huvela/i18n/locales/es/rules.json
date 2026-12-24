@@ -1,0 +1,191 @@
+{
+  "huvela": {
+    "rules": {
+      "nav": {
+        "policies": "Políticas de la empresa",
+        "policies_description": "Reglas que cada entidad legal define para sí dentro de lo que la ley permite, como un recargo de horas extra mayor."
+      },
+      "permissions": {
+        "view": "Ver políticas de la empresa y el origen de los valores de reglas",
+        "manage": "Gestionar políticas de la empresa"
+      },
+      "privacy": {
+        "company_policy": "Registrar quién definió cada versión de una política de la empresa, para que un cálculo que la usó pueda explicarse."
+      },
+      "parameters": {
+        "example": "Ejemplo"
+      },
+      "sources": {
+        "statutory": "Ley",
+        "collective_agreement": "Convenio colectivo",
+        "company_policy": "Política de la empresa",
+        "individual_agreement": "Acuerdo individual"
+      },
+      "statuses": {
+        "resolved": "Resuelto",
+        "needs_review": "Requiere revisión",
+        "conflict": "Conflicto",
+        "unsupported": "Sin soporte",
+        "stale_dataset": "Actualización necesaria"
+      },
+      "reasons": {
+        "no_pack_support": "El paquete del país no tiene reglas para este parámetro, así que Huvela no puede decir qué valor se aplica.",
+        "stale_dataset": "Las tablas legales de la versión {release} solo cubren fechas hasta el {date}. Actualice Huvela para resolver esta fecha.",
+        "no_statutory_value": "Las tablas legales no tienen un valor vigente en esta fecha.",
+        "no_candidate": "Ninguna fuente define este parámetro. Añada una política de la empresa para darle un valor.",
+        "untyped_candidate": "Una fuente expresa esta regla solo como texto. Una persona debe leerla y decidir.",
+        "floor_violation": "Una fuente fija un valor fuera del límite legal, por lo que no se aplica. Revísela.",
+        "conflict": "Dos fuentes fijan valores distintos y la ley no las ordena. Una persona debe decidir.",
+        "no_qualified_row": "Una fuente define este parámetro en filas y ninguna corresponde a esta persona. Una persona debe decidir qué valor se aplica.",
+        "overlapping_rows": "Más de una fila de una fuente corresponde a esta persona. Una persona debe decidir cuál se aplica.",
+        "unit_mismatch": "Los importes están en monedas o unidades distintas, así que Huvela no puede compararlos con el límite legal. Revíselos."
+      },
+      "errors": {
+        "value_rate": "Indique un porcentaje, como 60.",
+        "value_integer": "Indique un número entero.",
+        "value_duration": "Indique un número entero de segundos.",
+        "value_boolean": "Elija sí o no.",
+        "unknown_parameter": "Este parámetro de regla no existe.",
+        "reason_required": "Indique por qué el valor registrado era incorrecto.",
+        "nothing_to_withdraw": "Todavía no hay una política que retirar.",
+        "below_floor": "Este valor está por debajo del mínimo legal ({reference}).",
+        "above_maximum": "Este valor supera lo que una política de la empresa puede fijar ({reference}).",
+        "unsupported_parameter": "El paquete del país no puede verificar este parámetro el {date}, así que la política no puede guardarse.",
+        "stale_dataset": "Las tablas legales de la versión {release} solo cubren fechas hasta el {coverageUntil}. Actualice Huvela para fijar una política desde esta fecha.",
+        "value_money": "Indique un importe, una moneda y a qué se refiere el importe (mes, hora…).",
+        "value_date": "Indique una fecha.",
+        "value_month_day": "Indique un día y un mes.",
+        "qualifiers": "Estos calificadores no son válidos para este parámetro.",
+        "qualifier_unknown": "Este parámetro no se define por {qualifier}.",
+        "qualifier_value": "Este no es un valor válido de {qualifier}.",
+        "rows_unqualified": "Este parámetro admite un solo valor, no filas.",
+        "rows_required": "Añada al menos una fila con valor.",
+        "row_repeated": "Otra fila ya define un valor para los mismos calificadores.",
+        "unit_mismatch": "El límite legal está en otra moneda o unidad, así que este valor no se puede verificar ({reference})."
+      },
+      "units": {
+        "percent": "{value} %",
+        "month": "{n} mes | {n} meses",
+        "week": "{n} semana | {n} semanas",
+        "day": "{n} día | {n} días",
+        "count": "{n}",
+        "second": "{n} segundo | {n} segundos",
+        "yes": "Sí",
+        "no": "No"
+      },
+      "fields": {
+        "legal_entity": "Entidad legal",
+        "parameter": "Parámetro de regla",
+        "from": "Vigente desde",
+        "value": "Valor",
+        "note": "Nota",
+        "reason": "Motivo",
+        "optional": "Opcional"
+      },
+      "form": {
+        "create_title": "Nueva política de la empresa",
+        "edit_title": "Nueva versión de la política",
+        "intro": "El valor rige desde la fecha que elija. El paquete del país lo contrasta con la ley antes de guardarlo.",
+        "editing": "{parameter} en {entity}",
+        "from_help": "Las versiones anteriores siguen rigiendo antes de esta fecha.",
+        "save": "Guardar",
+        "withdraw": "Retirar la política desde esta fecha",
+        "withdraw_help": "Desde esta fecha vuelve a regir la ley, o el convenio colectivo.",
+        "correction": "Esto corrige un valor registrado por error",
+        "correction_help": "El valor erróneo se conserva en el historial y los cálculos hechos con él siguen pudiendo explicarse.",
+        "value_help": {
+          "fraction": "En porcentaje: 60 significa 60 %.",
+          "month": "En meses enteros.",
+          "week": "En semanas enteras.",
+          "day": "En días enteros.",
+          "count": "Un número entero.",
+          "second": "En segundos enteros.",
+          "none": "Sí o no."
+        }
+      },
+      "list": {
+        "intro": "Reglas que cada entidad legal define para sí dentro de lo que la ley y los convenios colectivos permiten. Un valor fuera del límite legal se rechaza.",
+        "new": "Nueva política",
+        "today": "Valor hoy",
+        "since": "Desde",
+        "none_today": "No vigente hoy",
+        "details": "Detalles",
+        "details_named": "Detalles de {name}",
+        "new_version": "Nueva versión",
+        "new_version_named": "Nueva versión de {name}",
+        "empty": {
+          "title": "Aún no hay políticas de la empresa",
+          "description": "Sin política, cada regla toma el valor que fija la ley o un convenio colectivo. Añada una para conceder más de lo que exige la ley."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Política",
+        "history": "Versiones",
+        "history_help": "Todos los valores que ha tenido la política, del más reciente al más antiguo. Las correcciones conservan el valor sustituido.",
+        "withdrawn": "Retirada",
+        "columns": {
+          "period": "Vigencia",
+          "kind": "Tipo",
+          "recorded_at": "Registrado"
+        },
+        "kinds": {
+          "change": "Cambio",
+          "correction": "Corrección"
+        },
+        "back": "Volver a las políticas de la empresa",
+        "not_found": {
+          "title": "Política no encontrada",
+          "description": "Puede pertenecer a otra organización. Ábrala de nuevo desde la lista."
+        }
+      },
+      "provenance": {
+        "on": "El {date}",
+        "as_known_at": "El {date}, según se sabía el {instant}",
+        "no_value": "Sin valor",
+        "untyped": "Solo texto",
+        "winner": "Aplicado: {source}.",
+        "applied": "Aplicado",
+        "pin": "{dataset}, versión {version} (versión del paquete {release})",
+        "pack": "Decidido por las reglas del paquete {pack}, versión {release}.",
+        "candidates": "Fuentes consideradas",
+        "between": "{from} a {until}",
+        "from": "Desde {from}",
+        "minimum": "Como mínimo {limit}",
+        "maximum": "Como máximo {limit}",
+        "columns": {
+          "source": "Fuente",
+          "value": "Valor",
+          "period": "Vigencia",
+          "origin": "Origen",
+          "limits": "Límites legales"
+        }
+      },
+      "ladder": {
+        "title": "Fuentes, desde el mínimo legal",
+        "layers": {
+          "statutory": "Mínimo legal",
+          "collective_agreement": "Convenio colectivo",
+          "company_policy": "Política de la empresa",
+          "individual_agreement": "Acuerdo individual"
+        },
+        "position": "Capa {position} de {total}",
+        "winner_line": "Capa ganadora: {layer} ({position} de {total}).",
+        "empty": "Ningún valor de esta fuente.",
+        "per_person": "Se lee para cada persona; no forma parte del valor de toda la entidad legal.",
+        "points": "{value} punto porcentual | {value} puntos porcentuales",
+        "check_passed": "cumplido",
+        "check_failed": "no cumplido",
+        "explain": {
+          "statutory": "Rige el valor fijado por ley: {value}.",
+          "improves_minimum": "{source}: {value}, {difference} por encima del mínimo legal de {limit} ({reference}).",
+          "improves_maximum": "{source}: {value}, {difference} por debajo del máximo legal de {limit} ({reference}).",
+          "at_minimum": "{source}: {value}, exactamente el mínimo legal ({reference}).",
+          "at_maximum": "{source}: {value}, exactamente el máximo legal ({reference}).",
+          "same_as_law": "{source}: {value}, el mismo valor que fija la ley.",
+          "differs_from_law": "{source}: {value}; la ley fija {statutory}.",
+          "no_law": "{source}: {value}; la ley no fija ningún valor para este parámetro."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "huvela": {
+    "goals": {
+      "settings": { "defaults": "New cycle defaults", "defaultsDescription": "Changes apply only to new cycles. The reporting minimum applies to the programme statistics and goals map.", "editDefaults": "Edit defaults", "minimumGroupSize": "Minimum reporting group size", "minimumDescription": "Smaller groups are hidden to protect privacy.", "approval": "Plan approval", "updateCadence": "Update cadence", "secondAssessment": "Manager assessment", "personGoalVisibility": "Default visibility for personal goals", "lateGoals": "Goals added after planning", "goalWeights": "Use goal weights", "notifyManagerOfStale": "Notify managers about stale goals", "managerDeclaresStatus": "Managers can declare status on behalf", "graceDays": "Update grace period (days)", "save": "Save", "templates": "Goal templates", "templatesDescription": "Reusable goals and Key Result lines without target values.", "newTemplate": "New template", "noTemplates": "No goal templates yet", "templateVersion": "Version {version}", "editTemplate": "Edit template", "title": "Title", "description": "Description", "ambition": "Ambition", "keyResult": "Key Result {number}", "removeResult": "Remove Key Result {number}", "addResult": "Add a Key Result", "values": { "none": "None", "on_activation": "On activation", "on_activation_and_change": "On activation and change", "weekly": "Weekly", "biweekly": "Every two weeks", "monthly": "Monthly", "required": "Required", "optional": "Optional", "restricted": "Restricted", "organization": "Organization", "allow": "Allow", "steward_only": "Steward only", "on": "On", "off": "Off", "committed": "Committed", "aspirational": "Aspirational" } },
+      "analytics": {
+        "label": "Goals programme statistics",
+        "rule": "Adoption, update coverage and stale goals follow the fixed cohorts and suppression rules of the Goals programme.",
+        "scope": "Goals programme statistics do not support establishment scope."
+      },
+      "permissions": {
+        "use": "Use goals: one's own, one's reports' and the shared ones",
+        "manage": "Manage goal cycles and worklists",
+        "indicators": "Maintain Indicators and their readings",
+        "export": "Export goals",
+        "configure": "Configure goal settings and templates",
+        "reopen": "Reopen a sealed goal result",
+        "confidential": "Read confidential goals"
+      },
+      "nav": {
+        "my_goals": "My goals",
+        "my_goals_description": "My plans by cycle, updates due and goals waiting for my acknowledgement.",
+        "team_goals": "Team goals",
+        "team_goals_description": "What I owe each report and what needs attention.",
+        "group": "Goals",
+        "goals": "Company and unit goals",
+        "goals_description": "The goals of a cycle, with what needs attention.",
+        "tree": "Goal tree",
+        "tree_description": "How the goals of a cycle connect.",
+        "map": "Goal map",
+        "map_description": "The goals of a cycle on one page.",
+        "indicators": "Indicators",
+        "indicators_description": "Indicators and their series.",
+        "rituals": "Rituals",
+        "rituals_description": "Goal reviews held with a team.",
+        "cycles": "Goal cycles",
+        "cycles_description": "Cycles, their phases, adoption and the pre-close worklist.",
+        "settings": "Goals",
+        "settings_description": "Default cycle settings, templates and the minimum group size."
+      },
+      "breadcrumbs": {
+        "goal": "Goal",
+        "indicator": "Indicator",
+        "ritual": "Ritual",
+        "cycle": "Goal cycle"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Goals will appear here as soon as it is ready."
+      }
+    }
+  }
+}

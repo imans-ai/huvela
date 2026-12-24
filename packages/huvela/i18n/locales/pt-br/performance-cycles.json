@@ -1,0 +1,116 @@
+{
+  "huvela": {
+    "performance": {
+      "cycle_states": {
+        "draft": "Rascunho",
+        "scheduled": "Agendado",
+        "running": "Em andamento",
+        "closed": "Encerrado",
+        "cancelled": "Cancelado"
+      },
+      "cycles": {
+        "new": "Novo ciclo",
+        "name": "Nome",
+        "template": "Modelo",
+        "period": "Período avaliado",
+        "state": "Situação",
+        "progress": "Andamento",
+        "released_of": "{released} de {total} divulgadas",
+        "empty": {
+          "title": "Nenhum ciclo de avaliação ainda",
+          "description": "Crie um ciclo a partir de um modelo publicado: escolha o período, as datas e quem participa, veja a prévia e lance."
+        },
+        "new_heading": "Novo ciclo de avaliação",
+        "new_description": "O modelo, as datas e quem participa. A prévia mostra quem entra e por quê antes do lançamento.",
+        "step_template": "Modelo e período",
+        "step_dates": "Datas das etapas",
+        "step_population": "Quem participa",
+        "period_from": "Período de",
+        "period_to": "Período até",
+        "answering_due": "Prazo das respostas",
+        "answering_due_help": "As respostas são aceitas até sete dias depois.",
+        "cutoff": "Prazo final das respostas",
+        "conclusion_due": "Prazo das conclusões",
+        "release_from": "Divulgação a partir de",
+        "release_until": "Divulgação até",
+        "release_window": "Janela de divulgação",
+        "legal_entity": "Empresa",
+        "any_legal_entity": "Todas as empresas",
+        "unit": "Unidade",
+        "descendants": "Incluir as unidades abaixo",
+        "reference_date": "Data de referência",
+        "reference_date_help": "Quem participa é decidido nesta data.",
+        "admitted_on_or_before": "Admitidos até",
+        "preview": "Ver quem participa",
+        "launch": "Lançar ciclo",
+        "save_draft": "Salvar como rascunho",
+        "launch_confirm_title": "Lançar {name}?",
+        "launch_confirm_description": "Ninguém recebe avaliação | 1 pessoa recebe uma avaliação e os formulários abrem agora. | {count} pessoas recebem uma avaliação e os formulários abrem agora.",
+        "cancel": "Cancelar ciclo",
+        "cancel_confirm_title": "Cancelar {name}?",
+        "cancel_confirm_description": "O rascunho é cancelado e não pode mais ser lançado.",
+        "cancel_reason": "Cancelado na tela do ciclo",
+        "reviews_heading": "Avaliações",
+        "reviewee": "Pessoa avaliada",
+        "reviewing_manager": "Gestor avaliador",
+        "forms": "Formulários",
+        "count_in_state": "{state}: {count}",
+        "release_ready": "Nada para divulgar | Divulgar 1 resultado pronto | Divulgar {count} resultados prontos",
+        "release_confirm_title": "Nada para divulgar | Divulgar 1 resultado? | Divulgar {count} resultados?",
+        "release_confirm_description": "Cada pessoa recebe o documento de resultado e pode dar ciência. Os resultados não mudam mais.",
+        "released_count": "Nenhum resultado divulgado | 1 resultado divulgado | {count} resultados divulgados",
+        "no_reviews": {
+          "title": "Nenhuma avaliação ao seu alcance",
+          "description": "As avaliações deste ciclo aparecem para quem tem um acesso que cobre as pessoas avaliadas."
+        },
+        "anchor_date": "Data do marco",
+        "anchor_on": "{date} · abre em {opens}"
+      },
+      "population": {
+        "summary": "Ninguém participa em {date} | 1 pessoa participa em {date} | {count} pessoas participam em {date}",
+        "included": "Ninguém incluído | 1 pessoa incluída | {count} pessoas incluídas",
+        "excluded": "Ninguém de fora | 1 pessoa de fora | {count} pessoas de fora",
+        "no_user_account": "Todos têm acesso | 1 sem acesso ao Huvela (sem autoavaliação) | {count} sem acesso ao Huvela (sem autoavaliação)",
+        "no_reviewing_manager": "Todos têm gestor | 1 sem gestor avaliador | {count} sem gestor avaliador",
+        "warnings": {
+          "no_user_account": "Sem acesso ao Huvela",
+          "no_reviewing_manager": "Sem gestor avaliador"
+        },
+        "reasons": {
+          "excluded": "excluída pelo RH",
+          "admitted_after": "admitida depois da data limite",
+          "not_in_force": "vínculo não ativo na data de referência"
+        }
+      },
+      "overview": {
+        "empty": {
+          "title": "Nenhum ciclo ainda",
+          "description": "Publique um modelo e lance o primeiro ciclo de avaliação."
+        },
+        "none_running": "Nenhum ciclo em andamento agora.",
+        "answering_due": "respostas até {date}",
+        "collecting": "Nenhuma respondendo | 1 respondendo | {count} respondendo",
+        "concluding": "Nenhuma aguardando conclusão | 1 aguardando conclusão | {count} aguardando conclusão",
+        "ready": "Nenhuma pronta | 1 pronta para divulgar | {count} prontas para divulgar"
+      },
+      "errors": {
+        "code_taken": "Este código já está em uso.",
+        "conclusion_before_answering": "O prazo das conclusões vem antes do prazo das respostas.",
+        "cutoff_before_due": "O prazo final das respostas vem antes do prazo.",
+        "cycle_not_draft": "O ciclo já foi lançado ou cancelado.",
+        "date_invalid": "Informe uma data válida.",
+        "included_and_excluded": "Uma pessoa não pode ser incluída e excluída ao mesmo tempo.",
+        "name_required": "Informe o nome.",
+        "period_reversed": "O período termina antes de começar.",
+        "population_changed": "Quem participa mudou desde a prévia; veja a prévia de novo.",
+        "population_empty": "Ninguém participa deste ciclo.",
+        "predicates_invalid": "O critério de participação não é válido.",
+        "relationship_unknown": "Um dos vínculos incluídos não existe.",
+        "release_before_answering": "A divulgação termina antes do prazo das respostas.",
+        "release_window_reversed": "A janela de divulgação termina antes de começar.",
+        "template_retired": "Este modelo foi retirado.",
+        "time_zone_invalid": "O fuso horário não é válido."
+      }
+    }
+  }
+}

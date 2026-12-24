@@ -1,0 +1,560 @@
+{
+  "huvela": {
+    "approvals": {
+      "permissions": {
+        "decide": "Decide approvals, see the cases you are on and name your Substitutes",
+        "manage": "Manage approval routes, every case and Substitutes"
+      },
+      "nav": {
+        "routes": "Approval routes",
+        "routes_description": "Who decides each kind of request, and your organization's variants",
+        "cases": "Approval cases",
+        "cases_description": "Every request waiting for a decision or already decided, and the blocked ones",
+        "substitutes": "Substitutes",
+        "substitutes_description": "Who decides approvals for someone who is away",
+        "away": "While I am away",
+        "away_description": "Who decides your approvals while you are away"
+      },
+      "privacy": {
+        "decisions": "Deciding the requests of the employment relationship, with a trail of who had authority and what they decided"
+      },
+      "request_types": {
+        "demo_expense": "Expense claim (demo)",
+        "demo_batch": "Allowance for a group (demo)",
+        "unknown": "Request"
+      },
+      "demo": {
+        "stages": {
+          "manager": "Line manager",
+          "hr": "HR of the company"
+        }
+      },
+      "notifications": {
+        "step_assigned": {
+          "label": "An approval assigned to you",
+          "description": "When a request reaches a step that you decide.",
+          "title": "A request waits for your decision",
+          "body": "Open it to see what is asked and decide."
+        },
+        "step_reminder": {
+          "label": "Reminder of an approval waiting",
+          "description": "A reminder while a request still waits for your decision.",
+          "title": "A request still waits for your decision",
+          "body": "Nobody decides it in your place: open it when you can."
+        },
+        "case_outcome": {
+          "label": "Your request was decided",
+          "description": "When a request you made is approved or refused.",
+          "title": "There is news about your request",
+          "body": "Open it to see the decision and its reason."
+        },
+        "away_substitute": {
+          "label": "You stand in for someone who is away",
+          "description": "When someone who is away names you to decide their approvals.",
+          "title": "You decide approvals for {approver}",
+          "body": "From {startsOn} to {endsOn}, the approvals waiting for {approver} also wait for you in your Inbox."
+        },
+        "away_manager": {
+          "label": "Someone on your team named a Substitute",
+          "description": "When someone on your team names a Substitute for their approvals while away.",
+          "title": "{approver} named a Substitute while away",
+          "body": "From {startsOn} to {endsOn}, {substitute} decides the approvals waiting for {approver}."
+        }
+      },
+      "states": {
+        "pending": "Waiting for a decision",
+        "returned": "Returned to the requester",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "withdrawn": "Withdrawn",
+        "expired": "Expired",
+        "cancelled": "Cancelled"
+      },
+      "outcomes": {
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "returned": "Returned"
+      },
+      "acted_as": {
+        "approver": "As approver",
+        "substitute": "As Substitute",
+        "sole_authority": "Sole-authority decision, with the requester's statement"
+      },
+      "step_kinds": {
+        "approver": "Approver",
+        "fallback": "Fallback holder",
+        "escalation": "Added by escalation",
+        "sole_authority": "Sole authority",
+        "reassigned": "Reassigned"
+      },
+      "step_states": {
+        "pending": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "returned": "Returned",
+        "not_needed": "Not needed",
+        "superseded": "Superseded",
+        "removed": "Removed",
+        "withdrawn": "Closed"
+      },
+      "rules": {
+        "line_manager": "Line manager, level {level}",
+        "line_manager_of_fact": "Line manager, level {level}, of the person in {fact}",
+        "unit_head": "Head of the unit",
+        "person": "A named person",
+        "profile_holders": "Holders of the profile {profile}",
+        "profile_holders_scoped": "Holders of the profile {profile} for the legal entity in {fact}",
+        "unit_head_of_fact": "Head of the unit in {fact}"
+      },
+      "rule_kinds": {
+        "line_manager": "Line manager",
+        "line_manager_of_fact": "Line manager of a person in the request",
+        "unit_head": "Head of the unit",
+        "profile_holders": "Holders of an access profile",
+        "person": "A named person"
+      },
+      "quorum": {
+        "all": "Every seat decides",
+        "any": "Any one seat decides",
+        "n": "{count} seat decides | {count} seats decide"
+      },
+      "quorum_kinds": {
+        "all": "All",
+        "any": "Any one",
+        "n": "A number of seats"
+      },
+      "operators": {
+        "eq": "is",
+        "ne": "is not",
+        "gt": "is more than",
+        "gte": "is at least",
+        "lt": "is less than",
+        "lte": "is at most",
+        "in": "is one of (comma-separated)",
+        "present": "is filled in",
+        "absent": "is empty"
+      },
+      "panel": {
+        "crumb": "Approval",
+        "requester": "Requested by",
+        "persons_excluded": "Some people are kept from deciding this request.",
+        "someone": "Someone",
+        "opened": "Opened",
+        "members": "Batch",
+        "member_count": "Relationships in the batch: {count}",
+        "expires": "Expires if still open on",
+        "returned_note": "The request was returned to the requester. It starts again when they send a new version.",
+        "open_request": "Open the request",
+        "withdraw": {
+          "action": "Withdraw",
+          "title": "Withdraw this request?",
+          "description": "Nobody will be able to decide it any more. Decisions already made stay in the trail.",
+          "confirm": "Withdraw the request"
+        },
+        "decide": {
+          "title": "Your decision",
+          "description": "Approve, return it to the requester for changes, or reject it. Returning or rejecting needs a reason.",
+          "as_substitute": "You decide as Substitute for {name}.",
+          "statement": "Your statement",
+          "statement_help": "You are the only person with authority to decide this. Say so in your own words: it is recorded with the decision.",
+          "comment": "Reason",
+          "comment_help": "Optional to approve; required to return or reject.",
+          "approve": "Approve",
+          "return": "Return",
+          "reject": "Reject"
+        },
+        "done": {
+          "approved": "Approved",
+          "rejected": "Rejected",
+          "returned": "Returned to the requester"
+        },
+        "stages": {
+          "title": "Stages",
+          "description": "Who is asked in each stage of the current round.",
+          "required_by": "required by the {pack} country pack",
+          "due": "due {date}"
+        },
+        "blocked": {
+          "title": "Nobody can decide this stage",
+          "description": "No approver or fallback holder was found. The stage waits until a manager of approvals hands it to someone; it never approves itself."
+        },
+        "reassign": {
+          "person": "Hand the stage to",
+          "person_help": "Never the requester or a person the request is about.",
+          "reason": "Reason",
+          "action": "Hand over"
+        },
+        "decisions": {
+          "title": "Decisions",
+          "description": "Who decided, in what capacity, on which version of the request and why.",
+          "none": "Nobody has decided yet.",
+          "superseded": "Earlier version",
+          "for": "for {name}",
+          "revision": "version {revision}"
+        },
+        "not_found": {
+          "title": "This approval is not available",
+          "description": "It does not exist or it does not concern you.",
+          "back": "Back to Home"
+        }
+      },
+      "routes": {
+        "empty": {
+          "title": "No kind of request needs approval yet",
+          "description": "Each area adds its kinds of request with a default route; they appear here."
+        },
+        "single": "One request at a time",
+        "batch": "A batch of employment relationships decided together",
+        "default": "Default route",
+        "fallback": "Fallback holder: {rule}",
+        "new_variant": "New variant",
+        "new_version": "New version",
+        "new_version_named": "New version of {name}",
+        "version": "Version {number}",
+        "priority": "Priority {priority}",
+        "retired": "Retired",
+        "default_applies": "Applies when no variant does",
+        "track_of": "Stages of {name}",
+        "history": "{count} version | {count} versions"
+      },
+      "editor": {
+        "title_new": "New route variant",
+        "title_version": "New version of the variant",
+        "intro": "Each version is kept as it was published; cases already open keep the version they started with.",
+        "submit": "Publish",
+        "variant": "Variant",
+        "name": "Name",
+        "priority": "Priority",
+        "priority_help": "When several variants apply, the lowest number wins.",
+        "applies_when": "Applies when",
+        "stage_applies_when": "This stage applies when",
+        "fact": "Fact",
+        "operator": "Comparison",
+        "value": "Value",
+        "remove": "Remove",
+        "add_condition": "Add a condition",
+        "retired": "Retired",
+        "retired_help": "A retired variant no longer applies to new requests.",
+        "stage": "Stage {number}",
+        "required": "Required by the {pack} country pack: kept as it is",
+        "stage_key": "Code",
+        "stage_key_help": "Lowercase letters, digits and underscores.",
+        "stage_label": "Name",
+        "seat": "Seat {number}",
+        "level": "Level",
+        "relationship_fact": "Person in the request",
+        "profile": "Access profile",
+        "scope": "Legal entity to cover",
+        "scope_subject": "The request's own",
+        "add_seat": "Add a seat",
+        "remove_stage": "Remove the stage",
+        "add_stage": "Add a stage",
+        "quorum": "Who must decide",
+        "count": "Number of seats",
+        "due": "Due in (days)",
+        "due_unit": "Counted in",
+        "business_days": "Business days",
+        "calendar_days": "Calendar days",
+        "reminder": "Remind after (days)",
+        "escalate": "Escalate when overdue",
+        "escalate_help": "Adds people who may decide; escalation never decides by itself.",
+        "escalation": "Escalate to",
+        "fallback": "Fallback holder",
+        "fallback_help": "Decides a stage nobody else can decide. A stage never approves itself.",
+        "expiry": "Expires after (calendar days)",
+        "expiry_help": "A request still open then expires; it is never approved by silence.",
+        "note": "Why this version",
+        "optional": "Optional",
+        "unit_fact": "Which unit",
+        "unit_subject": "The person's own unit",
+        "on_fact": "Head on which day",
+        "on_activation": "The day the stage starts"
+      },
+      "cases": {
+        "filters": {
+          "pending": "Waiting for a decision",
+          "blocked": "Blocked",
+          "returned": "Returned",
+          "approved": "Approved",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn",
+          "expired": "Expired",
+          "cancelled": "Cancelled",
+          "open": "Open, on time",
+          "overdue": "Overdue",
+          "closed_this_month": "Closed this month"
+        },
+        "fields": {
+          "request": "Request",
+          "requester": "Requested by",
+          "opened": "Opened",
+          "state": "State"
+        },
+        "at_stage": "Stage: {stage}",
+        "blocked": "Blocked",
+        "open": "Open",
+        "open_named": "Open {request}",
+        "empty": {
+          "title": "No case here",
+          "description": "Cases appear when an area sends a request for approval."
+        },
+        "segments": {
+          "label": "Cases by situation",
+          "open": "Open",
+          "blocked": "Blocked",
+          "overdue": "Overdue",
+          "closed_this_month": "Closed this month"
+        },
+        "search": "Search by requester or request",
+        "filters_title": "Filter cases",
+        "clear_filters": "Clear filters",
+        "menu": "Actions for {request}"
+      },
+      "substitutes": {
+        "new": "New Substitute",
+        "every_type": "Every kind of request",
+        "states": {
+          "scheduled": "Scheduled",
+          "in_force": "In force",
+          "past": "Past",
+          "ended": "Ended"
+        },
+        "fields": {
+          "approver": "Stands in for",
+          "approver_help": "Leave empty to name your own Substitute.",
+          "substitute": "Substitute",
+          "from": "From",
+          "to": "Until",
+          "period": "Period",
+          "request_types": "Kinds of request",
+          "request_types_help": "Leave empty for every kind.",
+          "reason": "Reason",
+          "state": "State"
+        },
+        "form": {
+          "title": "Name a Substitute",
+          "intro": "A Substitute decides approvals in your place during the period, and sees nothing else of your team.",
+          "submit": "Save"
+        },
+        "end": {
+          "action": "End",
+          "title": "End the Substitute {name}?",
+          "description": "From now on they no longer decide in this place. Decisions already made stay.",
+          "confirm": "End",
+          "done": "Substitute {name} ended"
+        },
+        "empty": {
+          "title": "No Substitute named",
+          "description": "Name one before you are away, so requests do not wait for you."
+        },
+        "search": "Search by name or reason",
+        "filters_title": "Filter Substitutes",
+        "clear_filters": "Clear filters",
+        "menu": "Actions for the Substitute {name}",
+        "details": "Details",
+        "open_named": "Open the Substitute {name}"
+      },
+      "errors": {
+        "unknown_request_type": "This kind of request does not exist.",
+        "subject_kind": "This record cannot be sent as this kind of request.",
+        "revision_required": "The request has no version.",
+        "unknown_fact": "This kind of request has no such fact.",
+        "fact_type": "A fact has a value of the wrong type.",
+        "fact_not_relationship": "A fact meant to name an employment relationship names none.",
+        "fact_required": "The request does not say whose manager decides it.",
+        "members_required": "A batch needs at least one employment relationship.",
+        "members_not_batch": "This kind of request is not a batch.",
+        "unknown_member": "An employment relationship of the batch does not exist.",
+        "case_not_open": "This request is no longer waiting for a decision.",
+        "stage_blocked": "Nobody can decide this stage yet.",
+        "not_an_approver": "You are not asked to decide this, nor as a Substitute today.",
+        "statement_required": "As the only person with authority, state it in your own words.",
+        "own_request": "Nobody decides their own request.",
+        "excluded_person": "The rules of this request keep this person from deciding it.",
+        "comment_required": "Give a reason to return or reject.",
+        "authority_lost": "You no longer have the authority this step came from.",
+        "reason_required": "Give a reason.",
+        "unknown_person": "This person was not found.",
+        "step_not_pending": "This step is no longer waiting.",
+        "step_required": "Choose the step to hand over.",
+        "approver_required": "Choose whom the Substitute stands in for.",
+        "own_substitute": "Nobody is their own Substitute.",
+        "period": "The end comes before the start.",
+        "period_past": "The period is already over.",
+        "already_ended": "This Substitute was already ended.",
+        "name_required": "Give the variant a name.",
+        "variant_key": "This variant code is not accepted.",
+        "unknown_variant": "This variant does not exist.",
+        "route": {
+          "no_stage": "A route needs at least one stage.",
+          "too_many_stages": "A route has at most ten stages.",
+          "stage_key": "A stage code uses lowercase letters, digits and underscores.",
+          "duplicate_stage": "Two stages have the same code.",
+          "empty_stage": "Every stage needs at least one seat.",
+          "too_many_seats": "A stage has at most ten seats.",
+          "unknown_approver_rule": "This kind of approver does not exist.",
+          "manager_level": "The manager level goes from 1 to 5.",
+          "profile_required": "Choose an access profile.",
+          "scope_fact": "The scope must be a legal-entity fact of the request.",
+          "relationship_fact": "The manager must be read from a person fact of the request.",
+          "person_required": "Choose a person.",
+          "quorum_count": "The number of seats must fit the stage.",
+          "unknown_fact": "A condition uses a fact this kind of request does not have.",
+          "unknown_operator": "A condition uses an unknown comparison.",
+          "operator_type": "This comparison works only with numbers and dates.",
+          "value_list": "This comparison needs a list of values.",
+          "value_required": "A condition needs a value.",
+          "value_type": "A condition's value has the wrong type.",
+          "due_rule": "A due rule counts 1 to 365 days.",
+          "reminder_day": "A reminder comes 1 to 365 days after the stage starts.",
+          "required_stage_missing": "A stage the country pack requires is missing.",
+          "required_stage_changed": "A stage the country pack requires was changed.",
+          "unit_fact": "The unit must be read from a unit fact of the request.",
+          "date_fact": "The day must be read from a date fact of the request."
+        },
+        "substitute_is_report": "Someone who reports to you cannot stand in for you.",
+        "away_already_set": "You already have an away period. End it before naming another.",
+        "not_linked": "Your user is not linked to a person in this organization."
+      },
+      "facts": {
+        "amount": "Amount",
+        "category": "Category",
+        "destinationUnit": "Destination unit",
+        "effectiveDate": "Effective date",
+        "factGroups": "Changes",
+        "legalEntity": "Legal entity",
+        "reasonClass": "Reason category",
+        "retroactive": "Retroactive",
+        "movementType": "Movement type"
+      },
+      "fact_values": {
+        "yes": "Yes",
+        "no": "No",
+        "safety_equipment": "Safety equipment",
+        "training": "Training",
+        "travel": "Travel",
+        "meals": "Meals",
+        "books": "Books",
+        "software": "Software",
+        "equipment": "Equipment",
+        "relocation": "Relocation"
+      },
+      "away": {
+        "statement": {
+          "title": "What your Substitute does",
+          "description": "One person decides your approvals while you are away, for every kind of request.",
+          "covers_title": "Covers",
+          "covers": {
+            "seats": "Deciding the approval steps that wait for you",
+            "every_type": "Every kind of request",
+            "period": "Only from the first to the last day you choose"
+          },
+          "excludes_title": "Does not cover",
+          "excludes": {
+            "team_data": "Seeing your team's data",
+            "starting": "Starting requests for you or your team",
+            "own_requests": "Your own requests: your usual approvers decide them"
+          },
+          "rules": "The Substitute cannot be someone who reports to you. They and your manager are told."
+        },
+        "current": {
+          "title": "Your away period"
+        },
+        "empty": {
+          "title": "No away period",
+          "description": "Name a Substitute before you are away, so requests do not wait for you.",
+          "action": "Name a Substitute"
+        },
+        "states": {
+          "scheduled": "Scheduled",
+          "in_force": "In force"
+        },
+        "fields": {
+          "substitute": "Substitute",
+          "substitute_help": "Someone who does not report to you.",
+          "from": "From",
+          "to": "Until",
+          "reason": "Note"
+        },
+        "form": {
+          "title": "While I am away",
+          "intro": "Your Substitute decides the approvals that wait for you during the period, and sees nothing else of your team.",
+          "submit": "Save",
+          "done": "Substitute named"
+        },
+        "end": {
+          "action": "End now",
+          "title": "End your away period?",
+          "description": "From now on {name} no longer decides your approvals. Decisions already made stay.",
+          "confirm": "End",
+          "done": "Away period ended"
+        },
+        "unknown_person": "Person not found"
+      },
+      "track": {
+        "title": "Route",
+        "description": "The stages of the request in order, where it stands now, and who acted. Select a stage to see who is asked in it.",
+        "locked": "Required by the {pack} country pack: no route can remove it.",
+        "not_reached": "Not reached",
+        "escalation": "If overdue, it escalates to: {rule}",
+        "not_asked_yet": "Nobody is asked until the stage is reached.",
+        "nobody_asked": "Nobody was asked in this stage.",
+        "hidden": "The route of this approval is not shown to you.",
+        "open_case": "Open the approval"
+      },
+      "flow": {
+        "help": "Drag a stage by its handle to reorder it, or use its menu. Nothing is published until you review the changes.",
+        "cancel": "Cancel",
+        "review": "Review and publish",
+        "stages": "Stages in order",
+        "unnamed": "Variant without a name",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "edit_conditions": "Edit when the variant applies",
+        "edit_fallback": "Edit the fallback holder and the expiry",
+        "stage_menu": "Actions for {name}",
+        "move_left": "Move left",
+        "move_right": "Move right",
+        "always": "Every request of this kind",
+        "no_due": "No due date",
+        "due_business": "{count} business day | {count} business days",
+        "due_calendar": "{count} calendar day | {count} calendar days",
+        "reminder": "After {count} day | After {count} days",
+        "expiry": "Expires after {count} calendar day | Expires after {count} calendar days",
+        "no_expiry": "Does not expire",
+        "apply": "Apply",
+        "part_intro": "The change goes into the draft. Nothing is published until you review and publish the route.",
+        "part_variant": "When the variant applies",
+        "part_stage": "Stage",
+        "part_fallback": "Fallback holder and expiry",
+        "locked_fields": "Its code, seats, quorum and conditions stay as the country pack sets them; its name, due date, reminder and escalation can change.",
+        "publish_title": "Publish the new version",
+        "publish_intro": "Check what changes before you publish. Publishing makes a new version that new requests use; cases already open keep theirs.",
+        "publish_changes": "What changes",
+        "publish_count": "No changes | 1 change | {count} changes",
+        "diff": {
+          "variant": "Variant",
+          "name": "Name",
+          "priority": "Priority",
+          "conditions": "Applies when",
+          "retired": "Retired",
+          "stage": "Stage: {name}",
+          "added": "New stage: {name}",
+          "removed": "Removed stage: {name}",
+          "position": "Position",
+          "position_value": "{position} of {total}",
+          "seats": "Who is asked",
+          "quorum": "Who must decide",
+          "due": "Due",
+          "reminder": "Reminder",
+          "escalation": "Escalation",
+          "fallback_group": "Fallback holder and expiry",
+          "fallback": "Fallback holder",
+          "expiry": "Expiry",
+          "in_force": "Version {number} (in force)",
+          "after": "Version {number}"
+        }
+      }
+    }
+  }
+}

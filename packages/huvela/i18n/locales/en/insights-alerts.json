@@ -1,0 +1,11 @@
+{
+  "huvela": { "insights": { "alerts": {
+    "create": "Create Alert Rule", "details": "Rule details", "templates": "Inactive templates", "inactive": "Inactive",
+    "template": { "turnover": "Twelve-month turnover", "overtime_share": "Overtime share", "over_plan": "Over plan", "absence_rate": "Absence rate" },
+    "comparison": "Comparison", "threshold": "Threshold", "coordinates": "Dimension value (dimension=value, if applicable)",
+    "comparisons": { "above": "Above", "below": "Below", "change": "Absolute change from previous period" },
+    "conditions": { "ok": "Within threshold", "firing": "Firing", "unavailable": "Unavailable" },
+    "handling": { "unacknowledged": "Unacknowledged", "acknowledged": "Acknowledged", "snoozed": "Snoozed" },
+    "acknowledge": "Acknowledge", "snooze": "Snooze for one period", "firings": "Firing history", "privacy": "Fired Insights alerts", "review_task": "Review an Insights alert", "open_task": "Open a review task for the rule owner"
+  } } }
+}

@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "payroll": {
+      "permissions": {
+        "view": "View payroll runs",
+        "prepare": "Prepare payroll runs",
+        "exchange": "Exchange packages and results with the processor",
+        "publish": "Publish pay statements",
+        "approve": "Approve payroll runs",
+        "waive": "Waive payroll findings",
+        "reopen": "Reopen payroll runs",
+        "configure": "Configure payroll",
+        "switch_engine": "Switch the payroll processor to a pack engine"
+      },
+      "nav": {
+        "my_statements": "My statements",
+        "my_statements_description": "Your pay statements, by year and kind.",
+        "my_statement": "Statement",
+        "runs": "Payroll",
+        "runs_description": "Runs by legal entity and period, with their findings and deadlines.",
+        "run": "Run",
+        "run_person": "Person in the run",
+        "late_inputs": "Late inputs",
+        "questions": "Statement questions",
+        "settings": "Payroll settings",
+        "settings_description": "Processors, input mapping, review thresholds and acknowledgement."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show payroll here as soon as it is ready."
+      }
+    }
+  }
+}

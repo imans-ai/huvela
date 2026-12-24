@@ -1,0 +1,43 @@
+# Postgres for the second of the two development paths.
+#
+# The first needs nothing: with NUXT_DATABASE_URL empty the Host runs PGlite
+# under .data/huvela/, so `git clone && pnpm install && pnpm dev` works with no
+# service at all. Bring this up when you want the driver a deployment actually
+# uses, or a database you can open with psql.
+#
+#   docker compose up -d
+#   export NUXT_DATABASE_URL='postgres://huvela:huvela@127.0.0.1:5437/huvela'
+#   pnpm dev
+#
+# The published port is a variable because 5432-5435 are frequently already
+# taken; the credentials are development credentials for a
+# container that only listens on the loopback interface, and a deployment is
+# expected to supply its own through NUXT_DATABASE_URL.
+#
+# The image is deliberately an older major than PGlite's (16 against 17): the
+# two supported drivers are not the same Postgres, and pinning the lower one
+# here makes a difference visible instead of discovering it in somebody's
+# install.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: huvela-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${HUVELA_POSTGRES_USER:-huvela}
+      POSTGRES_PASSWORD: ${HUVELA_POSTGRES_PASSWORD:-huvela}
+      POSTGRES_DB: ${HUVELA_POSTGRES_DB:-huvela}
+    ports:
+      # Host port only. Set HUVELA_POSTGRES_PORT if 5437 is taken on your machine.
+      - '127.0.0.1:${HUVELA_POSTGRES_PORT:-5437}:5432'
+    volumes:
+      - huvela-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${HUVELA_POSTGRES_USER:-huvela} -d ${HUVELA_POSTGRES_DB:-huvela}']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  huvela-postgres-data:

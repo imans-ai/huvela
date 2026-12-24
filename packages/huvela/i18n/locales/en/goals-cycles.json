@@ -1,0 +1,91 @@
+{
+  "huvela": {
+    "goals": {
+      "cycles": {
+        "new": "New cycle",
+        "edit": "Edit cycle",
+        "goals_link": "See the goals",
+        "period": "{from} to {to}",
+        "days": "{count} day | {count} days",
+        "yes": "Yes",
+        "no": "No",
+        "phase_line": "Phases",
+        "phase_line_help": "Dates are read in the cycle's time zone ({zone}).",
+        "empty": {
+          "title": "No goal cycles yet",
+          "description": "A Goals Steward creates a cycle with its dates; plans and goals are drafted inside it."
+        },
+        "form": {
+          "create_title": "New goal cycle",
+          "edit_title": "Edit goal cycle",
+          "intro": "A cycle sets when goals are planned, when the plan locks and when closing opens. Nothing rolls up from a child cycle to its parent.",
+          "create": "Create",
+          "save": "Save",
+          "settings": "Settings",
+          "no_parent": "No parent cycle"
+        },
+        "fields": {
+          "name": "Name",
+          "code": "Code",
+          "code_help": "Lower-case letters, digits, hyphens and underscores; unique in the Organization.",
+          "period": "Period",
+          "phase": "Phase today",
+          "starts_on": "Starts on",
+          "ends_on": "Ends on",
+          "plan_lock_on": "Plan lock",
+          "plan_lock_on_help": "Until this date goals are edited freely; after it a change is a revision.",
+          "closing_opens_on": "Closing opens",
+          "closing_opens_on_help": "From this date goals are closed and assessed.",
+          "parent": "Parent cycle",
+          "parent_help": "Optional. The parent must contain this cycle's dates.",
+          "scope": "Who it covers",
+          "scope_help": "Who may own goals in this cycle.",
+          "scope_unit": "Unit",
+          "scope_legal_entity": "Legal Entity",
+          "time_zone": "Time zone",
+          "time_zone_help": "The cycle's dates and phases are read in this time zone.",
+          "approval": "Plan approval",
+          "approval_help": "With approval, a goal becomes active only once its plan is approved.",
+          "update_cadence": "Update cadence",
+          "grace_days": "Grace period",
+          "grace_days_help": "Days after each update slot before an update counts as late (0 to 30).",
+          "person_goal_visibility": "Who sees personal goals by default",
+          "person_goal_visibility_help": "The owner may widen it for their own goal; anyone who edits a goal may narrow it.",
+          "goal_weights": "Goal weights",
+          "goal_weights_help": "Each goal of a plan carries a weight."
+        },
+        "scopes": {
+          "organization": "The whole Organization",
+          "org_unit": "One unit and its subunits",
+          "legal_entity": "One Legal Entity"
+        },
+        "phases": {
+          "planning": "Planning",
+          "execution": "Execution",
+          "closing": "Closing",
+          "closed": "Closed"
+        },
+        "milestones": {
+          "starts": "Starts",
+          "plan_lock": "Plan lock",
+          "closing_opens": "Closing opens",
+          "ends": "Ends"
+        },
+        "approval": {
+          "none": "No approval",
+          "on_activation": "On activation",
+          "on_activation_and_change": "On activation and on every change"
+        },
+        "cadence": {
+          "weekly": "Weekly",
+          "biweekly": "Every two weeks",
+          "monthly": "Monthly",
+          "none": "No set cadence"
+        }
+      },
+      "profiles": {
+        "steward": "Goals Steward"
+      }
+    }
+  }
+}

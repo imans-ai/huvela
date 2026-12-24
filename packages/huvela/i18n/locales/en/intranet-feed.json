@@ -1,0 +1,36 @@
+{
+  "huvela": {
+    "intranet": {
+      "feed": {
+        "description": "Official announcements and the news of your Spaces, newest first.",
+        "tabs": {
+          "all": "News",
+          "official": "Official",
+          "spaces": "My Spaces"
+        },
+        "all_spaces": "All Spaces",
+        "space_filter": "Space",
+        "new_announcement": "New announcement",
+        "pins": "Pinned",
+        "latest": "Latest",
+        "more": "Show more",
+        "nothing_else": "Nothing else for now.",
+        "empty": {
+          "title": "Nothing here yet",
+          "description": "Announcements addressed to you appear here when they are published."
+        },
+        "badges": {
+          "pinned": "Pinned",
+          "important": "Important",
+          "archived": "Expired"
+        },
+        "home": {
+          "important": "Important",
+          "latest_official": "Latest official",
+          "open": "Open",
+          "none": "No official announcements yet."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "huvela": { "payroll": {
+    "result_sheet": {
+      "title": "Payroll result lines",
+      "import_help": "Use the Payroll result lines template in Imports. Choose Changes and use the dispatched package ID.",
+      "open_imports": "Open Imports",
+      "package_id": "Package ID",
+      "row_number": "Row number",
+      "legal_entity_id": "Legal Entity ID",
+      "registration_number": "Registration Number",
+      "processor_code": "Processor Code",
+      "quantity": "Quantity",
+      "unit": "Unit",
+      "amount": "Amount",
+      "currency": "Currency",
+      "from": "Segment start",
+      "to": "Segment end",
+      "origin_period": "Period of origin",
+      "gross": "Gross control total",
+      "deductions": "Deductions control total",
+      "net": "Net control total",
+      "sent": "Sent to processor",
+      "returned": "Returned by processor",
+      "line_comparison": "Line comparison",
+      "non_authoritative": "Comparison of submitted inputs and imported lines. The processor’s documents are authoritative.",
+      "deduction_without_authorisation": "No authorisation was found in the frozen inputs. Request a replacement result.",
+      "control_totals": "The imported control totals do not agree with the returned lines. Request a replacement result."
+    },
+    "errors": {
+      "result_package": "Use the ID of the currently dispatched package. All rows must answer the same package.",
+      "result_values": "Check the quantities, amounts, currencies and dates in the return.",
+      "result_entity": "The Legal Entity does not match the dispatched package.",
+      "result_registration": "The Registration Number does not identify exactly one relationship in the dispatched package.",
+      "result_code_mapping": "Map the Processor Code in payroll settings, then validate the import again.",
+      "result_replacement_required": "This difference requires a replacement result from the processor."
+    }
+  } }
+}

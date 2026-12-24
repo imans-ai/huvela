@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "pay": {
+      "tax": {
+        "privacy": {
+          "tax": "Perfiles tributarios y declaraciones de pago de una relación laboral"
+        },
+        "ports": {
+          "records": "Registros tributarios y del empleador del país"
+        },
+        "errors": {
+          "declaration_kind": "El paquete del país no describe esta declaración.",
+          "declared_in_future": "La fecha de la declaración no puede ser posterior a hoy.",
+          "records_only": "Este país no tipifica estos datos: nada que indicar.",
+          "required": "Campo obligatorio.",
+          "boolean": "Elija sí o no.",
+          "code": "Elija uno de los códigos.",
+          "digits": "Indique solo dígitos, en la cantidad exigida.",
+          "decimal": "Indique un número dentro de los límites.",
+          "year": "Indique el año con 4 dígitos.",
+          "text": "Texto vacío o demasiado largo."
+        }
+      }
+    }
+  }
+}

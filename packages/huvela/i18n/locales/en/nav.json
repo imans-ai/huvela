@@ -1,0 +1,105 @@
+{
+  "huvela": {
+    "nav": {
+      "sections": {
+        "me": "For me",
+        "team": "My team",
+        "people": "People",
+        "administration": "Personnel administration",
+        "compensation": "Compensation and benefits",
+        "talent": "Talent and culture",
+        "insights": "Insights",
+        "settings": "Settings",
+        "governance": "Governance"
+      },
+      "items": {
+        "home": "Home",
+        "me": "My overview",
+        "team": "Team overview",
+        "settings": "Settings overview"
+      },
+      "groups": {
+        "personal": "My information and documents",
+        "time_attendance": "Time and attendance",
+        "development": "Career and development",
+        "workplace": "Workplace and support",
+        "time_tools": "Time tracking tools",
+        "organization": "Organization and structure",
+        "access_workflows": "Access and workflows",
+        "documents": "Documents and policies"
+      },
+      "permissions": {
+        "self_use": "Use self-service (For me)",
+        "team_use": "Use the manager view (My team)"
+      },
+      "home": {
+        "empty": {
+          "title": "Nothing on your Home yet",
+          "description": "Cards appear here as the areas of Huvela are set up for you."
+        },
+        "welcome": {
+          "title": "Welcome: {name}",
+          "greeting": "Hello, {name}. Your Home gathers what waits for you and the places you use most.",
+          "greeting_anonymous": "Your Home gathers what waits for you and the places you use most.",
+          "demo_notice": "This is a demonstration Organization. Every person, company and number in it is fictional, and nothing is ever sent to a government system.",
+          "open_me": "Open For me",
+          "open_team": "Open My team"
+        },
+        "more": "More"
+      },
+      "me": {
+        "nothing": {
+          "title": "Nothing for you here yet",
+          "description": "Your data, time, time off, payslips, documents and requests appear here as they are set up for you."
+        }
+      },
+      "team": {
+        "nothing": {
+          "title": "No team pages for you yet",
+          "description": "This section is for managers. You can open it, but it shows something only for people who manage a team, and only once team pages are set up."
+        }
+      },
+      "states": {
+        "nothing_for_you": {
+          "title": "Nothing here for you",
+          "description": "You can open this section, but none of its pages applies to you yet."
+        },
+        "no_access": {
+          "title": "You do not have access to this",
+          "description": "Ask an administrator of your company if you need to see it."
+        },
+        "unreachable": "Huvela could not be reached. Check your connection and try again."
+      },
+      "landing": {
+        "coming_soon": "Coming soon"
+      },
+      "search": {
+        "page": "Search",
+        "title": "Search Huvela",
+        "description": "Look for people, articles, policies and pages. Each result shows only what you are allowed to see.",
+        "placeholder": "Search",
+        "label": "Search Huvela",
+        "submit": "Search",
+        "hint": "Type at least two letters to search. Each part of Huvela answers for itself and shows only what you may see.",
+        "empty": {
+          "title": "Nothing found",
+          "description": "Check the spelling or try another word. Accents and capital letters do not matter."
+        },
+        "groups": "No results | Results from 1 source | Results from {count} sources",
+        "unavailable": {
+          "title": "Some results are missing",
+          "description": "These could not be searched just now: {sources}. Try again in a moment."
+        },
+        "all_results": "All results",
+        "more_results": "More results"
+      },
+      "for_you": {
+        "title": "For you now",
+        "description": "Waiting for you | 1 thing needs you now | {count} things need you now",
+        "nothing": "Nothing needs you right now.",
+        "due": "Due: {date}",
+        "incomplete": "Some items could not be loaded just now, so this list may be incomplete."
+      }
+    }
+  }
+}

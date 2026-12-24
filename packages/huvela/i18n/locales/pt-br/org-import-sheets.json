@@ -1,0 +1,90 @@
+{
+  "huvela": {
+    "org": {
+      "import_sheets": {
+        "legal_entities": {
+          "label": "Empresas",
+          "columns": {
+            "country": "País",
+            "tax_id": "Identificador fiscal",
+            "tax_id_kind": "Tipo de identificador fiscal",
+            "legal_name": "Razão social",
+            "trade_name": "Nome fantasia",
+            "currency": "Moeda",
+            "time_zone": "Fuso horário"
+          }
+        },
+        "establishments": {
+          "label": "Estabelecimentos",
+          "columns": {
+            "legal_entity_country": "País da empresa",
+            "legal_entity_tax_id": "Identificador fiscal da empresa",
+            "registration_number": "Número de inscrição",
+            "registration_kind": "Tipo de inscrição",
+            "name": "Nome",
+            "head_office": "Matriz",
+            "street": "Logradouro",
+            "street_number": "Número",
+            "complement": "Complemento",
+            "district": "Bairro",
+            "city": "Cidade",
+            "postal_code": "CEP",
+            "subdivision": "UF",
+            "municipality_code": "Código do município",
+            "time_zone": "Fuso horário",
+            "opened_on": "Aberto em"
+          }
+        },
+        "cost_centres": {
+          "label": "Centros de custo",
+          "columns": {
+            "code": "Código",
+            "name": "Nome",
+            "parent_code": "Código do centro superior",
+            "legal_entity_country": "País da empresa",
+            "legal_entity_tax_id": "Identificador fiscal da empresa",
+            "valid_from": "Válido desde",
+            "valid_until": "Válido até"
+          }
+        },
+        "units": {
+          "label": "Unidades",
+          "columns": {
+            "path": "Caminho (Empresa / Área / Equipe)",
+            "type_code": "Tipo de unidade",
+            "default_cost_centre_code": "Código do centro de custo padrão",
+            "legal_entity_country": "País da empresa",
+            "legal_entity_tax_id": "Identificador fiscal da empresa",
+            "opened_on": "Aberta em"
+          }
+        },
+        "jobs": {
+          "label": "Cargos",
+          "columns": {
+            "code": "Código",
+            "title": "Título",
+            "description": "Descrição",
+            "usable_as_function": "Pode ser usado como função",
+            "legal_entity_country": "País da empresa",
+            "legal_entity_tax_id": "Identificador fiscal da empresa",
+            "valid_from": "Válido desde"
+          }
+        },
+        "issues": {
+          "legal_entity_incomplete": "Informe o país e o identificador fiscal da empresa, ou nenhum dos dois.",
+          "legal_entity_unknown": "Nenhuma empresa com este país e identificador fiscal existe ou está nesta importação.",
+          "parent_unknown": "O registro superior não existe e não está neste arquivo.",
+          "parent_later_in_file": "O registro superior aparece depois no arquivo. Liste os superiores antes dos registros abaixo deles.",
+          "cost_centre_unknown": "Nenhum centro de custo tem este código, aqui ou nesta importação.",
+          "path_empty": "Escreva o caminho da unidade: os nomes desde a unidade do topo, separados por \"/\".",
+          "path_segment_too_long": "Cada nome do caminho tem no máximo {max} caracteres.",
+          "unit_type_unknown": "Este tipo de unidade não está na lista de tipos de unidade.",
+          "country": "Use o código do país com duas letras (BR, PT).",
+          "currency": "Use o código da moeda com três letras (BRL, EUR).",
+          "time_zone": "Fuso horário não reconhecido. Use um nome como America/Sao_Paulo.",
+          "address_incomplete": "Um endereço precisa ao menos do logradouro e da cidade."
+        }
+      }
+    }
+  }
+}

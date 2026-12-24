@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "datasets": {
+            "marital_status": "Estados civis (categorias do censo da ONU)"
+          },
+          "notes": {
+            "records_only": "Somente registro: os documentos são guardados como digitados e nada é verificado contra as regras do país."
+          },
+          "marital_status": {
+            "single": "Solteiro(a)",
+            "married": "Casado(a)",
+            "civil_partnership": "União estável",
+            "separated": "Separado(a) judicialmente",
+            "divorced": "Divorciado(a)",
+            "widowed": "Viúvo(a)"
+          },
+          "relations": {
+            "spouse_or_partner": "Cônjuge ou companheiro(a)",
+            "child": "Filho(a)",
+            "parent": "Pai ou mãe",
+            "other": "Outro"
+          },
+          "schemes": {
+            "tax_id": "Número de identificação fiscal",
+            "national_id": "Documento nacional de identidade",
+            "social_security": "Número da previdência social",
+            "passport": "Passaporte",
+            "residence_permit": "Autorização de residência",
+            "driving_licence": "Carteira de motorista",
+            "other": "Outro documento"
+          }
+        }
+      }
+    }
+  }
+}

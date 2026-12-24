@@ -1,0 +1,141 @@
+{
+  "huvela": {
+    "custom_fields": {
+      "nav": {
+        "custom_fields": "Custom fields",
+        "custom_fields_description": "Attributes your organization adds to people, employment relationships and other records, each with a type and a data class."
+      },
+      "permissions": {
+        "view": "View custom fields",
+        "manage": "Manage custom fields"
+      },
+      "privacy": {
+        "value": "Keep the attributes the organization chose to record about a person or their employment relationship."
+      },
+      "entities": {
+        "relationship": "Employment relationship"
+      },
+      "errors": {
+        "unknown_entity": "Custom fields cannot be added to this kind of record.",
+        "unknown_field": "This field does not exist.",
+        "invalid_key": "Use lowercase letters, digits and underscores, starting with a letter.",
+        "label_required": "Write the name in at least one language.",
+        "label_locale": "A label needs a language code, such as en.",
+        "label_length": "A name has at most 200 characters.",
+        "options_required": "Add at least one active option.",
+        "options_not_allowed": "Only option fields have options.",
+        "invalid_option_code": "An option code uses lowercase letters, digits, hyphens or underscores.",
+        "duplicate_option": "Two options share a code.",
+        "too_many_options": "A field has at most 200 options.",
+        "option_removed": "An option cannot be removed, because values may carry it. Retire it instead.",
+        "catalog_kind_required": "Choose the catalog the field refers to.",
+        "catalog_kind_not_allowed": "Only a catalog reference has a catalog.",
+        "key_taken": "This kind of record already has a field with the key {key}.",
+        "field_archived": "The field {field} is archived and takes no new values.",
+        "not_effective_dated": "The field {field} has one value, not one per date.",
+        "reason_required": "Say why the recorded value was wrong.",
+        "value_text": "Write at most 2000 characters.",
+        "value_number": "Enter a number, such as 12.5.",
+        "value_date": "Enter a date.",
+        "value_boolean": "Choose yes or no.",
+        "value_option": "Choose from the options offered.",
+        "value_person": "Choose a person of your organization.",
+        "value_catalog": "Choose an item the catalog offers for this record.",
+        "filter_value_required": "Give a value to filter by."
+      },
+      "types": {
+        "text": "Text",
+        "number": "Number",
+        "date": "Date",
+        "boolean": "Yes or no",
+        "option": "One option",
+        "multi_option": "Several options",
+        "person": "Person",
+        "catalog": "Catalog item"
+      },
+      "list": {
+        "intro": "Each field has a type and a data class, so its values follow the same access rules as any other data. Fields are archived, never deleted.",
+        "example": "Shown as an example until the area that owns this kind of record is installed.",
+        "new": "Add field",
+        "new_named": "Add a field to {name}",
+        "no_fields": "No custom fields yet.",
+        "archived": "Archived",
+        "code": "Code: {key}",
+        "dating": "Values",
+        "dated": "One per date",
+        "undated": "One value",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "archive": "Archive",
+        "archive_named": "Archive {name}",
+        "empty": {
+          "title": "No records can take custom fields yet",
+          "description": "Kinds of record appear here as the areas that own them are installed."
+        }
+      },
+      "fields": {
+        "label": "Field",
+        "labels": "Name",
+        "key": "Key",
+        "type": "Type",
+        "data_class": "Data class",
+        "effective_dated": "Values change over time",
+        "catalog_kind": "Catalog",
+        "options": "Options"
+      },
+      "form": {
+        "create_title": "Add a field",
+        "edit_title": "Edit field",
+        "save": "Save",
+        "intro": "The key, type, data class and dating are chosen once, because values are kept by them.",
+        "labels_help": "Write the name in each language people use; one is enough.",
+        "key_help": "A short key that never changes, such as shirt_size.",
+        "data_class_help": "Who may see the values follows from it, as for any other data.",
+        "effective_dated_help": "Each value holds from a date, and its history is kept.",
+        "options_help": "Retire an option to stop offering it; values that carry it keep it.",
+        "option_code": "Code",
+        "option_label": "Name",
+        "option_active": "Offered",
+        "add_option": "Add option"
+      },
+      "locales": {
+        "pt_br": "Name in Portuguese",
+        "en": "Name in English",
+        "es": "Name in Spanish"
+      },
+      "archive": {
+        "title": "Archive {name}?",
+        "description": "It takes no new values. The values it has are kept and stay visible.",
+        "confirm": "Archive",
+        "done": "{name} was archived."
+      },
+      "values": {
+        "yes": "Yes",
+        "no": "No",
+        "hidden": "You cannot see this value",
+        "empty": "Not filled in",
+        "since": "Since {date}"
+      },
+      "panel": {
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "empty": {
+          "title": "No custom fields",
+          "description": "Your organization has not added fields to this kind of record."
+        }
+      },
+      "value_form": {
+        "title": "Edit: {field}",
+        "save": "Save",
+        "intro": "Leave it empty to clear the value. The previous value is kept in the history.",
+        "intro_dated": "The value holds from the date you give until the next change.",
+        "person_help": "The person's identifier in Huvela.",
+        "from": "Holds from",
+        "from_help": "Leave empty for today.",
+        "correction": "Correct what was recorded",
+        "correction_help": "Replaces the value recorded from this date instead of recording a change.",
+        "reason": "Reason"
+      }
+    }
+  }
+}

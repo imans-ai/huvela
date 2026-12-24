@@ -1,0 +1,45 @@
+{
+  "huvela": {
+    "pay": {
+      "classificationWorklist": {
+        "proposed": "Proposed classifications",
+        "approved": "Approved changes",
+        "submitted": "Submitted for approval",
+        "draft": "Not submitted",
+        "inactive": "Inactive in this version",
+        "effective": "Effective from {date}",
+        "previous": "Previous approved version effective from {date}",
+        "inbox": "Open Inbox",
+        "none": "No classifications in this group.",
+        "empty": "No classifications to review",
+        "emptyDescription": "Proposed classifications and approved replacements for your Legal Entities appear here."
+      },
+      "permissions": {
+        "view": "View pay facts",
+        "manage": "Manage pay facts",
+        "classify": "Approve Pay Element classifications",
+        "decide_account": "Decide payment account changes",
+        "decide_floor_exception": "Decide pay floor exceptions",
+        "configure": "Configure pay"
+      },
+      "nav": {
+        "my_pay": "My pay",
+        "my_pay_description": "Your base pay, payment account and pay declarations.",
+        "pay": "Pay",
+        "recurring": "Recurring elements",
+        "authorisations": "Deduction authorisations",
+        "oppositions": "Oppositions",
+        "classifications": "Classifications",
+        "accounts": "Payment accounts",
+        "adjustments": "Collective adjustments",
+        "adjustment": "Collective adjustment",
+        "settings": "Pay settings",
+        "settings_description": "Pay schedules, pay elements, employer settings and tax allocations."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show pay facts here as soon as it is ready."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "huvela": { "issuance": {
+    "device_capabilities": { "confirm_receipt": "Confirm items received at the counter" },
+    "kiosk": {
+      "title": "Storeroom kiosk",
+      "description": "Review the items handed to you and confirm everything you received in one step.",
+      "evidence": "Your PIN acknowledges receipt; it is not a signature. Whether it is sufficient evidence for the protective equipment card still needs specialist validation. Ask the clerk for the paper option if needed.",
+      "countdown": "Screen clears in {seconds} s",
+      "finish": "Clear screen",
+      "registration": "Registration number",
+      "pin": "Worker PIN",
+      "confirmPin": "Enter your PIN again to confirm",
+      "open": "Show my items",
+      "empty": "You have no hand-overs waiting for confirmation.",
+      "sitting": "Hand-over {index} · {place}",
+      "notReceived": "I did not receive this item",
+      "account": "What happened?",
+      "higherLevel": "This hand-over includes a statement that cannot be signed with a PIN. Ask the clerk about the paper option.",
+      "confirm": "Confirm my receipt",
+      "receipt": "Receipt recorded",
+      "result": "Items confirmed: {confirmed}. Items sent back for review: {disputed}.",
+      "line": { "awaiting": "Awaiting confirmation", "confirmed": "Confirmed", "disputed": "Under review", "withdrawn": "Withdrawn" }
+    }
+  } }
+}

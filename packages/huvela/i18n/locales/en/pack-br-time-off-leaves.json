@@ -1,0 +1,94 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "leaves": {
+            "issues": {
+              "dataset_unavailable": "The leave rules for {on} are not available in this release.",
+              "benefit_granted_later": "The benefit was granted from {grantedFrom}, after the 16th day ({from}): who pays the days between is to be reviewed.",
+              "return_case_needed": "The benefit ceased on {ceasedOn} before the absence ended: open a Return Case.",
+              "benefit_appeal": "An appeal is pending: the days after the employer's stay provisional.",
+              "denial_outcome_required": "Choose how the days after the denial are treated.",
+              "benefit_pending": "From {from} the benefit is pending: nobody is the payer until it is decided.",
+              "paternity_conditional": "The {days} days depend on the fiscal target in the law: confirm before using them.",
+              "paternity_pay_unverified": "Who pays the paternity pay from 2027 is to be confirmed by a specialist.",
+              "birth_around_law_change": "The birth and its expected date fall on both sides of the change of law: a specialist decides which applies.",
+              "miscarriage_payer_unverified": "Who pays the two weeks after a pregnancy loss is to be confirmed.",
+              "joint_adoption_2026": "Adoption before 2027: check whether it is a joint adoption with a specialist.",
+              "maternity_start_window": "The leave should start between {earliest} and the birth ({birth}).",
+              "birth_date_unknown": "Give the expected or the actual date of the birth.",
+              "hospitalisation_open": "The hospitalisation has no discharge yet: the end of the leave is an estimate.",
+              "hospitalisation_threshold_unverified": "The leave counts from the discharge because the hospitalisation exceeded {days} days; the threshold is to be confirmed.",
+              "employer_not_enrolled": "The legal entity is not enrolled in Empresa Cidadã on the date.",
+              "employer_enrolment_unknown": "The employer's enrolment in Empresa Cidadã is not recorded in Huvela: check it before granting the extension."
+            },
+            "treatment": {
+              "sickness_employer_paid": "Sickness, days paid by the employer",
+              "accident_employer_paid": "Work accident, days paid by the employer",
+              "benefit_pending": "Benefit pending a decision",
+              "benefit_granted": "Benefit granted by social security",
+              "after_cessation": "After the benefit ceased, to be decided",
+              "employer_paid_after_denial": "Paid by the employer after a denial",
+              "unpaid_after_denial": "Unpaid leave after a denial",
+              "unjustified_after_denial": "Unjustified absence after a denial",
+              "hospitalisation": "Hospitalisation after the birth",
+              "maternity": "Maternity leave",
+              "adoption": "Adoption leave",
+              "miscarriage_rest": "Rest after a pregnancy loss",
+              "paternity": "Paternity leave",
+              "maternity_extension": "Empresa Cidadã extension",
+              "paternity_extension": "Empresa Cidadã extension",
+              "agreement_extension": "Extension by agreement or policy"
+            },
+            "datasets": {
+              "parental_durations": "Parental leave durations",
+              "leave_rules": "Leave rules and justified absences",
+              "leave_motives": "Leave motive codes (eSocial Tabela 18)",
+              "leave_motives_incomplete": "Only the Tabela 18 motives of stretches with a motive of their own are here (extensions, adoption, non-criminal abortion); the 2027 paternity variants are not yet.",
+              "parental_durations_incomplete": "The hospitalisation threshold and the extra third for a child with a disability are not confirmed; those points are left for review."
+            },
+            "notes": {
+              "needs_review_points": "Some points answer needs review: the Lei 15.371/2026 transition, the hospitalisation threshold, joint adoption in 2026, the payer while a benefit is pending.",
+              "no_zika_automation": "The Zika extension (Lei 15.156/2025) is not applied automatically."
+            }
+          },
+          "formalities": {
+            "sources": {
+              "certificate": "Resolução CFM 2.381/2024; company policy",
+              "accident_report": "Lei 8.213/1991, art. 22",
+              "benefit": "Lei 8.213/1991, arts. 59 and 60",
+              "parental": "CLT, art. 392",
+              "vacation_notice": "CLT, art. 135",
+              "vacation_payment": "CLT, art. 145",
+              "suspension": "CLT, art. 474",
+              "return_exam": "NR-7",
+              "leave_filing": "eSocial S-2230",
+              "collective": "CLT, art. 139"
+            },
+            "notes": {
+              "filing_deadlines_unverified": "The S-2230 deadlines per motive are not confirmed, so the filing has no due date."
+            }
+          },
+          "reporting": {
+            "deadline_unverified": "Deadline per motive to be confirmed",
+            "notes": {
+              "motives_subset": "Only some motive codes are included.",
+              "deadlines_unverified": "Filing deadlines are not given."
+            }
+          },
+          "protection": {
+            "rules": {
+              "pregnancy": "Until five months after the birth",
+              "work_accident": "Twelve months after the accident benefit ends",
+              "paternity": "From the start of the leave to one month after its end"
+            },
+            "issues": {
+              "accident_without_benefit": "The accident benefit lasted 15 days or less: whether the protection applies is to be reviewed."
+            }
+          }
+        }
+      }
+    }
+  }
+}

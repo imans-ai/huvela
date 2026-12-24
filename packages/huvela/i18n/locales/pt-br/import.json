@@ -1,0 +1,306 @@
+{
+  "huvela": {
+    "import": {
+      "permissions": {
+        "prepare": "Preparar importações (enviar, mapear, validar, pré-visualizar)",
+        "commit": "Confirmar e desfazer importações"
+      },
+      "nav": {
+        "imports": "Importações"
+      },
+      "breadcrumbs": {
+        "run": "Importação"
+      },
+      "privacy": {
+        "staged_rows": "Preparação dos registros que uma organização traz para o Huvela: arquivos de importação enviados e suas linhas preparadas, mantidos por 30 dias após a importação"
+      },
+      "states": {
+        "draft": "Mapeamento",
+        "validating": "Validando",
+        "validated": "Validada",
+        "committing": "Aplicando",
+        "committed": "Confirmada",
+        "failed": "Falhou",
+        "reverted": "Desfeita"
+      },
+      "modes": {
+        "initial_load": "Carga inicial",
+        "initial_load_help": "Antes da implantação: o mesmo arquivo pode criar e atualizar registros.",
+        "changes": "Alterações",
+        "changes_help": "Depois da implantação: o arquivo prepara alterações como rascunhos a decidir."
+      },
+      "actions": {
+        "create": "Criar",
+        "update": "Atualizar",
+        "unchanged": "Sem alteração"
+      },
+      "counts": {
+        "rows": "Linhas",
+        "create": "A criar",
+        "update": "A atualizar",
+        "unchanged": "Sem alteração",
+        "errors": "Com erros",
+        "warnings": "{count} com aviso | {count} com avisos"
+      },
+      "list": {
+        "intro": "Traga para o Huvela os registros que você já tem em planilhas. Cada importação é verificada linha a linha e aplicada de uma só vez, ou não é aplicada.",
+        "new": "Nova importação",
+        "templates": "Modelos",
+        "template_downloaded": "Modelo {name} baixado.",
+        "started": "Início",
+        "files": "Arquivos",
+        "state": "Situação",
+        "rows": "Linhas",
+        "disposal": "Arquivo mantido até",
+        "count_rows": "{count} linha | {count} linhas",
+        "count_create": "{count} nova | {count} novas",
+        "count_update": "{count} alterada | {count} alteradas",
+        "count_errors": "{count} com erro | {count} com erros",
+        "cutover": "data de corte {date}",
+        "disposal_due": "{date}",
+        "disposal_overdue": "Descarte pendente",
+        "disposed_on": "Descartado em {date}",
+        "open": "Abrir",
+        "open_named": "Abrir a importação iniciada em {date}",
+        "empty": {
+          "title": "Nenhuma importação ainda",
+          "description": "Baixe um modelo, preencha e inicie uma importação. Cada linha é verificada antes de qualquer gravação."
+        },
+        "search": "Buscar por nome do arquivo",
+        "filters_title": "Filtrar importações",
+        "clear_filters": "Limpar filtros",
+        "menu": "Ações da importação iniciada em {date}",
+        "mode": "Modo",
+        "sheet": "Planilha"
+      },
+      "start": {
+        "title": "Nova importação",
+        "intro": "Envie um arquivo CSV por planilha. Nada é gravado até você revisar as linhas e confirmar.",
+        "files": "Arquivos",
+        "files_help": "CSV, até 5 MB cada. Arquivos separados por ponto e vírgula, com decimais com vírgula, também são lidos.",
+        "drop": "Solte os arquivos CSV aqui",
+        "drop_help": "ou escolha no seu computador",
+        "mode": "Tipo de importação",
+        "cutover": "Data de corte",
+        "cutover_help": "A data a partir da qual os fatos importados valem. Em geral, o primeiro dia do primeiro período que o Huvela processa.",
+        "submit": "Enviar",
+        "no_files": "Escolha pelo menos um arquivo.",
+        "too_large": "O arquivo {file} tem mais de 5 MB.",
+        "template_title": "Comece pelo modelo",
+        "template_help": "Baixe o modelo da planilha, preencha e envie abaixo. Os cabeçalhos trazem os códigos que ligam cada coluna sozinhos.",
+        "template_sheet": "Planilha",
+        "template_download": "Baixar o modelo"
+      },
+      "run": {
+        "title": "Importação de {date}",
+        "validate": "Validar",
+        "commit": "Confirmar",
+        "revert": "Desfazer",
+        "download_results": "Baixar linhas com problemas",
+        "validation_requested": "Validação iniciada.",
+        "commit_requested": "Confirmação iniciada.",
+        "reverted": "A importação foi desfeita.",
+        "commit_needs_permission": "Esta importação está pronta. Alguém com permissão para confirmar importações pode aplicá-la.",
+        "failure_row": "{file}, linha {line}: {reason}",
+        "disposal": "O arquivo enviado e as linhas preparadas são mantidos até {date}.",
+        "disposed": "O arquivo enviado e as linhas preparadas foram descartados em {date}. As contagens permanecem.",
+        "back": "Voltar às importações",
+        "working": {
+          "validating": "Validando cada linha. Esta página se atualiza sozinha.",
+          "committing": "Aplicando a importação. Esta página se atualiza sozinha."
+        },
+        "failed": {
+          "validation": "A validação não pôde terminar",
+          "commit": "Nada foi aplicado"
+        },
+        "commit_confirm": {
+          "title": "Confirmar esta importação?",
+          "description": "{created} e {changed}, de uma só vez. Se alguma linha falhar, nada é aplicado.",
+          "created": "{count} registro será criado | {count} registros serão criados",
+          "changed": "{count} alterado | {count} alterados"
+        },
+        "revert_confirm": {
+          "title": "Desfazer esta importação?",
+          "description": "O registro criado por ela será removido. Isso é recusado se ele tiver sido alterado depois. | Os {count} registros criados por ela serão removidos. Isso é recusado se algum deles tiver sido alterado depois."
+        },
+        "not_found": {
+          "title": "Importação não encontrada",
+          "description": "Ela pode pertencer a outra organização, ou o link está errado."
+        }
+      },
+      "mapping": {
+        "title": "Colunas",
+        "intro": "Qual planilha cada arquivo alimenta e qual coluna cada cabeçalho preenche. Alterar exige validar de novo.",
+        "sheet": "Planilha",
+        "no_sheet": "Escolha uma planilha",
+        "header": "Cabeçalho no arquivo",
+        "column": "Coluna",
+        "ignored": "Não importada",
+        "column_for": "Coluna do cabeçalho {header}",
+        "caption": "Colunas do arquivo {file}",
+        "file_summary": "{count} linha · {encoding} | {count} linhas · {encoding}",
+        "problems": {
+          "no_sheet": "Escolha a planilha que este arquivo alimenta.",
+          "mode_not_accepted": "Esta planilha não pode ser usada neste tipo de importação.",
+          "required_unmapped": "Coluna obrigatória não mapeada: {column}.",
+          "mapped_twice": "Coluna mapeada duas vezes: {column}.",
+          "unknown_column": "Coluna desconhecida: {column}."
+        },
+        "sheet_help": "Ao escolher a planilha, os cabeçalhos cujo nome corresponde a uma coluna já ficam ligados.",
+        "blocked": "Este arquivo ainda não pode ser validado",
+        "saved": "Mapeamento salvo.",
+        "unsaved": "Alterações não salvas",
+        "discard": "Descartar alterações",
+        "save": "Salvar mapeamento",
+        "save_first": "Salve o mapeamento antes de validar.",
+        "blocked_validate": "Ligue todas as colunas obrigatórias de cada arquivo e salve para validar.",
+        "required_item": "{column} (obrigatória)",
+        "connected": "Ligado",
+        "no_values": "Sem valores no arquivo",
+        "samples_withheld": "Valores visíveis só para quem enviou o arquivo",
+        "headers_caption": "Cabeçalhos do arquivo",
+        "columns_caption": "Colunas da planilha",
+        "required": "Obrigatória",
+        "fed_by": "Do cabeçalho {header}",
+        "missing_here": "Falta: arraste um cabeçalho para cá ou escolha esta coluna na lista de um cabeçalho",
+        "not_connected": "Não ligada",
+        "drag_hint": "Arraste um cabeçalho até uma coluna ou escolha a coluna na lista do cabeçalho."
+      },
+      "preview": {
+        "title": "Linhas",
+        "intro": "O que a confirmação faria com cada linha, e o que há de errado nela.",
+        "sheet": "Planilha",
+        "filter": "Mostrar",
+        "filters": {
+          "all": "Todas as linhas",
+          "issues": "Linhas com problemas",
+          "create": "A criar",
+          "update": "A atualizar",
+          "unchanged": "Sem alteração"
+        },
+        "line": "Linha",
+        "action": "Resultado",
+        "issues": "Problemas",
+        "change": "{from} → {to}",
+        "withheld": "Oculto",
+        "caption": "Linhas preparadas",
+        "previous": "Anterior",
+        "next": "Próxima",
+        "disposed": "As linhas preparadas foram descartadas.",
+        "empty": {
+          "title": "Nenhuma linha para mostrar",
+          "description": "Nenhuma linha desta planilha corresponde ao que está sendo mostrado.",
+          "create": "Nenhuma linha criaria um registro.",
+          "update": "Nenhuma linha alteraria um registro.",
+          "unchanged": "Todas as linhas criam ou alteram algo."
+        },
+        "tabs": {
+          "create": "A criar",
+          "update": "A alterar",
+          "unchanged": "Sem mudança"
+        },
+        "row_label": "Linha {line} · {file}",
+        "before": "Hoje",
+        "after": "Depois da importação",
+        "to_commit": "Continuar para aplicar"
+      },
+      "issues": {
+        "required": "Obrigatório.",
+        "too_long": "Mais de {max} caracteres.",
+        "invalid_integer": "Não é um número inteiro.",
+        "invalid_decimal": "Não é um número.",
+        "invalid_date": "Não é uma data (use 14/11/2026 ou 2026-11-14).",
+        "invalid_boolean": "Não é sim ou não.",
+        "unknown_option": "Não é um dos valores aceitos.",
+        "duplicate_key": "Repete o registro da linha {line}."
+      },
+      "errors": {
+        "no_files": "Escolha pelo menos um arquivo.",
+        "too_many_files": "Envie no máximo {max} arquivos de uma vez.",
+        "file_too_large": "O arquivo {file} é grande demais.",
+        "file_unreadable": "O arquivo {file} não pôde ser lido como CSV.",
+        "too_many_rows": "Uma importação tem no máximo {max} linhas.",
+        "file_missing": "O arquivo enviado não está mais disponível.",
+        "mapping_mismatch": "O mapeamento não corresponde aos arquivos enviados.",
+        "unknown_sheet": "Não existe a planilha {sheet}.",
+        "unknown_column": "Não existe a coluna {column}.",
+        "mapped_twice": "A coluna {column} está mapeada duas vezes.",
+        "not_mappable": "Esta importação não pode mais ser alterada.",
+        "mapping_incomplete": "Antes, ligue cada arquivo a uma planilha e mapeie todas as colunas obrigatórias.",
+        "sheet_cycle": "Estas planilhas dependem umas das outras: {cycle}.",
+        "run_disposed": "O arquivo enviado desta importação foi descartado.",
+        "already_committed": "Esta importação já foi confirmada.",
+        "not_validated": "Valide a importação antes de confirmá-la.",
+        "has_errors": "Ainda há {count} linha com erro. | Ainda há {count} linhas com erros.",
+        "no_rows": "A importação não tem linhas.",
+        "revert_not_committed": "Só uma importação confirmada pode ser desfeita.",
+        "revert_updated_records": "Esta importação alterou registros existentes e por isso não pode ser desfeita. Corrija-os um a um.",
+        "revert_not_revertible": "Os registros desta importação não podem ser removidos automaticamente.",
+        "touched_since_import": "Um registro criado por esta importação foi alterado depois, por isso ela não pode mais ser desfeita.",
+        "plan_changed": "Os dados mudaram depois da validação, e esta linha não faria mais o que a pré-visualização mostrou. Valide de novo.",
+        "row_refused": "Esta linha foi recusada.",
+        "command_failed": "Esta linha não pôde ser aplicada.",
+        "validation_failed": "A validação parou inesperadamente. Tente de novo.",
+        "commit_failed": "A confirmação parou inesperadamente. Nada foi aplicado.",
+        "history_after_cutover": "A data a partir da qual o histórico está completo não pode ser posterior à data de corte ({cutover}).",
+        "history_not_initial_load": "Só uma carga inicial declara a partir de quando o seu histórico está completo."
+      },
+      "demo_sheet": {
+        "label": "Locais de trabalho remotos (demonstração)",
+        "columns": {
+          "name": "Nome",
+          "country": "País",
+          "time_zone": "Fuso horário"
+        },
+        "issues": {
+          "country": "Use o código de país com duas letras, como BR.",
+          "time_zone": "Use um fuso horário como America/Sao_Paulo."
+        }
+      },
+      "steps": {
+        "upload": "Envio",
+        "map": "Mapear",
+        "validate": "Validar",
+        "preview": "Prévia",
+        "commit": "Aplicar"
+      },
+      "upload": {
+        "title": "Arquivos enviados",
+        "intro": "Os arquivos desta importação, como foram enviados. Para importar outro arquivo, comece uma nova importação.",
+        "size": "{size} KB"
+      },
+      "validation": {
+        "title": "Validação",
+        "intro": "As linhas com problemas, com a célula em falta marcada. Linhas com erro não são importadas; corrija o arquivo e envie de novo.",
+        "problems_intro": "Linhas por problema. Escolha um para mostrar só as linhas dele.",
+        "problems": "Linhas por problema",
+        "filtered": "Mostrando linhas com: {problem}",
+        "all_problems": "Mostrando todas as linhas com problemas",
+        "next_error": "Próximo erro",
+        "caption": "Linhas com problemas",
+        "row_issues": "Problemas da linha",
+        "line": "Linha {line}",
+        "clean": "A linha não tem problemas. | As {count} linhas não têm problemas.",
+        "to_preview": "Continuar para a prévia",
+        "empty": {
+          "title": "Nenhuma linha com problemas",
+          "description": "Nenhuma linha tem o problema escolhido."
+        }
+      },
+      "commit": {
+        "title": "Aplicar",
+        "intro": {
+          "draft": "Mapeie e valide a importação primeiro.",
+          "validating": "Valide a importação primeiro.",
+          "validated": "Aplicar grava todas as linhas de uma vez. Se alguma linha falhar, nada é gravado.",
+          "committing": "A importação está sendo aplicada.",
+          "committed": "A importação foi aplicada.",
+          "failed": "Nada foi gravado. Corrija o arquivo ou o mapeamento e valide de novo.",
+          "reverted": "A importação foi aplicada e depois desfeita."
+        },
+        "done": "Aplicada. Criou {count} registro. | Aplicada. Criou {count} registros.",
+        "fix_mapping": "Revisar o mapeamento"
+      }
+    }
+  }
+}

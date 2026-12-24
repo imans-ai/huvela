@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "agenda": {
+          "datasets": {
+            "statutory_calendar": "Statutory calendar of the personnel department"
+          },
+          "families": {
+            "payroll": "Payroll",
+            "esocial": "eSocial",
+            "fgts": "FGTS",
+            "taxes": "Taxes and contributions",
+            "thirteenth": "13th salary (13º salário)",
+            "annual_statements": "Annual statements"
+          },
+          "deadlines": {
+            "salary_payment": {
+              "title": "Pay the salaries of {period}",
+              "rule": "By the 5th business day of the following month; Saturday counts as a business day."
+            },
+            "esocial_periodic": {
+              "title": "Send and close the eSocial periodic events of {period}",
+              "rule": "S-1200, S-1210 and S-1299 by the 15th of the following month, moved to the next business day when it is not one."
+            },
+            "fgts_monthly": {
+              "title": "Pay the FGTS of {period}",
+              "rule": "By the 20th of the following month through FGTS Digital, earlier when it is not a banking day."
+            },
+            "contributions_payment": {
+              "title": "Pay the social security contributions and withheld income tax of {period}",
+              "rule": "By the 20th of the following month (DARF from DCTFWeb), earlier when it is not a banking day."
+            },
+            "dctfweb_filing": {
+              "title": "File the DCTFWeb of {period}",
+              "rule": "By the last business day of the following month."
+            },
+            "efd_reinf_monthly": {
+              "title": "Send the EFD-Reinf of {period}, when it applies",
+              "rule": "Only if the company has withholdings or other facts the EFD-Reinf covers: by the 15th of the following month."
+            },
+            "thirteenth_first_instalment": {
+              "title": "Pay the first instalment of the 13th salary ({period})",
+              "rule": "Between February and 30 November, or with the vacation when asked for in January."
+            },
+            "thirteenth_second_instalment": {
+              "title": "Pay the second instalment of the 13th salary ({period})",
+              "rule": "By 20 December."
+            },
+            "income_statement": {
+              "title": "Give employees their income statement for {period}",
+              "rule": "By the last business day of February, subject to the Federal Revenue's yearly act."
+            }
+          }
+        }
+      }
+    }
+  }
+}

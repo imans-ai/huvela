@@ -1,0 +1,60 @@
+{
+  "huvela": {
+    "performance": {
+      "settings": { "review": "Padrões de avaliações e reuniões 1:1", "reviewDescription": "Prazos e lembretes são definidos para novos ciclos. As regras de avaliadores valem para novas indicações.", "edit": "Editar configurações de desempenho", "save": "Salvar", "reminder": "Modelo de lembretes", "standard": "Padrão", "light": "Reduzido", "off": "Desativado", "cutoffDays": "Dias entre o prazo e o encerramento", "acknowledgementDays": "Prazo para registrar ciência (dias)", "contestDays": "Prazo para contestação (dias)", "raterLimit": "Formulários abertos por avaliador", "crossEntityRaters": "Permitir avaliadores de outras empresas", "withWarning": "Permitido com aviso", "disabled": "Não permitido", "cadence": "Frequência padrão de reuniões 1:1", "frameworks": "Estruturas de feedback", "agenda": "Modelos de pauta para reuniões 1:1", "noAgendas": "Ainda não há modelos de pauta", "actionKinds": "Tipos de ação de desenvolvimento", "agendaTitle": "Nome do modelo", "topic": "Tópico {number}", "topicCount": "{count} tópico | {count} tópicos", "addTopic": "Adicionar tópico", "removeTopic": "Remover tópico {number}", "addAgenda": "Adicionar modelo de pauta", "removeAgenda": "Remover modelo", "noTemplate": "Começar com uma pauta vazia" },
+      "analytics": {
+        "label": "Distribuições de desempenho",
+        "rule": "Faixas finais divulgadas, participação e contagens de feedback seguem os grupos autorizados de Desempenho e o mínimo de cinco pessoas.",
+        "scope": "As distribuições de desempenho só estão disponíveis por organização, entidade legal ou unidade."
+      },
+      "permissions": {
+        "view": "Ver ciclos de avaliação, avaliações e seu andamento",
+        "manage": "Lançar e conduzir ciclos de avaliação",
+        "calibrate": "Conduzir a calibração",
+        "moderate": "Moderar feedbacks",
+        "contest_decide": "Decidir sobre avaliações contestadas",
+        "export": "Exportar resultados de avaliação",
+        "results_read": "Ler resultados de avaliação liberados",
+        "configure": "Configurar modelos, escalas e padrões de avaliação",
+        "results_amend": "Corrigir um resultado de avaliação liberado"
+      },
+      "nav": {
+        "my_performance": "Desempenho",
+        "my_performance_description": "Formulários a preencher, minhas avaliações com a etapa, resultados e histórico.",
+        "my_growth": "Desenvolvimento",
+        "my_growth_description": "Feedbacks, 1:1s e meu Plano de Desenvolvimento.",
+        "team_performance": "Desempenho da equipe",
+        "team_performance_description": "Avaliações que conduzo, conclusões a escrever e resultados a liberar.",
+        "team_growth": "Desenvolvimento da equipe",
+        "team_growth_description": "1:1s com meus liderados, seus Planos de Desenvolvimento e pedidos de feedback.",
+        "group": "Desempenho",
+        "overview": "Visão geral do desempenho",
+        "overview_description": "Ciclos em andamento e o que pede atenção.",
+        "cycles": "Ciclos de avaliação",
+        "cycles_description": "Ciclos e programas, e o assistente de lançamento.",
+        "calibration": "Calibração",
+        "calibration_description": "Sessões de calibração e seus quadros.",
+        "talent": "Matriz de talentos",
+        "talent_description": "Posicionamentos por ciclo e unidade.",
+        "templates": "Modelos de avaliação",
+        "templates_description": "Modelos, escalas de avaliação e a definição da matriz de talentos.",
+        "settings": "Desempenho",
+        "settings_description": "Padrões de avaliação, modelos de feedback e a cadência dos 1:1s."
+      },
+      "breadcrumbs": {
+        "form": "Formulário de avaliação",
+        "review": "Avaliação",
+        "series": "Série de 1:1",
+        "plan": "Plano de Desenvolvimento",
+        "calibration_session": "Sessão de calibração",
+        "new_cycle": "Novo ciclo de avaliação",
+        "cycle": "Ciclo de avaliação",
+        "template": "Modelo de avaliação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Avaliações e desenvolvimento aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

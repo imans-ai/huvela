@@ -1,0 +1,53 @@
+{
+  "huvela": {
+    "time_off": {
+      "settings": {
+        "createType": "Añadir tipo de ausencia", "typeName": "Nombre", "typeCode": "Código interno",
+        "reachTitle": "Comunicación tardía de ausencias", "reachSummary": "Trabajadores: {workerDays} días naturales. Responsables: {managerDays} días laborables.", "workerDays": "Aviso del trabajador (días naturales)", "managerDays": "Aviso del responsable (días laborables)", "reachHelp": "Los casos anteriores van a RR. HH. Estos límites nunca permiten comunicar ausencias en períodos cerrados.",
+        "inactiveType": "Inactivo", "policyAudience": "A quién se aplica la política", "policyAudienceHelp": "Deja un campo vacío para permitir todos sus valores.",
+        "absenceCategory": "Categoría de ausencia", "absenceUnit": "Unidad de cómputo", "requestMode": "Cómo se comunica", "evidence": "Justificante", "documentTypeCode": "Código del tipo de documento", "deliveryDays": "Días para aportar justificante", "protected": "Ausencia protegida", "active": "Activo", "payEffect": "Tratamiento salarial", "paidFraction": "Fracción pagada (0–1)", "countsAsService": "Cuenta como tiempo de servicio",
+        "vacation": "Vacaciones", "sickness": "Enfermedad", "work_accident": "Accidente de trabajo", "parental": "Permiso parental", "bereavement": "Duelo", "family_care": "Cuidados familiares", "civic_duty": "Deber cívico", "study": "Estudios", "unpaid": "Permiso sin sueldo", "unjustified": "Ausencia injustificada", "disciplinary_suspension": "Suspensión disciplinaria", "contract_suspension": "Suspensión contractual", "compensatory": "Descanso compensatorio", "other": "Otra", "calendar_days": "Días naturales", "working_days": "Días laborables", "hours": "Horas", "approval": "Solicitar aprobación", "notification": "Enviar aviso", "hr_only": "Solo RR. HH.", "none": "Ninguno", "optional": "Opcional", "required": "Obligatorio", "paid": "Pagado", "unpaidPay": "Sin pago", "fraction": "Parcialmente pagado",
+        "method": "Método de devengo", "front_loaded": "Conceder al inicio", "periodic": "Devengo periódico", "per_hours_worked": "Devengo por hora trabajada", "manual": "Manual", "ratePerHour": "Derecho adquirido por hora trabajada", "frequency": "Frecuencia de devengo", "monthly": "Mensual", "quarterly": "Trimestral", "pausingCategories": "Ausencias que interrumpen el devengo", "cycleAnchor": "Inicio del ciclo", "calendar_date": "Fecha fija", "hire_anniversary": "Aniversario de contratación", "cycleMonth": "Mes (1–12)", "cycleDay": "Día (1–28)", "prorate": "Prorratear ciclos parciales", "roundingMode": "Modo de redondeo", "roundingStep": "Incremento de redondeo", "nearest": "Al más cercano", "up": "Hacia arriba", "down": "Hacia abajo", "negativeLimit": "Saldo negativo permitido", "seniorityTiers": "Tramos de antigüedad", "afterYears": "Tras años de servicio", "tierExtra": "Derecho adicional", "removeTier": "Quitar tramo", "addTier": "Añadir tramo", "carryOver": "Trasladar el saldo sin usar", "carryCap": "Límite de traslado (vacío: sin límite)", "carryExpiry": "Vence tras meses (vacío: nunca)",
+        "alertPolicies": "Antelación de alertas de vacaciones", "addAlert": "Definir antelación", "defaultAlert": "Valor predeterminado: 90 días antes del plazo de aviso", "alertDays": "{days} días antes del plazo de aviso",
+        "editType": "Editar tipo de ausencia", "editPolicy": "Publicar versión de la política", "effectiveFrom": "Vigente desde", "confirmDate": "¿Aplicar estos cambios desde el {date}?", "managerVisibility": "Visibilidad para responsables", "partialDays": "Permitir días parciales", "openEnd": "Permitir fecha final desconocida", "policyName": "Nombre de la política", "policyState": "Estado", "draft": "Borrador", "active": "Activa", "retired": "Retirada", "quantity": "Cantidad del derecho", "waitingDays": "Período de espera (días)", "note": "Nota de la versión",
+        "types": "Tipos de ausencia", "entity": "Entidad Legal", "category": "Los responsables ven la categoría", "dates_only": "Los responsables solo ven las fechas",
+        "policies": "Políticas de derechos", "noPolicies": "No hay políticas de derechos", "simulate": "Simular",
+        "result": "Relaciones encontradas: {count} · Fecha de consulta: {date}", "projection": "Previsto: {planned} · Total del ciclo: {total} · Horas desconocidas: {unknown}",
+        "blackouts": "Períodos bloqueados", "addBlackout": "Añadir bloqueo", "noBlackouts": "No hay períodos bloqueados", "edit": "Editar"
+      },
+      "permissions": {
+        "view": "Ver vacaciones y ausencias",
+        "manage": "Registrar y gestionar ausencias",
+        "program": "Programar vacaciones",
+        "export": "Exportar datos de vacaciones y ausencias",
+        "override": "Continuar pese a una excepción legal",
+        "backdate": "Cambiar ausencias en períodos cerrados",
+        "balances_adjust": "Ajustar saldos",
+        "configure": "Configurar vacaciones y ausencias",
+        "certificates_review": "Revisar certificados médicos"
+      },
+      "nav": {
+        "my_time_off": "Mis vacaciones y ausencias",
+        "my_time_off_description": "Tus saldos, próximas ausencias y solicitudes.",
+        "team_time_off": "Vacaciones y ausencias del equipo",
+        "team_time_off_description": "Quién está ausente, aprobaciones pendientes y vacaciones en riesgo.",
+        "time_off": "Vacaciones y ausencias",
+        "time_off_description": "Ausencias, licencias, certificados y saldos.",
+        "vacation": "Vacaciones",
+        "vacation_description": "Programación de vacaciones y vacaciones en riesgo.",
+        "settings": "Vacaciones y ausencias",
+        "settings_description": "Tipos de ausencia, políticas, períodos bloqueados y visibilidad.",
+        "request": "Solicitud",
+        "absences": "Ausencias",
+        "absence": "Ausencia",
+        "leaves": "Licencias",
+        "certificates": "Certificados",
+        "balances": "Saldos"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. Las vacaciones y ausencias aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

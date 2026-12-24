@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "obligations": {
+          "datasets": {
+            "layout": "eSocial event layout",
+            "definitions": "Statutory obligations of the employer: eSocial events, FGTS, taxes and annual statements"
+          },
+          "notes": {
+            "fact_notices_only": "Huvela prepares fact notices for the filer. It does not transmit events to eSocial.",
+            "layout_incomplete": "Specialist review of the layout and predecessor rules is pending.",
+            "definitions_validation": "The deadlines follow the research of the eSocial and obligations documents and are marked as not confirmed until a specialist validates them."
+          },
+          "filing_families": {
+            "tables": "Table events (eventos de tabela)",
+            "non_periodic": "Non-periodic events (eventos não periódicos)",
+            "sst": "Occupational health and safety events (eventos de SST)",
+            "periodic": "Periodic events (eventos periódicos)"
+          },
+          "counterparties": {
+            "esocial": "eSocial",
+            "fgts": "FGTS (Caixa)",
+            "receita_federal": "Federal Revenue (Receita Federal)",
+            "worker": "The worker"
+          },
+          "definitions": {
+            "admission_filing": "Admission to eSocial (S-2200)",
+            "preliminary_admission_filing": "Preliminary admission to eSocial (S-2190)",
+            "tsve_start_filing": "Start of a worker without an employment contract (TSVE, S-2300)",
+            "contract_change_filing": "Contract change to eSocial (S-2206)",
+            "tsve_change_filing": "Contract change of a worker without an employment contract (TSVE, S-2306)",
+            "personal_data_filing": "Personal data change to eSocial (S-2205)",
+            "leave_filing": "Leave to eSocial (S-2230)",
+            "reinstatement_filing": "Reinstatement to eSocial (S-2298)",
+            "termination_filing": "Termination to eSocial (S-2299)",
+            "tsve_end_filing": "End of a worker without an employment contract (TSVE, S-2399)",
+            "termination_payment": "Termination payment and documents (verbas rescisórias)",
+            "fgts_termination": "FGTS deposit of the termination (FGTS rescisório)",
+            "periodic_closing": "Closing of the eSocial periodic events (S-1299)",
+            "fgts_monthly": "Monthly FGTS deposit (FGTS Digital)",
+            "contributions_payment": "Payment of social security contributions (DARF previdenciário)",
+            "dctfweb": "Federal tax return (DCTFWeb)",
+            "efd_reinf": "Withholdings return (EFD-Reinf)",
+            "income_statements": "Annual income statements to workers (informe de rendimentos)"
+          }
+        }
+      }
+    }
+  }
+}

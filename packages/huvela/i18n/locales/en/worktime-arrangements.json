@@ -1,0 +1,277 @@
+{
+  "huvela": {
+    "worktime": {
+      "arrangements": {
+        "group": "Working time",
+        "privacy": {
+          "arrangements": "Each person's working-time arrangement: schedule, crew and control mode."
+        },
+        "step": {
+          "standard_schedule": "Keep the current schedule (standard on a hire)",
+          "per_week": "{hours} a week",
+          "no_crew": "No crew",
+          "schedule_help": "What the person is expected to work. Changing it later is a contract change.",
+          "crew_help": "A crew gives a rotating schedule its starting day.",
+          "basis_help": "The id of the acceptance, document or agreement clause that grounds this mode."
+        },
+        "fields": {
+          "schedule": "Work schedule",
+          "crew": "Crew",
+          "control_mode": "Control mode",
+          "basis_kind": "Basis",
+          "basis_ref": "Basis record",
+          "basis_reason": "Legal reason code",
+          "optional": "Optional",
+          "name": "Name",
+          "code": "Code",
+          "code_help": "A short code for imports and files, such as office_44h.",
+          "segment_kind": "Segment",
+          "from": "From",
+          "to": "To",
+          "from_next_day": "Starts the next day",
+          "to_next_day": "Ends the next day",
+          "paid": "Paid",
+          "recording": "How the break is recorded",
+          "lead_minutes": "Punch window before (minutes)",
+          "lag_minutes": "Punch window after (minutes)",
+          "holiday_treatment": "On a holiday",
+          "schedule_kind": "Kind",
+          "core_from": "Core window from",
+          "core_to": "Core window to",
+          "active": "Offered for new arrangements",
+          "establishment": "Establishment",
+          "anchor_date": "Rotation starts on",
+          "active_from": "Active from",
+          "roster_visible": "Members see their crew's published roster",
+          "weekly_hours": "Weekly hours",
+          "cycle": "Cycle",
+          "contractual": "Hours",
+          "version": "Version"
+        },
+        "control_modes": {
+          "punch": "Every entry and exit",
+          "exception": "Only deviations (ponto por exceção)",
+          "exempt": "Outside working-time control"
+        },
+        "control_modes_help": {
+          "punch": "The person records each entry and exit.",
+          "exception": "Only what deviates from the schedule is recorded; it needs an agreement.",
+          "exempt": "A legal exemption, never a job title; record the evidence."
+        },
+        "basis_kinds": {
+          "acceptance": "Signed acceptance",
+          "document": "Document",
+          "agreement_clause": "Collective agreement clause"
+        },
+        "tab": {
+          "title": "Time",
+          "period": "From {from} to {to}",
+          "since": "Since {from}",
+          "relationship": "Relationship {number}",
+          "relationship_unnumbered": "Employment relationship",
+          "no_basis": "no evidence recorded",
+          "in_force": "In force",
+          "no_arrangement": "No working-time arrangement yet. A contract change sets one.",
+          "this_week": "This week",
+          "history": "History",
+          "empty_title": "No working time to show",
+          "empty_description": "Relationships that keep working time show their schedule here.",
+          "warnings": "What the law says about this arrangement"
+        },
+        "unknown_reasons": {
+          "no_arrangement": "No working-time arrangement",
+          "roster_unpublished": "Roster not published yet",
+          "absences_unavailable": "Absences could not be read",
+          "calendar_stale": "The holiday calendar is out of date",
+          "schedule_missing": "The schedule could not be read",
+          "not_tracked": "No working-time control"
+        },
+        "expected_kinds": {
+          "work": "Working day",
+          "rest": "Rest day",
+          "holiday": "Holiday",
+          "open": "No fixed expectation"
+        },
+        "segment_kinds": {
+          "work": "Work",
+          "break": "Break",
+          "standby": "Standby"
+        },
+        "holiday_treatments": {
+          "off": "Day off",
+          "worked_as_normal": "Worked as a normal day (part of the regime)",
+          "worked_as_holiday": "Worked and counted as holiday work"
+        },
+        "recordings": {
+          "punched": "Punched by the person",
+          "pre_assigned": "Pre-assigned (pré-assinalado)"
+        },
+        "templates": {
+          "edit_title": "Edit shift",
+          "create_title": "New shift",
+          "intro": "Times are local to where the person works. Saving a change adds a version; schedules keep the version they use until saved again.",
+          "segments": "Segments",
+          "remove_segment": "Remove segment",
+          "add_segment": "Add segment"
+        },
+        "form": {
+          "save": "Save",
+          "create": "Create"
+        },
+        "schedule_kinds": {
+          "pattern": "Fixed pattern",
+          "flexible": "Flexible",
+          "rostered": "By roster",
+          "as_worked": "As worked"
+        },
+        "schedule_kinds_help": {
+          "pattern": "A cycle of days, each a shift or a rest day: a week, 12x36, 6x1.",
+          "flexible": "A target per weekday and an optional core window; reconciled per week.",
+          "rostered": "No pattern: the published roster is the whole plan.",
+          "as_worked": "No expectation: time counts as worked (intermittent work)."
+        },
+        "schedules": {
+          "rest_day": "Rest day",
+          "rest_short": "rest",
+          "cycle_day": "Day {day}",
+          "edit_title": "Edit work schedule",
+          "create_title": "New work schedule",
+          "intro": "People are linked to a schedule by a contract change. Saving a change adds a version from now on; the past keeps the version it used.",
+          "cycle": "Cycle of {days} days",
+          "add_day": "Add a day",
+          "remove_day": "Remove the last day",
+          "targets": "Hours per weekday"
+        },
+        "weekdays": {
+          "1": "Monday",
+          "2": "Tuesday",
+          "3": "Wednesday",
+          "4": "Thursday",
+          "5": "Friday",
+          "6": "Saturday",
+          "7": "Sunday"
+        },
+        "crews": {
+          "edit_title": "Edit crew",
+          "create_title": "New crew",
+          "intro": "A crew groups people of one establishment who rotate together. Members join through their arrangement.",
+          "anchor_help": "Day one of the rotation for every member."
+        },
+        "page": {
+          "title": "Schedules",
+          "description": "Work schedules, shifts and crews. A person's schedule changes by a contract change.",
+          "empty_title": "No schedules yet",
+          "empty_description": "Create a shift, then a work schedule that uses it.",
+          "schedules": "Work schedules",
+          "schedules_description": "What people are expected to work.",
+          "inactive": "Not offered",
+          "edit": "Edit {name}",
+          "templates": "Shifts",
+          "templates_description": "The shifts schedules are built from.",
+          "crews": "Crews",
+          "crews_description": "Groups that rotate together at one establishment.",
+          "no_crews": "No crews. Rotating schedules use each person's own start day."
+        },
+        "builtin": {
+          "standard": "Standard week"
+        },
+        "parameters": {
+          "daily_hours_standard": "Standard daily hours",
+          "weekly_hours_standard": "Standard weekly hours",
+          "daily_overtime_max": "Maximum overtime per day",
+          "weekly_rest_days": "Weekly rest days",
+          "weekly_rest_min": "Minimum weekly rest",
+          "rest_between_shifts_min": "Minimum rest between shifts",
+          "consecutive_days_max": "Maximum consecutive working days",
+          "tolerance_per_mark": "Tolerance per mark",
+          "tolerance_per_day": "Tolerance per day",
+          "break_long_threshold": "Work above which the long break is owed",
+          "break_long_min": "Minimum long break",
+          "break_short_threshold": "Work above which the short break is owed",
+          "break_short_min": "Minimum short break",
+          "break_max": "Maximum break",
+          "break_suppressed_premium": "Premium on a suppressed break",
+          "night_start": "Night period starts",
+          "night_end": "Night period ends",
+          "night_hour_length": "Length of the night hour",
+          "night_premium": "Night premium",
+          "night_extension_applies": "Night extends past the night period",
+          "overtime_band_2_after": "Second overtime band starts after",
+          "overtime_premium_band_2": "Overtime premium of the second band",
+          "overtime_premium_rest_day": "Premium for work on a rest day",
+          "overtime_premium_holiday": "Premium for work on a holiday",
+          "overtime_authorisation_required": "Overtime needs an authorisation",
+          "hour_bank_credit_factor": "Hour-bank credit factor",
+          "hour_bank_daily_credit_max": "Maximum hour-bank credit per day",
+          "hour_bank_balance_max": "Maximum hour-bank balance",
+          "hour_bank_negative_max": "Maximum negative hour-bank balance",
+          "standby_rate": "Standby rate (sobreaviso)",
+          "on_premises_standby_rate": "On-premises standby rate (prontidão)",
+          "roster_notice_days": "Days of notice for a roster change",
+          "statement_response_days": "Days to respond to the time statement",
+          "overtime_premium": "Overtime premium",
+          "hour_bank_window": "Hour-bank compensation window (banco de horas)"
+        },
+        "errors": {
+          "code_format": "Use lowercase letters, digits, hyphens or underscores (up to 40).",
+          "name_required": "Give it a name (up to 120 characters).",
+          "template_not_found": "This shift template no longer exists.",
+          "schedule_not_found": "This work schedule no longer exists.",
+          "crew_not_found": "This crew no longer exists.",
+          "duplicate_code": "Another record already uses the code {code}.",
+          "unknown_template": "Choose an active shift template for every working day.",
+          "kind_fixed": "The kind of a schedule cannot change. Create another schedule instead.",
+          "builtin_stays_active": "The standard schedule stays active: hires without a schedule use it.",
+          "crew_dates": "The crew must end after it starts.",
+          "range_order": "The end of the range comes before its start.",
+          "range_too_long": "Choose at most {max} days.",
+          "basis_shape": "Name the basis: its kind and the record it points at.",
+          "not_tracked": "This relationship does not keep working time, so it has no working-time arrangement.",
+          "schedule_other_entity": "This schedule belongs to another legal entity.",
+          "crew_inactive": "This crew is not active on the effective date.",
+          "crew_other_establishment": "This crew belongs to another establishment.",
+          "control_mode": "Choose a control mode.",
+          "time_zone": "Give a time zone such as America/Manaus.",
+          "template_needs_work": "A shift needs at least one work segment.",
+          "break_window_incomplete": "Give both the start and the end of the break, or neither.",
+          "break_duration": "The break length does not match its times.",
+          "segment_order": "Each segment must end after it starts.",
+          "segment_too_long": "A shift may span at most two calendar days.",
+          "segment_overlap": "Segments overlap. Order them without overlaps.",
+          "template_starts_next_day": "A shift starts on its own day.",
+          "break_outside_work": "A break must lie inside the work.",
+          "break_longer_than_work": "The breaks are longer than the work.",
+          "punch_window": "The punch window is at most six hours either side.",
+          "cycle_length": "A cycle has between 1 and 56 days.",
+          "cycle_without_work": "The cycle needs at least one working day.",
+          "targets_week": "Give a target for each of the seven weekdays.",
+          "target_seconds": "A daily target is between 0 and 24 hours.",
+          "core_window": "The core window must end after it starts.",
+          "schedule_inactive": "This work schedule is no longer offered for new arrangements.",
+          "anchor_date": "Give the rotation start as a date."
+        },
+        "findings": {
+          "exception_without_basis": "Exception recording needs a written agreement or a collective agreement (CLT art. 74 §4).",
+          "control_basis_missing": "This person is outside working-time control without recorded evidence.",
+          "regime_basis_required": "A 12x36 schedule needs a written agreement or a collective agreement (CLT art. 59-A).",
+          "daily_limit_exceeded": "A day of this schedule is longer than the daily limit with overtime.",
+          "schedule_exceeds_limit": "This schedule asks for more weekly hours than the law allows.",
+          "contract_mismatch": "The schedule and the contracted weekly hours differ.",
+          "contract_above_statutory": "The contracted weekly hours are above the legal limit.",
+          "intern_limit": "An intern works at most 6 hours a day and 30 a week (Lei 11.788, art. 10).",
+          "apprentice_limit": "An apprentice works at most 6 hours a day (CLT art. 432).",
+          "transition_rest_short": "The change of schedule leaves less rest than the minimum between shifts.",
+          "function_bonus_unknown": "The function bonus could not be checked yet: keep the evidence that it is at least 40% of the salary (CLT art. 62, II).",
+          "function_bonus_below": "The function bonus is below 40% of the salary, which an exemption under CLT art. 62, II requires."
+        },
+        "ports": {
+          "arrangements": "Working-time arrangement checks"
+        },
+        "nav": {
+          "schedules": "Schedules",
+          "schedules_description": "Work schedules, shifts and crews people are assigned to."
+        }
+      }
+    }
+  }
+}

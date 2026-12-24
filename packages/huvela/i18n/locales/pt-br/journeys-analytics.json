@@ -1,0 +1,14 @@
+{
+  "huvela": { "journeys": { "analytics": {
+    "board": "Indicadores de planos",
+    "fixedScope": "Os relatórios de planos são divulgados para toda a organização.",
+    "time_to_ready": "Tempo de preparação da admissão",
+    "time_to_ready_rule": "Mediana de dias entre a abertura do processo de admissão e o registro de que ele está pronto.",
+    "cleared_on_time": "Liberação para início no prazo",
+    "cleared_on_time_rule": "Proporção liberada até o primeiro dia. Indisponível quando faltam evidências da liberação na data de início.",
+    "early_exits": "Desligamentos precoces",
+    "early_exits_rule": "Pessoas distintas que saíram durante a experiência ou nos primeiros 90 dias, sem contar sucessões internas.",
+    "departure_factors": "Fatores de saída",
+    "departure_factors_rule": "Pessoas distintas por fator registrado em conversas realizadas nos últimos 12 meses fechados. Grupos pequenos e mudanças pequenas são ocultados."
+  } } }
+}

@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "time_off": {
+          "types": {
+            "annual_leave": "Annual leave",
+            "sickness": "Sickness",
+            "parental": "Parental leave",
+            "bereavement": "Bereavement",
+            "family_care": "Family care",
+            "civic_duty": "Civic duty",
+            "unpaid_leave": "Unpaid leave",
+            "unjustified": "Unjustified absence",
+            "other": "Other absence"
+          },
+          "errors": {
+            "fraction_between_zero_and_one": "The paid share is a number between 0 and 1."
+          },
+          "notes": {
+            "records_only": "Records and your own policies only: no statutory rules for this country."
+          },
+          "treatment": {
+            "declared": "As your organization declared for this type; nothing statutory is checked.",
+            "undeclared": "This type declares no effects: the treatment needs review."
+          },
+          "collisions": {
+            "overlap": "Two absences cannot cover the same day."
+          }
+        }
+      }
+    }
+  }
+}

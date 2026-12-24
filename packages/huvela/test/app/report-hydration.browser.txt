@@ -1,0 +1,24 @@
+// Run with `playwright-cli run-code --filename=report-hydration.browser.txt`
+// in a browser session on the demo's origin, as the Employee persona in pt-BR.
+async page => {
+  const warnings = [];
+  const capture = (message) => {
+    if (/hydration.*mismatch|failed to resolve component/i.test(message.text())) {
+      warnings.push(message.text().split('\n')[0]);
+    }
+  };
+  page.on('console', capture);
+  try {
+    const url = new URL('/huvela/me/report', page.url()).href;
+    const response = await page.goto(url);
+    if (!response?.ok() || page.url() !== url) throw new Error('Could not open the report page');
+    await page.waitForFunction(() => document.querySelector('#__nuxt')?.__vue_app__?.config.globalProperties.$nuxt?.isHydrating === false);
+    await page.getByRole('heading', { level: 1 }).waitFor();
+    await page.locator('section').getByRole('heading', { level: 2 }).first().waitFor();
+    if (warnings.length) throw new Error(warnings.join('\n'));
+    return 'Report rendered and hydrated without mismatches';
+  }
+  finally {
+    page.off('console', capture);
+  }
+}

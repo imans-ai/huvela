@@ -1,0 +1,211 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_chains": {
+        "title": "Encerramento e vínculos anteriores",
+        "description": "Como esta relação termina e a quais relações anteriores ou seguintes ela se liga.",
+        "period": {
+          "between": "De {from} a {to}",
+          "since": "Desde {from}"
+        },
+        "chain": {
+          "after_external": "{kind}, depois de: {name}",
+          "alone": "Esta relação não sucede nenhuma outra.",
+          "not_visible": "Nada a mostrar para esta relação.",
+          "empty_title": "Nenhuma relação a mostrar",
+          "empty_description": "Os encerramentos e encadeamentos das relações desta pessoa aparecerão aqui."
+        },
+        "succession": {
+          "rehire": "Recontratação",
+          "group_transfer": "Transferência entre empresas do grupo",
+          "succession": "Sucessão de empregador",
+          "conversion": "Conversão"
+        },
+        "succession_help": {
+          "rehire": "A pessoa volta depois de ter saído. A nova relação recebe uma nova matrícula.",
+          "conversion": "A relação muda de tipo na mesma empresa, como um estágio que vira emprego.",
+          "succession": "Outra empresa assume o empregador e a relação continua lá."
+        },
+        "ending": {
+          "ahead_title": "Último dia: {date}",
+          "ahead_description": "O encerramento está aprovado. Até esse dia a relação continua ativa, e o encerramento ainda pode ser cancelado.",
+          "ended_title": "Encerrada após {date}",
+          "ended_description": "Ela continua no cadastro, marcada como encerrada. Uma reintegração reabre a mesma relação; uma recontratação começa uma nova.",
+          "termination_pending": "Encerramento aguardando aprovação (último dia {date})",
+          "termination_returned": "Encerramento devolvido para ajustes (último dia {date})",
+          "reinstatement_pending": "Reintegração aguardando aprovação",
+          "reinstatement_returned": "Reintegração devolvida para ajustes",
+          "transfer_pending": "Faz parte de uma transferência para outra empresa do grupo: o RH das duas empresas decide."
+        },
+        "fields": {
+          "recognised_service_from": "Tempo de serviço reconhecido desde",
+          "recognised_service_help": "A antiguidade combinada com a pessoa. Deixe vazio para usar o padrão da opção escolhida.",
+          "last_day": "Último dia trabalhado",
+          "last_day_help": "Incluído. A relação termina a partir do dia seguinte.",
+          "reason": "Motivo",
+          "reason_placeholder": "Escolha um motivo",
+          "why": "Por quê",
+          "succession_kind": "Opção",
+          "destination": "Empresa de destino",
+          "transfer_start": "Primeiro dia no destino",
+          "transfer_start_help": "A relação atual termina no dia anterior.",
+          "transfer_reason_help": "Padrão: transferência entre empresas do grupo.",
+          "transfer_recognised_help": "Deixe vazio para levar a antiguidade da relação atual."
+        },
+        "actions": {
+          "terminate": "Registrar encerramento",
+          "transfer": "Transferir para outra empresa",
+          "cancel": "Cancelar encerramento",
+          "reinstate": "Reintegrar",
+          "succeed": "Recontratar ou converter",
+          "resubmit": "Enviar novamente",
+          "withdraw": "Retirar pedido",
+          "withdraw_transfer": "Retirar transferência",
+          "correct": "Corrigir tempo reconhecido"
+        },
+        "forms": {
+          "terminate": {
+            "title": "Registrar encerramento",
+            "intro": "Informe o último dia trabalhado e o motivo. O pedido vai para aprovação; depois de aprovado, a relação termina após esse dia. Documentos e valores da rescisão vêm depois.",
+            "submit": "Enviar para aprovação",
+            "handover_intro": "Informe o último dia trabalhado e o motivo. Isso abre um processo de desligamento, onde o fim é planejado, decidido e comunicado.",
+            "handover_submit": "Abrir processo de desligamento"
+          },
+          "reinstate": {
+            "title": "Reintegrar",
+            "intro": "Remove o encerramento: a mesma relação continua, com a mesma matrícula. O encerramento fica no histórico.",
+            "submit": "Enviar para aprovação"
+          },
+          "cancel": {
+            "title": "Cancelar encerramento",
+            "intro": "O último dia ainda não passou. Cancelar mantém a relação como se nenhum encerramento tivesse sido decidido; a decisão fica no histórico.",
+            "submit": "Cancelar encerramento"
+          },
+          "withdraw": {
+            "title": "Retirar o pedido",
+            "intro": "O pedido deixa de aguardar decisão. Nada muda na relação.",
+            "submit": "Retirar"
+          },
+          "withdraw_transfer": {
+            "title": "Retirar a transferência",
+            "intro": "A transferência deixa de aguardar decisão: a relação atual continua e o rascunho no destino é cancelado.",
+            "submit": "Retirar"
+          },
+          "resubmit": {
+            "title": "Enviar novamente",
+            "intro": "Quem aprova devolveu o pedido. Envie-o novamente como está, ou retire-o e registre um novo.",
+            "submit": "Enviar novamente"
+          },
+          "successor": {
+            "title": "Recontratar ou converter",
+            "intro": "Começa uma nova relação para a mesma pessoa, ligada à que terminou. Nada é copiado da relação antiga; ela recebe a própria matrícula ao ser confirmada.",
+            "submit": "Salvar rascunho"
+          },
+          "transfer": {
+            "title": "Transferir para outra empresa do grupo",
+            "intro": "A relação atual termina e uma nova começa no destino, com matrícula própria. O RH das duas empresas aprova uma única vez; nada acontece antes disso.",
+            "submit": "Enviar para aprovação",
+            "prefill_title": "Preenchido a partir da relação atual",
+            "prefill_description": "O que você não alterar vem dos dados de hoje, como novos valores no destino. Escolha onde a pessoa trabalhará no destino; o histórico fica aqui."
+          },
+          "correct": {
+            "title": "Corrigir tempo de serviço reconhecido",
+            "intro": "Somente uma correção o altera depois do início. O valor anterior fica no histórico de auditoria.",
+            "submit": "Salvar correção"
+          }
+        },
+        "form": {
+          "optional": "Opcional"
+        },
+        "list": {
+          "leaving": "Saindo em breve",
+          "succession_filter": "Sucede outra relação",
+          "all_relationships": "Todas as relações",
+          "any_succession": "Qualquer tipo de sucessão"
+        },
+        "home": {
+          "title": "Saindo da sua equipe",
+          "description": "Ninguém | Uma pessoa tem último dia marcado | {count} pessoas têm último dia marcado",
+          "last_day": "Último dia {date}"
+        },
+        "rehire": {
+          "title": "Esta pessoa já trabalhou aqui",
+          "description": "A última relação terminou após {date}. Recontrate a mesma pessoa em vez de cadastrar alguém novo.",
+          "action": "Recontratar"
+        },
+        "badges": {
+          "former_worker": "Ex-colaborador",
+          "leaving": "Último dia {date}"
+        },
+        "request_types": {
+          "termination": "Encerramento de relação",
+          "reinstatement": "Reintegração",
+          "entity_transfer": "Transferência entre empresas do grupo",
+          "stages": {
+            "hr": "RH",
+            "hr_both": "RH das duas empresas"
+          }
+        },
+        "reasons": {
+          "resignation": "Pedido de demissão",
+          "dismissal_without_cause": "Dispensa sem justa causa",
+          "dismissal_for_cause": "Dispensa por justa causa",
+          "mutual_agreement": "Acordo entre as partes",
+          "end_of_term": "Fim do prazo",
+          "retirement": "Aposentadoria",
+          "death": "Falecimento",
+          "group_transfer": "Transferência entre empresas do grupo"
+        },
+        "chain_rules": {
+          "gap_after_predecessor": "Ela não começa no dia seguinte ao fim da relação anterior.",
+          "conversion_same_kind": "Uma conversão normalmente muda o tipo de relação.",
+          "rehire_without_gap": "Ela começa logo após o fim na mesma empresa: talvez seja uma reintegração ou uma conversão."
+        },
+        "errors": {
+          "reason_required": "Informe o motivo.",
+          "unknown_reason": "Escolha um motivo da lista.",
+          "not_confirmed": "Somente uma relação confirmada pode ser encerrada ou reintegrada.",
+          "already_ended": "Esta relação já tem um encerramento.",
+          "last_day_before_start": "O último dia não pode ser anterior ao início ({start}).",
+          "ending_pending": "Já existe um encerramento ou uma reintegração aguardando decisão.",
+          "termination_has_findings": "O encerramento não pode ser registrado assim ({count} problemas).",
+          "not_an_applied_termination": "Somente um encerramento aprovado pode ser cancelado.",
+          "termination_in_effect": "O último dia ({lastDay}) já passou: faça uma reintegração.",
+          "not_ended": "Esta relação não foi encerrada.",
+          "termination_not_in_effect": "O último dia ainda não passou: cancele o encerramento.",
+          "reinstatement_has_findings": "A reintegração não pode ser registrada assim ({count} problemas).",
+          "not_open": "Este pedido não está mais aguardando decisão.",
+          "not_returned": "Somente um pedido devolvido pode ser enviado novamente.",
+          "no_route": "Ninguém pode aprovar este pedido. Peça a um administrador para verificar os fluxos de aprovação.",
+          "person_required": "Escolha a pessoa.",
+          "predecessor_required": "Indique exatamente uma relação anterior: uma registrada aqui ou uma de fora do sistema.",
+          "person_differs": "A relação anterior pertence a outra pessoa.",
+          "predecessor_has_successor": "Outra relação já sucede essa.",
+          "unknown_succession_kind": "Escolha uma opção da lista.",
+          "recognised_after_start": "O tempo reconhecido não pode começar depois da relação.",
+          "chain_blocked": "As regras do país não permitem esta sequência de relações.",
+          "predecessor_not_confirmed": "A relação anterior nunca foi confirmada.",
+          "predecessor_not_ended": "A relação anterior não foi encerrada. Registre o encerramento primeiro.",
+          "overlaps_predecessor": "Ela deve começar depois do último dia da relação anterior.",
+          "same_legal_entity": "Escolha outra empresa do grupo.",
+          "conversion_other_entity": "Uma conversão permanece na mesma empresa.",
+          "relationship_cancelled": "Esta relação foi cancelada.",
+          "succession_kind_required": "Informe como ela sucede a relação anterior.",
+          "own_predecessor": "Uma relação não pode suceder a si mesma.",
+          "nothing_to_correct": "Nada foi alterado.",
+          "legal_entity_inactive": "Essa empresa não está ativa.",
+          "transfer_has_findings": "Alguns valores do destino precisam ser ajustados.",
+          "transfer_destination_missing": "O rascunho do destino não foi encontrado; retire a transferência e registre-a novamente.",
+          "destination_required": "Escolha a empresa de destino.",
+          "gap_after_predecessor": "Ela não começa no dia seguinte ao fim da relação anterior.",
+          "conversion_same_kind": "Uma conversão normalmente muda o tipo de relação.",
+          "rehire_without_gap": "Ela começa logo após o fim na mesma empresa: talvez seja uma reintegração ou uma conversão.",
+          "has_successor": "Outro vínculo sucede este, então o desligamento permanece. Cancele primeiro o vínculo sucessor.",
+          "route_not_coverable": "Ninguém pode aprovar esta solicitação. Peça a um administrador que revise o fluxo de aprovação.",
+          "transfer_stale": "O vínculo mudou depois que a transferência foi solicitada. Retire a solicitação e faça-a de novo.",
+          "unknown_termination_fact": "Este valor não é aceito em um desligamento."
+        }
+      }
+    }
+  }
+}

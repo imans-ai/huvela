@@ -1,0 +1,94 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "leaves": {
+            "issues": {
+              "dataset_unavailable": "As regras de afastamento para {on} não estão disponíveis nesta versão.",
+              "benefit_granted_later": "O benefício foi concedido a partir de {grantedFrom}, depois do 16º dia ({from}): quem paga os dias entre eles deve ser revisto.",
+              "return_case_needed": "O benefício cessou em {ceasedOn} antes do fim da ausência: abra um caso de retorno.",
+              "benefit_appeal": "Há recurso pendente: os dias depois dos pagos pela empresa continuam provisórios.",
+              "denial_outcome_required": "Escolha como ficam os dias depois do indeferimento.",
+              "benefit_pending": "A partir de {from} o benefício está pendente: ninguém é o pagador até a decisão.",
+              "paternity_conditional": "Os {days} dias dependem da meta fiscal prevista em lei: confirme antes de usar.",
+              "paternity_pay_unverified": "Quem paga o salário-paternidade a partir de 2027 deve ser confirmado por especialista.",
+              "birth_around_law_change": "O parto e a data prevista ficam dos dois lados da mudança da lei: um especialista decide qual regra vale.",
+              "miscarriage_payer_unverified": "Quem paga as duas semanas depois de uma perda gestacional deve ser confirmado.",
+              "joint_adoption_2026": "Adoção antes de 2027: verifique com um especialista se é adoção conjunta.",
+              "maternity_start_window": "A licença deve começar entre {earliest} e o parto ({birth}).",
+              "birth_date_unknown": "Informe a data prevista ou a data do parto.",
+              "hospitalisation_open": "A internação ainda não tem alta: o fim da licença é uma estimativa.",
+              "hospitalisation_threshold_unverified": "A licença conta a partir da alta porque a internação passou de {days} dias; o limite deve ser confirmado.",
+              "employer_not_enrolled": "A empresa não está inscrita no Empresa Cidadã na data.",
+              "employer_enrolment_unknown": "A adesão da empresa ao Empresa Cidadã não está registrada no Huvela: confira antes de conceder a prorrogação."
+            },
+            "treatment": {
+              "sickness_employer_paid": "Doença, dias pagos pela empresa",
+              "accident_employer_paid": "Acidente de trabalho, dias pagos pela empresa",
+              "benefit_pending": "Benefício aguardando decisão",
+              "benefit_granted": "Benefício concedido pelo INSS",
+              "after_cessation": "Depois da cessação do benefício, a decidir",
+              "employer_paid_after_denial": "Pago pela empresa depois do indeferimento",
+              "unpaid_after_denial": "Licença não remunerada depois do indeferimento",
+              "unjustified_after_denial": "Falta injustificada depois do indeferimento",
+              "hospitalisation": "Internação depois do parto",
+              "maternity": "Licença-maternidade",
+              "adoption": "Licença por adoção",
+              "miscarriage_rest": "Repouso depois de perda gestacional",
+              "paternity": "Licença-paternidade",
+              "maternity_extension": "Prorrogação do Empresa Cidadã",
+              "paternity_extension": "Prorrogação do Empresa Cidadã",
+              "agreement_extension": "Prorrogação por acordo ou política"
+            },
+            "datasets": {
+              "parental_durations": "Durações das licenças parentais",
+              "leave_rules": "Regras de afastamentos e faltas justificadas",
+              "leave_motives": "Códigos de motivo de afastamento (eSocial Tabela 18)",
+              "leave_motives_incomplete": "Só os motivos da Tabela 18 de trechos com motivo próprio estão aqui (prorrogações, adoção, aborto não criminoso); as variantes da licença-paternidade de 2027 ainda não.",
+              "parental_durations_incomplete": "O limiar de internação e o acréscimo de um terço para criança com deficiência não foram confirmados; os pontos ficam para revisão."
+            },
+            "notes": {
+              "needs_review_points": "Alguns pontos respondem a revisar: a transição da Lei 15.371/2026, o limite da internação, a adoção conjunta em 2026, o pagador enquanto o benefício está pendente.",
+              "no_zika_automation": "A prorrogação do Zika (Lei 15.156/2025) não é aplicada automaticamente."
+            }
+          },
+          "formalities": {
+            "sources": {
+              "certificate": "Resolução CFM 2.381/2024; política da empresa",
+              "accident_report": "Lei 8.213/1991, art. 22",
+              "benefit": "Lei 8.213/1991, arts. 59 e 60",
+              "parental": "CLT, art. 392",
+              "vacation_notice": "CLT, art. 135",
+              "vacation_payment": "CLT, art. 145",
+              "suspension": "CLT, art. 474",
+              "return_exam": "NR-7",
+              "leave_filing": "eSocial S-2230",
+              "collective": "CLT, art. 139"
+            },
+            "notes": {
+              "filing_deadlines_unverified": "Os prazos do S-2230 por motivo não estão confirmados; por isso o envio não tem prazo."
+            }
+          },
+          "reporting": {
+            "deadline_unverified": "Prazo por motivo a confirmar",
+            "notes": {
+              "motives_subset": "Só alguns códigos de motivo estão incluídos.",
+              "deadlines_unverified": "Os prazos de envio não são informados."
+            }
+          },
+          "protection": {
+            "rules": {
+              "pregnancy": "Até cinco meses depois do parto",
+              "work_accident": "Doze meses depois do fim do benefício acidentário",
+              "paternity": "Do início da licença até um mês depois do fim"
+            },
+            "issues": {
+              "accident_without_benefit": "O benefício acidentário durou 15 dias ou menos: a aplicação da estabilidade deve ser revista."
+            }
+          }
+        }
+      }
+    }
+  }
+}

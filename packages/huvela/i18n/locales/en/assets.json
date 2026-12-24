@@ -1,0 +1,37 @@
+{
+  "huvela": {
+    "assets": {
+      "permissions": {
+        "assets_request": "Ask for equipment and report what happened to it",
+        "work_access_review": "Review the work access of one's reports",
+        "assets_view": "View equipment, custody and the custodian queue",
+        "assets_manage": "Deliver, reserve and receive equipment",
+        "work_access_view": "View work access and access reviews",
+        "work_access_fulfil": "Record work access granted and removed",
+        "assets_configure": "Configure asset types, kits and custodians",
+        "work_access_configure": "Configure work resources",
+        "assets_charge_refer": "Refer an equipment charge to payroll"
+      },
+      "nav": {
+        "my_equipment": "My equipment",
+        "my_equipment_description": "What you hold, terms and receipts, returns due and your work access.",
+        "group": "Assets and access",
+        "queue": "Custodian queue",
+        "queue_description": "Items to provide, returns due, removals due, reviews, requests and occurrences.",
+        "inventory": "Inventory",
+        "inventory_description": "Assets and who holds them.",
+        "work_access": "Work access",
+        "work_access_description": "Access to systems and places, reviews and failed removals.",
+        "settings": "Assets and access",
+        "settings_description": "Asset types, kits, work resources, custodians and the return grace period."
+      },
+      "breadcrumbs": {
+        "asset": "Asset"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Equipment and work access will appear here as soon as it is ready."
+      }
+    }
+  }
+}

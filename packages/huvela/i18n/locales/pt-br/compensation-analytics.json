@@ -1,0 +1,20 @@
+{
+  "huvela": { "compensation": { "analytics": {
+    "board": "Custo de pessoas e orçamento",
+    "initial": "Definição inicial.",
+    "currency": "Moeda",
+    "compaBand": "Salário em relação ao ponto médio da faixa",
+    "noCoverage": "Os dados de custo estão incompletos ou indisponíveis para este escopo, período ou moeda única.",
+    "exclusions": "Registros restritos ficam de fora. Componentes sem dados não são contados como zero e moedas não são combinadas.",
+    "costRule": "Aplica as mesmas decisões de divulgação dos meses fechados do custo de pessoas.",
+    "budgetVariance": "Custo real frente ao orçamento aprovado",
+    "budgetRule": "Custo real menos o orçamento aprovado por grupo de linhas e moeda. Valores não orçados não são zero.",
+    "contractual_people_cost": { "label": "Custo contratual de pessoas", "formula": "Soma dos componentes estimados do custo contratual em uma única moeda." },
+    "actual_people_cost": { "label": "Custo real de pessoas", "formula": "Soma dos componentes informados do custo real em uma única moeda." },
+    "contractual_cost_snapshot": { "label": "Fotografia do custo contratual", "formula": "Soma do custo contratual na última revisão congelada de cada mês, em uma única moeda." },
+    "actual_cost_snapshot": { "label": "Fotografia do custo real", "formula": "Soma do custo real na última revisão congelada de cada mês, em uma única moeda." },
+    "accrued_vacation_cost": { "label": "Custo de férias acumuladas", "formula": "Valor das férias acumuladas informado pelo provedor de afastamentos no fim do mês." },
+    "cost_per_fte": { "label": "Custo contratual por FTE", "formula": "Custo contratual em uma única moeda dividido pela soma dos FTE no fim de cada mês." },
+    "compa_ratio_distribution": { "label": "Distribuição da relação salarial", "formula": "Contagem dos vínculos com salário de referência conhecido, por faixa em relação ao ponto médio no fim do período." }
+  } } }
+}

@@ -1,0 +1,84 @@
+{
+  "huvela": {
+    "country": {
+      "permissions": {
+        "view": "View country packs"
+      },
+      "nav": {
+        "packs": "Country packs",
+        "packs_description": "Which pack serves each country, what it supports and until when its legal tables cover."
+      },
+      "packs": {
+        "generic": "Generic (countries without a pack)"
+      },
+      "ports": {
+        "identifiers": "Tax and registration identifiers"
+      },
+      "identifiers": {
+        "tax_id": "Tax identifier",
+        "invalid": {
+          "unknown_kind": "This kind of identifier does not exist in this country.",
+          "format": "This identifier does not have the expected format.",
+          "check_digits": "The check digits of this identifier are wrong. Check the number."
+        }
+      },
+      "notes": {
+        "generic_identifiers": "Any text is accepted: identifiers are not checked against the country's rules."
+      },
+      "errors": {
+        "unsupported_port": "This country's pack does not support this on that date ({port})."
+      },
+      "levels": {
+        "supported": "Supported",
+        "partial": "Partial",
+        "unsupported": "Not supported"
+      },
+      "page": {
+        "intro": "A country pack carries a country's rules and legal tables. Huvela ships them with each release: a pack is updated by updating Huvela, never by editing a table.",
+        "empty": {
+          "title": "No country pack is installed",
+          "description": "Every Huvela release includes the generic pack. If this list is empty, the installation is incomplete."
+        },
+        "on": "Situation on {date}",
+        "release": "Release {release}",
+        "serves": "Serves",
+        "serves_other": "every country without a pack of its own",
+        "in_use": "Your companies in",
+        "none_in_use": "None of your companies is in a country this pack serves.",
+        "capabilities": {
+          "title": "What it supports",
+          "port": "Area",
+          "level": "Support",
+          "period": "Period",
+          "notes": "Notes",
+          "statutory": "Legal calculation",
+          "always": "Every date",
+          "from": "From {from}",
+          "until": "Until {until}",
+          "between": "{from} to {until}",
+          "empty": "No area declares anything for country packs yet."
+        },
+        "datasets": {
+          "title": "Legal tables",
+          "empty": "This pack ships no legal tables yet.",
+          "dataset": "Table",
+          "version": "Version",
+          "valid": "In force",
+          "published": "Published",
+          "coverage": "Covers until",
+          "incomplete": "Incomplete",
+          "status": {
+            "current": "Up to date",
+            "stale": "Out of date: update Huvela",
+            "not_in_force": "No version in force"
+          }
+        }
+      },
+      "records_only": {
+        "title": "Records only",
+        "description": "Huvela keeps the records for this country, but its legal rules are not supported here: nothing is calculated from them.",
+        "partial_title": "Partly supported"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "huvela": {
+    "services": {
+      "letters": {
+        "issued": "A declaração foi emitida.",
+        "privacy_issuers": "Configurar os responsáveis que constam nas declarações de vínculo",
+        "automatic_failed": "Não foi possível emitir a declaração automaticamente. A equipe de atendimento pode analisar o chamado.",
+        "automatic_failed_fields": "Não foi possível emitir a declaração automaticamente. Verifique estes campos de mesclagem: {fields}.",
+        "errors": {
+          "attachment_limit": "Os arquivos excedem os limites deste serviço ou o serviço não permite anexos.",
+          "automatic_issue_not_allowed": "Um serviço restrito ou que exige aprovação não pode emitir declarações automaticamente.",
+          "issue_mode": "Escolha como este serviço emite declarações.",
+          "letter_fields_unsafe": "O modelo usa campos que não podem ser incluídos em uma declaração automática.",
+          "letter_issue_disabled": "Não é possível emitir uma declaração para este chamado.",
+          "letter_issuer_invalid": "Informe o nome e o cargo do responsável e o idioma da declaração.",
+          "letter_number_required": "Adicione o campo de mesclagem do número do documento ao modelo.",
+          "letter_template": "Escolha uma versão publicada de um modelo de declaração para este serviço."
+        },
+        "fields": {
+          "choice": "Resposta do chamado (opção)",
+          "document_number": "Número do documento",
+          "issuer_name": "Entidade jurídica emissora",
+          "issuer_tax_id": "Identificação fiscal do emissor",
+          "protocol": "Número de protocolo do chamado",
+          "signatory_name": "Nome impresso do responsável",
+          "signatory_title": "Cargo do responsável",
+          "submitted_on": "Data de envio do chamado"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "huvela": {
+    "recruiting": {
+      "openings": {
+        "privacy": {
+          "hiring_teams": "Running selections: who is on each Opening’s hiring team, in which role and since when."
+        },
+        "pack": {
+          "selection_rules": "Selection rules",
+          "br_notes": "A requirement may not ask for more than six months of experience in the same activity (CLT, art. 442-A)."
+        },
+        "findings": {
+          "experience_over_six_months": "Asks for more than six months of experience in the same activity."
+        },
+        "states": {
+          "draft": "Draft",
+          "open": "Open",
+          "paused": "Paused",
+          "closed": "Closed",
+          "cancelled": "Cancelled"
+        },
+        "roles": {
+          "recruiter": "Recruiter",
+          "hiring_manager": "Hiring manager",
+          "interviewer": "Interviewer"
+        },
+        "criterion_kinds": {
+          "requirement": "Requirement",
+          "assessed": "Assessed in interviews"
+        },
+        "confidential": "Confidential",
+        "fields": {
+          "number": "Number",
+          "title": "Title",
+          "unit": "Unit",
+          "slots": "Slots",
+          "lead": "Lead recruiter",
+          "state": "State",
+          "requisition": "Requisition",
+          "template": "Pipeline Template",
+          "confidential": "Confidential Opening",
+          "opened_at": "Opened",
+          "role": "Role",
+          "criterion_name": "Criterion",
+          "criterion_kind": "Kind",
+          "criterion_description": "Description",
+          "months_in_activity": "Months of experience in the activity"
+        },
+        "list": {
+          "description": "The Openings of the places your access covers and those whose hiring team you are on.",
+          "search": "Search by number or title",
+          "all_states": "Every state",
+          "add": "Open an Opening",
+          "slots": "{free} free of {live}",
+          "filled": "Every Slot filled",
+          "empty_title": "No Opening yet",
+          "empty_description": "An Opening is opened from an authorised requisition."
+        },
+        "form": {
+          "title": "Open an Opening",
+          "intro": "The Opening copies the stages of the template you choose. You become its lead recruiter and the requisition’s hiring manager joins its team.",
+          "template_help": "The stages can be changed on the Opening afterwards.",
+          "title_help": "Empty: the requisition’s title.",
+          "confidential_help": "Only its hiring team and people with access to confidential Openings will see it.",
+          "submit": "Open",
+          "save": "Save"
+        },
+        "actions": {
+          "pause": "Pause",
+          "resume": "Resume",
+          "close": "Close the Opening",
+          "cancel": "Cancel the Opening"
+        },
+        "detail": {
+          "not_found_title": "Opening not found",
+          "not_found_description": "It does not exist or your access does not reach it.",
+          "my_role": "You: {role}",
+          "age": "Open for {count} day | Open for {count} days",
+          "filled_title": "Every Slot is filled",
+          "filled_description": "Close the Opening when the selection is over.",
+          "paused_title": "Paused",
+          "pause_intro": "The selection stops until the Opening is resumed. Say why.",
+          "close_intro": "The Opening ends and its hiring team stops reaching it. Say why.",
+          "cancel_intro": "The Opening is cancelled and its hiring team stops reaching it. Say why.",
+          "resumed": "Opening resumed"
+        },
+        "team": {
+          "title": "Hiring team",
+          "edit": "Change the team",
+          "edit_title": "Hiring team",
+          "intro": "At least one recruiter, one of them the lead, and at least one hiring manager. Whoever you remove stops reaching the Opening today; whoever you add reaches it from today.",
+          "lead": "Lead",
+          "make_lead": "Make lead",
+          "remove": "Remove from the team",
+          "add_title": "Add someone",
+          "search": "Name",
+          "find": "Find",
+          "since": "Since {date}"
+        },
+        "stages": {
+          "title": "Stages",
+          "revision": "Revision {revision}",
+          "edit": "Change the stages",
+          "edit_title": "Stages of the Opening",
+          "intro": "Rename, reorder, add or remove stages. A stage keeps its kind; a removed stage is retired.",
+          "expected": "{count} day expected | {count} days expected"
+        },
+        "criteria": {
+          "title": "Selection Criteria",
+          "edit": "Change the criteria",
+          "edit_title": "Selection Criteria",
+          "intro": "A requirement is met or not; the rest is assessed in interviews. Requirements are checked against the law of the country when you save.",
+          "empty": "No criterion yet.",
+          "months": "{count} month of experience in the activity | {count} months of experience in the activity",
+          "add": "Add a criterion",
+          "move_up": "Move up",
+          "move_down": "Move down",
+          "remove": "Remove the criterion"
+        },
+        "worklist": {
+          "description": "The Openings you recruit for, what is ready to close and the requisitions that need you.",
+          "empty_title": "Nothing waits for you",
+          "empty_description": "Openings you recruit for and requisitions that need you appear here.",
+          "mine_title": "Your Openings",
+          "mine_description": "Oldest first; those open longer than {days} days are marked.",
+          "ageing": "Open for long",
+          "filled_title": "Ready to close",
+          "filled_description": "Every Slot of their requisition is filled.",
+          "to_authorise_title": "To authorise",
+          "to_authorise_description": "Requisitions waiting for direct authorisation.",
+          "validity_title": "Validity ending",
+          "validity_description": "Standing requisitions that stop being valid within ten days.",
+          "valid_until": "Valid until {date}"
+        },
+        "errors": {
+          "outside_your_grants": "Your access does not cover this place.",
+          "confidential_needs_grant": "A confidential Opening needs access to confidential Openings for this place.",
+          "requisition_not_authorised": "The requisition is not authorised.",
+          "opening_already_live": "This requisition already has an Opening running.",
+          "opening_ended": "The Opening is closed or cancelled.",
+          "template_unknown": "Choose an active Pipeline Template.",
+          "reason_required": "Say why.",
+          "role_invalid": "Choose a role.",
+          "member_not_working": "This person does not work here today.",
+          "team_too_large": "A hiring team has at most 40 places.",
+          "member_repeated": "Someone appears twice in the same role.",
+          "recruiter_required": "The team needs at least one recruiter.",
+          "one_lead_required": "Exactly one recruiter is the lead.",
+          "lead_is_a_recruiter": "Only a recruiter can be the lead.",
+          "hiring_manager_required": "The team needs at least one hiring manager.",
+          "stage_unknown": "A stage is no longer part of this Opening.",
+          "stage_kind_changed": "An existing stage keeps its kind.",
+          "stage_repeated": "A stage appears twice.",
+          "criteria_too_many": "An Opening has at most 30 criteria.",
+          "criterion_name_required": "Name every criterion.",
+          "criterion_kind_invalid": "Choose the kind of the criterion.",
+          "criterion_unknown": "A criterion is no longer part of this Opening.",
+          "months_in_activity_invalid": "The months of experience are a whole number above zero.",
+          "requirement_blocked": "The law does not allow this requirement ({reference}).",
+          "competencies_unavailable": "No competency catalogue is available: describe the criterion in words.",
+          "competency_unknown": "The competency was not found.",
+          "cannot_pause": "Only an open Opening is paused.",
+          "cannot_resume": "Only a paused Opening is resumed.",
+          "cannot_close": "Only an open or paused Opening is closed.",
+          "cannot_cancel": "The Opening has already ended."
+        }
+      }
+    }
+  }
+}

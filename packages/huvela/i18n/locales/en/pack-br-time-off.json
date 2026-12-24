@@ -1,0 +1,72 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "types": {
+            "vacation": "Vacation (férias)",
+            "intern_recess": "Intern recess (recesso de estágio)",
+            "sickness": "Sickness leave",
+            "work_accident": "Work accident leave",
+            "maternity": "Maternity leave (licença-maternidade)",
+            "paternity": "Paternity leave (licença-paternidade)",
+            "bereavement": "Bereavement leave (licença nojo)",
+            "marriage": "Marriage leave (licença gala)",
+            "blood_donation": "Blood donation",
+            "electoral_registration": "Electoral registration",
+            "military_service": "Military service",
+            "prenatal_appointment": "Prenatal appointments",
+            "child_medical_followup": "Accompanying a child to the doctor",
+            "partner_prenatal": "Accompanying a pregnant partner",
+            "cancer_screening": "Cancer screening",
+            "paid_leave": "Paid leave (licença remunerada)",
+            "unpaid_leave": "Unpaid leave",
+            "unjustified": "Unjustified absence (falta injustificada)",
+            "disciplinary_suspension": "Disciplinary suspension",
+            "officer_suspension": "Suspension while an officer (diretor)",
+            "union_mandate": "Union mandate"
+          },
+          "datasets": {
+            "absence_types": "Statutory absence types (Tabela 18 of eSocial)",
+            "absence_types_incomplete": "Most eSocial motive codes are still empty: only vacation (15) and paid leave (16) were confirmed against the official table.",
+            "absence_types_checked": "The suspension of an employee elected director has no eSocial motive code yet, and the Tabela 18 motives with no type of their own (adoption, non-criminal abortion, maternity leave extensions) are not in the pack yet."
+          },
+          "errors": {
+            "health_type_is_statutory": "A sickness or work accident uses the statutory type, whose treatment the law fixes.",
+            "fraction_between_zero_and_one": "The paid share is a number between 0 and 1."
+          },
+          "notes": {
+            "motive_codes_incomplete": "The statutory types carry their eSocial Tabela 18 motive codes, except the suspension of an employee elected director; motives with no type of their own are not in the pack yet.",
+            "treatment_needs_validation": "The treatment of each type needs a specialist’s validation.",
+            "collisions_needs_validation": "What happens when two absences overlap needs a specialist’s validation."
+          },
+          "treatment": {
+            "vacation": "Vacation is paid and counts as service.",
+            "maternity": "The employer pays the maternity pay and offsets it against social security contributions.",
+            "paternity": "Paternity leave is paid by the employer.",
+            "justified_absence": "An absence the law allows: paid, with no loss of rest day, vacation or annual bonus.",
+            "military_service": "Military service suspends the contract; it counts as service and the deposits stay due.",
+            "paid_leave": "Paid leave interrupts the contract. More than 30 days in a vacation period can forfeit it.",
+            "unpaid_leave": "Unpaid leave suspends the contract: no pay and no service time.",
+            "unjustified": "An unjustified absence is not paid and reduces the vacation days by band.",
+            "disciplinary_suspension": "A disciplinary suspension is unpaid; more than 30 days is not allowed.",
+            "officer_suspension": "An employee elected officer has the contract suspended unless subordination continues.",
+            "union_mandate": "A union mandate away from work is unpaid leave unless agreed otherwise.",
+            "unknown_type": "The pack has no rule for this type yet: the treatment needs review.",
+            "sickness_employer_paid": "The employer pays the first 15 days of a sickness.",
+            "accident_employer_paid": "The employer pays the first 15 days after a work accident.",
+            "sickness_benefit_pending": "From the 16th day social security pays, if it grants the benefit. Until it decides, the payer is pending.",
+            "accident_benefit_pending": "From the 16th day social security pays the accident benefit, if granted; service time and deposits continue.",
+            "organization_paid": "Paid by the employer, as your organization declared for this type.",
+            "organization_unpaid": "Unpaid, as your organization declared for this type."
+          },
+          "collisions": {
+            "birth_during_vacation": "A birth during vacation ends the vacation the day before; the unused days go back.",
+            "sickness_during_vacation": "A sickness during vacation does not suspend it in Brazil: it is kept as a record.",
+            "overlap": "Two absences cannot cover the same day."
+          }
+        }
+      }
+    }
+  }
+}

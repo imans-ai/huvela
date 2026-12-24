@@ -1,0 +1,400 @@
+{
+  "huvela": {
+    "payroll": {
+      "board": {
+        "all_states": "All states",
+        "caption": "Payroll runs",
+        "columns": {
+          "due": "Payment due",
+          "facts": "Statements and payment",
+          "findings": "Findings",
+          "legal_entity": "Legal entity",
+          "next": "Next step",
+          "people": "People",
+          "period": "Period",
+          "state": "State"
+        },
+        "description": "Each run by legal entity and period: where it stands, its findings, whether statements are published and payment is evidenced, and what comes next. Huvela prepares and governs the payroll; whoever processes it computes it.",
+        "due_on": "Payment due {date}",
+        "empty_description": "Open a run for a legal entity and period; its inputs are collected from pay and people data.",
+        "empty_title": "No payroll runs yet",
+        "findings_count": "{blocking} blocking · {warnings} warnings",
+        "individual_only": "Individual runs only",
+        "next": {
+          "accept": "Match and accept the result",
+          "await_result": "Waiting for the processor",
+          "close": "Close the run",
+          "decide": "Waiting for approval",
+          "dispatch": "Send the package",
+          "match": "Match the returned files",
+          "payment": "Record payment evidence",
+          "publish": "Publish statements",
+          "refresh": "Refresh inputs",
+          "submit": "Review inputs and submit"
+        },
+        "open": "Open run",
+        "people_count": "no people | 1 person | {count} people",
+        "state_filter": "State",
+        "title": "Payroll runs",
+        "overdue": "Overdue"
+      },
+      "engagements": {
+        "add": "Add processor",
+        "code_for": "Processor code of {element}",
+        "codes": "Processor codes",
+        "codes_count": "no processor codes | 1 processor code | {count} processor codes",
+        "codes_title": "The processor's code of each pay element",
+        "create_title": "Add a processor",
+        "description": "Who processes each legal entity's payroll, from when: an accounting office or a payroll system. A run copies the engagement in force when it opens.",
+        "edit": "Edit",
+        "edit_title": "Edit the processor",
+        "empty_description": "Name who processes the payroll of each legal entity.",
+        "empty_title": "No processor yet",
+        "intro": "An external processor computes the payroll; Huvela hands it the approved inputs and takes the result back.",
+        "open_ended": "no end date",
+        "processor": "Processor",
+        "processor_help": "The accounting office or payroll system, as you call it.",
+        "save": "Save",
+        "save_codes": "Save codes",
+        "title": "Processors",
+        "valid": "From {from} until {until}"
+      },
+      "entries": {
+        "add": "Add entry",
+        "form": {
+          "intro": "A one-off line for this run. Huvela values it only from one contractual fact or fixed parameter; taxes and net pay are the processor's.",
+          "mode": "How the line is given",
+          "submit": "Add entry",
+          "title": "Add an entry"
+        },
+        "modes": {
+          "amount": "An amount",
+          "fixed_amount": "A fixed amount",
+          "quantity": "A quantity only",
+          "quantity_times_unit": "Quantity times unit value",
+          "rate_of_base": "A rate of base pay"
+        }
+      },
+      "errors": {
+        "amount": "Enter the amount as a number.",
+        "answer_text": "Write an answer of up to 4,000 characters.",
+        "approval_not_coverable": "Nobody can approve this run. Grant the payroll profile to someone else.",
+        "approver_prepared": "You prepared this revision, so you cannot approve it.",
+        "base_pay_not_monthly": "A rate of base pay needs a monthly base pay on the period's last day.",
+        "blocking_findings": "{count} blocking findings must be resolved or waived first.",
+        "calculation_not_allowed": "This pay element does not allow that calculation.",
+        "element_recurring_only": "This element is recurring only; it is not entered per run.",
+        "engagement_legal_entity": "A processor engagement keeps its legal entity.",
+        "engagement_overlap": "Another processor is engaged for this legal entity in these dates.",
+        "entry_empty": "Enter an amount or a quantity.",
+        "entry_other_entity": "This person is not employed by the run's legal entity.",
+        "fact_type": "Unknown fact type.",
+        "file_size": "A file is empty or larger than 5 MB.",
+        "file_type": "Only PDF files are accepted.",
+        "files": "Upload between 1 and 500 files.",
+        "finding_gone": "This finding no longer applies. Refresh the page.",
+        "finding_not_waivable": "This finding can never be waived.",
+        "individual_run_relationship": "An individual run takes entries only for its own person.",
+        "late_input_pending": "Something changed after approval. Resolve the late inputs first.",
+        "match_decided": "This file was already decided.",
+        "matches_unconfirmed": "Some files are still to be confirmed.",
+        "no_candidate": "There are no submitted inputs to approve.",
+        "nothing_to_confirm": "There is no proposal to confirm; assign a person.",
+        "nothing_to_publish": "There are no statements ready to publish.",
+        "operand": "A value of the calculation is not a valid number.",
+        "pack_engine_unavailable": "A calculation engine is not available.",
+        "package_rendering": "The package is still being prepared.",
+        "payment_unconfirmed": "Record payment evidence, or waive it with a reason.",
+        "period": "No pay period contains this day.",
+        "processor_code": "A processor code has at most 30 characters.",
+        "processor_name": "Name the processor.",
+        "publication_incomplete": "Publish the statements, or waive publication with a reason.",
+        "publication_waiver_permission": "Only who may publish statements may waive publication.",
+        "quantity": "Enter the quantity as a number.",
+        "quarantine_pending": "Files are still in quarantine.",
+        "question_closed": "This question is closed.",
+        "question_text": "Write a question of up to 2,000 characters.",
+        "reason_required": "Give a reason.",
+        "recipient": "Name the recipient.",
+        "relationship_other_entity": "This person is not employed by the run's legal entity.",
+        "relationship_required": "Choose the person.",
+        "result_not_accepted": "Accept the result first.",
+        "result_not_open": "This result version can no longer be changed.",
+        "run_empty": "Nobody is on this run. Check the pay schedule of base pay.",
+        "run_exists": "A run of this kind already exists for this schedule and period.",
+        "run_kind": "This kind of run is not available for this legal entity.",
+        "run_not_open": "The run is not open for changes.",
+        "run_state": "The run cannot do this while it is {state}.",
+        "schedule_other_entity": "This pay schedule belongs to another legal entity.",
+        "statement_already_matched": "This person already has a statement of this kind in the result.",
+        "statement_file_cleared": "The file of this statement is no longer held.",
+        "statement_not_ready": "Only a statement ready to publish can be withheld.",
+        "supersede_reason_required": "Say why the new statement replaces the published one.",
+        "valid_until": "The end date must be after the start.",
+        "variances_open": "Some differences are still to be resolved.",
+        "variances_sent_back": "Differences were sent back to the processor; wait for a new result.",
+        "waiver_by_preparer": "You prepared this revision, so you cannot waive its findings.",
+        "package_not_covered": "This package lists people outside your access: only someone who reaches all of them may download it.",
+        "moved_since_approval": "Something changed since the run was approved ({sources}). Resolve it before sending the package."
+      },
+      "fact_types": {
+        "pay_base_segment": "Base pay segment",
+        "people_employment": "Employment"
+      },
+      "fields": {
+        "amount": "Amount",
+        "element": "Pay element",
+        "legal_entity": "Legal entity",
+        "note": "Note",
+        "paid_on": "Paid on",
+        "pay_schedule": "Pay schedule",
+        "period_date": "A day of the period",
+        "period_date_help": "The run covers the pay period that contains this day.",
+        "person": "Person",
+        "quantity": "Quantity",
+        "rate": "Rate of base pay",
+        "rate_help": "A fraction: 0.30 is 30% of the monthly base pay on the last day of the period.",
+        "reason": "Reason",
+        "reason_short": "Write a little more.",
+        "run_kind": "Kind of run",
+        "unit_value": "Unit value",
+        "valid_from": "From",
+        "valid_until": "Until"
+      },
+      "findings": {
+        "blocking": "Blocking",
+        "checks": {
+          "after_cut_off": "Inputs closed on {cutOff}: the hand-off is late for the payment date.",
+          "base_pay_unknown": "Base pay is not recorded for the period.",
+          "changed_since_submission": "The inputs changed since submission ({sources}).",
+          "classification_not_approved": "The pay element {element} has no approved classification.",
+          "currency_mismatch": "An amount is not in the legal entity's currency.",
+          "duplicate_entries": "{count} entries look the same.",
+          "duplicate_source_fact": "Two sources sent the same fact ({factType}: {sources}).",
+          "missing_processor_code": "The processor has no code for {element}.",
+          "no_input": "On the payroll with no input.",
+          "segments_incomplete": "Base pay segments do not cover the days worked in the period.",
+          "source_not_ready": "A source is not ready ({source}).",
+          "unmapped_fact": "No pay element is mapped for {factType}."
+        },
+        "counts": "{blocking} blocking, {warnings} warnings.",
+        "description": "Checks of the run's inputs before hand-off. Blocking findings stop submission and approval until resolved or, where allowed, waived with a reason by someone who did not prepare the revision.",
+        "empty_description": "Refresh the run's inputs; findings are computed from them.",
+        "empty_title": "No inputs to check yet",
+        "frozen": "As they stood at approval.",
+        "live": "Computed now from the latest inputs.",
+        "never_waivable": "This finding can never be waived.",
+        "none": "Nothing to review.",
+        "restricted": "Someone outside your access",
+        "severity": {
+          "block": "Blocking",
+          "warn": "Warning"
+        },
+        "title": "Findings",
+        "waive": "Waive",
+        "waive_intro": "The waiver is kept with the facts it was about and lapses if they change. Whoever waives cannot approve this revision.",
+        "waive_title": "Waive this finding",
+        "waived": "Waived",
+        "waived_on": "Waived on {date}",
+        "restricted_review": "Restricted payroll review required"
+      },
+      "handoff": {
+        "channel": "Channel",
+        "channels": {
+          "download": "download",
+          "outside": "outside Huvela",
+          "read_link": "link in Huvela"
+        },
+        "description": "The full snapshot of the approved inputs, with what changed since the last package, for whoever processes the payroll. Record how it left; Huvela sends no mail.",
+        "dispatch_intro": "Downloading a package proves export, not dispatch. Say how and to whom it was sent.",
+        "dispatch_title": "Record how the package left",
+        "dispatched": "Sent by {channel} to {recipient} on {at}",
+        "empty_description": "A package is issued when the run is approved.",
+        "empty_title": "No package yet",
+        "hash": "Content {hash}",
+        "open": "Open package",
+        "recipient": "Recipient",
+        "record_dispatch": "Record dispatch",
+        "record_refusal": "Record refusal",
+        "refusal_intro": "The run reopens as its next revision so the inputs can be corrected and approved again.",
+        "refusal_line": "Revision {revision} refused on {at}",
+        "refusal_title": "Record the processor's refusal",
+        "refusals": "Refusals",
+        "refused": "Refused by the processor",
+        "states": {
+          "ready": "Ready",
+          "rendering": "Being prepared"
+        },
+        "supersedes": "Replaces package {hash}",
+        "title": "Package and dispatch",
+        "download": "Download package"
+      },
+      "inputs": {
+        "amounts_hidden": "Amounts are hidden: your access does not cover payroll values.",
+        "description": "What each source sent for the period, mapped to pay elements: dated segments and day counts, the contractual rate they refer to, and entries. Huvela sends no prorated or net amount.",
+        "empty_description": "Refresh the inputs to collect them from every source.",
+        "empty_title": "No inputs collected yet",
+        "entry": "Entry",
+        "outside_access": "1 person outside your access is not shown. | {count} people outside your access are not shown.",
+        "rate": "rate {amount} {unit}",
+        "readiness": {
+          "not_applicable": "not applicable",
+          "not_ready": "not ready",
+          "ready": "ready"
+        },
+        "refresh": "Refresh inputs",
+        "segment": "{from} to {to}",
+        "title": "Inputs"
+      },
+      "mapping": {
+        "choose": "Choose a pay element",
+        "description": "Which pay element each fact a source sends becomes, for one legal entity. An unmapped fact blocks the run.",
+        "empty_description": "Sources register their fact types; they appear here.",
+        "empty_title": "No facts to map",
+        "origins": {
+          "default": "Default",
+          "none": "Not mapped",
+          "organization": "Set by your organization"
+        },
+        "title": "Input mapping"
+      },
+      "person": {
+        "back": "Back to the run",
+        "entries": "Entries",
+        "facts": "Facts sent",
+        "lines": "Input lines",
+        "no_lines": "No input lines.",
+        "no_previous": "No previous period to compare.",
+        "not_found": "This person is not in the run, or is outside your access.",
+        "previous": "Previous period ({period})",
+        "record": "Open the person's record"
+      },
+      "ports": {
+        "calendar": "Run kinds and payment deadlines"
+      },
+      "privacy": {
+        "finding_waivers": "Waivers of payroll findings",
+        "handoff": "Sharing payroll inputs with the external processor",
+        "inputs": "Payroll inputs: entries, facts and lines of each run"
+      },
+      "run_kinds": {
+        "advance": "Salary advance",
+        "profit_sharing": "Profit sharing",
+        "regular": "Regular",
+        "supplementary": "Supplementary",
+        "termination": "Termination",
+        "thirteenth_first": "13th salary, first instalment",
+        "thirteenth_second": "13th salary, second instalment",
+        "vacation": "Vacation"
+      },
+      "runs": {
+        "cancel": "Cancel run",
+        "cancel_intro": "A cancelled run keeps its history. Say why it is cancelled.",
+        "cancel_title": "Cancel this run",
+        "changed_description": "What moved: {sources}. The run is waiting for a new decision on the updated inputs.",
+        "changed_title": "Inputs changed since submission",
+        "dates": "Inputs close on {cutOff} · payment planned for {payment}",
+        "deadline": "legal deadline {date}",
+        "in_review_description": "Someone who did not prepare this revision decides it in their Inbox. Approval freezes the inputs and locks the period.",
+        "in_review_title": "Waiting for approval",
+        "no_processor": "No processor engaged for this legal entity on this date.",
+        "not_found": "This payroll run does not exist or you cannot see it.",
+        "open": {
+          "intro": "Choose the legal entity, its pay schedule, a day of the period and the kind of run. The processor engaged on that date is copied onto the run.",
+          "submit": "Open run",
+          "title": "Open a payroll run"
+        },
+        "payment": {
+          "confirmed": "Payment evidenced",
+          "label": "Payment: {state}",
+          "partial": "Payment partly evidenced",
+          "unknown": "No payment evidence",
+          "waived": "Payment evidence waived"
+        },
+        "processor": "Processed by {name}",
+        "publication": {
+          "complete": "All published",
+          "label": "Statements: {state}",
+          "not_started": "Not published",
+          "partial": "Partly published",
+          "waived": "Publication waived"
+        },
+        "request_type": "Payroll run approval",
+        "revision": "revision {revision}",
+        "sole_authority": "Approved under recorded sole authority",
+        "stages": {
+          "approver": "Payroll approver"
+        },
+        "state_bar": {
+          "label": "Steps of the run"
+        },
+        "states": {
+          "approved": "Approved",
+          "cancelled": "Cancelled",
+          "closed": "Closed",
+          "handed_off": "Handed off",
+          "in_review": "In review",
+          "open": "Open",
+          "result_accepted": "Result accepted",
+          "result_received": "Result received"
+        },
+        "submit": "Submit for approval",
+        "tabs": {
+          "findings": "Findings",
+          "inputs": "Inputs",
+          "package": "Package",
+          "result": "Result",
+          "statements": "Statements"
+        },
+        "deadline_unconfirmed": "legal deadline not confirmed",
+        "profiles": {
+          "payroll_approver": "Payroll approver"
+        },
+        "track": {
+          "title": "Steps of the run",
+          "steps": {
+            "inputs": "Input Set",
+            "submit": "Submitted",
+            "approve": "Approved",
+            "lock": "Period locked",
+            "package": "Package",
+            "processor": "With the processor",
+            "result": "Result",
+            "accepted": "Result accepted",
+            "publish": "Statements published",
+            "pay": "Payment"
+          },
+          "facts": {
+            "prepared": "Prepared in Huvela",
+            "submitted": "Submitted for approval",
+            "approved": "Approved by someone who did not prepare it",
+            "sole_authority": "Approved under sole authority",
+            "locked": "Inputs frozen and period locked",
+            "package_ready": "Package rendered",
+            "handed_off": "Sent to the processor",
+            "result_received": "Result received",
+            "result_accepted": "Result reviewed and accepted",
+            "not_yet": "Not yet",
+            "not_recorded": "Not recorded in Huvela"
+          }
+        }
+      },
+      "sources": {
+        "pay": "Pay",
+        "people": "People"
+      },
+      "sources_short": {
+        "entries": "Entries",
+        "pay": "Pay",
+        "people": "People"
+      },
+      "units": {
+        "amount": "amount",
+        "days": "days",
+        "hours": "hours",
+        "rate": "rate",
+        "units": "units"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "governance": {
+          "datasets": {
+            "deadlines": "Legal deadlines of data-subject requests and incidents (prazos da LGPD e da ANPD)"
+          }
+        }
+      }
+    }
+  }
+}

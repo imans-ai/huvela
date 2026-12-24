@@ -1,0 +1,34 @@
+{
+  "huvela": { "insights": { "boards": {
+    "intro": "Explore as tendências da força de trabalho e as definições por trás dos números.",
+    "hr": "Painel de força de trabalho do RH",
+    "executive": "Painel executivo",
+    "executive_intro": "Acompanhe quadro de pessoal, rotatividade e custo de pessoal dentro do seu acesso, com doze meses de projeções.",
+    "turnover_twelve_months": "Rotatividade · 12 meses",
+    "projections": {
+      "label": "Projeção",
+      "horizon": "Os próximos doze meses completos do calendário.",
+      "excludes": "Somente totais por população. Não há previsões nem pontuações individuais.",
+      "unavailable": "Não há projeção disponível para este histórico ou escopo de acesso.",
+      "unsupported": "Este indicador ou detalhamento não permite projeções.",
+      "recorded_future": "Futuro registrado",
+      "run_rate": "Estimativa pela média recente",
+      "same_period_last_year": "Estimativa pelo ano anterior",
+      "approved_plan": "Plano de contratação aprovado (meta em equivalentes de tempo integral)",
+      "attrition_assumption": "Quadro com hipótese de desligamentos",
+      "explain_recorded_future": "Quadro atual mais admissões confirmadas e menos desligamentos aplicados, ao fim de cada mês futuro. A meta do plano e a hipótese de desligamentos aparecem separadamente.",
+      "explain_run_rate": "Repete a média dos últimos três meses fechados.",
+      "explain_same_period_last_year": "Cada mês usa o valor do mesmo mês no ano anterior. São necessários pelo menos treze meses fechados.",
+      "metrics": { "headcount": "Quadro de pessoal", "fte": "Equivalentes de tempo integral", "absence_rate": "Taxa de absenteísmo" }
+    },
+    "history": "Doze meses de histórico da força de trabalho dentro do seu acesso. O mês mais recente pode estar aberto.",
+    "reporting_cycle": "Um ciclo na hierarquia impede o cálculo.",
+    "kinds": { "employee": "Empregado", "officer": "Dirigente", "intern": "Estagiário", "contractor": "Prestador de serviços", "external_worker": "Trabalhador externo" },
+    "reconciliation": {
+      "title": "Conciliação do quadro de pessoal",
+      "opening": "Inicial", "hires": "Admissões", "exits": "Desligamentos", "inbound": "Transferências de entrada", "outbound": "Transferências de saída", "otherChanges": "Saldo de outras mudanças", "closing": "Final",
+      "formula": "Quadro inicial + admissões − desligamentos + transferências de entrada − transferências de saída + saldo de mudanças na inclusão e continuidade dos vínculos = quadro final. As saídas reduzem o quadro no dia seguinte ao último dia ativo.",
+      "balanced": "O quadro está conciliado.", "unbalanced": "O quadro não está conciliado.", "unavailable": "A conciliação não está disponível para este período ou escopo de acesso."
+    }
+  } } }
+}

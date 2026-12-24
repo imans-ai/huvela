@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "capture": {
+        "errors": {
+          "notice_required": "Escreva o aviso que o trabalhador lê antes de qualquer captura.",
+          "assessment_required": "Registre que existe um relatório de impacto antes de capturar coordenadas ou fotos.",
+          "retention_out_of_bounds": "Guarde as evidências de captura entre 4 e 60 meses.",
+          "no_method": "Permita ao menos um meio de registro."
+        },
+        "purposes": {
+          "capture_evidence": "Guardar a localização, a foto ou o endereço capturados na marcação, quando a política do local exigir, para sustentar o local registrado.",
+          "punch_policies": "Registrar quem definiu cada política de marcação e seu relatório de impacto."
+        }
+      }
+    }
+  }
+}

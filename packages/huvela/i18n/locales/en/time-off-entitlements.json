@@ -1,0 +1,129 @@
+{
+  "huvela": {
+    "time_off_entitlements": {
+      "units": {
+        "calendar_days": "{n} days | {n} day | {n} days",
+        "working_days": "{n} working days | {n} working day | {n} working days",
+        "hours": "{n} hours | {n} hour | {n} hours"
+      },
+      "balance": {
+        "unnamed": "Time off",
+        "unsupported": "This balance is not computed here: the country rules for it are not available. Your records and requests still work.",
+        "unknown": "Your balance is not known yet: it appears once your opening balance is loaded.",
+        "to_take": "You have {quantity} to take.",
+        "use_by": "Use {quantity} of them by {date}.",
+        "reserved": "{quantity} held by requests waiting for a decision.",
+        "scheduled": "{quantity} already scheduled.",
+        "estimate": "About {quantity} more are being earned and cannot be booked yet.",
+        "details": "Details",
+        "lot_period": "Earned from {from} to {to}"
+      },
+      "figures": {
+        "earned": "Earned",
+        "taken": "Taken",
+        "scheduled": "Scheduled",
+        "reserved": "Reserved",
+        "available": "Available",
+        "deadline": "Use by"
+      },
+      "lot_sources": {
+        "policy": "Company policy",
+        "regime": "Statutory",
+        "opening": "Opening balance",
+        "manual": "Manual"
+      },
+      "lot_states": {
+        "accruing": "Being earned",
+        "vested": "Available",
+        "forfeited": "Lost",
+        "expired": "Expired",
+        "closed": "Closed",
+        "needs_review": "Needs review"
+      },
+      "basis": {
+        "policy": "Company policy, version {version}",
+        "carry_over": "Carried over from {from} to {to}",
+        "opening": "Opening balance from an import"
+      },
+      "reasons": {
+        "policy_version": "Adjusted by a new version of the policy",
+        "remap_needed": "Days already taken no longer fit this period; HR must review it.",
+        "period_gone": "The statutory calculation no longer returns this period; HR must review it.",
+        "import_undone": "The import that created it was undone."
+      },
+      "notifications": {
+        "balance_changed": {
+          "label": "Time-off balance changed",
+          "description": "When your time-off balance changes, for example after an accrual or an adjustment.",
+          "title": "An update on your time off",
+          "body": "Your balance changed on {effectiveOn}."
+        }
+      },
+      "parameters": {
+        "workday_nominal_duration": "Nominal working day"
+      },
+      "ports": {
+        "regimes": "Statutory time-off entitlement"
+      },
+      "privacy": {
+        "entitlement_accounting": "Time-off entitlement accounting: balances, their ledger and the policies assigned"
+      },
+      "import": {
+        "sheet": "Time-off opening balances",
+        "columns": {
+          "legal_entity_country": "Legal entity country",
+          "legal_entity_tax_id": "Legal entity tax ID",
+          "registration_number": "Registration number",
+          "absence_type_code": "Absence type code",
+          "quantity": "Quantity",
+          "earned_from": "Earned from",
+          "earned_to": "Earned to",
+          "use_by": "Use by",
+          "expires_on": "Expires on"
+        },
+        "issues": {
+          "legal_entity_unknown": "No legal entity with this country and tax ID.",
+          "relationship_unknown": "No relationship of this legal entity has this registration number.",
+          "type_unknown": "No absence type with code {code}.",
+          "type_not_policy": "Type {code} does not take its balance from a company policy.",
+          "quantity_invalid": "The quantity must be a number with up to four decimals.",
+          "earning_period": "The earning period ends before it starts.",
+          "relationship_not_in_force": "This relationship is not in force on the cutover date ({cutover})."
+        }
+      },
+      "errors": {
+        "earning_period": "The earning period ends before it starts.",
+        "insufficient_balance": "Not enough balance: {missing} more than is available ({available}).",
+        "name_required": "Give the policy a name.",
+        "opening_in_use": "Something already drew on this opening balance; it cannot be undone.",
+        "policy_not_for_type": "This policy is not an active policy of this type.",
+        "quantity_invalid": "The quantity must be a number with up to four decimals.",
+        "reason_required": "Say why.",
+        "type_is_fixed": "A policy keeps its absence type; create another policy for a different type.",
+        "type_not_policy": "This absence type does not take its balance from a company policy.",
+        "unit_mismatch": "The policy must count in the type's unit.",
+        "unknown_legal_entity": "One of the legal entities does not exist.",
+        "unknown_type": "This absence type does not exist.",
+        "version_before_previous": "A new version cannot start before the previous one ({previous}).",
+        "carry_over_cap": "The carry-over cap cannot be negative.",
+        "carry_over_expiry": "Carried days expire after 1 to 60 months.",
+        "cycle_anchor": "Choose how the cycle starts.",
+        "cycle_date": "The cycle starts on a day from 1 to 28 of a month.",
+        "frequency_required": "Choose how often it accrues.",
+        "negative_limit": "The negative limit cannot be below zero.",
+        "quantity_required": "Give the quantity of a whole cycle.",
+        "rate_required": "Give the quantity earned per hour worked.",
+        "rounding_mode": "Choose how to round.",
+        "rounding_step": "The rounding step must be above zero.",
+        "seniority_extra": "Each seniority tier adds more than zero.",
+        "seniority_tiers": "Seniority tiers start after whole years, each once.",
+        "unknown_method": "Choose one of the policy methods.",
+        "unknown_unit": "Choose a unit.",
+        "waiting_days": "The waiting period is 0 to 730 days."
+      },
+      "profiles": {
+        "leave_administrator": "Leave administrator"
+      }
+    }
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "huvela": {
+    "time_off": {
+      "leaves": {
+        "optional": "Optional",
+        "none": "Not set",
+        "no_diagnosis": "Never write a diagnosis or a disease code here.",
+        "employer_days_used": "Employer-paid days already used by an earlier spell: {count} | Employer-paid days already used by an earlier spell: {count} | Employer-paid days already used by an earlier spell: {count}",
+        "return_exam_required": "A return-to-work exam is required before the person resumes work.",
+        "certificates": "No certificates | Certificate | Certificates ({count})",
+        "received_on": "Received on {date}",
+        "certificate_period": "Covers {from} to {to}",
+        "review_in_queue": "Review in the certificate queue",
+        "dates": "{from} to {to}",
+        "open_end": "no end yet",
+        "detail": "Leave case",
+        "back": "Back to the list",
+        "open": "Open",
+        "open_named": "Open the leave of {name}",
+        "open_absence": "Open the absence",
+        "filter": "Show",
+        "tabs": {
+          "cases": "Cases",
+          "formalities": "Formalities"
+        },
+        "filters": {
+          "open": "Open cases",
+          "benefit_due": "Benefit request due",
+          "return_due": "Return not recorded",
+          "return_cases": "Return Cases",
+          "all": "All"
+        },
+        "columns": {
+          "person": "Person",
+          "category": "Leave",
+          "dates": "Dates",
+          "benefit": "Benefit",
+          "attention": "To do"
+        },
+        "attention": {
+          "benefit_due": "Benefit request due",
+          "return_due": "Return not recorded",
+          "certificates": "No certificates waiting | 1 certificate waiting | {count} certificates waiting",
+          "reported": "Reported, to confirm"
+        },
+        "empty": {
+          "title": "No leave cases",
+          "description": "Sickness, work accident and parental leaves of the people you look after appear here, with their benefit and return."
+        },
+        "categories": {
+          "sickness": "Sickness",
+          "work_accident": "Work accident",
+          "parental": "Parental leave"
+        },
+        "certificate_states": {
+          "received": "Received",
+          "accepted": "Accepted",
+          "needs_information": "Information requested",
+          "rejected": "Refused"
+        },
+        "benefit_states": {
+          "not_required": "Not required",
+          "to_request": "To request",
+          "requested": "Requested",
+          "under_review": "Under review",
+          "granted": "Granted",
+          "denied": "Denied",
+          "appeal": "Appealed",
+          "ceased": "Ceased"
+        },
+        "return_states": {
+          "open": "Open",
+          "readaptation": "Readaptation",
+          "appeal": "Appeal",
+          "returned": "Returned",
+          "legal_decision": "Legal decision"
+        },
+        "benefit": {
+          "title": "Social security benefit",
+          "record_step": "Record a step",
+          "due_from": "Due from {date}",
+          "protocol": "Protocol",
+          "requested_on": "Requested on",
+          "decided_on": "Decided on",
+          "granted_from": "Granted from",
+          "granted_until": "Granted until",
+          "ceased_on": "Ceased on",
+          "denial_outcome": "After the denial",
+          "denial_outcome_help": "How the days after the employer's days are treated. Choose with your payroll or legal adviser.",
+          "outcomes": {
+            "employer_paid_leave": "Paid by the employer",
+            "unpaid_leave": "Unpaid leave",
+            "unjustified": "Unjustified absence",
+            "return_to_work": "Return to work",
+            "appeal": "Appeal pending"
+          },
+          "form_title": "Record a benefit step",
+          "form_intro": "Record what social security answered. A decision changes who pays the days from the 16th, and the payroll of closed months is told.",
+          "step": "Step",
+          "note": "Note",
+          "evidence": "Decision letter or receipt",
+          "save": "Record step"
+        },
+        "return_case": {
+          "title": "Return Cases",
+          "open_title": "Open a Return Case",
+          "update_title": "Update",
+          "intro": "A Return Case keeps the gap after a discharge visible until it is decided: the days stay provisional and nobody is recorded as the payer.",
+          "reason": "Why",
+          "state": "State",
+          "fitness_label": "Fitness for work",
+          "decided_on": "Decided on",
+          "note": "Note",
+          "save": "Save",
+          "opened_on": "Opened on {date}",
+          "reasons": {
+            "benefit_ceased": "The benefit ceased",
+            "benefit_denied": "The benefit was denied",
+            "fitness_unknown": "Fitness for work is unknown"
+          },
+          "fitness": {
+            "fit": "Fit",
+            "unfit": "Unfit",
+            "restricted": "Fit with restrictions",
+            "pending": "Exam pending",
+            "unknown": "Unknown"
+          }
+        },
+        "parental": {
+          "title": "Parental leave",
+          "form_title": "Record a parental leave",
+          "form_intro": "Record the event and the choices; the end of the leave and its parts come from the rules in force on the date of the event.",
+          "summary": "{event}: {days} statutory days.",
+          "extension": "No extension days | Plus 1 extension day | Plus {count} extension days",
+          "person_search": "Find the person",
+          "person": "Person",
+          "no_person": "Nobody found",
+          "no_person_help": "Type at least two letters of the name.",
+          "event": "Event",
+          "role": "Parent",
+          "expected_on": "Expected date",
+          "event_on": "Date of the event",
+          "leave_start": "First day of the leave",
+          "leave_start_help": "For a birth, between 28 days before the birth and the birth.",
+          "extension_requested": "The person asked for the Empresa Cidadã extension",
+          "extension_requested_help": "Applies only if the legal entity is enrolled in the programme on the date.",
+          "hospitalisation_from": "Hospitalised from",
+          "discharged_on": "Discharged on",
+          "evidence": "Certificate or court decision",
+          "calculate": "Calculate",
+          "plan": "Calculated leave",
+          "plan_dates": "From {from} to {to}",
+          "plan_days": "{statutory} statutory days, {extension} extension days",
+          "record": "Record leave",
+          "events": {
+            "birth": "Birth",
+            "adoption": "Adoption",
+            "guardianship": "Guardianship for adoption",
+            "miscarriage": "Pregnancy loss",
+            "stillbirth": "Stillbirth"
+          },
+          "roles": {
+            "birth_parent": "Birth parent",
+            "other_parent": "Other parent",
+            "adoptive_parent": "Adoptive parent"
+          }
+        },
+        "protection": {
+          "title": "Job protection",
+          "protected": "Protected",
+          "window": "From {from} to {to}",
+          "window_open": "From {from}, end not known yet",
+          "confirm": "Confirm",
+          "dismiss": "Set aside",
+          "note_placeholder": "Note (required to set aside)",
+          "bases": {
+            "pregnancy": "Pregnancy",
+            "work_accident": "Work accident",
+            "paternity": "Paternity"
+          },
+          "states": {
+            "proposed": "Proposed",
+            "confirmed": "Confirmed",
+            "ended": "Ended",
+            "dismissed": "Set aside"
+          }
+        },
+        "clinical": {
+          "title": "Clinical record",
+          "description": "Only people with clinical access see this. Every change is logged.",
+          "continues": "Continues an earlier spell of the same cause",
+          "continues_help": "Spells of the same cause within 60 days share the employer-paid days.",
+          "not_linked": "Not linked",
+          "spell": "Spell from {from} to {to}",
+          "save_link": "Save link",
+          "diagnosis": "Diagnosis code",
+          "diagnosis_help": "Record it only if the patient authorised it in writing. A certificate without a diagnosis is valid.",
+          "authorised": "The patient authorised recording the diagnosis",
+          "save_details": "Save"
+        },
+        "review": {
+          "received": "Received on {date} from {by}",
+          "submitters": {
+            "self": "the person",
+            "manager": "their manager",
+            "hr": "HR"
+          },
+          "absence": "Absence from {from} to {to}",
+          "beyond_end": "The certificate covers more days than the recorded absence. HR may need to extend the absence.",
+          "earlier_spell": "Another sickness of this person ended shortly before this one. Decide whether they are the same cause.",
+          "file_title": "Certificate file",
+          "file_help": "Opening the file is logged with your reason.",
+          "reason": "Why you are opening it",
+          "open_file": "Open the file",
+          "no_file": "The person has not sent the file yet.",
+          "issued_on": "Issued on",
+          "days_recommended": "Days off recommended",
+          "period_from": "Period from",
+          "period_to": "Period to",
+          "issuer_name": "Issued by",
+          "issuer_registration": "Professional registration",
+          "note": "Note to the person",
+          "note_help": "Required to ask for information or to refuse. The person reads it. Never a diagnosis.",
+          "accept": "Accept",
+          "ask_information": "Ask for information",
+          "reject": "Refuse"
+        },
+        "queue": {
+          "filter": "Show",
+          "filters": {
+            "open": "To review",
+            "accepted": "Accepted",
+            "rejected": "Refused"
+          },
+          "columns": {
+            "person": "Person",
+            "received": "Received",
+            "period": "Period",
+            "state": "State"
+          },
+          "period": "{from} to {to}",
+          "no_period": "No period given",
+          "open": "Review",
+          "open_named": "Review the certificate of {name}",
+          "detail": "Certificate",
+          "back": "Back to the queue",
+          "empty": {
+            "title": "No certificates to review",
+            "description": "Certificates people send from their phone, and those HR scans in, wait here for review."
+          }
+        },
+        "my": {
+          "page_title": "Away sick",
+          "page_intro": "Tell HR you are away sick or had an accident at work, and send your certificate by photo.",
+          "title": "My leaves and certificates",
+          "tell_sick": "I am away sick",
+          "starts_on": "First day away",
+          "starts_on_help": "Up to {days} days ago. For older absences, talk to HR.",
+          "ends_on": "Last day away",
+          "ends_on_help": "As the certificate says, if it says one.",
+          "work_accident": "It was an accident at work",
+          "work_accident_help": "HR and occupational health follow up the accident.",
+          "file": "Photo or PDF of the certificate",
+          "file_help": "You can send it now or later.",
+          "file_too_large": "The file is larger than 5 MB.",
+          "privacy_title": "Who sees your certificate",
+          "privacy_body": "Only the people your company named to review certificates can open the file, and every opening is logged. Your manager sees only the dates. A certificate without a diagnosis is valid.",
+          "send": "Send",
+          "send_file": "Send the certificate",
+          "sent_title": "Sent",
+          "sent_with_file": "HR received your certificate and will review it.",
+          "sent_without_file": "HR knows you are away. Send the certificate when you have it.",
+          "not_linked": "Your user is not linked to a person in this company yet.",
+          "nothing": "Nothing here yet.",
+          "absences": "My leaves",
+          "certificates": "Certificates sent",
+          "protections": "My job protection",
+          "dates": "{from} to {to}",
+          "open_end": "no end yet",
+          "waiting_hr": "Waiting for HR to confirm",
+          "sent_on": "Sent on {date}",
+          "no_file_yet": "File not sent yet",
+          "protected_until": "Protected from {from} to {to}",
+          "protected_open": "Protected from {from}",
+          "absence": "Absence"
+        },
+        "notifications": {
+          "update": {
+            "label": "Updates on your time off",
+            "title": "An update on your time off",
+            "body": "Open your time-off page to see it."
+          }
+        },
+        "profiles": {
+          "medical_certificate_reviewer": "Medical certificate reviewer"
+        },
+        "purposes": {
+          "certificates": "Receive and review medical certificates and keep the clinical record of absences",
+          "leave_cases": "Administer sickness, accident and parental leaves, their benefit and return, and the job protection they give"
+        },
+        "reasons": {
+          "benefit_facts": "Benefit decision recorded",
+          "parental_plan": "Parental leave calculated",
+          "continuation": "Linked to an earlier spell"
+        },
+        "ports": {
+          "leaves": "Leave rules",
+          "reporting": "Reportable leaves",
+          "protection": "Job protection windows"
+        },
+        "errors": {
+          "absence_closed": "This absence was cancelled or dismissed.",
+          "not_linked": "Your user is not linked to a person.",
+          "not_yours": "This absence is not yours.",
+          "not_a_sickness": "This absence is not a sickness or a work accident.",
+          "start_required": "Give the first day away.",
+          "no_relationship": "You have no employment on that date.",
+          "choose_relationship": "Choose which employment this is about.",
+          "end_before_start": "The last day is before the first.",
+          "too_far_back": "This is more than {days} days ago. Talk to HR.",
+          "locked_period": "These dates are in a closed period. Talk to HR.",
+          "no_sickness_type": "Your company has no sickness type set up.",
+          "other_relationship": "The certificate and the absence are of different employments.",
+          "already_reviewed": "This certificate was already reviewed.",
+          "note_required": "Write a note.",
+          "absence_required": "Attach the certificate to an absence before accepting it.",
+          "reason_required": "Give a reason.",
+          "clinical_grant_required": "Opening a certificate needs a grant with clinical access.",
+          "no_file": "There is no file.",
+          "diagnosis_needs_authorisation": "A diagnosis is recorded only with the patient's authorisation.",
+          "self_link": "An absence cannot continue itself.",
+          "not_an_earlier_spell": "Choose an earlier sickness of the same employment.",
+          "days_recommended": "The days recommended must be a whole number from 0 to 730.",
+          "period_order": "The period ends before it starts.",
+          "benefit_step": "A benefit case cannot go from this state to the one chosen.",
+          "decided_on_required": "Give the date of the decision.",
+          "granted_from_required": "Give the date the benefit is granted from.",
+          "granted_until_order": "The end of the grant is before its start.",
+          "ceased_on_required": "Give the date the benefit ceased.",
+          "ceased_before_grant": "The benefit cannot cease before it was granted.",
+          "no_return_case": "A Return Case is opened only for a sickness, an accident or a parental leave.",
+          "return_case_closed": "This Return Case is closed.",
+          "confirmed_in_future": "The confirmation date is in the future.",
+          "not_proposed": "Only a proposed protection can be confirmed or set aside.",
+          "no_parental_rules": "There are no parental leave rules for this company's country. Record the leave as one of your own absence types.",
+          "outside_population": "You cannot see this person's absences.",
+          "parental": {
+            "employer_not_enrolled": "The legal entity is not enrolled in Empresa Cidadã on this date.",
+            "maternity_start_window": "The leave must start between {earliest} and the birth.",
+            "dataset_unavailable": "The parental leave rules for {on} are not available."
+          }
+        },
+        "return_check": {
+          "fit": "Occupational health found the person fit to return.",
+          "restricted": "Occupational health found the person fit to return with restrictions.",
+          "unfit": "Occupational health found the person unfit to return.",
+          "pending": "A return exam is scheduled and its result is not in yet. Do not assign duties until it is.",
+          "unknown": "No return exam is scheduled and occupational health has not answered. Do not assign duties until the return exam."
+        }
+      }
+    }
+  }
+}

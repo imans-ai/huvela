@@ -1,0 +1,52 @@
+{
+  "huvela": {
+    "goals": {
+      "settings": { "defaults": "Padrões para novos ciclos", "defaultsDescription": "As alterações valem apenas para novos ciclos. O tamanho mínimo se aplica às estatísticas e ao mapa de metas.", "editDefaults": "Editar padrões", "minimumGroupSize": "Tamanho mínimo do grupo", "minimumDescription": "Grupos menores ficam ocultos para proteger a privacidade.", "approval": "Aprovação do plano", "updateCadence": "Frequência de atualização", "secondAssessment": "Avaliação da gestão", "personGoalVisibility": "Visibilidade padrão das metas individuais", "lateGoals": "Metas incluídas após o planejamento", "goalWeights": "Usar pesos nas metas", "notifyManagerOfStale": "Avisar a gestão sobre metas sem atualização", "managerDeclaresStatus": "Gestão pode registrar a situação em nome da pessoa", "graceDays": "Tolerância para atualização (dias)", "save": "Salvar", "templates": "Modelos de meta", "templatesDescription": "Metas reutilizáveis e resultados-chave sem valores-alvo.", "newTemplate": "Novo modelo", "noTemplates": "Ainda não há modelos de meta", "templateVersion": "Versão {version}", "editTemplate": "Editar modelo", "title": "Título", "description": "Descrição", "ambition": "Ambição", "keyResult": "Resultado-chave {number}", "removeResult": "Remover resultado-chave {number}", "addResult": "Adicionar resultado-chave", "values": { "none": "Nenhuma", "on_activation": "Na ativação", "on_activation_and_change": "Na ativação e nas alterações", "weekly": "Semanal", "biweekly": "A cada duas semanas", "monthly": "Mensal", "required": "Obrigatória", "optional": "Opcional", "restricted": "Restrita", "organization": "Organização", "allow": "Permitir", "steward_only": "Só responsável pelo programa", "on": "Ativo", "off": "Inativo", "committed": "Comprometida", "aspirational": "Aspiracional" } },
+      "analytics": {
+        "label": "Estatísticas do programa de metas",
+        "rule": "A adoção, a cobertura de atualizações e as metas desatualizadas seguem os grupos fixos e as regras de supressão do programa de Metas.",
+        "scope": "As estatísticas do programa de metas não estão disponíveis por estabelecimento."
+      },
+      "permissions": {
+        "use": "Usar metas: as próprias, as da equipe e as compartilhadas",
+        "manage": "Gerir ciclos de metas e listas de trabalho",
+        "indicators": "Manter indicadores e suas leituras",
+        "export": "Exportar metas",
+        "configure": "Configurar as definições e modelos de metas",
+        "reopen": "Reabrir um resultado de meta selado",
+        "confidential": "Ler metas confidenciais"
+      },
+      "nav": {
+        "my_goals": "Minhas metas",
+        "my_goals_description": "Meus planos por ciclo, atualizações pendentes e metas aguardando minha ciência.",
+        "team_goals": "Metas da equipe",
+        "team_goals_description": "O que devo a cada liderado e o que pede atenção.",
+        "group": "Metas",
+        "goals": "Metas da empresa e das unidades",
+        "goals_description": "As metas de um ciclo, com o que pede atenção.",
+        "tree": "Árvore de metas",
+        "tree_description": "Como as metas de um ciclo se conectam.",
+        "map": "Mapa de metas",
+        "map_description": "As metas de um ciclo em uma página.",
+        "indicators": "Indicadores",
+        "indicators_description": "Indicadores e suas séries.",
+        "rituals": "Rituais",
+        "rituals_description": "Revisões de metas feitas com uma equipe.",
+        "cycles": "Ciclos de metas",
+        "cycles_description": "Ciclos, suas fases, adesão e a lista de pré-fechamento.",
+        "settings": "Metas",
+        "settings_description": "Definições padrão dos ciclos, modelos e o tamanho mínimo de grupo."
+      },
+      "breadcrumbs": {
+        "goal": "Meta",
+        "indicator": "Indicador",
+        "ritual": "Ritual",
+        "cycle": "Ciclo de metas"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. As metas aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

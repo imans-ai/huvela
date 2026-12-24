@@ -1,0 +1,40 @@
+{
+  "huvela": {
+    "goals": {
+      "errors": {
+        "batch_owners": "Choose between 1 and 100 different owners.",
+        "import_code_taken": "This goal code is already in use.",
+        "import_goal_unavailable": "This goal cannot be changed by import.",
+        "import_plan_locked": "Definitions cannot be imported after the plan lock.",
+        "invalid_template_ids": "Choose up to ten Goal Templates.",
+        "unknown_template": "A selected Goal Template could not be found."
+      }
+    },
+    "goals_templates": {
+      "import": {
+        "goals": "Goals",
+        "key_results": "Goal Key Results",
+        "columns": {
+          "code": "Goal code", "cycle_code": "Cycle code", "owner_kind": "Owner kind", "owner_key": "Owner key",
+          "accountable": "Accountable relationship", "title": "Title", "description": "Description", "ambition": "Ambition",
+          "starts_on": "Start date", "due_on": "Due date", "weight": "Weight", "visibility": "Visibility",
+          "primary_goal_code": "Primary contribution goal code", "goal_code": "Goal code", "line_code": "Key Result code",
+          "kind": "Measurement kind", "direction": "Direction", "unit": "Unit", "currency": "Currency",
+          "start_value": "Start value", "target": "Target", "bound": "Bound", "lower": "Lower limit", "upper": "Upper limit",
+          "observation_cadence": "Observation cadence", "source": "Source", "indicator_code": "Indicator code", "binding_mode": "Binding mode",
+          "source_goal_code": "Measurement source goal code", "reporter": "Reporter relationship", "milestones": "Milestones (separated by |)"
+        },
+        "issues": {
+          "cycle_unknown": "No cycle matches this code.",
+          "owner_unknown": "The owner was not found or is not eligible.",
+          "accountable_invalid": "Provide an active Accountable relationship for a collective goal only.",
+          "confidential_unavailable": "Confidential goals cannot be imported yet.",
+          "target_unknown": "The referenced record was not found or is unavailable.",
+          "owner_immutable": "This import cannot change the goal’s owner, cycle, Accountable or visibility.",
+          "goal_unknown": "No goal matches this code.",
+          "goal_unavailable": "This goal is not available for Key Result changes."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "huvela": { "safetyProgrammes": {
+    "title": "Safety programmes", "duties": "Periodic duties", "establishment": "Establishment", "month": "Month",
+    "occurrences": "Occurrences: {count}", "affected": "Affected people: {count}", "frequency": "Frequency", "severity": "Severity", "unavailable": "Unavailable", "multiplier": "Per {value} hours", "revision": "Closed revision {value}",
+    "codes": { "harassment_prevention": "Harassment prevention", "prevention_week": "Prevention week", "emergency_drill": "Emergency drill" },
+    "slots": { "acceptance": "Policy acknowledgement", "channel": "Ethics channel", "meetings": "Committee meetings", "training": "Training" },
+    "states": { "met": "Met", "gap": "Gap", "unknown": "Unknown", "open": "Open", "done": "Done", "not_applicable": "Not applicable" }
+  } }
+}

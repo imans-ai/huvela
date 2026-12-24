@@ -1,0 +1,28 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "calendar": {
+          "datasets": {
+            "holidays": "National and state holidays (feriados nacionais e estaduais)",
+            "day_kinds": "Day kinds (dia útil trabalhista e bancário)"
+          },
+          "holidays": {
+            "confraternizacao_universal": "New Year's Day (Confraternização Universal)",
+            "paixao_de_cristo": "Good Friday (Paixão de Cristo)",
+            "tiradentes": "Tiradentes Day (Tiradentes)",
+            "dia_do_trabalho": "Labour Day (Dia do Trabalho)",
+            "revolucao_constitucionalista": "Constitutionalist Revolution of 1932 (Revolução Constitucionalista)",
+            "elevacao_do_amazonas": "Elevation of Amazonas to province (Elevação do Amazonas à categoria de província)",
+            "independencia": "Independence Day (Independência do Brasil)",
+            "nossa_senhora_aparecida": "Our Lady of Aparecida (Nossa Senhora Aparecida)",
+            "finados": "All Souls' Day (Finados)",
+            "proclamacao_da_republica": "Republic Day (Proclamação da República)",
+            "consciencia_negra": "Black Awareness Day (Dia Nacional de Zumbi e da Consciência Negra)",
+            "natal": "Christmas Day (Natal)"
+          }
+        }
+      }
+    }
+  }
+}

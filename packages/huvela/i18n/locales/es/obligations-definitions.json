@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "obligations": {
+      "definitions": {
+        "ports": {
+          "definitions": "Obligaciones legales, sus plazos y familias de eventos"
+        },
+        "privacy": {
+          "settings": "Llevar quién presenta cada familia de eventos en cada entidad legal, con quién lo cambió"
+        },
+        "legal_entity": "Entidad legal",
+        "intro": "Lo que el registro abre en cada entidad legal y quién presenta cada familia de eventos. Las obligaciones del Paquete de País vienen de la ley; su organización añade las propias.",
+        "no_structure": {
+          "title": "Todavía no hay entidades legales",
+          "description": "Registre primero una entidad legal en Configuración: las obligaciones las debe una entidad legal."
+        },
+        "start": {
+          "title": "El registro",
+          "description": "Desde el mes elegido, las altas, los cambios de contrato, las bajas y las obligaciones recurrentes abren aquí sus obligaciones, y cada mes se abre el siguiente. Hasta entonces el calendario del DP muestra las obligaciones recurrentes a partir de las definiciones. Iniciarlo de nuevo mantiene el primer inicio.",
+          "from": "Desde el mes",
+          "action": "Iniciar el registro",
+          "done": "El registro está iniciado. {count} obligación abierta. | El registro está iniciado. {count} obligaciones abiertas."
+        },
+        "filers": {
+          "title": "Quién presenta",
+          "description": "Quién presenta cada familia de eventos en esta entidad legal. Huvela no transmite nada a la autoridad en esta versión: su equipo presenta a partir de los hechos que Huvela le da, o lo hace el procesador externo.",
+          "columns": {
+            "family": "Familia de eventos",
+            "filer": "Quién presenta",
+            "from": "Desde"
+          },
+          "processor": "Procesador externo",
+          "processor_help": "La oficina contable o el proveedor de nómina presenta y usted registra el recibo.",
+          "huvela": "Su equipo",
+          "huvela_help": "Su equipo presenta a partir de los hechos que Huvela le da y registra el recibo.",
+          "needs_engine": "No disponible: estos eventos necesitan un motor de nómina que Huvela aún no tiene.",
+          "default": "Predeterminado",
+          "next": "{who} desde el {date}",
+          "since": "Desde el {date}",
+          "change": "Cambiar",
+          "form_title": "Quién presenta esta familia",
+          "save": "Guardar",
+          "who": "Quién presenta",
+          "from": "Desde",
+          "from_help": "Las obligaciones ya abiertas mantienen quién las entrega.",
+          "reason": "Motivo",
+          "empty": {
+            "title": "No hay familias de eventos aquí",
+            "description": "El país de esta entidad legal no tiene declaraciones en su Paquete de País: solo aplican las obligaciones de su organización."
+          }
+        },
+        "list": {
+          "title": "Obligaciones",
+          "description": "Todas las obligaciones que aplican hoy en esta entidad legal. Las legales no se pueden cambiar ni dispensar.",
+          "add": "Añadir obligación",
+          "edit": "Editar",
+          "statutory": "Legal",
+          "organization": "De su organización",
+          "completion": "Se cumple con {evidence}",
+          "source": "Fuente: {source}",
+          "unconfirmed": "Sin confirmar: {note}",
+          "records_only": "Este país no tiene obligaciones legales en Huvela: solo aparecen las de su organización.",
+          "stale": "Las obligaciones legales pasaron las fechas que cubre su fuente: se muestra la última versión y sus fechas quedan señaladas.",
+          "empty": {
+            "title": "Ninguna obligación aplica aquí",
+            "description": "Añada una obligación de su organización, como enviar los insumos de la nómina a la oficina contable."
+          }
+        },
+        "form": {
+          "create_title": "Añadir obligación",
+          "edit_title": "Editar la obligación",
+          "create_intro": "Una obligación de su organización en esta entidad legal. Siempre se puede dispensar.",
+          "edit_intro": "El cambio aplica desde la próxima ocurrencia; las obligaciones ya abiertas mantienen su regla.",
+          "create": "Añadir",
+          "save": "Guardar",
+          "name": "Nombre",
+          "code": "Código",
+          "code_help": "Minúsculas, números y guion bajo; no cambia después de crearlo.",
+          "counterparty": "Debida a",
+          "counterparty_help": "La oficina, el proveedor, el sindicato o las personas a quienes se debe.",
+          "trigger": "Se abre",
+          "recurrence_month": "En el mes",
+          "anchor": "Contado desde",
+          "rule": "Vence",
+          "amount": "Cuántos",
+          "unit": "Unidad",
+          "direction": "Cuándo",
+          "day": "Día del mes",
+          "months": "Meses después",
+          "months_help": "0 para el mismo mes, 1 para el siguiente.",
+          "day_kind": "Calendario",
+          "shift": "Cuando el día no es hábil",
+          "lead_days": "Vence pronto desde",
+          "lead_days_help": "Días antes del vencimiento en que aparece como vence pronto.",
+          "completion": "Se cumple con",
+          "legal_reference": "Fuente",
+          "active_from": "Activa desde",
+          "active_until": "Activa hasta"
+        },
+        "triggers": {
+          "monthly": "Cada mes",
+          "yearly": "Cada año",
+          "yearly_in": "Cada año, en el mes: {month}",
+          "admission": "En cada alta",
+          "contract_change": "En cada cambio de contrato",
+          "personal_data_change": "En cada cambio de datos personales",
+          "leave": "En cada licencia",
+          "termination": "En cada baja",
+          "reinstatement": "En cada reincorporación",
+          "run": "En cada cálculo de nómina"
+        },
+        "months": {
+          "1": "enero",
+          "2": "febrero",
+          "3": "marzo",
+          "4": "abril",
+          "5": "mayo",
+          "6": "junio",
+          "7": "julio",
+          "8": "agosto",
+          "9": "septiembre",
+          "10": "octubre",
+          "11": "noviembre",
+          "12": "diciembre"
+        },
+        "anchors": {
+          "fact_date": "La fecha del hecho",
+          "period_start": "El inicio del período",
+          "period_end": "El fin del período"
+        },
+        "rule_kinds": {
+          "relative": "Un número de días desde la fecha",
+          "day_of_month": "Un día del mes",
+          "last_business_day": "El último día hábil del mes"
+        },
+        "directions": {
+          "after": "Después",
+          "before": "Antes"
+        },
+        "units": {
+          "calendar_days": "día corrido | días corridos",
+          "business_days": "día hábil | días hábiles"
+        },
+        "day_kinds": {
+          "labour": "calendario laboral",
+          "banking": "calendario bancario"
+        },
+        "shifts": {
+          "none": "Mantener el día",
+          "earlier": "El día hábil anterior",
+          "later": "El día hábil siguiente"
+        },
+        "rules": {
+          "relative": "{count} {unit} {when} ({days})",
+          "after": {
+            "fact_date": "después de la fecha del hecho",
+            "period_start": "después del inicio del período",
+            "period_end": "después del fin del período"
+          },
+          "before": {
+            "fact_date": "antes de la fecha del hecho",
+            "period_start": "antes del inicio del período",
+            "period_end": "antes del fin del período"
+          },
+          "on": {
+            "fact_date": "En la fecha del hecho ({days})",
+            "period_start": "El primer día del período ({days})",
+            "period_end": "El último día del período ({days})"
+          },
+          "day_of_month": "Día {day} {month} ({days})",
+          "last_business_day": "Último día hábil {month} ({days})"
+        },
+        "months_of": {
+          "same": {
+            "fact_date": "del mes del hecho",
+            "period_start": "del mes del período",
+            "period_end": "del mes del período"
+          },
+          "next": {
+            "fact_date": "del mes siguiente al hecho",
+            "period_start": "del mes siguiente al período",
+            "period_end": "del mes siguiente al período"
+          },
+          "later": {
+            "fact_date": "del mes que cae {count} mes después del hecho | del mes que cae {count} meses después del hecho",
+            "period_start": "del mes que cae {count} mes después del período | del mes que cae {count} meses después del período",
+            "period_end": "del mes que cae {count} mes después del período | del mes que cae {count} meses después del período"
+          }
+        },
+        "errors": {
+          "code": "Use de 2 a 60 minúsculas, números o guion bajo, empezando por una letra.",
+          "code_taken": "Otra obligación ya tiene este código.",
+          "name": "Indique el nombre.",
+          "counterparty": "Diga a quién se debe.",
+          "date": "Indique una fecha.",
+          "family": "Elija una familia del calendario del DP.",
+          "recurrence_month": "Elija el mes.",
+          "anchor": "Esta fecha no sirve de referencia para lo que abre la obligación.",
+          "rule_amount": "Indique un número de días entre 0 y 365.",
+          "rule_day": "Indique un día entre 1 y 31.",
+          "rule_months": "Indique un número de meses entre 0 y 12.",
+          "lead_days": "Indique entre 0 y 90 días.",
+          "active_until": "El fin debe ser posterior al inicio.",
+          "filing_family": "Esta familia de eventos no existe para esta entidad legal.",
+          "needs_engine": "Estos eventos necesitan un motor de nómina que Huvela aún no tiene: solo el procesador externo puede presentarlos."
+        }
+      }
+    }
+  }
+}

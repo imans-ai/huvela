@@ -1,0 +1,92 @@
+{
+  "huvela": {
+    "insights": {
+      "permissions": {
+        "view": "View insights boards, the catalogue and Official Figures",
+        "explore": "Explore Metrics and keep Saved Views",
+        "views_share": "Share Saved Views and Pinboards",
+        "workforce_view": "View the Workforce Bridge and projections",
+        "export": "Export and freeze insights results",
+        "alerts_manage": "Manage Alert Rules",
+        "plans_manage": "Manage insights Action Plans",
+        "aggregate_guarded": "See Guarded Dimensions in aggregates",
+        "aggregate_absence_health": "See absence health categories in aggregates",
+        "diversity_view": "View Composition Releases",
+        "audit": "Read the insights Query Log",
+        "configure": "Configure insights"
+      },
+      "queryLog": {
+        "empty": "No queries recorded yet",
+        "operation": "Operation",
+        "period": "Event date (UTC)",
+        "occurred": "Recorded at",
+        "actor": "Actor",
+        "user": "User",
+        "machine": "Service",
+        "scheduler": "Scheduled job",
+        "actor_id": "Actor identifier",
+        "metric_code": "Metric code",
+        "behalf": "On behalf of",
+        "metric": "Metric",
+        "version": "Metric version",
+        "tier": "Tier",
+        "open": "Open",
+        "sensitive": "Sensitive",
+        "scope": "Scope",
+        "organization": "Organization",
+        "legal_entity": "Legal entity",
+        "establishment": "Establishment",
+        "unit": "Unit",
+        "reference": "Reference date",
+        "dimensions": "Dimensions",
+        "filters": "Filters",
+        "returned": "Cells returned",
+        "suppressed": "Cells suppressed",
+        "kinds": {
+          "evaluate": "Evaluation",
+          "export": "Export",
+          "release_read": "Release read",
+          "refusal": "Refusal"
+        }
+      },
+      "nav": {
+        "team_insights": "My team insights",
+        "team_insights_description": "Numbers about my current team only.",
+        "landing": "Insights",
+        "landing_description": "The Boards I may open, firing alerts and recent deliveries.",
+        "explore": "Explore",
+        "explore_description": "Ask new questions of the Metric catalogue.",
+        "views": "Saved Views",
+        "views_description": "My and shared Saved Views, Pinboards and their deliveries.",
+        "catalogue": "Metric catalogue",
+        "catalogue_description": "Every Metric with its formula, versions, owner and sources.",
+        "workforce": "Workforce plan",
+        "workforce_description": "The Workforce Bridge from budget to actual, and projections.",
+        "diversity": "Diversity",
+        "diversity_description": "Composition Releases at quarter ends, above the minimum group size.",
+        "figures": "Official Figures",
+        "figures_description": "Statutory figures with their status and frozen records.",
+        "alerts": "Alert Rules",
+        "alerts_description": "Rules on a Metric, their templates and firing history.",
+        "action_plans": "Action Plans",
+        "action_plans_description": "Every area's Action Plans, and those opened from a finding.",
+        "settings": "Insights",
+        "settings_description": "Minimum group size, hidden tiles, default scopes and workforce statistics.",
+        "query_log": "Insights Query Log",
+        "query_log_description": "Every evaluation, export, release read and refusal of the engine."
+      },
+      "breadcrumbs": {
+        "board": "Board",
+        "view": "Saved View",
+        "metric": "Metric",
+        "result": "Analytics Result",
+        "alert": "Alert Rule",
+        "action_plan": "Action Plan"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Insights will appear here as soon as it is ready."
+      }
+    }
+  }
+}

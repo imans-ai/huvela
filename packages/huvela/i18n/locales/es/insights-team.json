@@ -1,0 +1,55 @@
+{
+  "huvela": {
+    "insights": {
+      "team": {
+        "title": "Indicadores de mi equipo",
+        "home": "Mi equipo de un vistazo",
+        "open": "Abrir indicadores del equipo",
+        "scope": "A fecha de {date}. Los resultados se limitan a tu acceso.",
+        "window": "Del {from} al {to}",
+        "empty_title": "No hay personas a tu cargo",
+        "empty_description": "Aquí verás los indicadores cuando tengas personas a tu cargo que puedas consultar.",
+        "trend": "Plantilla a lo largo del tiempo",
+        "trend_excludes": "Solo incluye a quienes hoy están a tu cargo y también lo estaban en cada fecha.",
+        "date": "Fecha",
+        "hours": "{value} h",
+        "days": "{value} día | {value} días",
+        "tiles": {
+          "headcount": "Plantilla",
+          "fte": "Equivalentes a tiempo completo",
+          "incoming": "Próximas incorporaciones",
+          "leaving": "Próximas salidas del equipo",
+          "exits": "Bajas",
+          "turnover": "Rotación",
+          "absence_rate": "Tasa de ausencia",
+          "overtime": "Horas extra",
+          "hour_bank": "Saldo del banco de horas",
+          "vacation_risk": "Vacaciones en riesgo",
+          "open_slots": "Vacantes abiertas",
+          "time_to_fill": "Mediana del tiempo para cubrir una vacante",
+          "engagement": "Compromiso (eNPS)"
+        },
+        "details": {
+          "headcount": "Relaciones laborales incluidas en plantilla, por tipo.",
+          "fte": "Jornada contratada por tipo, en equivalentes a tiempo completo.",
+          "incoming": "Incorporaciones previstas a tu línea de gestión en los próximos 60 días.",
+          "leaving": "Salidas previstas de tu línea de gestión en los próximos 60 días.",
+          "absence_rate": "Tiempo de ausencia como proporción del tiempo programado.",
+          "overtime": "Horas extra de resultados de jornada cerrados.",
+          "hour_bank": "Saldo total contabilizado, sin proyecciones.",
+          "vacation_risk": "Períodos de vacaciones con riesgo de programación o de vencimiento.",
+          "open_slots": "Vacantes autorizadas y sin cubrir en tus solicitudes de contratación.",
+          "engagement": "Última puntuación que se compartió contigo para un solo grupo del equipo."
+        },
+        "reasons": {
+          "below_exposure": "La tasa requiere al menos diez años acumulados de relación laboral en este período.",
+          "not_registered": "Esta métrica aún no está disponible.",
+          "not_available": "No hay datos disponibles para esta vista.",
+          "no_observations": "No se han registrado suficientes datos para calcular un valor.",
+          "not_shared": "No se ha compartido una puntuación del equipo para esta vista.",
+          "history_incomplete": "El historial registrado no cubre este período."
+        }
+      }
+    }
+  }
+}

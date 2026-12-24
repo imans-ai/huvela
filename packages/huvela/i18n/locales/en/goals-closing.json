@@ -1,0 +1,36 @@
+{
+  "huvela": { "goals": {
+    "privacy": { "goal_results": "Assess and seal goals, and preserve evidence for human decisions" },
+    "errors": {
+      "invalid_assessment": "Check the outcome and fill in the required fields.",
+      "not_assessment_author": "Only the assigned person can take this step.",
+      "self_assessment_unavailable": "This goal no longer accepts a self-assessment.",
+      "review_unavailable": "A submitted self-assessment and an unsealed result are required.",
+      "response_unavailable": "You can respond once to a submitted review before the cycle closes.",
+      "reopen_grant_required": "A Grant that covers this goal is required to reopen it.",
+      "reopen_unavailable": "Only a goal with a sealed result can be reopened.",
+      "cycle_outside_scope": "Your Grant does not cover the whole cycle.",
+      "invalid_result_period": "The end of the period must not be before its start."
+    },
+    "closing": {
+      "title": "Goal closing",
+      "saved": "Assessment step saved",
+      "sealed": "Sealed result · version {version}",
+      "provisional": "Provisional · version {version}",
+      "contested": "Contested",
+      "watched": "A Period Lock watches this result. Reopening will record a Period Impact.",
+      "worklist": "Before closing",
+      "close_cycle": "Close cycle",
+      "close_notice": "Closing seals Goal Results. Active goals without a completed assessment close without an outcome. Pending plans or revisions will not be applied.",
+      "nothing_pending": "No pending items in your scope.",
+      "pending": { "self": "Self-assessment pending", "review": "Review pending", "plan": "Plan decision pending" },
+      "actions": { "self": "Self-assess", "review": "Submit review", "respond": "Respond to review", "reopen": "Reopen goal" },
+      "outcomes": { "achieved": "Achieved", "partially_achieved": "Partially achieved", "missed": "Not achieved", "none": "No outcome" },
+      "fields": { "outcome": "Outcome", "worked": "What worked", "didNotWork": "What did not work", "learned": "What was learned", "factor": "Factor", "comment": "Comment", "reason": "Reason" },
+      "factors": { "within_control": "Within the team’s control", "external": "External", "mixed": "Mixed" },
+      "add_factor": "Add factor",
+      "remove_factor": "Remove factor",
+      "help": { "self": "Check the latest readings and coverage before confirming your outcome.", "review": "Explain your outcome. The goal owner receives this review on submission.", "respond": "Your response is kept with the result without changing its outcome.", "reopen": "Give a reason. The previous result is retained and the goal returns to assessment." }
+    }
+  } }
+}

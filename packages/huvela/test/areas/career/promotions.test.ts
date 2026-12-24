@@ -1,0 +1,78 @@
+import { expect, it, vi } from 'vitest';
+import { communicateNomination, myNominations, nominate, nominations, saveConditions, submitNomination, withdrawNomination } from '../../../server/areas/career';
+import { privacy } from '../../../server/areas/career/privacy';
+import { authorizeMovement, confirmRelationship, createPerson, draftRelationship, peoplePortAdapter } from '../../../server/areas/people';
+import { register } from '../../../server/composition/career/promotions';
+import { defaults as peopleDefaults } from '../../../server/areas/people/defaults';
+import { caseState, decideCase, publishRouteVariant } from '../../../server/kernel/approvals';
+import type { PeoplePort } from '../../../server/kernel/people-port';
+import { registerProcessingDeclarations } from '../../../server/kernel/privacy';
+import { ensureDefaults, registerDefaults } from '../../../server/kernel/seeding';
+import { LocalDate } from '../../../server/kernel/time';
+import { createTestContext, expectAuditEvent, grantFor, linkFor, testLegalEntities } from '../../support';
+import { placementFacts, placementStructure } from '../people/placement';
+
+register();
+registerProcessingDeclarations(privacy.filter(({ activity }) => activity === 'career.promotion_nominations').map(declaration => ({ module: 'career', declaration })));
+registerDefaults('people', peopleDefaults);
+
+it('approves exactly one authorized Job Change, only applies at communication, and withdraws an open nomination', async () => {
+  const t = await createTestContext({ permissions: 'all' });
+  for (const key of Object.keys(peoplePortAdapter) as (keyof PeoplePort)[]) vi.spyOn(t.people, key).mockImplementation(peoplePortAdapter[key] as never);
+  await ensureDefaults(t.ctx);
+  await grantFor(t, t, { capabilities: ['huvela.people.view', 'huvela.people.manage', 'huvela.movements.manage', 'huvela.movements.request'] });
+  await grantFor(t, t, { capabilities: ['huvela.career.promotions_manage'], dataClasses: ['employment'] });
+  const [legalEntityId] = await testLegalEntities(t, 1);
+  const date = LocalDate.parse('2026-12-01');
+  const start = LocalDate.parse('2024-01-02');
+  async function hire(name: string) {
+    const person = await createPerson(t.ctx, { civilIdentity: { legalName: `${name} Prado`, givenNames: name, familyNames: 'Prado', birthDate: LocalDate.parse('1990-05-06') } });
+    const draft = await draftRelationship(t.ctx, { personId: person.id, legalEntityId: legalEntityId!, kind: 'employee', start,
+      contractTerms: { contractType: 'indefinite', weeklyHours: 40 }, facts: await placementFacts(t, legalEntityId!, {}) });
+    await confirmRelationship(t.ctx, { relationshipId: draft.relationship.id }, { expectedVersion: draft.relationship.version });
+    return { personId: person.id, relationshipId: draft.relationship.id };
+  }
+  const worker = await hire('Lia');
+  const hr = await hire('Helena');
+  const approver = await t.asUser({ id: 'promotion-approver' }, { permissions: 'all' });
+  await linkFor(t, approver, hr.personId);
+  const employee = await t.asUser({ id: 'promotion-employee' }, { permissions: 'all' });
+  await linkFor(t, employee, worker.personId);
+  const named = { kind: 'person' as const, personId: hr.personId };
+  await publishRouteVariant(t.ctx, { requestType: 'career.promotion', key: 'test', name: 'Promotion route', definition: { fallback: named, stages: [{ key: 'review', approvers: [named], quorum: { kind: 'all' } }] } });
+  const { unitId, functionJobId: targetJobId } = await placementStructure(t);
+  await saveConditions(t.ctx, { enabled: true, jobId: targetJobId, conditions: [{ kind: 'human_check', label: 'Has reviewed the role' }] });
+  const input = { relationshipId: worker.relationshipId, targetJobId, date, justification: 'Ready for the next role' };
+  expect(await myNominations(employee.ctx, { relationshipId: worker.relationshipId })).toEqual({ enabled: false, rows: [] });
+  await expect(myNominations(approver.ctx, { relationshipId: worker.relationshipId })).rejects.toMatchObject({ code: 'no_access' });
+  const draft = await nominate(t.ctx, input);
+  const original = await submitNomination(t.ctx, { nominationId: draft.id }, { expectedVersion: draft.version });
+  await saveConditions(t.ctx, { jobId: targetJobId, conditions: [{ kind: 'human_check', label: 'Has reviewed the revised role' }] }, { expectedVersion: 1 });
+  const oldCase = await caseState(approver.ctx, { caseId: original.caseId! });
+  await decideCase(approver.ctx, { caseId: original.caseId!, outcome: 'approved' }, { expectedVersion: oldCase!.version });
+  const [stale] = await nominations(t.ctx, { relationshipId: worker.relationshipId });
+  expect(stale).toMatchObject({ state: 'draft', movementId: null, caseId: null });
+  const pending = await submitNomination(t.ctx, { nominationId: draft.id }, { expectedVersion: stale!.version });
+  const caseId = pending.caseId!;
+  expect(await nominations(approver.ctx, {})).toMatchObject([{ id: draft.id, accessInvolvement: { role: 'promotion_approver' } }]);
+  const state = await caseState(approver.ctx, { caseId });
+  await expectAuditEvent(t, { action: 'people.movement.authorized' }, () => decideCase(approver.ctx, { caseId, outcome: 'approved' }, { expectedVersion: state!.version }));
+  const [approved] = await nominations(t.ctx, { relationshipId: worker.relationshipId });
+  expect(approved).toMatchObject({ state: 'approved', movementId: expect.any(String) });
+  const authority = { kind: 'career.promotion_nomination', ref: draft.id };
+  const payload = { type: 'job_change' as const, relationshipId: worker.relationshipId, effectiveDate: date, reasonCode: 'promotion', changes: { assignment: { unitId, jobId: targetJobId } } };
+  await expect(authorizeMovement(t.ctx, { authority, payload: { ...payload, relationshipId: hr.relationshipId } })).rejects.toMatchObject({ details: { rule: 'authority_other_subject' } });
+  await expect(authorizeMovement(t.ctx, { authority, payload: { ...payload, type: 'transfer' } })).rejects.toMatchObject({ details: { rule: 'authority_type_not_covered' } });
+  expect(await communicateNomination(t.ctx, { nominationId: draft.id })).toMatchObject({ state: 'applied' });
+  expect(await communicateNomination(t.ctx, { nominationId: draft.id })).toMatchObject({ state: 'applied' });
+  const another = await nominate(t.ctx, { ...input, date: LocalDate.parse('2026-11-30') });
+  expect(await withdrawNomination(t.ctx, { nominationId: another.id, reason: 'Proposal withdrawn' })).toMatchObject({ state: 'withdrawn' });
+  await saveConditions(t.ctx, { selfNomination: true });
+  const own = await nominate(employee.ctx, { ...input, date: LocalDate.parse('2026-11-30') });
+  expect(await myNominations(employee.ctx, { relationshipId: worker.relationshipId })).toMatchObject({ enabled: true, rows: [{ id: own.id, state: 'draft' }] });
+  const withPay = await nominate(t.ctx, { ...input, payProposal: { amount: '4200.00', currency: 'EUR', payUnit: 'monthly' } });
+  expect((await nominations(t.ctx, {})).find(row => row.id === withPay.id)?.pay).toBeNull();
+  await grantFor(t, t, { capabilities: ['huvela.career.promotions_manage'], dataClasses: ['employment', 'compensation'] });
+  expect((await nominations(t.ctx, {})).find(row => row.id === withPay.id)?.pay).toEqual({ amount: '4200.00', currency: 'EUR', payUnit: 'monthly' });
+  expect((await myNominations(employee.ctx, { relationshipId: worker.relationshipId })).rows[0]).not.toHaveProperty('pay');
+});

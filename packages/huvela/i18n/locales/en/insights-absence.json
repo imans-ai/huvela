@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "insights": {
+      "absence": {
+        "initial": "Initial definition",
+        "all": {
+          "title": "Absence rate",
+          "formula": "Time absent during scheduled work, excluding vacation and hour-bank compensation, divided by scheduled time before absences."
+        },
+        "unplanned": {
+          "title": "Unplanned absence rate",
+          "formula": "Time absent during scheduled work due to sickness, work accidents or unjustified absence, divided by scheduled time before absences."
+        },
+        "contract_pattern": "Where expected time is missing, scheduled days use contracted hours spread across the labour calendar’s working weekdays.",
+        "missing_schedule": "Days without expected time or a known contract pattern are excluded from both parts of the rate.",
+        "coverage_pattern": "{count} relationship used an estimated schedule. | {count} relationships used an estimated schedule.",
+        "coverage_missing": "{count} relationship had days excluded for lack of a schedule. | {count} relationships had days excluded for lack of a schedule.",
+        "settings": {
+          "title": "People data freshness",
+          "days": "Grace period (days)",
+          "help": "Days after the end of the month during which People data is still provisional. Enter 0 to 27 days.",
+          "save": "Save settings"
+        }
+      }
+    }
+  }
+}

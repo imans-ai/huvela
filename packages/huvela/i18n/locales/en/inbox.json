@@ -1,0 +1,161 @@
+{
+  "huvela": {
+    "inbox": {
+      "nav": {
+        "inbox": "Inbox",
+        "inbox_description": "Approvals, tasks, acceptances and other work that wait for you"
+      },
+      "kinds": {
+        "approval": "Approval",
+        "task": "Task",
+        "acceptance": "Acceptance",
+        "work": "To do",
+        "acknowledgement": "Notice"
+      },
+      "party": {
+        "requester": "Requested by {name}",
+        "subject": "About {name}"
+      },
+      "on_behalf_of": "Standing in for {name}",
+      "actions": {
+        "approval": "Decide",
+        "task": "Open task",
+        "acceptance": "Read and accept",
+        "work": "Open",
+        "acknowledgement": "Mark as seen",
+        "open": "Open",
+        "named": "{action}: {name}"
+      },
+      "due": {
+        "none": "No due date",
+        "on": "Due: {date}",
+        "overdue_since": "Overdue: {date}"
+      },
+      "filters": {
+        "label": "Show",
+        "all": "All ({count})",
+        "approval": "Approvals ({count})",
+        "task": "Tasks ({count})",
+        "acceptance": "Acceptances ({count})",
+        "work": "To do ({count})",
+        "acknowledgement": "Notices ({count})",
+        "any": "All"
+      },
+      "page": {
+        "empty": {
+          "title": "Nothing waits for you",
+          "description": "Approvals that ask for your decision, tasks assigned to you, documents that need your acceptance and notices for you to see will appear here."
+        },
+        "waiting": "No items waiting | 1 item waiting | {count} items waiting",
+        "no_kind": "Nothing of this kind waits for you.",
+        "pages": "Pages",
+        "previous": "Previous",
+        "next": "Next",
+        "unavailable": {
+          "title": "Some items could not be loaded",
+          "description": "Part of what waits for you is missing from this list right now. Everything else is shown; try again in a few minutes."
+        },
+        "list_label": "Inbox items",
+        "pane_label": "Selected item",
+        "more": "Showing the first {count} items. Act on these, or go to the next page."
+      },
+      "home": {
+        "title": "Inbox",
+        "waiting": "No items wait for you | 1 item waits for you | {count} items wait for you",
+        "nothing": "Nothing waits for you right now.",
+        "overdue": "None overdue | 1 overdue | {count} overdue",
+        "open": "Open inbox"
+      },
+      "errors": {
+        "cursor_invalid": "This page of the list no longer exists. Go back to the start of the inbox.",
+        "acknowledgement_key_invalid": "The notice's key must name its module, such as goals.assigned_goal.",
+        "acknowledgement_title_missing": "Give the notice a title.",
+        "acknowledgement_title_too_long": "The notice's title has at most 300 characters.",
+        "acknowledgement_link_invalid": "The notice's link must be a page of Huvela.",
+        "acknowledgement_recipients_missing": "Name at least one person to see the notice."
+      },
+      "privacy": {
+        "acknowledgements": "Showing people the notices they are asked to see, and recording when they said they saw them"
+      },
+      "tabs": {
+        "pending": "Pending",
+        "history": "History"
+      },
+      "groups": {
+        "overdue": "Overdue",
+        "today": "Today",
+        "this_week": "Next 7 days",
+        "later": "Later"
+      },
+      "bulk": {
+        "approve": "Approve",
+        "select_item": "Select {name}",
+        "needs_input": "This item needs your input: open it to decide.",
+        "refused": "This item could not be approved.",
+        "approved": "No items approved | 1 item approved | {count} items approved",
+        "failed": "No items refused | 1 item not approved | {count} items not approved",
+        "failed_help": "The items not approved stay selected, each with its reason."
+      },
+      "keys": {
+        "label": "Keyboard shortcuts",
+        "move": "Move",
+        "open": "Open",
+        "select": "Select",
+        "list": "Back to the list"
+      },
+      "pane": {
+        "full_page": "Open full page",
+        "what": "What it is",
+        "due": "Due",
+        "since": "Waiting since",
+        "for": "On behalf of",
+        "decided_at": "When",
+        "asked_on": "Asked on",
+        "document_type": "Document type",
+        "level": "Acceptance level",
+        "not_found": {
+          "title": "This item no longer waits for you",
+          "description": "It was decided, completed or withdrawn, or it now waits for someone else.",
+          "history": "See history"
+        },
+        "empty": {
+          "title": "Choose an item",
+          "description": "Pick an item in the list, or move with j and k and open it with Enter."
+        }
+      },
+      "focus": {
+        "progress": "{position} of {total}",
+        "show_list": "Show as list",
+        "one_at_a_time": "One at a time",
+        "previous": "Previous",
+        "next": "Next",
+        "approve": "Approve",
+        "approved": "Approved",
+        "all_clear": {
+          "title": "All clear",
+          "description": "Nothing waits for you right now. New approvals, tasks and notices will appear here.",
+          "history": "See history"
+        }
+      },
+      "outcomes": {
+        "approved": "Approved",
+        "returned": "Returned",
+        "rejected": "Rejected",
+        "completed": "Completed",
+        "accepted": "Accepted",
+        "seen": "Seen",
+        "done": "Done"
+      },
+      "history": {
+        "empty": {
+          "title": "Nothing acted on yet",
+          "description": "What you approve, complete, accept or mark as seen will be listed here, newest first."
+        },
+        "no_kind": "You have not acted on anything of this kind yet.",
+        "older": "Older",
+        "newer": "Newer",
+        "back": "Back to history"
+      }
+    }
+  }
+}

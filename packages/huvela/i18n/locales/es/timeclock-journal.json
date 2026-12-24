@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "timeclock": {
+      "journal": {
+        "page": {
+          "unlinked": {
+            "title": "Tu acceso aún no está vinculado a una persona",
+            "description": "Para fichar, tu cuenta debe estar vinculada a tu ficha de empleado. Pide a RR. HH. que la vincule."
+          },
+          "none": {
+            "title": "Ninguna relación laboral aquí registra jornada",
+            "description": "No tienes una relación laboral actual con registro de jornada. Si es un error, consulta a RR. HH."
+          },
+          "relationship": "Relación laboral",
+          "today": "Fichajes de hoy",
+          "today_empty": "Todavía no hay fichajes hoy.",
+          "recent": "Últimas 48 horas",
+          "recent_description": "Todas las confirmaciones siguen disponibles; las más antiguas están en la lista completa.",
+          "recent_empty": "Ningún fichaje en las últimas 48 horas.",
+          "recent_count": "Ningún fichaje | 1 fichaje en las últimas 48 horas | {n} fichajes en las últimas 48 horas",
+          "all_receipts": "Todas las confirmaciones"
+        },
+        "punch": {
+          "region": "Fichaje",
+          "server_time": "Hora del servidor",
+          "zone": "Registrado en la zona horaria {zone}",
+          "button": "Fichar",
+          "confirm_title": "¿Registrar el fichaje ahora, a la hora mostrada arriba?",
+          "confirm": "Confirmar fichaje",
+          "recording": "Registrando…",
+          "cancel": "Cancelar",
+          "failed": "El fichaje no se registró",
+          "retry": "Intentar de nuevo",
+          "recorded_title": "Fichaje registrado",
+          "replayed_title": "Este fichaje ya estaba registrado; no se registró dos veces",
+          "recorded_at": "Registrado a las {time} ({zone}), número de secuencia {sequence}.",
+          "location_notice_title": "Tu ubicación se lee solo ahora, para este fichaje",
+          "location_notice_default": "Tu ubicación se compara con el lugar de trabajo solo en este fichaje. Rechazarla nunca impide fichar.",
+          "location_unavailable": "Tu ubicación no se compartió. El fichaje se registró igualmente.",
+          "not_allowed": {
+            "title": "No puedes fichar desde esta sesión",
+            "description": "Tu acceso no incluye el registro de fichajes. Consulta a tu administrador."
+          }
+        },
+        "receipt": {
+          "title_confirmation": "Confirmación de fichaje",
+          "title_receipt": "Comprobante de fichaje (comprovante de registro de ponto)",
+          "aria": "Fichaje a las {time} el {date}",
+          "download": "Descargar confirmación",
+          "not_statutory": "Esta confirmación registra el fichaje en Huvela. No es un comprobante legal de registro de jornada.",
+          "records_only": "Solo registro: esta confirmación registra el fichaje en Huvela y no tiene forma legal en este país.",
+          "fields": {
+            "employer": "Empleador",
+            "worker": "Trabajador",
+            "registration_number": "Número de empleado",
+            "date": "Fecha",
+            "time": "Hora",
+            "zone": "Zona horaria",
+            "recorder": "Registrador",
+            "sequence": "Número de secuencia",
+            "recorded_at": "Grabado por el servidor",
+            "method": "Medio",
+            "hash": "Hash",
+            "previous_hash": "Hash anterior"
+          }
+        },
+        "receipts_page": {
+          "title": "Mis confirmaciones de fichaje",
+          "description": "Todos los fichajes que registraste, del más reciente al más antiguo, cada uno con su archivo de confirmación.",
+          "empty": {
+            "title": "Todavía no hay fichajes",
+            "description": "Tus fichajes aparecen aquí en cuanto fichas."
+          },
+          "more": "Mostrar anteriores"
+        },
+        "collectors": {
+          "web": "Navegador",
+          "mobile": "Móvil",
+          "kiosk": "Quiosco",
+          "device": "Reloj de fichaje",
+          "desktop": "Ordenador",
+          "other": "Otro"
+        },
+        "annotations": {
+          "outside_zone": "Fuera de la zona",
+          "zone_unknown": "Lugar desconocido",
+          "unknown_device": "Dispositivo desconocido",
+          "clock_skew": "Reloj del dispositivo distinto",
+          "clock_untrusted": "Reloj del dispositivo no fiable",
+          "status_not_active": "Fuera de las fechas de la relación",
+          "probable_duplicate": "Probable repetición",
+          "device_zone_differs": "Dispositivo en otra zona horaria"
+        },
+        "errors": {
+          "not_linked": "Tu acceso no está vinculado a una persona, así que no se puede registrar ningún fichaje.",
+          "not_your_relationship": "Esa relación laboral no es tuya.",
+          "no_relationship": "No tienes una relación laboral con registro de jornada.",
+          "choose_relationship": "Elige a qué relación laboral corresponde este fichaje.",
+          "not_tracked": "Esta relación laboral no registra jornada.",
+          "idempotency_key_required": "El fichaje se envió sin su clave. Recarga la página e inténtalo de nuevo.",
+          "demo_only": "Los fichajes de demostración solo se crean en una organización de demostración.",
+          "recorder_closed": "Este registrador está cerrado.",
+          "recorder_suspended": "Este registrador está suspendido hasta que se recupere su secuencia.",
+          "relationship_cancelled": "Ese vínculo fue cancelado.",
+          "relationship_not_confirmed": "Ese vínculo aún no está confirmado."
+        },
+        "purposes": {
+          "punches": "Registrar cuándo fichó cada trabajador la entrada y la salida, para calcular la jornada y mostrársela."
+        }
+      }
+    }
+  }
+}

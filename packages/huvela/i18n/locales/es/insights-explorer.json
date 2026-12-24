@@ -1,0 +1,24 @@
+{
+  "huvela": { "insights": { "explorer": {
+    "heading": "Explorar métricas", "intro": "Elige hasta dos métricas compatibles, dos dimensiones y tres filtros. Los resultados respetan tu acceso.",
+    "metrics": "Métricas", "dimensions": "Dimensiones", "display": "Visualización", "table": "Tabla", "line": "Línea", "bar": "Barras",
+    "comparison": "Comparación", "none": "Sin comparación", "previous_period": "Período anterior", "same_period_last_year": "Mismo período del año anterior", "scope": "Otro ámbito del mismo tipo",
+    "current": "Período y ámbito seleccionados", "filter_dimension": "Dimensión del filtro", "filter_values": "Valores permitidos (separados por comas)", "add_filter": "Añadir filtro",
+    "remove": "Quitar", "run": "Ejecutar consulta", "title": "Título (no incluyas nombres de personas)", "save_view": "Guardar como vista", "reason": "Motivo para congelar",
+    "freeze": "Congelar resultado", "export": "Exportar CSV", "stored": "Identificadores de los resultados almacenados: {ids}", "bucket": "Período", "value": "Valor", "unknown": "Desconocido", "total": "Total", "provisional": "Provisional",
+    "saved_views": "Vistas guardadas", "saved_intro": "Las vistas guardan la configuración. Cada persona ve solo lo que su acceso permite.", "mine": "Mi vista", "shared": "Compartida conmigo", "no_views": "Todavía no hay vistas guardadas",
+    "pinboards": "Tableros de vistas", "create_pinboard": "Crear tablero", "save_pinboard": "Guardar tablero", "add_view": "Añadir vista", "reorder": "Arrastra las tarjetas o usa los botones de movimiento. Después, guarda el nuevo orden.",
+    "earlier": "Subir {name}", "later": "Bajar {name}", "moved": "{name} se movió a la posición {position} de {total}",
+    "share": "Guardar uso compartido", "share_intro": "Compartir no concede acceso a los datos subyacentes. Vacía ambas listas para dejar de compartir.",
+    "people": "Identificadores de personas (separados por comas)", "profiles": "Códigos de perfiles de acceso (separados por comas)", "delete": "Eliminar vista", "delete_confirm": "Confirmar eliminación para todos", "cancel": "Cancelar",
+    "confirm": "Aceptar estas versiones de las definiciones", "needs_review": "Un cambio incompatible en la definición de una métrica pausó esta vista hasta que su propietario confirme las nuevas versiones.", "broken": "Una métrica o su versión de referencia ya no está disponible.",
+    "states": { "ok": "Lista", "needs_review": "Requiere revisión", "broken": "No disponible" },
+    "privacy": "Conservar vistas guardadas, sus destinatarios y tableros", "analyst": "Analista de personas",
+    "errors": {
+      "shape": "Usa métricas registradas con sus propias fórmulas. Comprueba el período y las opciones seleccionadas.", "dimensions": "Elige como máximo dos dimensiones.", "filters": "Elige como máximo tres filtros.",
+      "person": "Una persona no puede usarse como dimensión ni filtro.", "protected": "Los atributos protegidos no se pueden usar como dimensiones ni filtros.", "open_filters": "Los filtros deben usar dimensiones abiertas.",
+      "comparison_scope": "Elige un ámbito diferente y del mismo tipo.", "grain": "Las dos métricas deben tener la misma granularidad de origen.", "cells": "Limita la consulta a {cap} celdas como máximo, incluida la comparación.",
+      "title": "Escribe un título de hasta 120 caracteres.", "confirm_first": "Revisa y confirma primero las definiciones actuales de las métricas.", "share_targets": "Indica hasta 50 destinatarios válidos.", "pinboard_items": "Elige hasta 30 vistas guardadas distintas."
+    }
+  } } }
+}

@@ -1,0 +1,253 @@
+{
+  "huvela": {
+    "services": {
+      "requests": {
+        "source": "Central de atención",
+        "request_types": {
+          "service_approval": "Aprobación de una solicitud a RR. HH."
+        },
+        "stages": {
+          "manager": "Responsable directo"
+        },
+        "system": {
+          "approval_declined": "La solicitud no fue aprobada y se cerró sin otra acción."
+        },
+        "privacy": {
+          "requests": "Atender lo que las personas piden a RR. HH. por la central de atención"
+        },
+        "notifications": {
+          "category": "Solicitudes a RR. HH.",
+          "reply_posted": {
+            "label": "Una respuesta a mi solicitud",
+            "title": "Nueva respuesta en la solicitud {protocol}",
+            "body": "Abra la solicitud para leerla.",
+            "description": "Cuando la central responde a una de sus solicitudes."
+          },
+          "waiting_for_you": {
+            "label": "Una solicitud que me espera",
+            "title": "La solicitud {protocol} le espera",
+            "body": "La central necesita algo de usted para continuar.",
+            "description": "Cuando la central le pide algo."
+          },
+          "request_resolved": {
+            "label": "Una solicitud resuelta",
+            "title": "La solicitud {protocol} se resolvió",
+            "body": "Vea la respuesta y compruebe que todo está bien.",
+            "description": "Cuando se resuelve una de sus solicitudes."
+          },
+          "request_received": {
+            "label": "Una solicitud recibida",
+            "title": "La solicitud {protocol} se recibió",
+            "body": "Le avisaremos cuando haya respuesta.",
+            "description": "Cuando se abre una solicitud a su nombre, por usted o por alguien por usted."
+          }
+        },
+        "errors": {
+          "relationship_required": "Elija a cuál de sus contratos se refiere la solicitud.",
+          "no_relationship": "No tiene un contrato al que pueda referirse la solicitud.",
+          "no_linked_person": "Su acceso no está vinculado a una persona. Pida a RR. HH. que lo vincule.",
+          "about_or_for": "Una solicitud es sobre un miembro del equipo o por alguien, no ambas cosas.",
+          "opener_not_allowed": "Este servicio no se puede abrir de esta forma.",
+          "unknown_channel": "Elija cómo hizo la solicitud la persona.",
+          "not_for_yourself": "Abra sus propias solicitudes desde su página de servicios.",
+          "no_desk": "Este servicio aún no tiene una central que responda.",
+          "no_approver": "Nadie puede aprobar esta solicitud. Consulte a RR. HH.",
+          "requester_only": "Solo la persona que hizo la solicitud puede hacerlo.",
+          "body_required": "Escriba un mensaje.",
+          "body_too_long": "Un mensaje tiene como máximo 5000 caracteres.",
+          "not_in_this_state": "Esto no se puede hacer en el estado actual de la solicitud.",
+          "unknown_hold_reason": "Elija por qué espera la solicitud.",
+          "unknown_resolution_code": "Elija cómo se resolvió.",
+          "reason_required": "Indique un motivo.",
+          "reason_too_long": "Un motivo tiene como máximo 500 caracteres.",
+          "unknown_method": "Elija cómo se dio la respuesta.",
+          "unknown_outcome": "Indique si llegó a la persona.",
+          "not_a_desk_reply": "Solo se entrega una respuesta de la central."
+        },
+        "states": {
+          "received": "Recibida",
+          "being_handled": "En atención",
+          "waiting_for_you": "Esperándole",
+          "resolved": "Resuelta",
+          "closed": "Cerrada",
+          "cancelled": "Cancelada"
+        },
+        "desk_states": {
+          "open": "Abierta",
+          "waiting_requester": "Esperando a la persona",
+          "on_hold": "En espera",
+          "resolved": "Resuelta",
+          "closed": "Cerrada",
+          "cancelled": "Cancelada"
+        },
+        "hold_reasons": {
+          "opinion": "Esperando un dictamen",
+          "third_party": "Esperando a un tercero",
+          "approval": "Esperando aprobación",
+          "scheduled": "Esperando una fecha"
+        },
+        "resolution_codes": {
+          "answered": "Respondida",
+          "done": "Hecha",
+          "declined": "Rechazada",
+          "referred": "Derivada",
+          "duplicate": "Duplicada"
+        },
+        "origins": {
+          "portal": "En línea",
+          "counter": "En el mostrador",
+          "phone": "Por teléfono",
+          "paper": "En papel",
+          "manager": "Por el responsable"
+        },
+        "methods": {
+          "in_app": "En la aplicación",
+          "in_person": "En persona",
+          "phone": "Por teléfono",
+          "printed": "Impresa"
+        },
+        "outcomes": {
+          "delivered": "Llegó a la persona",
+          "attempted": "Intento sin éxito"
+        },
+        "events": {
+          "submitted": "Abierta",
+          "replied": "La central respondió",
+          "noted": "Nota interna",
+          "asked": "La central pidió algo a la persona",
+          "requester_replied": "La persona escribió",
+          "held": "Puesta en espera",
+          "resumed": "Retomada",
+          "resolved": "Resuelta",
+          "cancelled": "Cancelada",
+          "delivered": "Entrega registrada",
+          "approval_started": "Enviada a aprobación",
+          "approved": "Aprobada",
+          "rejected": "No aprobada"
+        },
+        "form": {
+          "relationship_n": "Contrato {number}",
+          "answer_required": "Responda a las preguntas obligatorias.",
+          "title": "Nueva solicitud",
+          "relationship": "¿A qué contrato se refiere?",
+          "restricted": "Solo las personas nombradas de la central de RR. HH. leen esta solicitud. No es anónima: para denunciar acoso o mala conducta, use el canal de ética.",
+          "optional": "Opcional",
+          "send": "Enviar solicitud",
+          "save_draft": "Guardar y terminar después",
+          "draft_saved": "Guardado. Sus respuestas se guardan durante siete días.",
+          "sent": "Solicitud {protocol} enviada",
+          "about_report": "¿Sobre qué miembro del equipo?"
+        },
+        "mine": {
+          "protocol": "Protocolo {protocol}",
+          "submitted": "Enviada el {date}",
+          "resolved_on": "Resuelta el {date}",
+          "answers": "Lo que pidió",
+          "about_you_answers": "Lo que se pidió",
+          "about_you": "Su responsable consultó a RR. HH. sobre usted, y RR. HH. le permite verlo.",
+          "conversation": "Conversación",
+          "no_messages": "Aún sin respuesta. Se le avisará cuando la central responda.",
+          "you": "Usted",
+          "desk": "Central de RR. HH.",
+          "system": "Huvela",
+          "asks": "La central pregunta",
+          "write": "Escriba a la central",
+          "send": "Enviar",
+          "sent": "Mensaje enviado",
+          "cancel": "Cancelar solicitud",
+          "cancel_title": "¿Cancelar la solicitud {protocol}?",
+          "cancel_description": "La central deja de trabajar en ella. Puede abrir una nueva solicitud más tarde.",
+          "cancelled": "Solicitud cancelada",
+          "not_answered": "Sin respuesta",
+          "not_found": {
+            "title": "Solicitud no encontrada",
+            "description": "No existe o no es suya. Vea sus solicitudes en Mis solicitudes."
+          }
+        },
+        "desk": {
+          "title": "Central de atención",
+          "new": "Nueva solicitud por alguien",
+          "views": {
+            "open": "Abiertas",
+            "to_tell": "Por avisar"
+          },
+          "empty": {
+            "open": {
+              "title": "Ninguna solicitud abierta",
+              "description": "Las solicitudes de sus centrales que puede leer aparecen aquí."
+            },
+            "to_tell": {
+              "title": "Nada por avisar",
+              "description": "Las respuestas a personas sin acceso esperan aquí hasta que alguien les avise."
+            }
+          },
+          "columns": {
+            "protocol": "Protocolo",
+            "service": "Servicio",
+            "requester": "Persona",
+            "state": "Estado",
+            "desk": "Central",
+            "updated": "Último cambio"
+          },
+          "to_tell_count": "{count} respuesta por avisar | {count} respuestas por avisar",
+          "new_message": "Nuevo mensaje de la persona",
+          "restricted": "Confidencial",
+          "confidential_service": "Solicitud confidencial",
+          "facts": "Sobre esta solicitud",
+          "requester": "Persona",
+          "subject": "Sobre",
+          "opened_by": "Abierta por",
+          "origin": "Cómo llegó",
+          "data_class": "Clase de datos",
+          "version": "Versión {number}",
+          "no_sign_in": "Sin acceso: las respuestas se avisan en persona o por teléfono.",
+          "answers": "Formulario",
+          "other_party": "Nombra a otra persona: la persona no ve esta respuesta aquí.",
+          "internal_note": "Nota interna",
+          "to_tell": "Por avisar",
+          "history": "Historial",
+          "modes": {
+            "reply": "Responder",
+            "ask": "Pedir algo a la persona",
+            "note": "Nota interna"
+          },
+          "composer": "Mensaje",
+          "send": "Enviar",
+          "sent": "Guardado",
+          "hold": "Poner en espera",
+          "resume": "Retomar",
+          "resolve": "Resolver",
+          "resolve_title": "Resolver la solicitud {protocol}",
+          "code": "Cómo se resolvió",
+          "closing_reply": "Respuesta final a la persona",
+          "cancel": "Cancelar",
+          "cancel_title": "Cancelar la solicitud {protocol}",
+          "reason": "Motivo",
+          "record_delivery": "Registrar cómo se avisó",
+          "delivery_title": "¿Cómo se dio la respuesta?",
+          "method": "Cómo",
+          "outcome": "Resultado",
+          "save": "Guardar",
+          "not_found": {
+            "title": "Solicitud no encontrada",
+            "description": "No existe o no puede leerla: no es de sus centrales, su acceso no cubre a la persona, o es sobre usted o su equipo."
+          }
+        },
+        "intake": {
+          "title": "Nueva solicitud por alguien",
+          "description": "Registre lo que una persona pide en el mostrador, por teléfono o en papel. La persona es quien pide y ve la solicitud cuando accede.",
+          "person": "Persona",
+          "service": "Servicio",
+          "service_placeholder": "Elija un servicio",
+          "channel": "Cómo pidió la persona",
+          "send": "Registrar solicitud",
+          "sent": "Solicitud {protocol} registrada",
+          "no_services": {
+            "title": "Ningún servicio acepta solicitudes en la central",
+            "description": "Un servicio se abre a los agentes en Configuración, Servicios."
+          }
+        }
+      }
+    }
+  }
+}

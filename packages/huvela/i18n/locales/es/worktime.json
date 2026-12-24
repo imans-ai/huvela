@@ -1,0 +1,60 @@
+{
+  "huvela": {
+    "worktime": {
+      "settings": {
+        "resultSettings": "Adquisición e incidencias", "resultEdit": "Editar adquisición e incidencias", "resultSummary": "Hasta {hours} horas de gracia · {count} severidades ajustadas", "resultConfirm": "Estos ajustes se aplican a los resultados abiertos. Los resultados cerrados conservan sus ajustes originales.", "graceHours": "Gracia de adquisición (horas)", "graceHelp": "El plazo de revisión puede acortar la espera.", "findingSeverity": "Severidad de las incidencias", "severityHelp": "Puedes aumentar la severidad. Siempre se aplican los mínimos del sistema y del paquete de país.",
+        "noPrograms": "No hay versiones de programas registradas",
+        "reasonCatalog": "Motivos de justificación en Catálogos", "approvalRoutes": "Rutas de aprobación",
+        "programs": "Registros de programas", "registerProgram": "Registrar versión del programa", "confirmProgram": "El registro documenta la versión. No activa una declaración REP-P.", "programKind": "Tipo de programa", "treatment": "Tratamiento", "recorder": "Registrador", "program_name": "Nombre del programa", "program_release": "Versión", "program_developerName": "Nombre del desarrollador", "developerKind": "Tipo de identificación del desarrollador", "developerNumber": "Identificación del desarrollador (solo dígitos)", "developerEmail": "Correo del desarrollador", "cpf": "CPF", "cnpj": "CNPJ", "inpiNumber": "Número de registro INPI", "buildFingerprint": "Huella de compilación",
+        "editPunch": "Configurar política de fichaje", "establishment": "Establecimiento", "confirmPunch": "¿Aplicar esta nueva versión de inmediato?", "confirmCalendar": "¿Aplicar este calendario desde el {date}?", "methods": "Métodos de fichaje", "web": "Web", "mobile": "Móvil", "kiosk": "Quiosco", "import": "Importación", "location": "Captura de ubicación", "photo": "Captura de foto", "off": "Desactivado", "zone_only": "Solo resultado de zona", "coordinates": "Coordenadas", "noticeText": "Aviso a trabajadores", "assessmentNote": "Referencia de la evaluación de impacto", "evidenceRetentionMonths": "Conservar evidencia (meses)", "zones": "Zonas de fichaje", "zoneName": "Nombre de la zona", "workLocation": "Lugar de Trabajo", "latitude": "Latitud", "longitude": "Longitud", "radius": "Radio (metros)", "addZone": "Añadir zona", "removeZone": "Quitar zona",
+        "calendars": "Calendarios de períodos de trabajo", "add": "Añadir versión", "empty": "No hay calendarios", "entity": "Entidad Legal", "effective": "Vigente desde",
+        "calendarSummary": "Desde {from} · Inicio el día {start} · Revisión en {review} días · Cierre en {close} días",
+        "punchPolicies": "Políticas de fichaje", "noPunches": "No hay políticas de fichaje configuradas", "punchSummary": "Versión {version} · Zonas de fichaje: {zones}",
+        "startDay": "Día de inicio del mes", "competence": "Mes de referencia", "startMonth": "Mes de inicio del período", "endMonth": "Mes de fin del período",
+        "reviewDays": "Días para revisar", "closingDays": "Días para cerrar", "managerGate": "Exigir revisión del responsable"
+      },
+      "permissions": {
+        "rosters_plan": "Planificar cuadrantes",
+        "rosters_publish": "Publicar cuadrantes",
+        "time_view": "Ver hojas de tiempo y resultados",
+        "time_treat": "Tratar los fichajes (incluir, descartar, justificar)",
+        "time_close": "Cerrar hojas de tiempo",
+        "time_export": "Enviar el tiempo a la nómina",
+        "time_reopen": "Reabrir hojas de tiempo cerradas",
+        "time_configure": "Configurar el control horario",
+        "hour_bank_adjust": "Registrar ajustes manuales en la bolsa de horas"
+      },
+      "nav": {
+        "team_time": "Fichaje",
+        "team_time_description": "Quién está presente hoy, días que requieren atención y las hojas de tiempo del equipo.",
+        "time_tracking": "Control horario",
+        "time_tracking_description": "Avance del cierre, hojas de tiempo, incidencias, registradores y envíos a la nómina.",
+        "settings": "Fichaje",
+        "settings_description": "Periodos, políticas de fichaje, plazos y motivos de justificación."
+      },
+      "breadcrumbs": {
+        "day": "Día",
+        "statement": "Resumen de jornada",
+        "sheet": "Hoja de tiempo",
+        "my_requests": "Mis solicitudes",
+        "my_bank": "Bolsa de horas",
+        "my_roster": "Mi cuadrante",
+        "attention": "Requiere atención",
+        "report": "Colaborador",
+        "sheets": "Hojas de tiempo",
+        "planning": "Planificación",
+        "exceptions": "Incidencias",
+        "requests": "Solicitudes",
+        "closing": "Cierre",
+        "hour_bank": "Bolsa de horas",
+        "rosters": "Cuadrantes",
+        "schedules": "Jornadas",
+        "handoffs": "Envíos a la nómina"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. La jornada laboral aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

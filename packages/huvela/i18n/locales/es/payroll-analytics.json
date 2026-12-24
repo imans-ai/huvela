@@ -1,0 +1,12 @@
+{
+  "huvela": { "payroll": { "analytics": {
+    "label": "Costo real de nómina",
+    "formula": "Suma de remuneraciones y cargas patronales de las líneas de resultado aceptadas, por período de pago y moneda.",
+    "initial": "Definición inicial del costo real de nómina.",
+    "component": "Clase de concepto de nómina",
+    "currency": "Moneda",
+    "coverage": "Solo incluye líneas de resultado monetarias aceptadas del procesador de nómina. Los períodos con solo documentos, cantidades o resultados sin aceptar no están cubiertos.",
+    "exclusions": "Excluye deducciones, líneas informativas, anticipos, registros restringidos e importes no devueltos por el procesador.",
+    "noCoverage": "No hay líneas de resultado monetarias aceptadas para esta selección de costo de nómina."
+  } } }
+}

@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "notes": {
+            "separation_class": "Clase de salida según el motivo oficial (Tabla 19 del eSocial) o, si no lo hay, según la modalidad de la salida."
+          }
+        }
+      }
+    }
+  }
+}

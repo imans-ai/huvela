@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "rules": {
+            "datasets": {
+              "movement_rules": "Reglas de movimientos, vínculos encadenados y plazos (CLT y Lei 6.019/1974)"
+            },
+            "findings": {
+              "term_too_long": "El fin previsto supera el plazo máximo de este contrato, contado desde su primer día ({source}).",
+              "first_term_too_long": "El primer período del trabajo temporal supera su límite; solo una prórroga puede ir más allá ({source}).",
+              "extension_not_allowed": "Este contrato no admite prórroga ({source}).",
+              "too_many_extensions": "Este contrato ya se prorrogó una vez; una segunda prórroga lo convierte en contrato por tiempo indefinido ({source}).",
+              "indefinite_to_fixed": "Un contrato por tiempo indefinido pasa a plazo fijo: compruebe que el cambio no perjudica a la persona (CLT art. 468).",
+              "pay_reduction": "El salario baja: el salario no puede reducirse salvo por convenio colectivo (Constituição art. 7, VI).",
+              "demotion": "Una degradación es un cambio en perjuicio de la persona y requiere su acuerdo (CLT art. 468).",
+              "trust_differential_unchecked": "Cargo de confianza (cargo de confiança): su salario debe superar en al menos un {percent}% el salario efectivo (CLT art. 62, II). El salario aún no se registra en Huvela, así que no se pudo comprobar.",
+              "trust_differential_short": "Cargo de confianza (cargo de confiança): el nuevo salario supera en menos de un {percent}% el salario efectivo (CLT art. 62, II).",
+              "domicile_unknown": "El municipio del lugar de trabajo actual o del nuevo no está registrado, así que se pide el consentimiento de la persona al traslado (anuência, CLT art. 469).",
+              "transfer_exception_trust": "La persona ejerce una función de confianza: el traslado puede hacerse sin su consentimiento si el servicio realmente lo necesita (CLT art. 469, § 1). Aun así se pide su consentimiento.",
+              "signature_after_start": "El cambio ya está en vigor: se registra sin esperar la firma, que sigue pendiente.",
+              "substitution_pay": "Salario de sustitución (salário substituição): salvo una sustitución meramente eventual, el responsable interino tiene derecho al salario de la persona sustituida (TST Súmula 159; CLT art. 450).",
+              "temporary_client_unknown": "Trabajo temporal: la empresa usuaria (tomadora) de uno de los dos contratos no está registrada, así que no se pudo comprobar el intervalo de {days} días antes de volver a ella (Lei 6.019/1974 art. 10, § 5).",
+              "temporary_return": "Trabajo temporal: la persona solo puede volver a la misma empresa usuaria (tomadora) {days} días después del fin del contrato anterior (Lei 6.019/1974 art. 10, § 5).",
+              "fixed_term_succession": "Un contrato a plazo fijo que empieza dentro de los {months} meses siguientes a otro con el mismo empleador pasa a ser por tiempo indefinido, salvo excepción legal (CLT art. 452).",
+              "outsourcing_quarantine": "Quien fue empleado no puede trabajar para el mismo empleador a través de una contratista antes de {months} meses desde su salida (Lei 6.019/1974 art. 5-D).",
+              "number_transmitted": "La admisión con este número de registro (matrícula) debe enviarse antes de la fecha de inicio, así que se da por enviada al eSocial: el número ya no puede corregirse aquí.",
+              "rules_not_in_force": "Ninguna regla brasileña está en vigor en esta fecha: no se comprobó nada."
+            },
+            "acceptances": {
+              "amendment": "la adenda del contrato (aditivo contratual, CLT art. 468)",
+              "transfer_consent": "el consentimiento al traslado en la adenda del contrato (anuência, CLT art. 469)"
+            },
+            "deadlines": {
+              "s2206": "eSocial, cambio de contrato (S-2206)",
+              "s2205": "eSocial, cambio de datos personales (S-2205)"
+            },
+            "notes": {
+              "review": "Los movimientos, los vínculos encadenados y los plazos se revisan según la CLT y la Lei 6.019/1974.",
+              "pay_rules_wait": "La diferencia del cargo de confianza y las reducciones de salario solo se comprueban cuando se registre un grupo de hechos de salario.",
+              "filings_wait": "Se indica el plazo del S-2206; las obligaciones del eSocial las crea el área de nómina.",
+              "number_presumed": "El número de registro se da por enviado al eSocial desde la fecha de inicio, hasta que se registren las transmisiones.",
+              "quarantine_settings_wait": "Los controles de cuarentena que fija la organización aún no se comprueban.",
+              "requirements": "Tipos de documento brasileños, documentos prohibidos (Lei 9.029/1995) y el certificado de antecedentes penales solo con justificación. Los documentos de salud laboral llegan después."
+            },
+            "requirements": {
+              "types": {
+                "identity_document": "Documento de identidad (RG, CNH o RNM)",
+                "proof_of_address": "Comprobante de domicilio (comprovante de residência)",
+                "education_certificate": "Certificado de estudios (comprovante de escolaridade)",
+                "work_permit": "Permiso de residencia o de trabajo (autorização de residência)",
+                "employment_contract": "Contrato de trabajo (contrato de trabalho)",
+                "contract_amendment": "Adenda del contrato (aditivo contratual)",
+                "internship_agreement": "Acuerdo de pasantía (termo de compromisso de estágio)",
+                "service_contract": "Contrato de prestación de servicios (contrato de prestação de serviços)",
+                "criminal_record_certificate": "Certificado de antecedentes penales (certidão de antecedentes criminais)",
+                "pregnancy_certificate": "Certificado de embarazo (atestado de gravidez)",
+                "sterilisation_certificate": "Certificado de esterilización (atestado de esterilização)"
+              },
+              "fields": {
+                "legal_name": "Nombre legal",
+                "start_date": "Fecha de inicio",
+                "birth_date": "Fecha de nacimiento",
+                "nationality": "Nacionalidad",
+                "cpf": "Número de contribuyente (CPF)",
+                "work_setting": "Lugar de trabajo",
+                "assignment": "Puesto (cargo)"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

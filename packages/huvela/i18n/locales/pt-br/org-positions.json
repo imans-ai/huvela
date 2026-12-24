@@ -1,0 +1,190 @@
+{
+  "huvela": {
+    "org": {
+      "positions": {
+        "as_of": "Em",
+        "search": "Buscar posições",
+        "new": "Nova posição",
+        "edit": "Editar",
+        "list_label": "Posições",
+        "detail_label": "Detalhes da posição",
+        "number_line": "Número: {number}",
+        "not_yet": "Esta posição existe a partir de {date}.",
+        "unknown": "Não encontrado",
+        "capacity_use": "{used} de {capacity} equivalentes de tempo integral em uso",
+        "holders_count": "Ninguém ocupa | {count} pessoa ocupa | {count} pessoas ocupam",
+        "filters": {
+          "all": "Todas",
+          "occupancy": "Ocupação",
+          "current": "Atuais (não encerradas)",
+          "state": "Situação"
+        },
+        "empty": {
+          "title": "Nenhuma posição ainda",
+          "description": "As posições aparecem aqui quando a equipe de estrutura as cria.",
+          "description_manage": "Crie uma posição para cada vaga do quadro que você quer controlar.",
+          "action": "Criar posição"
+        },
+        "off": {
+          "title": "A gestão de posições está desligada",
+          "description": "Esta organização registra a área e o cargo de cada pessoa diretamente. Um administrador pode ligar a gestão de posições nas configurações de Pessoas.",
+          "description_configure": "Ligue nas configurações de Pessoas para controlar o quadro com posições. Uma posição é criada para cada alocação atual.",
+          "action": "Abrir configurações de Pessoas"
+        },
+        "states": {
+          "planned": "Planejada",
+          "planned_help": "Aprovada para depois; ninguém pode ocupá-la ainda.",
+          "open": "Aberta",
+          "open_help": "Pode ser preenchida.",
+          "frozen": "Congelada",
+          "frozen_help": "Quem ocupa continua; ninguém novo pode ser alocado nela.",
+          "closed": "Encerrada",
+          "closed_help": "Deixa de existir. Só é possível quando ninguém a ocupa."
+        },
+        "occupancy": {
+          "vacant": "Vaga",
+          "partly_filled": "Parcialmente ocupada",
+          "filled": "Ocupada"
+        },
+        "versions": {
+          "title": "Histórico",
+          "description": "Todas as versões. Uma versão futura já está registrada e vale a partir da sua data.",
+          "kind": "O que é isto?",
+          "change": "Uma mudança",
+          "change_help": "Algo muda a partir da data abaixo; as datas anteriores mantêm o que foi registrado.",
+          "correction": "Uma correção",
+          "correction_help": "O que foi registrado estava errado; é substituído a partir da data abaixo. É preciso informar o motivo."
+        },
+        "fields": {
+          "number": "Número",
+          "number_help": "Único na organização. Letras, dígitos, pontos, hífens e sublinhados.",
+          "title": "Título",
+          "unit": "Área",
+          "job": "Cargo",
+          "establishment": "Estabelecimento",
+          "capacity": "Capacidade",
+          "capacity_help": "Em equivalentes de tempo integral: 1 para uma pessoa em tempo integral, 0,5 para meio período.",
+          "state": "Situação",
+          "overlap_until": "Sobreposição para passagem de função até",
+          "overlap_until_help": "Até este dia quem sai e quem entra podem ocupar a posição ao mesmo tempo.",
+          "valid_from": "Válido a partir de",
+          "valid_from_help": "Uma data futura agenda a mudança.",
+          "exists_from": "Existe a partir de",
+          "optional": "Opcional",
+          "reason": "Motivo",
+          "holders": "Ocupantes",
+          "filled": "Ocupação"
+        },
+        "form": {
+          "create_title": "Nova posição",
+          "edit_title": "Editar a posição {number}",
+          "create_intro": "Uma posição é uma vaga do quadro. As pessoas são alocadas nela pela sua alocação.",
+          "edit_intro": "As mudanças valem a partir da data escolhida.",
+          "create": "Criar",
+          "save": "Salvar",
+          "moves_holders_title": "Isto também move quem ocupa a posição",
+          "moves_holders": "Uma movimentação é registrada para quem ocupa a posição, para que a alocação continue igual à posição. | Uma movimentação é registrada para cada uma das {count} pessoas que ocupam a posição, para que as alocações continuem iguais à posição.",
+          "holders_moved": "Posição salva; uma movimentação registrada | Posição salva; {count} movimentações registradas"
+        },
+        "history": {
+          "created": "Criada",
+          "no_change": "Sem mudança",
+          "changed": {
+            "title": "Título alterado",
+            "unit": "Mudou de área",
+            "job": "Cargo alterado",
+            "establishment": "Estabelecimento alterado",
+            "capacity": "Capacidade alterada",
+            "state": "Situação alterada",
+            "overlap": "Sobreposição alterada"
+          }
+        },
+        "holdings": {
+          "title": "Ocupação ao longo do tempo",
+          "description": "Quando a posição foi ocupada e quanto dela. Quem ocupa aparece no cadastro de cada pessoa.",
+          "none": "Ninguém ocupou esta posição.",
+          "between": "De {from} até {until}",
+          "since": "Desde {from}",
+          "fte": "{fte} equivalente de tempo integral"
+        },
+        "not_found": {
+          "title": "Posição não encontrada",
+          "description": "Ela pode pertencer a outra organização ou nunca ter existido."
+        },
+        "picker": {
+          "placeholder": "Escolha uma posição",
+          "free": "{free} livre"
+        },
+        "usage": {
+          "positions": "Posições"
+        },
+        "privacy": {
+          "history": "Histórico das posições: quem registrou cada versão de uma posição"
+        },
+        "sheet": {
+          "label": "Posições",
+          "columns": {
+            "number": "Número",
+            "title": "Título",
+            "unit": "Nome da área",
+            "job_code": "Código do cargo",
+            "establishment": "Número de inscrição do estabelecimento",
+            "capacity": "Capacidade (equivalentes de tempo integral)",
+            "state": "Situação",
+            "overlap_until": "Sobreposição até"
+          }
+        },
+        "errors": {
+          "positions_off": "A gestão de posições está desligada nesta organização.",
+          "capacity_invalid": "Informe uma capacidade maior que zero, com no máximo quatro casas decimais.",
+          "state_unknown": "Escolha uma situação.",
+          "overlap_before_start": "A sobreposição deve terminar na data de vigência ou depois.",
+          "establishment_unknown": "Escolha um estabelecimento desta organização.",
+          "establishment_inactive": "O estabelecimento não está ativo em {on}.",
+          "unit_unknown": "Escolha uma área desta organização.",
+          "job_unknown": "Escolha um cargo do catálogo.",
+          "unit_not_open": "A área não está aberta em {on}.",
+          "job_not_offered": "O cargo não é oferecido em {on}.",
+          "unit_of_another_legal_entity": "A área pertence a outra empresa, diferente da do estabelecimento.",
+          "job_of_another_legal_entity": "O cargo pertence a outra empresa, diferente da do estabelecimento.",
+          "duplicate_number": "Outra posição já tem o número {number}.",
+          "position_in_use": "Ainda há pessoas ocupando esta posição ({count}). Mova-as antes.",
+          "capacity_below_holders": "Em {on} os ocupantes usam {used} equivalentes de tempo integral, mais que o limite de {limit}.",
+          "holders_of_another_legal_entity": "Alguém que ocupa esta posição trabalha para outra empresa, diferente da do estabelecimento.",
+          "closed_at_creation": "Uma nova posição não pode começar encerrada.",
+          "reason_required": "Uma correção precisa de um motivo.",
+          "before_position_start": "A posição só existe a partir de {from}.",
+          "correction_moves_holders": "Uma correção não pode mudar a área ou o cargo de uma posição ocupada. Registre uma mudança.",
+          "backfill_incomplete": "Algumas alocações não puderam ser ligadas à sua posição; nada foi salvo.",
+          "position_required": "Escolha uma posição: a gestão de posições está ligada.",
+          "position_unknown": "A posição não existe na data de vigência.",
+          "position_not_open": "A posição não está aberta para novos ocupantes.",
+          "position_of_another_legal_entity": "A posição pertence a outra empresa.",
+          "position_mismatch": "A área e o cargo devem ser os da posição.",
+          "position_over_capacity": "Em {on} a posição teria {used} equivalentes de tempo integral, mais que o limite de {limit}.",
+          "sheet_unit_unknown": "Nenhuma área tem este nome na data de corte.",
+          "sheet_unit_ambiguous": "Mais de uma área tem este nome; renomeie uma antes.",
+          "budget_ref_invalid": "Informe a referência do orçamento, com até 200 caracteres.",
+          "budget_lines_empty": "Escolha ao menos uma linha do orçamento.",
+          "budget_lines_too_many": "Planeje no máximo {max} linhas do orçamento de cada vez.",
+          "budget_line_repeated": "A linha do orçamento {line} aparece mais de uma vez.",
+          "establishment_of_another_legal_entity": "O estabelecimento pertence a outra empresa que não a da linha do orçamento.",
+          "establishment_unresolved": "A empresa da linha do orçamento não tem matriz e tem mais de um estabelecimento ativo, ou nenhum. Escolha o estabelecimento."
+        },
+        "views": {
+          "label": "Visualização",
+          "cards": "Cartões",
+          "table": "Tabela"
+        },
+        "seats_count": "Nenhuma posição | Uma posição | {count} posições",
+        "overlap_chip": "Passagem até {date}",
+        "unit_panel": {
+          "title": "Posições",
+          "empty_title": "Nenhuma posição nesta unidade",
+          "empty_description": "As posições criadas para esta unidade aparecem aqui.",
+          "off": "A gestão de posições está desligada: as pessoas são alocadas diretamente nesta unidade."
+        }
+      }
+    }
+  }
+}

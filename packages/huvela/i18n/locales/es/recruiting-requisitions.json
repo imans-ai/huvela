@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "recruiting": {
+      "requisitions": {
+        "request_type": "Solicitud de personal",
+        "stages": {
+          "recruiting_lead": "Responsable de selección"
+        },
+        "privacy": {
+          "requisitions": "Planificación de contrataciones: quién pidió la contratación, quién la lidera y a quién sustituye una reposición."
+        },
+        "states": {
+          "draft": "Borrador",
+          "pending_approval": "Pendiente de aprobación",
+          "returned": "Devuelta",
+          "authorised": "Autorizada",
+          "rejected": "Rechazada",
+          "cancelled": "Cancelada"
+        },
+        "kinds": {
+          "new": "Puesto nuevo",
+          "replacement": "Reposición"
+        },
+        "pay_periods": {
+          "hour": "por hora",
+          "month": "al mes",
+          "year": "al año"
+        },
+        "means": {
+          "approval": "Aprobada",
+          "direct": "Autorizada directamente"
+        },
+        "slot_states": {
+          "pending": "Pendiente de autorización",
+          "authorised": "Libre",
+          "reserved": "Reservada por una oferta",
+          "consumed": "Cubierta",
+          "withdrawn": "Retirada"
+        },
+        "material": {
+          "slots_added": "más plazas autorizadas",
+          "legal_entity": "otra empresa",
+          "establishment": "otro establecimiento",
+          "unit": "otra unidad",
+          "job": "otro puesto",
+          "kind": "otro tipo",
+          "cost_centre": "otro centro de coste",
+          "budget_ceiling": "un tope de presupuesto mayor",
+          "validity": "una validez más larga",
+          "standing": "el cambio de solicitud permanente"
+        },
+        "frozen": "Congelada",
+        "standing": "Solicitud permanente",
+        "amendment_pending": "Cambio pendiente de aprobación",
+        "fields": {
+          "number": "Número",
+          "title": "Título",
+          "state": "Estado",
+          "legal_entity": "Empresa",
+          "establishment": "Establecimiento",
+          "unit": "Unidad",
+          "job": "Puesto",
+          "kind": "Tipo",
+          "cost_centre": "Centro de coste",
+          "slots": "Plazas autorizadas",
+          "budget": "Presupuesto",
+          "budget_min": "Presupuesto desde",
+          "budget_max": "Presupuesto hasta",
+          "currency": "Moneda",
+          "pay_period": "Periodo",
+          "standing": "Solicitud permanente",
+          "valid_until": "Válida hasta",
+          "justification": "Justificación",
+          "amendment_reason": "Motivo del cambio",
+          "reason": "Motivo",
+          "requester": "Pedida por",
+          "hiring_manager": "Responsable de la vacante",
+          "authorisation": "Autorización",
+          "range": "Banda salarial"
+        },
+        "list": {
+          "description": "Las solicitudes de las empresas y unidades que usted atiende: lo pedido, su aprobación y sus plazas autorizadas.",
+          "search": "Buscar por número o título",
+          "all_states": "Todos los estados",
+          "add": "Nueva solicitud",
+          "slots": "{free} libres de {live}",
+          "empty_title": "Aún no hay solicitudes",
+          "empty_description": "Aquí aparecen las solicitudes que piden los responsables o que usted redacta."
+        },
+        "form": {
+          "create_title": "Pedir una contratación",
+          "edit_title": "Editar la solicitud",
+          "amend_title": "Cambiar la solicitud",
+          "intro": "Indique dónde y para qué puesto necesita personas, cuántas y el presupuesto. Va a aprobación cuando la envíe.",
+          "amend_intro": "Más plazas autorizadas, otro lugar, puesto, tipo o centro de coste, un tope de presupuesto mayor o una validez más larga vuelven a aprobación; mientras tanto, rigen las condiciones autorizadas.",
+          "unit_help": "Solo las unidades para las que puede pedir.",
+          "slots_help": "Cada plaza autorizada es una persona contratada.",
+          "standing_help": "Para contratación continua, válida hasta una fecha.",
+          "material_help": "Quien aprueba lee este motivo.",
+          "budget": "Presupuesto",
+          "create": "Guardar el borrador",
+          "save": "Guardar",
+          "amend": "Cambiar"
+        },
+        "actions": {
+          "submit": "Enviar a aprobación",
+          "authorise": "Autorizar",
+          "open_opening": "Abrir una vacante",
+          "edit": "Editar",
+          "amend": "Cambiar",
+          "freeze": "Congelar",
+          "unfreeze": "Descongelar",
+          "cancel": "Cancelar la solicitud"
+        },
+        "detail": {
+          "waiting_title": "Pendiente en la Bandeja de entrada de quien aprueba",
+          "waiting_description": "Decide el responsable de selección; se le avisa cuando se apruebe, devuelva o rechace.",
+          "frozen_title": "Congelada: ninguna oferta nueva",
+          "amendment_title": "La revisión {revision} está pendiente de aprobación",
+          "amendment_description": "Trae {changes}. Pedido: {slots} plazas autorizadas, presupuesto {budget}. Las condiciones autorizadas rigen hasta la aprobación.",
+          "budget": "{min} a {max} {currency} {period}",
+          "no_range": "No se aplica ninguna banda salarial",
+          "slots_title": "Plazas autorizadas",
+          "slots_summary": "{free} libres, {pending} pendientes de autorización, {reserved} reservadas por oferta, {consumed} cubiertas",
+          "slot": "Plaza autorizada {ordinal}",
+          "replacement": "Reposición",
+          "replaces": "Sustituye a {name}",
+          "revisions_title": "Revisiones",
+          "no_revisions": "Aún no enviada.",
+          "revision": "Revisión {revision}",
+          "revision_terms": "{slots} plazas autorizadas · presupuesto {budget}",
+          "cancel_intro": "Se retira cada plaza autorizada libre. Una oferta ya enviada retiene la suya: retire primero la oferta.",
+          "freeze_intro": "No se envía ninguna oferta nueva mientras la solicitud esté congelada; la selección sigue.",
+          "submitted": "Solicitud enviada",
+          "authorised": "Solicitud autorizada",
+          "unfrozen": "Solicitud descongelada"
+        },
+        "hiring": {
+          "description": "Lo que usted pidió, lo que espera su decisión y las vacantes en las que participa.",
+          "ask": "Pedir una contratación",
+          "awaiting_title": "Pendientes de su decisión",
+          "awaiting_description": "Decídalas en la Bandeja de entrada.",
+          "requested_title": "Sus solicitudes",
+          "requested_empty": "Aún no ha pedido ninguna contratación.",
+          "openings_title": "Vacantes en las que participa",
+          "openings_empty_title": "Aún no hay vacantes",
+          "openings_empty_description": "Cuando selección le incluya en el equipo de una vacante, aparece aquí.",
+          "slots": "{count} plaza autorizada | {count} plazas autorizadas",
+          "nothing_title": "Aún no hay contrataciones para usted",
+          "nothing_description": "Esta página muestra las contrataciones que pide como responsable de unidad o de personas y las selecciones en las que participa."
+        },
+        "errors": {
+          "outside_your_grants": "Su acceso no cubre este lugar.",
+          "outside_your_units": "Solo puede pedir contrataciones para las unidades que dirige o en las que tiene personas a su cargo.",
+          "title_required": "Ponga un título a la solicitud.",
+          "kind_invalid": "Elija el tipo.",
+          "relationship_kind_invalid": "Elija el tipo de relación.",
+          "slots_invalid": "Las plazas autorizadas son un número entero de 1 a 200.",
+          "establishment_unknown": "Elija un establecimiento de esta empresa.",
+          "establishment_inactive": "El establecimiento está cerrado.",
+          "cost_centre_unknown": "Elija un centro de coste.",
+          "cost_centre_inactive": "El centro de coste no está activo.",
+          "cost_centre_of_another_legal_entity": "El centro de coste es de otra empresa.",
+          "budget_invalid": "El presupuesto es un importe mayor que cero.",
+          "budget_incomplete": "El presupuesto necesita la moneda, el periodo y al menos un importe.",
+          "budget_inverted": "El mínimo del presupuesto supera el máximo.",
+          "valid_until_required": "La solicitud permanente tiene una fecha final de validez.",
+          "valid_until_past": "La fecha final de validez ya pasó.",
+          "hiring_manager_unknown": "El responsable de la vacante ya no trabaja aquí.",
+          "replacement_only": "Solo una reposición indica a quién sustituye.",
+          "more_replaced_than_slots": "Hay más personas sustituidas que plazas autorizadas.",
+          "replaced_relationship_unknown": "No se encontró la relación sustituida.",
+          "slots_in_use": "Las plazas reservadas por una oferta o cubiertas no se pueden retirar.",
+          "not_a_draft": "Solo un borrador o una solicitud devuelta se edita o se envía.",
+          "no_decider": "Nadie puede decidir esta solicitud: pida a un administrador que designe al responsable de selección.",
+          "reason_required": "Indique el motivo.",
+          "not_amendable": "Solo se cambia una solicitud enviada o autorizada.",
+          "approval_required": "Aquí las solicitudes necesitan aprobación: envíela.",
+          "nothing_to_authorise": "Nada está pendiente de autorización.",
+          "requisition_closed": "La solicitud está cerrada.",
+          "slot_reserved": "Una oferta retiene una plaza autorizada: retire primero la oferta.",
+          "cancel_needs_recruiting": "Pida a selección que cancele una solicitud autorizada.",
+          "not_authorised": "La solicitud no está autorizada.",
+          "already_frozen": "La solicitud ya está congelada.",
+          "not_frozen": "La solicitud no está congelada.",
+          "requisition_frozen": "La solicitud está congelada.",
+          "requisition_expired": "La solicitud ya no es válida.",
+          "no_slot": "No hay ninguna plaza autorizada libre.",
+          "slot_not_reserved_by_offer": "Esa plaza autorizada no está reservada por esta oferta."
+        }
+      }
+    }
+  }
+}

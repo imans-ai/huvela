@@ -1,0 +1,286 @@
+{
+  "huvela": {
+    "performance": {
+      "feedback": {
+        "card": {
+          "someone": "Someone",
+          "to": "To {name}",
+          "from": "From {name}",
+          "between": "{author} to {recipient}",
+          "edited": "edited",
+          "new": "New",
+          "answer": "Answer to a request",
+          "reported": "Reported",
+          "menu": "Actions: {name}",
+          "sealed": "You have new feedback. Open it when you are ready to read it.",
+          "open": "Open",
+          "redacted": "A moderator removed the text of this feedback.",
+          "edit": "Edit",
+          "withdraw": "Withdraw",
+          "withdraw_title": "Withdraw this feedback?",
+          "withdraw_description": "Nobody will see it any more, {name} included. It is kept restricted for 90 days and then deleted.",
+          "withdrawn": "Feedback withdrawn",
+          "archive": "Archive",
+          "unarchive": "Move back to received",
+          "archived": "Feedback archived",
+          "unarchived": "Feedback moved back to received",
+          "report": "Report",
+          "failed": "This could not be done. Try again."
+        },
+        "frameworks": {
+          "none": "Free text",
+          "sbi": "Situation, behaviour, impact",
+          "start_stop_continue": "Start, stop, continue"
+        },
+        "frameworks_help": {
+          "none": "Say it in your own words.",
+          "sbi": "Describe a moment, what the person did and what it changed.",
+          "start_stop_continue": "Suggest what to start, what to stop and what to keep doing."
+        },
+        "parts": {
+          "text": "Feedback",
+          "situation": "Situation",
+          "behaviour": "Behaviour",
+          "impact": "Impact",
+          "start": "Start",
+          "stop": "Stop",
+          "continue": "Continue"
+        },
+        "parts_help": {
+          "text": "What you want to say about their work.",
+          "situation": "When and where it happened.",
+          "behaviour": "What the person did, as you saw it.",
+          "impact": "What it changed for you, the team or the work.",
+          "start": "Something the person could start doing.",
+          "stop": "Something the person could stop doing.",
+          "continue": "Something the person should keep doing."
+        },
+        "visibility": {
+          "recipient": "Only the person receiving it",
+          "recipient_and_manager": "The person receiving it and their current manager"
+        },
+        "visibility_short": {
+          "recipient": "Recipient only",
+          "recipient_and_manager": "Recipient and manager"
+        },
+        "composer": {
+          "title": "Give feedback",
+          "edit_title": "Edit feedback",
+          "answer_title": "Feedback about {name}",
+          "intro": "Feedback is about work. Be specific and kind. You can edit it until it is opened; after that you can only withdraw it.",
+          "recipient": "To",
+          "recipient_required": "Choose who will receive it.",
+          "no_account": "{name} does not use Huvela yet; they will see this feedback when they get access.",
+          "framework": "Format",
+          "sensitive": "Do not write about health, religion, union activity, political views or other sensitive matters.",
+          "competency": "Competency (optional)",
+          "no_competency": "None",
+          "visibility": "Who can read it",
+          "relationship": "Which work relationship",
+          "relationship_placeholder": "Choose one",
+          "relationship_with_manager": "Relationship {number}, managed by {manager}",
+          "relationship_without_manager": "Relationship {number}, with no manager today",
+          "reads_recipient": "Only {name} will read it.",
+          "reads_manager": "{name} and {manager}, their manager today, will read it. If the manager changes, the new one reads it instead.",
+          "reads_no_manager": "{name} has no manager today: only they will read it for now.",
+          "choose_relationship": "Choose the work relationship to see who will read it.",
+          "send": "Send",
+          "save": "Save",
+          "sent": "Feedback sent",
+          "saved": "Feedback saved"
+        },
+        "request": {
+          "title": "Ask for feedback",
+          "title_report": "Ask for feedback about a report",
+          "intro": "Colleagues you invite may answer, decline or let it expire. Their answers are for you alone unless they choose to include your manager.",
+          "intro_report": "Answers go to the person and, by default, to you as their manager today.",
+          "subject": "About",
+          "subject_placeholder": "Choose a report",
+          "subject_required": "Choose whom the feedback is about.",
+          "invitees": "Colleagues to invite",
+          "invitees_help": "Up to {max} people.",
+          "remove": "Remove {name}",
+          "prompt": "What would you like to hear about? (optional)",
+          "prompt_help": "A question or a piece of work helps them answer.",
+          "due": "Answer by (optional)",
+          "due_help": "Two weeks from today unless you choose another date, up to 90 days.",
+          "submit": "Send request",
+          "done": "Request sent"
+        },
+        "requests": {
+          "about_me": "Feedback about me",
+          "about": "Feedback about {name}"
+        },
+        "request_states": {
+          "open": "Open",
+          "closed": "Closed"
+        },
+        "invitation_states": {
+          "pending": "Waiting for an answer",
+          "answered": "Answered",
+          "declined": "Declined",
+          "expired": "Expired"
+        },
+        "invitations": {
+          "title": "No requests for you | 1 request for you | {count} requests for you",
+          "about_asker": "{asker} asked for your feedback",
+          "about_report": "{asker} asked for your feedback about {subject}",
+          "due": "Answer by {date}",
+          "answer": "Answer",
+          "decline": "Decline",
+          "decline_title": "Decline this request?",
+          "decline_intro": "Whoever asked is told that you declined, with your reason if you give one.",
+          "reason": "Reason (optional)",
+          "declined": "Request declined"
+        },
+        "section": {
+          "title": "Feedback",
+          "give": "Give feedback",
+          "ask": "Ask for feedback",
+          "received": "Received ({count})",
+          "given": "Given ({count})",
+          "requests": "My requests ({count})",
+          "archived": "No archived feedback | 1 archived feedback | {count} archived feedback items",
+          "none_received": "Nothing received yet.",
+          "none_given": "You have not given feedback yet.",
+          "none_asked": "You have not asked for feedback yet.",
+          "empty_title": "No feedback yet",
+          "empty_description": "Feedback you give, receive and ask for appears here. Start by thanking a colleague for something specific, or ask how something went."
+        },
+        "team": {
+          "title": "Feedback requests about my team",
+          "ask": "Ask about a report",
+          "empty_title": "No requests yet",
+          "empty_description": "Ask colleagues for feedback about one of your reports; their answers include you by default.",
+          "show": "Show feedback I can read",
+          "hide": "Hide feedback",
+          "none_title": "Nothing to read",
+          "none_description": "You read only the feedback sent to {name} that includes their manager."
+        },
+        "report": {
+          "title": "Report this feedback",
+          "intro": "A moderator opens only this item and decides whether to keep it, remove its text or withdraw it. You and the author are told the outcome.",
+          "reason": "Why",
+          "note": "Note (optional)",
+          "submit": "Report",
+          "done": "Sent to moderation",
+          "reasons": {
+            "abusive": "Offensive or abusive",
+            "not_about_work": "Not about work",
+            "personal_data": "Personal or sensitive information",
+            "other": "Something else"
+          }
+        },
+        "moderation": {
+          "title": "Feedback moderation",
+          "description": "Reported feedback about people your access covers. Only these items open, and every opening is recorded.",
+          "empty_title": "Nothing to moderate",
+          "empty_description": "Reported feedback appears here until someone decides it.",
+          "by": {
+            "recipient": "reported by the recipient",
+            "manager": "reported by a manager"
+          },
+          "outcomes": {
+            "dismissed": "Keep it",
+            "redacted": "Remove the text",
+            "withdrawn": "Withdraw it"
+          },
+          "confirm": {
+            "dismissed": "Keep this feedback?",
+            "redacted": "Remove the text of this feedback?",
+            "withdrawn": "Withdraw this feedback?"
+          },
+          "intro": {
+            "dismissed": "The reports are closed and the feedback stays as it is.",
+            "redacted": "The text is removed for good; its readers see that a moderator removed it.",
+            "withdrawn": "Nobody will see it any more. It is kept restricted for 90 days and then deleted."
+          },
+          "reason": "Reason (optional)",
+          "done": {
+            "dismissed": "Feedback kept",
+            "redacted": "Text removed",
+            "withdrawn": "Feedback withdrawn"
+          }
+        },
+        "counts": {
+          "title": "Feedback in the last 90 days",
+          "description": "Counts only, for the people your access covers. A count made up of fewer people than the minimum is withheld.",
+          "received": "Feedback received",
+          "given": "Feedback given",
+          "people": "by nobody | by 1 person | by {count} people",
+          "withheld": "Withheld",
+          "withheld_help": "Fewer than {minimum} people: not shown."
+        },
+        "inbox": {
+          "invitation": "Feedback requested about {subject}",
+          "reported": "Reported feedback to moderate"
+        },
+        "notifications": {
+          "category": "Feedback",
+          "received": {
+            "label": "Feedback received",
+            "title": "{author} sent you feedback",
+            "body": "Open it in Growth when you are ready to read it."
+          },
+          "requested": {
+            "label": "Feedback requested",
+            "title": "{asker} asked for your feedback about {subject}",
+            "body": "Answer or decline by {dueOn}."
+          },
+          "declined": {
+            "label": "Feedback request declined",
+            "title": "{invitee} declined your feedback request",
+            "body": "See the reason in your requests."
+          },
+          "expired": {
+            "label": "Feedback request expired",
+            "title": "Your feedback request closed with no answer from some colleagues | Your feedback request closed with no answer from 1 colleague | Your feedback request closed with no answer from {count} colleagues",
+            "body": "You can ask again at any time."
+          },
+          "moderated": {
+            "label": "Feedback moderation outcome",
+            "title": "A moderator decided on a reported feedback",
+            "body": "See it in Growth."
+          }
+        },
+        "privacy": {
+          "feedback": "Continuous feedback between colleagues, feedback requests and their invitations, and reports to moderators"
+        },
+        "errors": {
+          "own_feedback": "You cannot give feedback to yourself.",
+          "body_required": "Write the feedback (for situation, behaviour, impact: at least the behaviour).",
+          "part_too_long": "This part is too long.",
+          "unknown_part": "This part does not belong to the chosen format.",
+          "unknown_framework": "Choose a format.",
+          "unknown_visibility": "Choose who can read it.",
+          "recipient_required": "Choose who will receive it.",
+          "recipient_not_subject": "An answer goes to the person the request is about.",
+          "recipient_not_active": "This person has no active work relationship.",
+          "relationship_not_of_recipient": "This work relationship is not one of theirs.",
+          "relationship_required": "This person has more than one work relationship: choose which one, so the right manager reads it.",
+          "unknown_competency": "This competency is not in the library.",
+          "invitation_closed": "This request is no longer waiting for your answer.",
+          "already_opened": "It was already opened: you can only withdraw it now.",
+          "not_editable": "This feedback can no longer be edited.",
+          "not_linked": "Your user is not linked to a person in Huvela.",
+          "date_invalid": "Enter a valid date.",
+          "due_out_of_range": "Choose a date after today and within {days} days.",
+          "text_too_long": "At most {max} characters.",
+          "subject_not_active": "This person has no active work relationship.",
+          "relationship_not_of_subject": "This work relationship is not one of theirs.",
+          "not_manager": "You can ask about someone only while you manage them.",
+          "invitee_count": "Invite from 1 to {max} colleagues.",
+          "subject_invited": "The person the feedback is about cannot be invited.",
+          "invitee_not_active": "One of the colleagues has no active work relationship.",
+          "own_feedback_report": "You cannot report feedback you wrote; withdraw it instead.",
+          "not_reportable": "This feedback can no longer be reported.",
+          "unknown_reason": "Choose a reason.",
+          "already_reported": "You already reported it; a moderator will decide.",
+          "unknown_outcome": "Choose an outcome.",
+          "nothing_to_decide": "There is no open report for this feedback.",
+          "period_invalid": "The end comes before the start."
+        }
+      }
+    }
+  }
+}

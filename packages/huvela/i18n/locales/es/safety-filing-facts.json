@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "safety": {
+      "filing_facts": {
+        "incomplete": "Datos incompletos",
+        "purpose": "Finalidad del examen",
+        "certificate_date": "Fecha del certificado",
+        "conclusion": "Conclusión de aptitud laboral",
+        "physician": "Profesional médico",
+        "registration": "Registro profesional",
+        "jurisdiction": "Jurisdicción del registro",
+        "procedure": "Procedimiento",
+        "procedure_date": "Fecha del procedimiento",
+        "start_date": "Inicio de la exposición",
+        "classification": "Clasificación de seguridad social",
+        "establishment": "Establecimiento",
+        "environments": "Entornos de trabajo",
+        "activities": "Actividades",
+        "agents": "Agentes de exposición transcritos",
+        "technical_source": "Fuente técnica",
+        "source_versions": "Versiones de las fuentes"
+      }
+    },
+    "pack": { "br": { "obligations": { "definitions": { "health_monitoring_filing": "Seguimiento de la salud laboral (S-2220)", "work_exposure_filing": "Exposición laboral (S-2240)" } } } }
+  }
+}

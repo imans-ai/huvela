@@ -1,0 +1,378 @@
+{
+  "huvela": {
+    "acceptance": {
+      "permissions": {
+        "templates": "Manage document templates",
+        "policies": "Publish policies and ask for acceptance"
+      },
+      "nav": {
+        "mine": "Policies and agreements",
+        "policies": "Policy documents",
+        "templates": "Document templates"
+      },
+      "ports": {
+        "levels": "Minimum acceptance level per document type",
+        "br_awaiting_validation": "Minimum levels not yet validated by a specialist; not legal advice."
+      },
+      "privacy": {
+        "acceptance": "Evidence that a person acknowledged, agreed to or signed a text: version and hash of what was shown, statement, instant, authentication method and origin",
+        "follow_up_reader": "The intranet's follow-up list of an announcement that links a policy shows, for each person addressed, only whether they accepted the version in force, are pending, or are not on the member list"
+      },
+      "notifications": {
+        "requested": {
+          "label": "An acceptance asked of you",
+          "description": "When a text, such as a policy or a term, waits for your acceptance.",
+          "title": "A text is waiting for your acceptance",
+          "body": "Open it to read it and record your acceptance."
+        }
+      },
+      "fields": {
+        "person_name": "Person's name",
+        "legal_entity_name": "Employer's legal name",
+        "document_date": "Date of issue"
+      },
+      "levels": {
+        "acknowledgement": "Acknowledgement (ciência)",
+        "simple_signature": "Simple electronic signature",
+        "qualified_signature": "Qualified signature"
+      },
+      "member_states": {
+        "accepted": "Accepted",
+        "pending": "Pending",
+        "not_asked": "Not asked"
+      },
+      "errors": {
+        "signature_provider_unavailable": "This level needs a signature provider and none is set up. Nothing was recorded.",
+        "version_not_issued": "The document has no issued version to accept yet.",
+        "document_of_another_person": "This document belongs to another person.",
+        "acceptance_closed": "This acceptance request is already closed.",
+        "version_superseded": "A newer version of this text was published. Open it to read and accept it.",
+        "content_changed": "The text changed since it was shown. Open it again before accepting.",
+        "level_not_available": "This signature level cannot be recorded here.",
+        "confirmation_required": "Tick the statement to record your acceptance.",
+        "acceptance_requires_person": "Only the person themself, signed in with their own account, can record this acceptance.",
+        "acceptance_not_yours": "This acceptance was asked of another person.",
+        "kiosk_acknowledgement_only": "At a kiosk you can only acknowledge a text. Sign this one in the app.",
+        "detached_signing_unavailable": "No signature provider holds this certificate. The file is produced as an unsigned draft, with no statutory effect.",
+        "signing_holder_unknown": "Choose whose certificate signs the file: the developer's or the employer's.",
+        "signing_empty_file": "There is nothing to sign: the file is empty.",
+        "signing_employer_entity": "Name the employer whose certificate signs the file.",
+        "template_empty": "Write the template's text.",
+        "merge_expression_refused": "Only a field name goes between the braces, with no formulas. Refused: {at}",
+        "merge_field_unknown": "There is no field {at}. Use one of the fields listed.",
+        "merge_braces_unbalanced": "The text has unmatched braces.",
+        "merge_field_class": "The field {at} holds data of a class this template does not cover.",
+        "merge_value_missing": "The value of the field {at} is missing.",
+        "merge_value_not_expected": "The field {at} takes no value from whoever generates the document.",
+        "template_title_required": "Give the generated document a title.",
+        "template_code_invalid": "The code uses lowercase letters, digits and underscores, starting with a letter.",
+        "template_name_required": "Give the template a name.",
+        "template_code_taken": "A template with this code already exists.",
+        "policy_title_required": "Give the policy a title.",
+        "policy_text_required": "Write the policy's text.",
+        "policy_reason_required": "Say why there is a new version.",
+        "member_unknown": "One of the people chosen was not found for this policy's member list.",
+        "audience_version_mismatch": "That version does not belong to the Audience chosen.",
+        "policy_members_by_hand": "This policy's member list is filled by hand, so it cannot take an Audience.",
+        "too_many_people": "Ask about at most 5,000 people at once.",
+        "signed_copy_required": "Attach the scanned copy the person signed.",
+        "note_required": "Describe what happened when the person was asked to sign.",
+        "too_many_witnesses": "Name at most five witnesses.",
+        "bundle_empty": "Choose at least one text to confirm.",
+        "bundle_too_large": "Too many texts for one confirmation. Confirm them in smaller groups.",
+        "bundle_repeated": "The same text was chosen twice.",
+        "bundle_of_several_people": "One confirmation covers the texts of one person only.",
+        "signed_copy_not_issued": "The signed copy named has no issued version.",
+        "signed_copy_of_another_person": "The signed copy named belongs to another person.",
+        "signed_copy_class_required": "These texts hold data of different classes. Say which class the signed copy holds.",
+        "signed_on_future": "The date on the paper cannot be later than today.",
+        "on_behalf_of_self": "You cannot record your own acceptance on your behalf. Accept it in the app instead.",
+        "version_not_in_force": "Only the version in force can take signers.",
+        "signers_required": "Name at least one signer.",
+        "too_many_signers": "A version takes at most twenty signers.",
+        "signer_role_invalid": "A signer's role is a code of lowercase letters, digits and underscores.",
+        "signer_name_required": "Give the external signer's name as it appears on the paper.",
+        "signer_person_required": "Choose the person who signs, or name an external signer.",
+        "signer_repeated": "This person is already a signer of this version."
+      },
+      "mine": {
+        "empty": {
+          "title": "Nothing to accept",
+          "description": "When your employer asks you to acknowledge or sign a policy or an agreement, it appears here."
+        },
+        "unlinked": {
+          "title": "Your account is not linked to a person yet",
+          "description": "Ask HR to link your account to your record; then the policies and agreements that ask for your acceptance appear here."
+        },
+        "pending": "Waiting for your acceptance",
+        "accepted": "Accepted by you",
+        "nothing_pending": "Nothing is waiting for your acceptance.",
+        "nothing_accepted": "You have not accepted any text yet.",
+        "asked_on": "Asked on {date}",
+        "accepted_on": "Accepted on {date}",
+        "open": {
+          "acknowledgement": "Read and acknowledge",
+          "simple_signature": "Read and sign",
+          "qualified_signature": "Read and sign"
+        },
+        "open_named": "Open: {name}",
+        "receipt": "See the receipt",
+        "receipt_named": "See the receipt: {name}"
+      },
+      "dialog": {
+        "intro": {
+          "acknowledgement": "Read the text below, exactly as it was published. Confirming records that you took note of this version.",
+          "simple_signature": "Read the text below, exactly as it was published. Confirming signs this version electronically.",
+          "qualified_signature": "This text asks for a qualified signature, made through a signature provider."
+        },
+        "submit": {
+          "acknowledgement": "Confirm acknowledgement",
+          "simple_signature": "Sign",
+          "qualified_signature": "Sign"
+        },
+        "text_frame": "Text of {name}",
+        "file_help": "Download and read the file before confirming.",
+        "open_file": "Download {file}",
+        "agreed_value": "Agreed value: {value}",
+        "provider_needed": "This signature level needs a signature provider, which is not available yet.",
+        "confirm_required": "Tick the statement to continue.",
+        "evidence_note": "The version and hash of the text shown, the statement, the date and time, your account, the browser and a code derived from the network address are recorded."
+      },
+      "policies": {
+        "intro": "Texts the employer publishes to the people on a member list. Each person is asked to accept every version published; an earlier acceptance does not count for a new version.",
+        "new": "New policy",
+        "empty": {
+          "title": "No policies published",
+          "description": "Create a policy, choose who must accept it, and follow here who already did."
+        },
+        "columns": {
+          "title": "Policy",
+          "level": "Acceptance level",
+          "version": "Version in force",
+          "accepted": "Acceptances"
+        },
+        "version": "Version {number}",
+        "accepted": "{accepted} of {members} ({share}%)",
+        "details": "See acceptances",
+        "details_named": "See acceptances: {name}"
+      },
+      "policy": {
+        "breadcrumb": "Policy",
+        "summary": "Version {number} in force · Level: {level} · Acceptances: {accepted} of {members} ({share}%)",
+        "new_version": "Publish a new version",
+        "add_people": "Add people",
+        "no_members": "Nobody on this policy's member list is within your access.",
+        "from_audience": "The member list comes from a saved Audience: the people in it on the day of each publication are added and asked to accept.",
+        "caption": "Who accepted the version in force",
+        "columns": {
+          "person": "Person",
+          "state": "Status",
+          "accepted_at": "Accepted at"
+        },
+        "unnamed": "Person without a visible name",
+        "accepted_earlier": "Accepted an earlier version, which does not count for this one.",
+        "not_found": {
+          "title": "Policy not found",
+          "description": "It may have been removed, or the link is wrong."
+        },
+        "back": "Back to policies"
+      },
+      "policy_form": {
+        "title": {
+          "create": "New policy",
+          "version": "New version of the policy",
+          "members": "Add people to the member list"
+        },
+        "submit": {
+          "create": "Publish and ask for acceptance",
+          "version": "Publish new version",
+          "members": "Add and ask for acceptance"
+        },
+        "intro": {
+          "create": "The text is published as written and is not translated. Each person chosen is asked to accept it.",
+          "version": "The new version replaces the current one. Everyone on the member list is asked again: earlier acceptances do not count for the new text.",
+          "members": "The people added are asked to accept the version in force."
+        },
+        "legal_entity": "Publishing employer",
+        "level": "Acceptance level",
+        "level_help": "The country pack may require a higher level for some document types.",
+        "policy_title": "Title",
+        "text": "Text",
+        "text_help": "A blank line separates paragraphs.",
+        "reason": "Why there is a new version",
+        "reason_help": "It is recorded with the version.",
+        "members": "Member list",
+        "members_help": "Type at least two letters of the name and add each person.",
+        "members_required": "Choose at least one person.",
+        "source": {
+          "label": "Who must accept it",
+          "list": "People chosen by name",
+          "audience": "A saved Audience"
+        },
+        "saved_audience": "Saved Audience",
+        "saved_audience_help": "Its members on the day of each publication are added to the member list and asked to accept. Nobody is taken off the list later.",
+        "saved_audience_placeholder": "Choose an Audience",
+        "saved_audience_required": "Choose a saved Audience.",
+        "search": "Search people",
+        "add": "Add",
+        "add_named": "Add {name}",
+        "remove": "Remove",
+        "remove_named": "Remove {name}",
+        "chosen": "People chosen: {count}"
+      },
+      "templates": {
+        "intro": "Texts with merge fields from which Huvela generates documents. A published version never changes: a change is a new version.",
+        "new": "New template",
+        "empty": {
+          "title": "No document templates",
+          "description": "Create a template to generate letters and declarations with each person's data."
+        },
+        "columns": {
+          "name": "Template",
+          "code": "Code",
+          "version": "Version in use"
+        },
+        "version": "Version {number}",
+        "details": "See versions",
+        "details_named": "See versions: {name}"
+      },
+      "template": {
+        "breadcrumb": "Template",
+        "summary": "Code {code} · Versions published: {count}",
+        "new_version": "Publish a new version",
+        "in_use": "In use",
+        "fields": "Fields: {fields}",
+        "not_found": {
+          "title": "Template not found",
+          "description": "It may have been removed, or the link is wrong."
+        },
+        "back": "Back to templates"
+      },
+      "template_form": {
+        "title_create": "New document template",
+        "title_version": "New version of the template",
+        "submit": "Publish",
+        "intro": "Write the text and insert fields between double braces. Only the fields listed are accepted, with no formulas or conditions.",
+        "name": "Template name",
+        "code": "Code",
+        "code_help": "Lowercase letters, digits and underscores; it never changes afterwards.",
+        "data_class": "Class of the data generated",
+        "data_class_help": "Whoever generates a document needs access to this class.",
+        "document_title": "Title of the generated document",
+        "body": "Text",
+        "body_help": "A blank line separates paragraphs.",
+        "fields": "Fields available"
+      },
+      "request_states": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "superseded": "Superseded",
+        "withdrawn": "Withdrawn",
+        "refused": "Refused to sign",
+        "unable": "Unable to sign"
+      },
+      "signer_states": {
+        "pending": "Waiting for signature",
+        "signed": "Signed",
+        "refused": "Refused to sign",
+        "unable": "Unable to sign",
+        "superseded": "Version replaced",
+        "withdrawn": "Withdrawn"
+      },
+      "means": {
+        "in_app": "In the app",
+        "provider": "Through a signature provider",
+        "on_behalf": "On paper, recorded on their behalf",
+        "kiosk": "At a kiosk, with the worker PIN"
+      },
+      "ceremony": {
+        "title": "Confirm what was handed to you",
+        "intro": "Read each text below. One confirmation records your acceptance of every one of them, each with its own statement.",
+        "item": "Text {index} of {count}: {name}",
+        "confirm": "I have read every text above and I make each of the statements shown.",
+        "confirm_required": "Tick the confirmation to continue.",
+        "submit": "Confirm all",
+        "evidence_note": "For each text, the version and hash shown, its statement, the date and time, your account, the browser and a code derived from the network address are recorded.",
+        "provider_needed": "One of these texts needs a signature provider, which is not available yet. Confirm it separately.",
+        "count": "No texts | One text | {count} texts"
+      },
+      "reader": {
+        "subtitle": "{level} · Version {number}",
+        "back": "Back to the list",
+        "gone": "This text is no longer waiting for you. Go back to the list to see what is.",
+        "bar": {
+          "acknowledgement": "When you have read it, record that you took note of this version.",
+          "simple_signature": "When you have read it, sign this version electronically.",
+          "qualified_signature": "This text needs a qualified signature through a signature provider."
+        },
+        "action": {
+          "acknowledgement": "Acknowledge",
+          "simple_signature": "Sign",
+          "qualified_signature": "Sign"
+        },
+        "confirm": {
+          "title": {
+            "acknowledgement": "Acknowledge \"{name}\"?",
+            "simple_signature": "Sign \"{name}\"?",
+            "qualified_signature": "Sign \"{name}\"?"
+          },
+          "submit": {
+            "acknowledgement": "Yes, I acknowledge",
+            "simple_signature": "Yes, I sign",
+            "qualified_signature": "Yes, I sign"
+          }
+        }
+      },
+      "receipt": {
+        "title": "Receipt of your acceptance",
+        "version": "Version",
+        "version_value": "Version {number}",
+        "accepted_at": "Recorded at",
+        "how": "How",
+        "hash": "Hash of the text shown (SHA-256)",
+        "statement": "Statement made",
+        "methods": {
+          "host_session": "in the app, signed in with your account",
+          "signature_provider": "through a signature provider",
+          "recorded_on_behalf": "on paper, recorded on your behalf from the signed copy",
+          "kiosk_pin": "at a kiosk, with your worker PIN"
+        }
+      },
+      "bundle": {
+        "offer": "No texts wait for you | One text waits for you | {count} texts wait for you: you can read them together and confirm them at once.",
+        "open": "Read them together",
+        "show_text": "Show the full text",
+        "hide_text": "Hide the text",
+        "action": "Confirm no texts | Confirm the text | Confirm all {count} texts",
+        "done": "No texts confirmed | Text confirmed | {count} texts confirmed",
+        "confirm": {
+          "title": "Confirm no texts? | Confirm this text? | Confirm these {count} texts?",
+          "submit": "Yes, I confirm"
+        }
+      },
+      "follow_up": {
+        "title": "Follow-up by version",
+        "help": "Each bar counts everyone on the member list. Choose a segment to list those people; only people within your access are named.",
+        "version_current": "Version {number}, published on {date}",
+        "version_earlier": "Version {number}, published on {date}",
+        "in_force": "In force",
+        "superseded": "Replaced",
+        "bar_label": "Acceptances of version {number}",
+        "list_all": "Everyone on the list, version {number}",
+        "list_state": "Version {number}: {state}",
+        "nobody": "Nobody is in this group.",
+        "accepted_at": "Accepted at {date}",
+        "hidden": "No people outside your access | One person outside your access is counted but not named | {count} people outside your access are counted but not named",
+        "no_versions": "This policy has no published version yet.",
+        "states": {
+          "accepted": "Accepted",
+          "pending": "Pending",
+          "not_accepted": "Not accepted",
+          "not_applicable": "Not applicable",
+          "no_sign_in": "No sign-in",
+          "kiosk_only": "Kiosk only"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "settings": {
+      "permissions": {
+        "view": "Open Settings"
+      },
+      "nothing": {
+        "title": "No settings for you yet",
+        "description": "Each area adds its own settings page here. None of them is available to you yet."
+      }
+    }
+  }
+}

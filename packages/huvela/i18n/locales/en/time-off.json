@@ -1,0 +1,53 @@
+{
+  "huvela": {
+    "time_off": {
+      "settings": {
+        "createType": "Add an absence type", "typeName": "Name", "typeCode": "Internal code",
+        "reachTitle": "Late absence reporting", "reachSummary": "Workers: {workerDays} calendar days. Managers: {managerDays} working days.", "workerDays": "Worker notice (calendar days)", "managerDays": "Manager report (working days)", "reachHelp": "Older cases go to HR. These limits never allow reporting into a locked period.",
+        "inactiveType": "Inactive", "policyAudience": "Who this policy covers", "policyAudienceHelp": "Leave a field empty to allow all values for that field.",
+        "absenceCategory": "Absence category", "absenceUnit": "Counting unit", "requestMode": "How workers report it", "evidence": "Evidence", "documentTypeCode": "Document type code", "deliveryDays": "Days to supply evidence", "protected": "Protected absence", "active": "Active", "payEffect": "Pay treatment", "paidFraction": "Paid fraction (0–1)", "countsAsService": "Counts as service",
+        "vacation": "Vacation", "sickness": "Sickness", "work_accident": "Work accident", "parental": "Parental leave", "bereavement": "Bereavement", "family_care": "Family care", "civic_duty": "Civic duty", "study": "Study", "unpaid": "Unpaid leave", "unjustified": "Unjustified absence", "disciplinary_suspension": "Disciplinary suspension", "contract_suspension": "Contract suspension", "compensatory": "Compensatory time", "other": "Other", "calendar_days": "Calendar days", "working_days": "Working days", "hours": "Hours", "approval": "Request approval", "notification": "Send notice", "hr_only": "HR only", "none": "None", "optional": "Optional", "required": "Required", "paid": "Paid", "unpaidPay": "Unpaid", "fraction": "Partially paid",
+        "method": "Accrual method", "front_loaded": "Grant at the start", "periodic": "Accrue periodically", "per_hours_worked": "Accrue per hour worked", "manual": "Manual", "ratePerHour": "Entitlement earned per hour worked", "frequency": "Accrual frequency", "monthly": "Monthly", "quarterly": "Quarterly", "pausingCategories": "Absences that pause accrual", "cycleAnchor": "Cycle starts on", "calendar_date": "Fixed calendar date", "hire_anniversary": "Hire anniversary", "cycleMonth": "Month (1–12)", "cycleDay": "Day (1–28)", "prorate": "Prorate partial cycles", "roundingMode": "Rounding mode", "roundingStep": "Rounding increment", "nearest": "Nearest", "up": "Up", "down": "Down", "negativeLimit": "Allowed negative balance", "seniorityTiers": "Seniority tiers", "afterYears": "After years of service", "tierExtra": "Additional entitlement", "removeTier": "Remove tier", "addTier": "Add tier", "carryOver": "Carry unused balance forward", "carryCap": "Carry-over cap (blank: no cap)", "carryExpiry": "Expires after months (blank: never)",
+        "alertPolicies": "Vacation alert lead", "addAlert": "Set alert lead", "defaultAlert": "Default: 90 days before the latest notice date", "alertDays": "{days} days before the latest notice date",
+        "editType": "Edit absence type", "editPolicy": "Publish policy version", "effectiveFrom": "Effective from", "confirmDate": "Apply these changes from {date}?", "managerVisibility": "Manager visibility", "partialDays": "Allow partial days", "openEnd": "Allow an unknown end date", "policyName": "Policy name", "policyState": "Status", "draft": "Draft", "active": "Active", "retired": "Retired", "quantity": "Entitlement quantity", "waitingDays": "Waiting period (days)", "note": "Version note",
+        "types": "Absence types", "entity": "Legal Entity", "category": "Managers see the category", "dates_only": "Managers see dates only",
+        "policies": "Entitlement policies", "noPolicies": "No entitlement policies", "simulate": "Run simulation",
+        "result": "Relationships matched: {count} · Reading date: {date}", "projection": "Planned: {planned} · Cycle total: {total} · Hours not known: {unknown}",
+        "blackouts": "Blackout Periods", "addBlackout": "Add blackout", "noBlackouts": "No blackout periods", "edit": "Edit"
+      },
+      "permissions": {
+        "view": "View time off",
+        "manage": "Record and manage absences",
+        "program": "Program vacation",
+        "export": "Export time-off data",
+        "override": "Proceed past a statutory exception",
+        "backdate": "Change absences in closed periods",
+        "balances_adjust": "Adjust time-off balances",
+        "configure": "Configure time off",
+        "certificates_review": "Review medical certificates"
+      },
+      "nav": {
+        "my_time_off": "My time off",
+        "my_time_off_description": "Your balances, upcoming absences and requests.",
+        "team_time_off": "Team time off",
+        "team_time_off_description": "Who is away, pending approvals and vacation at risk.",
+        "time_off": "Time off",
+        "time_off_description": "Absences, leaves, certificates and balances.",
+        "vacation": "Vacation",
+        "vacation_description": "Vacation programming and vacation at risk.",
+        "settings": "Time off",
+        "settings_description": "Absence types, policies, blocked periods and visibility.",
+        "request": "Request",
+        "absences": "Absences",
+        "absence": "Absence",
+        "leaves": "Leaves",
+        "certificates": "Certificates",
+        "balances": "Balances"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Time off appears here as soon as it is ready."
+      }
+    }
+  }
+}

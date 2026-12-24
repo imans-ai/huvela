@@ -1,0 +1,10 @@
+{
+  "huvela": {
+    "audit": {
+      "privacy": {
+        "events": "Trilha de auditoria: quem alterou o quê, quando e por quê, para que as decisões possam ser explicadas e comprovadas depois.",
+        "access_log": "Registro de acesso: quem leu, baixou ou exportou dados pessoais sensíveis, para que todo acesso desse tipo possa ser justificado."
+      }
+    }
+  }
+}

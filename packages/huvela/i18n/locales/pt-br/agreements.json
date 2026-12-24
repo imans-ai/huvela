@@ -1,0 +1,274 @@
+{
+  "huvela": {
+    "agreements": {
+      "nav": {
+        "agreements": "Convenções e acordos coletivos",
+        "agreements_description": "Convenções e acordos coletivos (CCT e ACT), suas cláusulas e onde se aplicam."
+      },
+      "permissions": {
+        "view": "Ver convenções e acordos coletivos e onde se aplicam",
+        "manage": "Gerenciar convenções e acordos coletivos, suas cláusulas e acordos individuais",
+        "confirm": "Confirmar onde as convenções e acordos coletivos se aplicam"
+      },
+      "port": "Convenções e acordos coletivos",
+      "privacy": {
+        "applicability": "Registrar qual instrumento coletivo abrange cada vínculo, com a evidência considerada, para que os valores das regras possam ser explicados.",
+        "individual": "Guardar os valores acordados por escrito com uma pessoa, com o aceite que os comprova."
+      },
+      "sources": {
+        "collective_agreement": "Instrumento coletivo",
+        "individual_agreement": "Acordo individual"
+      },
+      "instruments": {
+        "collective": "Acordo coletivo",
+        "unknown": "Instrumento desconhecido"
+      },
+      "parties": {
+        "worker_union": "Sindicato profissional",
+        "employer_union": "Sindicato patronal",
+        "employer": "Empresa"
+      },
+      "statuses": {
+        "upcoming": "Futura",
+        "in_force": "Vigente",
+        "expired": "Vencida"
+      },
+      "outcomes": {
+        "applies": "Aplica-se",
+        "does_not_apply": "Não se aplica",
+        "uncertain": "Incerto",
+        "conflict": "Conflito"
+      },
+      "triggers": {
+        "proposal": "Proposta",
+        "context_change": "Contexto do vínculo mudou",
+        "new_agreement": "Novo instrumento"
+      },
+      "reasons": {
+        "outside_term": "A data está fora da vigência do instrumento.",
+        "legal_entity_not_in_scope": "O instrumento não abrange esta empresa.",
+        "establishment_not_in_scope": "O instrumento não abrange este estabelecimento.",
+        "work_setting_unknown": "O local de trabalho nesta data não é conhecido.",
+        "establishment_in_scope": "O estabelecimento está na abrangência do instrumento.",
+        "category_needs_review": "O instrumento declara uma categoria profissional; uma pessoa precisa conferi-la."
+      },
+      "errors": {
+        "required": "Preencha este campo.",
+        "party_role": "Escolha quem é esta parte.",
+        "worker_union_required": "Informe o sindicato profissional que assinou o instrumento.",
+        "term_order": "O fim da vigência não pode ser anterior ao início.",
+        "scope_country": "Um instrumento abrange empresas de um único país ({country}).",
+        "establishment_of_another_entity": "Este estabelecimento pertence a outra empresa.",
+        "addendum_of_addendum": "Um aditivo é ligado ao instrumento principal, não a outro aditivo.",
+        "renewal_of_addendum": "Uma renovação sucede um instrumento principal, não um aditivo.",
+        "addendum_outside_principal": "Um aditivo deve estar dentro da vigência do instrumento principal.",
+        "scope_required": "Escolha ao menos uma empresa abrangida pelo instrumento.",
+        "addendum_scope": "Um aditivo tem a abrangência do instrumento principal.",
+        "scope_duplicate": "O instrumento já abrange este local.",
+        "value_without_parameter": "Uma cláusula sem parâmetro de regra não tem valor.",
+        "effect_order": "O fim dos efeitos não pode ser anterior ao início.",
+        "effect_outside_term": "Os efeitos econômicos devem estar dentro da vigência do instrumento.",
+        "below_floor": "Isto está abaixo do mínimo legal ({reference}). Registre a cláusula sem valor para que uma pessoa a revise.",
+        "above_maximum": "Isto está acima do limite legal ({reference}).",
+        "already_approved": "Esta versão já foi aprovada e não pode mudar.",
+        "decide_on_principal": "O enquadramento é decidido no instrumento principal.",
+        "establishment_not_in_scope": "O instrumento não abrange este estabelecimento.",
+        "outcome": "Escolha um resultado.",
+        "evidence_required": "Informe em que se baseou: o resultado difere da proposta.",
+        "nothing_to_confirm": "Escolha ao menos uma decisão.",
+        "unsupported_parameter": "O pacote do país não consegue verificar este parâmetro.",
+        "acceptance_of_another_person": "Este aceite foi dado por outra pessoa.",
+        "acceptance_without_value": "Este aceite não traz valor acordado.",
+        "acceptance_value_type": "O valor acordado não serve para este parâmetro.",
+        "before_acceptance": "Um acordo individual não pode começar antes do aceite.",
+        "before_relationship": "A data é anterior ao início do vínculo.",
+        "unknown_instrument": "Escolha um instrumento conhecido pelo pacote do país.",
+        "unit_mismatch": "O limite legal está em outra moeda ou unidade, então este valor não pode ser verificado ({reference}). Registre a cláusula sem valor para que uma pessoa a revise."
+      },
+      "fields": {
+        "legal_entity": "Empresa",
+        "establishment": "Estabelecimento",
+        "category": "Categoria profissional",
+        "instrument": "Instrumento",
+        "title": "Título",
+        "registration": "Número de registro",
+        "tax_id": "CNPJ",
+        "valid_from": "Início da vigência",
+        "valid_to": "Fim da vigência",
+        "signed_on": "Assinado em",
+        "principal": "Aditivo de",
+        "predecessor": "Renova",
+        "optional": "Opcional"
+      },
+      "form": {
+        "create_title": "Novo instrumento coletivo",
+        "intro": "Registre o instrumento como foi assinado. O pacote do país confere o tipo e a vigência; as cláusulas são adicionadas na página do instrumento.",
+        "save": "Salvar",
+        "every_establishment": "Todos os estabelecimentos",
+        "category_help": "Quando o instrumento abrange só uma categoria profissional, uma pessoa confere cada caso antes de aplicá-lo.",
+        "not_addendum": "Não é aditivo",
+        "principal_help": "Um aditivo altera ou complementa um instrumento principal e tem a mesma abrangência.",
+        "no_predecessor": "Não é renovação",
+        "predecessor_help": "Uma renovação pede nova confirmação de onde o instrumento anterior se aplicava.",
+        "valid_to_help": "O último dia de vigência. Nada continua valendo depois dele."
+      },
+      "list": {
+        "intro": "Os instrumentos coletivos registrados, com a vigência e onde podem se aplicar. Um instrumento só se aplica depois da decisão confirmada por uma pessoa.",
+        "new": "Novo instrumento",
+        "term": "Vigência",
+        "scope": "Abrangência",
+        "between": "{from} a {until}",
+        "from": "Desde {from}",
+        "since": "Desde",
+        "addendum": "Aditivo",
+        "details": "Detalhes",
+        "details_named": "Detalhes: {name}",
+        "empty": {
+          "title": "Nenhum instrumento coletivo ainda",
+          "description": "Registre os instrumentos que abrangem seus empregados; o pacote do país vai propor onde se aplicam."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Instrumento",
+        "summary": "Instrumento",
+        "related": "Instrumentos relacionados",
+        "principal": "Instrumento principal",
+        "predecessor": "Renova",
+        "successor": "Renovado por",
+        "addendum": "Aditivo",
+        "new_addendum": "Novo aditivo",
+        "back": "Voltar aos instrumentos",
+        "not_found": {
+          "title": "Instrumento não encontrado",
+          "description": "Ele pode ter sido registrado em outra organização."
+        }
+      },
+      "scope": {
+        "add": "Adicionar abrangência",
+        "add_title": "Adicionar à abrangência",
+        "intro": "Escolha uma empresa do mesmo país e, se o instrumento abranger só um, um estabelecimento."
+      },
+      "clauses": {
+        "title_plural": "Cláusulas",
+        "description": "Cada cláusula guarda o texto literal. Uma cláusula sobre um parâmetro traz o valor tipado; sem ele, exige revisão por uma pessoa.",
+        "add": "Adicionar cláusula",
+        "empty": "Nenhuma cláusula ainda.",
+        "create_title": "Nova cláusula",
+        "version_title": "Nova versão da cláusula",
+        "intro": "A versão é salva como rascunho. Depois de aprovada, não muda mais; uma mudança é uma nova versão.",
+        "save_draft": "Salvar rascunho",
+        "editing": "{number} · {title}",
+        "number": "Número",
+        "title": "Título",
+        "parameter": "Parâmetro de regra",
+        "parameter_help": "A regra que a cláusula define, se houver.",
+        "no_parameter": "Sem parâmetro de regra",
+        "text": "Texto como assinado",
+        "text_help": "Copie a cláusula do instrumento assinado.",
+        "value": "Valor tipado",
+        "value_hint": "Deixe vazio se o texto não puder ser tipado",
+        "value_help": {
+          "fraction": "Uma porcentagem, como 75.",
+          "month": "Um número de meses.",
+          "week": "Um número de semanas.",
+          "day": "Um número de dias.",
+          "count": "Um número inteiro.",
+          "second": "Um número de segundos.",
+          "none": "true ou false."
+        },
+        "effect_from": "Efeitos econômicos desde",
+        "effect_to": "Efeitos econômicos até",
+        "effect_help": "Vazio: desde o início da vigência. Pode ser anterior a hoje: períodos já fechados passam a mostrar um impacto em vez de serem recalculados.",
+        "note": "Observação",
+        "narrative": "Somente texto",
+        "forces_review": "Exige revisão",
+        "retroactive": "Retroativa",
+        "effect_term": "Por toda a vigência",
+        "effect_between": "Efeitos de {from} a {until}",
+        "term_start": "o início da vigência",
+        "term_end": "o fim da vigência",
+        "none_in_effect": "Nenhuma versão aprovada está em vigor hoje.",
+        "draft": "Rascunho, versão {revision}",
+        "edit_draft": "Alterar o rascunho",
+        "new_version": "Nova versão",
+        "new_version_named": "Nova versão: {number}",
+        "history": "{count} versão | {count} versões",
+        "revision": "Versão {revision}",
+        "approved_at": "aprovada em {at}",
+        "not_approved": "rascunho",
+        "approve": {
+          "action": "Aprovar",
+          "title": "Aprovar {number}?",
+          "description": "Uma versão aprovada não muda mais. Se o instrumento se aplica, o valor passa a contar nas regras.",
+          "confirm": "Aprovar",
+          "done": "{number} aprovada"
+        }
+      },
+      "applicability": {
+        "title": "Enquadramento",
+        "description": "O pacote do país propõe; uma pessoa confirma. Só conta um \"aplica-se\" confirmado.",
+        "intro": "Para cada estabelecimento, os instrumentos que podem abrangê-lo e a decisão vigente. Confirme as propostas uma a uma ou todas de um estabelecimento de uma vez.",
+        "open": "Enquadramento",
+        "propose": "Pedir proposta ao pacote",
+        "proposed": "{count} proposta aguarda uma pessoa | {count} propostas aguardam uma pessoa",
+        "confirmed": "{count} decisão confirmada | {count} decisões confirmadas",
+        "pending": "{count} decisão aguarda confirmação | {count} decisões aguardam confirmação",
+        "confirm_all": "Confirmar as propostas",
+        "confirm_all_named": "Confirmar as propostas: {name}",
+        "waiting": "Aguardando uma pessoa",
+        "not_proposed": "Ainda sem proposta",
+        "own_decisions": "{count} decisão individual | {count} decisões individuais",
+        "relationships": "Decisões por pessoa",
+        "relationships_help": "A decisão própria de uma pessoa prevalece sobre a do estabelecimento.",
+        "empty": {
+          "title": "Nada a decidir ainda",
+          "description": "Registre um instrumento com a abrangência e peça ao pacote que proponha onde se aplica."
+        }
+      },
+      "decide": {
+        "title": "Decidir o enquadramento",
+        "intro": "Registre o resultado e em que se baseou. Fica guardado com a data e o autor.",
+        "save": "Registrar decisão",
+        "action": "Decidir",
+        "action_named": "Decidir: {name}",
+        "proposed": "O pacote propôs: {outcome}",
+        "outcome": "Resultado",
+        "evidence": "Evidência",
+        "evidence_help": "Obrigatória quando o resultado difere da proposta."
+      },
+      "individual": {
+        "title": "Acordos individuais",
+        "description": "Valores acordados por escrito com uma pessoa, cada um com o aceite que o comprova.",
+        "person": "Pessoa",
+        "hidden": "Não visível para você",
+        "unnamed": "Pessoa sem nome",
+        "empty": {
+          "title": "Nenhum acordo individual",
+          "description": "Um acordo individual é registrado a partir de um aceite que traz o valor acordado."
+        }
+      },
+      "grid": {
+        "title": "Decisões por estabelecimento e instrumento",
+        "keys": "Movem entre as células e abrem uma com o seu fundamento.",
+        "caption": "Decisões de aplicabilidade: estabelecimentos nas linhas, instrumentos coletivos nas colunas",
+        "cell_title": "Decisão de aplicabilidade",
+        "waiting_title": "Propostas aguardando uma pessoa",
+        "waiting_help": "Confirme de uma vez o que o pacote do país propôs para um estabelecimento, ou abra uma célula para decidir uma a uma.",
+        "waiting_count": "{count} proposta | {count} propostas",
+        "evidence_hidden": "não exibida para você, porque pode revelar dados sindicais.",
+        "not_proposed_help": "O pacote do país ainda não propôs nada aqui. Peça a proposta na página do instrumento.",
+        "states": {
+          "applies": "Aplica-se",
+          "does_not_apply": "Não se aplica",
+          "uncertain": "Incerto",
+          "conflict": "Conflito",
+          "waiting_applies": "Proposto: aplica-se",
+          "waiting_does_not_apply": "Proposto: não se aplica",
+          "waiting_uncertain": "Proposto: incerto",
+          "not_proposed": "Ainda não proposto",
+          "out_of_scope": "Fora da abrangência"
+        }
+      }
+    }
+  }
+}

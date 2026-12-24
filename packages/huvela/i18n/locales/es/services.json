@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "services": {
+      "analytics": {
+        "board": "Informes de servicios",
+        "volume": "Volumen de solicitudes",
+        "backlog": "Solicitudes abiertas",
+        "backlog_age": "Antigüedad de las solicitudes abiertas (días)",
+        "first_answer": "Tiempo hasta la primera respuesta (días hábiles)",
+        "time_to_resolve": "Tiempo hasta la resolución (días hábiles)",
+        "first_answer_on_time": "Proporción de primeras respuestas a tiempo",
+        "resolution_on_time": "Proporción de resoluciones a tiempo",
+        "reopen_rate": "Proporción de reaperturas",
+        "resolution_codes": "Resultados de resolución",
+        "ratings": "Proporción de valoraciones satisfactorias",
+        "rule": "El informe abarca las solicitudes enviadas en un mes completo. Las solicitudes restringidas y los grupos pequeños se mantienen ocultos.",
+        "backlogRule": "Muestra las solicitudes enviadas en un mes completo que siguen abiertas hoy. Las solicitudes restringidas y los grupos pequeños se mantienen ocultos.",
+        "fixedScope": "Los informes de servicios no se pueden recalcular para otro ámbito."
+      },
+      "permissions": {
+        "handle": "Atender solicitudes como agente de un Centro",
+        "knowledge_write": "Escribir artículos de la base de conocimiento",
+        "configure": "Configurar Centros, servicios, enrutamiento y tipos de cita",
+        "report": "Ver indicadores de atención de todos los Centros"
+      },
+      "nav": {
+        "my_services": "Servicios y ayuda",
+        "my_services_description": "Lo que puedo pedir a RR. HH., con búsqueda, avisos y artículos.",
+        "my_requests": "Mis solicitudes",
+        "my_requests_description": "Todas mis solicitudes en una lista, con su protocolo y estado.",
+        "desk": "Centro de atención",
+        "desk_description": "Solicitudes por atender, citas, artículos e informes.",
+        "settings": "Servicios",
+        "settings_description": "Centros, servicios, enrutamiento, avisos, tipos de cita y plazos."
+      },
+      "breadcrumbs": {
+        "service": "Servicio",
+        "request": "Solicitud",
+        "help": "Ayuda",
+        "article": "Artículo",
+        "appointments": "Citas",
+        "new_request": "Nueva solicitud",
+        "desk_appointments": "Agenda del Centro",
+        "articles": "Artículos",
+        "reports": "Informes",
+        "accessibility": "Accesibilidad"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. Los servicios y la ayuda aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

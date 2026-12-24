@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Niveles educativos (CINE 2011)"
+          },
+          "education_level": {
+            "isced_0": "Educación de la primera infancia",
+            "isced_1": "Educación primaria",
+            "isced_2": "Educación secundaria baja",
+            "isced_3": "Educación secundaria alta",
+            "isced_4": "Educación postsecundaria no terciaria",
+            "isced_5": "Educación terciaria de ciclo corto",
+            "isced_6": "Grado o nivel equivalente",
+            "isced_7": "Maestría o nivel equivalente",
+            "isced_8": "Doctorado o nivel equivalente"
+          }
+        }
+      }
+    }
+  }
+}

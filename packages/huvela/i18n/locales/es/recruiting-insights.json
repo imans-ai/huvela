@@ -1,0 +1,25 @@
+{
+  "huvela": { "recruiting": { "insights": {
+    "no_scope": "No hay informes de reclutamiento disponibles. Pide a un administrador que te conceda acceso a los informes de tu área.",
+    "unknown_reason": "Motivo no disponible",
+    "funnel": "Embudo de selección", "funnel_description": "Entradas reales y candidaturas que alcanzaron esta etapa o una posterior.",
+    "fill": "Tiempo para cubrir vacantes", "fill_description": "Mediana de días entre la autorización del cupo y la aceptación de la oferta.",
+    "sources": "Fuentes", "sources_description": "Candidaturas, entrevistas realizadas, ofertas enviadas y contrataciones por fuente.",
+    "reasons": "Motivos de cierre", "reasons_description": "Motivos registrados de rechazo y retirada.",
+    "ageing": "Antigüedad de las solicitudes", "ageing_description": "Días desde la autorización de cada cupo libre.",
+    "load": "Carga de selección", "load_description": "Candidaturas activas y personal de selección por vacante.",
+    "diversity": "Embudo de diversidad", "diversity_description": "Autoidentificación voluntaria por etapa más avanzada en un trimestre cerrado.",
+    "current": "Registrado hasta hoy", "excluded": "Se excluyen las vacantes confidenciales.", "group": "Grupo",
+    "entered": "Ingresaron", "reached": "Alcanzaron", "medianDays": "Mediana de días", "days": "Días",
+    "candidacies": "Candidaturas", "interviews": "Entrevistas realizadas", "offers": "Ofertas enviadas", "hires": "Contrataciones",
+    "count": "Cantidad", "active": "Activas", "recruiters": "Personal de selección", "total": "Total",
+    "quarter": "Trimestre cerrado (AAAA-Qn)", "release": "Ver publicación", "suppressed": "Oculto para proteger la privacidad",
+    "withheld": "Esta publicación no está disponible para proteger la privacidad.", "standing": "Sigue vigente la publicación de {period}.",
+    "not_informed": "Personas no informadas: {count}",
+    "errors": { "insights_scope_required": "Necesitas una concesión para ver las estadísticas de selección.", "insights_period_invalid": "Introduce un trimestre válido." }
+  }, "selection_support": {
+    "selection_record": "Registro de selección", "add_record": "Añadir registro", "record_kind": "Tipo de registro", "correction": "Corrección", "declaration": "Declaración de elegibilidad", "accommodation": "Necesidades de adaptación", "reconsideration": "Reconsideración", "target_group": "Código del grupo destinatario", "declared": "Declaró cumplir los requisitos", "not_declared": "Declaró no cumplir los requisitos", "interpreter": "Intérprete", "accessible_venue": "Lugar accesible", "extra_time": "Tiempo adicional", "accessible_material": "Material accesible", "means": "Canal", "description": "¿Qué se corrigió?", "grounds": "Motivos", "requested_at": "Fecha y hora de solicitud", "outcome": "Resultado", "rationale": "Fundamentación", "upheld": "Decisión confirmada", "reopened": "Reabierta",
+    "opening_defaults": "Valores predeterminados para nuevas vacantes", "confidential_default": "Confidencial por defecto", "reveal_identity": "Mostrar la identidad de la persona a partir de", "immediate": "Inmediatamente", "default": "Predeterminado de la organización",
+    "capacity": "Información del plan de plantilla", "off": "Desactivado", "warn": "Mostrar aviso", "require": "Incluir en la ruta de aprobación", "affirmative_mode": "Vacante afirmativa", "none": "Ninguna", "preferential": "Preferente", "exclusive": "Exclusiva", "target_groups": "Códigos de grupos destinatarios (separados por comas)"
+  } } }
+}

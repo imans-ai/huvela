@@ -1,0 +1,35 @@
+{
+  "huvela": {
+    "services": {
+      "device_capabilities": { "self_service": "Autoatendimento do RH" },
+      "requests": { "origins": { "kiosk": "No quiosque" } },
+      "kiosk": {
+        "title": "Autoatendimento do RH",
+        "description": "Encontre um serviço ou consulte um chamado neste quiosque.",
+        "setting": "Disponível no quiosque",
+        "setting_help": "Para chamados de vínculo não sigilosos que a pessoa pode abrir para si, sem anexos nem perguntas sobre terceiros.",
+        "code": "Matrícula ou crachá",
+        "pin": "PIN do trabalhador",
+        "repeat_pin": "Digite seu PIN novamente para enviar o chamado",
+        "continue": "Continuar",
+        "finish": "Encerrar e limpar a tela",
+        "back": "Voltar aos serviços",
+        "submit": "Enviar chamado",
+        "alternative": "Se não puder usar o PIN, procure o atendimento presencial do RH.",
+        "services": "Serviços disponíveis",
+        "no_services": "Neste momento, não há serviços disponíveis para você aqui.",
+        "requests": "Seus chamados recentes",
+        "no_requests": "Não há chamados que você possa consultar aqui.",
+        "status": "Chamado {protocol}: {state}",
+        "submitted": "Chamado {protocol} recebido. Guarde este número se precisar consultar o RH.",
+        "collect_letter": "Há um documento emitido para retirada no RH.",
+        "errors": {
+          "kiosk_not_allowed": "Este serviço não pode ser publicado para o quiosque. Revise a classe de dados, o sigilo, quem pode abrir o chamado e o formulário.",
+          "kiosk_answer": "Confira as respostas e preencha os campos obrigatórios.",
+          "kiosk_service_changed": "Este serviço mudou. Encerre a sessão e entre novamente para ver o formulário atualizado.",
+          "kiosk_no_replay": "Chamados do quiosque não aceitam cabeçalhos de repetição ou de versão."
+        }
+      }
+    }
+  }
+}

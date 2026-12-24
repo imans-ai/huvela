@@ -1,0 +1,252 @@
+{
+  "huvela": {
+    "people": {
+      "identity_persons": {
+        "ports": {
+          "identity": "Identidade da pessoa: documentos e nomes"
+        },
+        "catalogs": {
+          "marital_status": "Estado civil"
+        },
+        "entity": "Pessoa",
+        "privacy": {
+          "civil_identity": "Saber quem é a pessoa: nomes civis, dados de nascimento, nacionalidade e os demais dados dos documentos civis que o vínculo e suas declarações exigem.",
+          "identifiers": "Guardar os documentos de identificação dados por autoridades (como o CPF), pelos quais as declarações são feitas."
+        },
+        "chip": {
+          "unknown": "Pessoa desconhecida"
+        },
+        "tabs": {
+          "overview": "Visão geral",
+          "personal": "Dados pessoais"
+        },
+        "form": {
+          "optional": "Opcional",
+          "save": "Salvar"
+        },
+        "record": {
+          "you": "Você",
+          "not_found": {
+            "title": "Esta pessoa não está aqui",
+            "description": "O cadastro pode ter sido unificado com outro, ou o link está errado.",
+            "action": "Voltar para pessoas"
+          }
+        },
+        "overview": {
+          "title": "Quem é",
+          "description": "Os nomes pelos quais a pessoa é conhecida e os dados do próprio cadastro.",
+          "everyday_name": "Nome do dia a dia",
+          "formal_name": "Nome formal",
+          "person_code": "Código da pessoa",
+          "no_code": "Nenhum",
+          "not_recorded": "Não informado",
+          "created": "Cadastrada em",
+          "custom_fields": "Campos da sua organização",
+          "custom_fields_description": "Atributos que a sua organização registra sobre as pessoas.",
+          "identifiers_description": "Os documentos de identificação em vigor. A lista completa e o histórico estão em Dados pessoais.",
+          "open_personal": "Ver dados pessoais",
+          "no_identifiers": "Nenhum documento de identificação em vigor."
+        },
+        "duplicates": {
+          "title": "Possíveis duplicidades",
+          "description": "Pessoas que podem ser o mesmo ser humano, para revisão. Nada é unificado automaticamente.",
+          "draft_title": "Esta pessoa pode já estar cadastrada",
+          "draft_description": "Confira estes cadastros antes de criar um novo.",
+          "empty": {
+            "title": "Nenhuma possível duplicidade",
+            "description": "Ninguém mais tem nome parecido com a mesma data de nascimento, ou o mesmo contato."
+          },
+          "reasons": {
+            "name_and_birth_date": "Nome parecido, mesma data de nascimento",
+            "email": "Mesmo e-mail",
+            "phone": "Mesmo telefone"
+          },
+          "born": "nascimento em {date}",
+          "score": "{score}% parecido"
+        },
+        "civil": {
+          "title": "Dados civis",
+          "description": "Como nos documentos civis da pessoa, na data escolhida.",
+          "as_of": "Em",
+          "edit": "Alterar",
+          "unknown": "Nada foi registrado ainda.",
+          "unknown_until": "Nada é conhecido antes de {date}.",
+          "history": "Histórico ({count})",
+          "period": "de {from} a {to}",
+          "since": "desde {from}",
+          "replaced": "substituído em {date}",
+          "kinds": {
+            "change": "Alteração",
+            "change_help": "Algo mudou a partir de uma data, como o nome após um casamento.",
+            "correction": "Correção",
+            "correction_help": "O que foi registrado estava errado. O valor anterior fica no histórico."
+          },
+          "form": {
+            "title": "Alterar os dados civis",
+            "intro": "Registre uma alteração a partir de uma data, ou corrija o que foi registrado informando o motivo.",
+            "when": "O quê e quando",
+            "kind": "Tipo de alteração",
+            "from_change": "Vale a partir de",
+            "from_correction": "Errado a partir de",
+            "reason": "Motivo",
+            "names": "Nomes",
+            "civil": "Dados civis",
+            "birth": "Nascimento e filiação",
+            "birth_correction_only": "Estes só mudam por correção."
+          }
+        },
+        "fields": {
+          "legal_name": "Nome civil",
+          "legal_name_help": "O nome completo como nos documentos civis.",
+          "given_names": "Prenomes",
+          "family_names": "Sobrenomes",
+          "social_name": "Nome social",
+          "social_name_help": "Exibido em todos os lugares no lugar do nome civil, exceto em documentos legais.",
+          "social_given_names": "Prenomes do nome social",
+          "social_family_names": "Sobrenomes do nome social",
+          "sex": "Sexo nos documentos",
+          "sex_help": "Como consta nos documentos civis; a identidade de gênero é registrada à parte.",
+          "marital_status": "Estado civil",
+          "education_level": "Escolaridade",
+          "nationalities": "Nacionalidades",
+          "birth_date": "Data de nascimento",
+          "birth_place": "Local de nascimento",
+          "birth_country": "País de nascimento",
+          "parent_names": "Filiação",
+          "parent_one": "Filiação 1",
+          "parent_two": "Filiação 2",
+          "issuing_country": "País emissor",
+          "issuing_country_help": "O país cuja autoridade emitiu o documento; as regras dele verificam o valor.",
+          "scheme": "Tipo de documento",
+          "value": "Número",
+          "right_value": "Número correto",
+          "valid_from": "Válido a partir de",
+          "valid_to": "Válido até",
+          "verified_now": "Conferi com o documento",
+          "verified_now_help": "Registrado como verificado agora, por você.",
+          "last_valid_day": "Último dia de validade",
+          "reason": "Motivo"
+        },
+        "identifiers": {
+          "title": "Documentos de identificação",
+          "description": "Números que autoridades deram a esta pessoa. Um tipo único nunca pertence a duas pessoas.",
+          "add": "Adicionar documento",
+          "empty": {
+            "title": "Nenhum documento ainda",
+            "description": "Adicione os documentos que tiver. O principal é exigido quando um vínculo é confirmado.",
+            "description_view": "Os documentos aparecem aqui quando alguém os registra."
+          },
+          "hidden": "Oculto: você não tem acesso a documentos",
+          "verified": "Verificado",
+          "unverified": "Não verificado",
+          "unique": "Único",
+          "validity": {
+            "valid": "Válido",
+            "not_yet": "Ainda não válido",
+            "ended": "Encerrado"
+          },
+          "verify": "Marcar como verificado",
+          "verify_named": "Marcar documento {scheme} como verificado",
+          "correct": "Corrigir",
+          "correct_named": "Corrigir documento {scheme}",
+          "end": "Encerrar",
+          "end_named": "Encerrar documento {scheme}",
+          "primary_scheme": "{scheme} (principal)",
+          "other_scheme": "Documento",
+          "open_conflict": "Abrir a pessoa que o possui",
+          "form": {
+            "add_title": "Adicionar documento",
+            "add_intro": "O número é verificado pelas regras do país emissor.",
+            "correct_title": "Corrigir documento",
+            "correct_intro": "O número errado é mantido, marcado como corrigido, e o correto o substitui sem verificação.",
+            "end_title": "Encerrar documento",
+            "end_intro": "Registre o último dia de validade, como quando um passaporte venceu.",
+            "end_submit": "Encerrar"
+          }
+        },
+        "sex": {
+          "female": "Feminino",
+          "male": "Masculino",
+          "unspecified": "Não especificado"
+        },
+        "list": {
+          "search": "Buscar por nome ou código da pessoa",
+          "worklist": "Lista de trabalho",
+          "everyone": "Todas as pessoas",
+          "sort": "Ordenar",
+          "sorts": {
+            "name_asc": "Nome, A a Z",
+            "name_desc": "Nome, Z a A",
+            "created_desc": "Cadastradas recentemente"
+          },
+          "new": "Nova pessoa",
+          "count": "Nenhuma pessoa encontrada | Uma pessoa encontrada | {count} pessoas encontradas",
+          "columns": {
+            "name": "Nome",
+            "person_code": "Código",
+            "created": "Cadastrada em"
+          },
+          "empty": {
+            "title": "Nenhuma pessoa ainda",
+            "description": "Todas as pessoas que a sua organização emprega, contrata ou está para admitir aparecem aqui. Comece cadastrando uma pessoa.",
+            "description_view": "As pessoas aparecem aqui quando o RH as cadastra."
+          },
+          "no_results": {
+            "title": "Ninguém encontrado",
+            "description": "Tente outras palavras, ou limpe a lista de trabalho e os filtros."
+          },
+          "clear_filters": "Limpar filtros",
+          "filters_title": "Filtros",
+          "worklist_help": "Uma visão com nome das pessoas que pedem alguma ação."
+        },
+        "new": {
+          "names": "Nomes",
+          "names_description": "Como nos documentos civis. O nome social é exibido em todos os lugares no lugar do nome civil, exceto em documentos legais.",
+          "birth": "Nascimento e nacionalidade",
+          "identifier": "Documento de identificação",
+          "identifier_description": "Opcional agora; o principal é exigido quando um vínculo é confirmado.",
+          "submit": "Cadastrar pessoa"
+        },
+        "settings": {
+          "title": "Pessoas",
+          "description": "Como a sua organização numera as pessoas e as reconhece por um documento.",
+          "person_code": "Dar um código às novas pessoas",
+          "person_code_help": "Um número que acompanha a pessoa nas readmissões. Nunca é a matrícula.",
+          "primary_scheme": "Documento principal",
+          "primary_scheme_help": "O tipo de documento que reconhece a pessoa: único na sua organização e exigido quando um vínculo é confirmado.",
+          "no_primary": "Nenhum"
+        },
+        "errors": {
+          "outside_population": "Você não tem acesso a esta pessoa.",
+          "unknown_setting": "Esta configuração não existe.",
+          "setting_value": "Este valor não serve para a configuração.",
+          "person_exists": "Esta pessoa já existe.",
+          "group_not_in_source": "Esta informação não pode ser registrada aqui.",
+          "legal_name_required": "Informe o nome civil.",
+          "too_long": "Este texto é longo demais.",
+          "unknown_code": "Escolha uma das opções.",
+          "country_code": "Escolha um país.",
+          "birth_in_future": "A data de nascimento não pode estar no futuro.",
+          "social_parts_without_name": "Informe o nome social antes das partes dele.",
+          "pack_data_not_declared": "Estes campos do país não se aplicam a esta pessoa.",
+          "pack_data_invalid": "Um campo do país não é válido.",
+          "reason_required": "Informe o motivo.",
+          "correction_only": "Dados de nascimento e filiação só mudam por correção.",
+          "issuing_country": "Escolha o país emissor.",
+          "unknown_scheme": "Este tipo de documento não existe para esse país.",
+          "identifier_format": "Este número não está no formato deste tipo de documento.",
+          "identifier_check_digits": "Os dígitos verificadores deste número não conferem.",
+          "identifier_already_held": "Esta pessoa já tem este documento.",
+          "identifier_conflict": "Outra pessoa da sua organização possui este documento. Revise os dois cadastros antes de continuar.",
+          "identifier_conflict_named": "Este documento já pertence a: {name}. Revise os dois cadastros antes de continuar.",
+          "validity_order": "O fim da validade não pode ser antes do início.",
+          "identifier_corrected": "Este documento foi corrigido; altere o que o substituiu.",
+          "identifier_verified": "Este documento já está verificado.",
+          "identifier_unchanged": "O número é igual ao registrado.",
+          "unknown_worklist": "Esta lista de trabalho não existe.",
+          "unknown_filter": "Este filtro não existe."
+        }
+      }
+    }
+  }
+}

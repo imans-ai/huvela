@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Education levels of the eSocial worker registration (grau de instrução)"
+          },
+          "education_level": {
+            "level_01": "Illiterate (analfabeto)",
+            "level_02": "Primary school up to the 5th year, incomplete (até o 5º ano incompleto)",
+            "level_03": "5th year of primary school completed (5º ano completo)",
+            "level_04": "6th to 9th year of primary school, incomplete (6º ao 9º ano incompleto)",
+            "level_05": "Primary school completed (ensino fundamental completo)",
+            "level_06": "Secondary school incomplete (ensino médio incompleto)",
+            "level_07": "Secondary school completed (ensino médio completo)",
+            "level_08": "Higher education incomplete (educação superior incompleta)",
+            "level_09": "Higher education completed (educação superior completa)",
+            "level_10": "Postgraduate course completed (pós-graduação completa)",
+            "level_11": "Master's degree completed (mestrado completo)",
+            "level_12": "Doctorate completed (doutorado completo)"
+          }
+        }
+      }
+    }
+  }
+}

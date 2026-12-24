@@ -1,0 +1,36 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_positions": {
+        "fields": {
+          "position": "Posição",
+          "position_help": "A área e o cargo seguem a posição."
+        },
+        "settings": {
+          "title": "Posições",
+          "description": "Controle o quadro com posições: vagas com área, cargo, estabelecimento e capacidade, que existem mesmo sem ninguém ocupando.",
+          "switch": "Gestão de posições",
+          "on": "Ligada. Toda alocação aponta para uma posição.",
+          "off": "Desligada. A área e o cargo de cada pessoa são registrados diretamente.",
+          "turn_on": "Ligar",
+          "open_page": "Abrir posições",
+          "confirm_title": "Ligar a gestão de posições?",
+          "confirm_description": "Uma posição é criada para cada alocação atual e ligada a ela. A partir daí toda nova alocação precisa de uma posição. Não é possível desligar aqui.",
+          "enabled": "Gestão de posições ligada; nenhuma posição foi necessária | Gestão de posições ligada; uma posição criada | Gestão de posições ligada; {count} posições criadas",
+          "backfill_title": "O que a ativação fez",
+          "backfill_created": "Nenhuma posição criada | Uma posição criada | {count} posições criadas",
+          "backfill_linked": "Nenhuma alocação vinculada | Uma alocação vinculada à sua posição | {count} alocações vinculadas às suas posições",
+          "backfill_skipped": "Nenhuma alocação ficou sem posição | Uma alocação ficou sem posição: não há estabelecimento registrado para ela | {count} alocações ficaram sem posição: não há estabelecimento registrado para elas"
+        },
+        "usage": {
+          "holders": "Pessoas na posição"
+        },
+        "errors": {
+          "assignment_already_linked": "Uma alocação já aponta para outra posição.",
+          "assignment_without_origin": "Uma alocação não tem movimentação ou importação de origem e não pode ser ligada.",
+          "holder_movement_refused": "A movimentação de alguém que ocupa a posição foi recusada; nada foi salvo."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "huvela": {
+    "payroll": {
+      "permissions": {
+        "view_own": "Ver mis propios recibos de pago",
+        "ask": "Hacer una pregunta sobre mi recibo de pago"
+      },
+      "privacy": {
+        "results": "Resultados devueltos por el procesador externo: archivos de recibos y su conciliación",
+        "statements": "Recibos de pago publicados para cada persona, comprobantes de pago y preguntas sobre los recibos"
+      },
+      "statement_kinds": {
+        "payslip": "Recibo de nómina (holerite)",
+        "thirteenth_statement": "Recibo del 13.er salario (13º salário)",
+        "vacation_receipt": "Recibo de vacaciones",
+        "termination_statement": "Liquidación final (rescisão)",
+        "income_statement": "Constancia anual de ingresos (informe de rendimentos)",
+        "payment_receipt": "Comprobante de pago"
+      },
+      "results": {
+        "title": "Resultado",
+        "description": "Los recibos que devolvió el procesador, un archivo por persona. Alguien asocia cada archivo a una persona antes de publicar nada.",
+        "accept": "Aceptar el resultado",
+        "upload_title": "Subir los recibos devueltos",
+        "upload_help": "Un PDF por persona, con el número de matrícula en el nombre del archivo (por ejemplo holerite_000123.pdf). Un archivo que no indica a nadie, o indica a más de una persona, va a cuarentena.",
+        "upload_label": "Suelta los archivos PDF aquí",
+        "upload": "Subir",
+        "empty_title": "Todavía no hay resultado",
+        "empty_description": "Cuando el procesador devuelva los recibos, súbelos aquí para asociarlos a cada persona.",
+        "version": "Versión del resultado {number}",
+        "states": {
+          "received": "En conciliación",
+          "accepted": "Aceptada",
+          "superseded": "Reemplazada por una subida posterior"
+        },
+        "received": "Recibida el {at}",
+        "received_from": "Recibida el {at}, enviada por {name}",
+        "comparison_unavailable": "Comparación entre líneas enviadas y devueltas: no disponible. El procesador devolvió solo documentos, sin líneas ni totales.",
+        "blockers_title": "Antes de aceptar el resultado",
+        "queue_title": "Cola de conciliación",
+        "queue_keys": "para pasar de un archivo a otro",
+        "queue_counts": "En cuarentena: {quarantined} · propuestos: {proposed} · confirmados: {confirmed} · descartados: {dismissed}",
+        "match_states": {
+          "proposed": "Propuesto",
+          "confirmed": "Confirmado",
+          "quarantined": "En cuarentena",
+          "dismissed": "Descartado"
+        },
+        "quarantine_reasons": {
+          "no_match": "Ningún número de matrícula de esta nómina aparece en el nombre del archivo.",
+          "ambiguous": "El nombre del archivo corresponde a más de una persona.",
+          "sent_to_quarantine": "Una persona lo envió a cuarentena."
+        },
+        "basis": {
+          "registration_number_in_file_name": "Número de matrícula en el nombre del archivo",
+          "assigned_by_person": "Asociado por una persona",
+          "none": "Sin propuesta"
+        },
+        "fields": {
+          "legal_entity": "Empresa",
+          "registration_number": "Número de matrícula",
+          "cpf": "CPF",
+          "period": "Período",
+          "kind": "Tipo de recibo",
+          "basis": "Propuesta basada en"
+        },
+        "cpf_unavailable": "no se lee del archivo en este nivel",
+        "no_person": "Todavía sin persona",
+        "restricted": "Alguien fuera de tu acceso",
+        "preview_title": "Archivo devuelto: {name}",
+        "preview_tab": "Abrir en una pestaña nueva",
+        "preview_loading": "Abriendo el archivo…",
+        "preview_cleared": "El archivo ya no se guarda aquí: se publicó como documento o se descartó.",
+        "preview_unavailable": "Este archivo no se te puede mostrar.",
+        "confirm": "Confirmar la asociación",
+        "quarantine": "Enviar a cuarentena",
+        "assign_label": "Asociar a una persona de esta nómina",
+        "assign_placeholder": "Elige una persona",
+        "assign": "Asociar",
+        "several_people_help": "Si este archivo contiene los recibos de varias personas, descártalo y pide al procesador un archivo por persona.",
+        "dismiss": "Descartar el archivo",
+        "dismiss_title": "Descartar un archivo devuelto",
+        "dismiss_intro": "El archivo {name} no se publicará. Indica el motivo; queda registrado en el resultado.",
+        "variances": "Diferencias en la población",
+        "variances_help": "Personas de la nómina sin recibo y recibos de personas fuera de la nómina.",
+        "variance_kinds": {
+          "missing": "No se devolvió recibo",
+          "quantity_differs": "La cantidad difiere",
+          "amount_differs": "El importe difiere",
+          "unexpected": "Recibo de alguien fuera de la nómina"
+        },
+        "resolutions": {
+          "accepted_from_processor": "Aceptada como la devolvió el procesador",
+          "sent_back": "Devuelta al procesador"
+        },
+        "resolve_accept": "Aceptar como vino",
+        "resolve_send_back": "Devolver",
+        "variance_title": {
+          "accepted_from_processor": "Aceptar una diferencia",
+          "sent_back": "Devolver una diferencia"
+        },
+        "variance_intro": "{name}: {kind}. Indica el motivo; queda registrado en el resultado.",
+        "resolve": "Registrar la decisión",
+        "earlier": "Subidas anteriores"
+      },
+      "statements": {
+        "title": "Recibos",
+        "description": "Publicar es un acto del empleador: cada recibo se convierte en un documento de su persona, que recibe un aviso genérico y lo lee en Para mí.",
+        "document_types": {
+          "payslip": "Recibo de nómina (holerite)",
+          "thirteenth_statement": "Recibo del 13.er salario (13º salário)",
+          "vacation_receipt": "Recibo de vacaciones",
+          "termination_statement": "Liquidación final (rescisão)",
+          "income_statement": "Constancia anual de ingresos (informe de rendimentos)",
+          "payment_receipt": "Comprobante de pago"
+        },
+        "publish_ready": "Publicar el recibo listo | Publicar el recibo listo | Publicar {count} recibos listos",
+        "publish_one": "Publicar",
+        "publish": "Publicar",
+        "publish_title": "Publicar recibos",
+        "publish_intro": "No se publicará ningún recibo. | Se publicará 1 recibo y se avisará a la persona. | Se publicarán {count} recibos y se avisará a las personas.",
+        "supersede_reason": "Por qué reemplazan recibos anteriores",
+        "supersede_reason_help": "Solo es necesario cuando un recibo reemplaza a otro ya publicado; la persona lee el motivo.",
+        "record_payment": "Registrar el pago",
+        "close_run": "Cerrar la nómina",
+        "publication": "Publicación",
+        "payment": "Pago",
+        "publication_states": {
+          "not_started": "Sin publicar",
+          "partial": "Publicada en parte",
+          "complete": "Publicada",
+          "waived": "Dispensada"
+        },
+        "payment_states": {
+          "unknown": "Sin comprobante",
+          "partial": "Comprobado en parte",
+          "confirmed": "Confirmado",
+          "waived": "Dispensado"
+        },
+        "waive_publication": "Dispensar la publicación",
+        "waive_payment": "Dispensar el comprobante de pago",
+        "waive_intro": {
+          "publication": "La nómina podrá cerrarse sin todos los recibos publicados. Indica el motivo; queda registrado en la nómina.",
+          "payment": "La nómina podrá cerrarse sin comprobante de pago. Indica el motivo; queda registrado en la nómina."
+        },
+        "waive": "Dispensar",
+        "empty_title": "Todavía no hay recibos",
+        "empty_description": "Los recibos aparecen aquí una vez aceptado el resultado.",
+        "caption": "Recibos del período {period}",
+        "fields": {
+          "person": "Persona",
+          "kind": "Tipo",
+          "state": "Estado",
+          "questions": "Preguntas"
+        },
+        "states": {
+          "ready": "Listo",
+          "published": "Publicado",
+          "withheld": "Retenido",
+          "superseded": "Reemplazado"
+        },
+        "supersede_line": "Reemplazado: {reason}",
+        "open_questions": "Ninguna pregunta abierta | 1 pregunta abierta | {count} preguntas abiertas",
+        "withhold": "Retener",
+        "withhold_title": "Retener un recibo",
+        "withhold_intro": "{name}: el recibo no se publicará con los demás hasta que lo publiques. Indica el motivo.",
+        "outside_access": "Ningún recibo fuera de tu acceso. | 1 recibo de alguien fuera de tu acceso no se muestra. | {count} recibos de personas fuera de tu acceso no se muestran.",
+        "evidence": "Comprobantes de pago",
+        "evidence_line": {
+          "run": "Pagado el {date} para toda la nómina (registrado el {at})",
+          "person": "Pagado el {date} para una persona (registrado el {at})"
+        },
+        "payment_title": "Registrar el comprobante de pago",
+        "payment_intro": "Registra cuándo se pagó, a partir de la remesa bancaria o de la confirmación del procesador. Huvela no mueve dinero.",
+        "confirms_all": "Este comprobante cubre a todas las personas de la nómina",
+        "confirms_all_help": "Desactívalo cuando cubra solo parte de la nómina.",
+        "on_behalf_of": "Registrado en nombre de",
+        "on_behalf_of_help": "La oficina o el banco de donde vino el comprobante, si no fuiste tú.",
+        "receipt": "Comprobante",
+        "receipt_help": "Opcional: un PDF o una imagen, guardado como documento de la nómina.",
+        "receipt_drop": "Suelta el comprobante aquí",
+        "notifications": {
+          "category": "Recibos de pago",
+          "published": {
+            "label": "Se publicó un recibo de pago",
+            "title": "Hay un nuevo recibo de pago",
+            "body": "Abre Mis recibos para leerlo."
+          },
+          "answered": {
+            "label": "Se respondió tu pregunta sobre un recibo",
+            "title": "Tu pregunta fue respondida",
+            "body": "Abre el recibo para leer la respuesta."
+          }
+        }
+      },
+      "mine": {
+        "all_relationships": "Todos los empleadores",
+        "relationship": "Empleador",
+        "empty_title": "Todavía no hay recibos",
+        "empty_description": "Tus recibos de pago aparecen aquí cuando tu empleador los publica.",
+        "unlinked_title": "Tu cuenta no está vinculada a una persona",
+        "unlinked_description": "Pide a RR. HH. que vincule tu cuenta a tu ficha para ver tus recibos de pago.",
+        "published_on": "publicado el {date}",
+        "superseded": "Reemplazado",
+        "questions": "Ninguna pregunta | 1 pregunta | {count} preguntas",
+        "not_found": "Recibo no encontrado",
+        "superseded_title": "Este recibo fue reemplazado por uno posterior",
+        "replaces_title": "Este recibo reemplaza a uno anterior",
+        "reason": "Motivo: {reason}",
+        "current_version": "Abrir el recibo vigente",
+        "earlier_version": "Abrir el recibo anterior",
+        "open": "Mostrar el recibo",
+        "reload": "Mostrar de nuevo",
+        "open_tab": "Abrir en una pestaña nueva",
+        "official": "Este es el documento que emitió el procesador de la nómina. Cada vez que lo abres, el acceso queda registrado.",
+        "viewer_title": "{kind} del período {period}",
+        "questions_title": "Preguntas sobre este recibo",
+        "no_questions": "Todavía no preguntaste nada sobre este recibo.",
+        "answer": "Respuesta",
+        "answered_on": "Respondida el {date}",
+        "close_question": "Cerrar la pregunta",
+        "ask_label": "Pregunta a nómina",
+        "ask_help": "Nómina responde aquí. Tu pregunta no cambia el recibo.",
+        "ask_short": "Escribe un poco más.",
+        "ask": "Enviar la pregunta"
+      },
+      "questions": {
+        "title": "Preguntas sobre recibos",
+        "description": "Preguntas que las personas hicieron sobre sus recibos. La persona recibe un aviso cuando respondes y lee la respuesta en el recibo.",
+        "state_filter": "Mostrar",
+        "states": {
+          "open": "Abierta",
+          "answered": "Respondida",
+          "closed": "Cerrada"
+        },
+        "empty_title": {
+          "open": "Ninguna pregunta abierta",
+          "answered": "Ninguna pregunta respondida",
+          "closed": "Ninguna pregunta cerrada"
+        },
+        "empty_description": "Las preguntas que las personas hacen sobre sus recibos aparecen aquí.",
+        "asked_on": "enviada el {date}",
+        "answered_on": "Respondida el {date}",
+        "answer": "Responder",
+        "answer_again": "Responder de nuevo",
+        "close": "Cerrar",
+        "open_run": "Abrir la nómina",
+        "answer_title": "Respuesta para {name}",
+        "answer_label": "Respuesta",
+        "send": "Enviar la respuesta"
+      }
+    }
+  }
+}

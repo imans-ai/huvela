@@ -1,0 +1,97 @@
+{
+  "huvela": {
+    "learning": {
+      "worklists": { "clear": "No hay tareas de formación pendientes", "description": "Aquí aparecen las sesiones por finalizar, los certificados por firmar y las listas de espera que requieren atención.", "toSeal": "Sesiones por finalizar", "signatures": "Firmas pendientes", "waiting": "Listas de espera", "none": "Nada pendiente", "pendingSignatures": "{count} firma pendiente | {count} firmas pendientes", "waitingLearners": "{count} participante en espera | {count} participantes en espera" },
+      "analytics": {
+        "initial": "Definición inicial.",
+        "recordCoverage": "Registros de formación vigentes y sellados, asignados a la fecha de finalización registrada.",
+        "recordExclusions": "Excluye los registros discretos, restringidos o sustituidos por correcciones.",
+        "complianceCoverage": "Requisitos exigibles hasta el último día del período seleccionado.",
+        "complianceExclusions": "Excluye los requisitos exentos y los que tienen un estado desconocido o pendiente de revisión.",
+        "costCoverage": "Solicitudes aprobadas actualmente, agrupadas por fecha de envío (UTC). El gasto real en formación no está disponible.",
+        "costExclusions": "Excluye importes ajenos a solicitudes aprobadas y registros restringidos. No combina monedas.",
+        "currency": "Moneda",
+        "training_hours": { "label": "Horas de formación", "formula": "Suma de las horas presenciales y a distancia de los registros de formación vigentes." },
+        "training_completion": { "label": "Formaciones completadas", "formula": "Recuento de registros de formación vigentes con resultado completado o aprobado." },
+        "mandatory_training_compliance": { "label": "Cumplimiento de la formación obligatoria", "formula": "Requisitos exigibles cumplidos o próximos a vencer divididos por todos los requisitos exigibles con estado conocido, por 100." },
+        "approved_training_request_cost": { "label": "Importes de solicitudes de formación aprobadas", "formula": "Suma de los importes solicitados en solicitudes de formación aprobadas, en una sola moneda." }
+      },
+      "compliance_view": {
+        "certification_names": { "integracao_fabrica": "Inducción a la planta" },
+        "unnamed_certification": "Certificación (código: {code})",
+        "as_of": "A fecha de", "who_due": "Personas con formación pendiente", "unplaced": "Sin unidad", "start": "La formación obligatoria está pendiente", "reminder": "Plazo de formación",
+        "statutory": "Certificaciones normativas", "needs_review": "Requiere revisión especializada", "unknown": "Sin información", "met": "Cumplido", "expiring": "Próximo a vencer",
+        "due": "Pendiente", "overdue": "Fuera de plazo", "expired": "Vencido", "eventual_due": "Reciclaje pendiente", "suspended": "Suspendido", "voided": "Anulado",
+        "prerequisite_missing": "Falta un requisito previo", "exempt": "Exento", "pending": "Pendiente", "accepted": "Aceptado", "needs_complement": "Requiere formación complementaria", "rejected": "Rechazado", "active": "Activo"
+      },
+      "delivery": {
+        "relationship_since": "Relación laboral desde {date}", "provider": "Proveedor de formación", "from": "Inicio del curso", "to": "Fin del curso", "minutes": "Duración en minutos", "amount": "Coste", "currency": "Código de moneda", "working_hours": "Durante la jornada laboral",
+        "assignments": "Asignaciones de formación", "assign": "Asignar formación", "worker": "Persona trabajadora", "course": "Curso", "date": "Fecha límite", "reason": "Motivo",
+        "restricted": "Actividad de formación", "request": "Solicitud de formación", "add_rule": "Añadir regla de formación", "name": "Nombre de la regla", "effective": "Fecha de vigencia", "sync": "Mantener sincronizada",
+        "states": { "open": "Abierta", "fulfilled": "Cumplida", "withdrawn": "Retirada", "lapsed": "Sin efecto", "overdue": "Atrasada", "draft": "Borrador", "pending": "Pendiente de aprobación", "approved": "Aprobada", "rejected": "Rechazada", "cancelled": "Cancelada" }
+      },
+      "permissions": {
+        "team": "Ver y gestionar la formación del equipo",
+        "teach": "Registrar formación en las sesiones que imparto",
+        "my_records": "Ver mis registros de formación",
+        "request": "Solicitar formaciones",
+        "view": "Ver el catálogo, las sesiones y los registros de formación",
+        "manage": "Gestionar el catálogo, las sesiones, las rutas y las asignaciones",
+        "record": "Registrar asistencia y registros de formación",
+        "compliance": "Ver el cumplimiento de formación y las certificaciones",
+        "recognise": "Reconocer formaciones hechas en otro lugar",
+        "exempt": "Eximir a una persona de un requisito de formación",
+        "correct": "Corregir un registro de formación sellado",
+        "configure": "Configurar reglas, recordatorios y plantillas de certificado de aprendizaje"
+      },
+      "nav": {
+        "my_learning": "Aprendizaje",
+        "my_learning_description": "Formaciones por hacer, mis certificaciones y certificados, el catálogo y mis solicitudes.",
+        "my_teaching": "Sesiones que imparto",
+        "my_teaching_description": "El pase de lista y el cierre de las sesiones que imparto.",
+        "team_learning": "Aprendizaje del equipo",
+        "team_learning_description": "Cumplimiento por colaborador, asignaciones, solicitudes y autorizaciones por decidir.",
+        "group": "Aprendizaje",
+        "overview": "Resumen del aprendizaje",
+        "overview_description": "Sesiones por cerrar, firmas pendientes y listas de espera.",
+        "catalogue": "Catálogo",
+        "catalogue_description": "Los elementos de aprendizaje ofrecidos.",
+        "sessions": "Sesiones de formación",
+        "sessions_description": "Sesiones, inscritos y asistencia.",
+        "paths": "Rutas de aprendizaje",
+        "paths_description": "Secuencias de elementos de aprendizaje.",
+        "requests": "Solicitudes de formación",
+        "requests_description": "Solicitudes de formación y sus decisiones.",
+        "records": "Registros de formación",
+        "records_description": "Registros, la importación del historial y la impresión de certificados por lotes.",
+        "effectiveness": "Eficacia",
+        "effectiveness_description": "Encuestas de reacción y seguimientos.",
+        "mentoring": "Mentoría",
+        "mentoring_description": "Programas y parejas de mentoría.",
+        "compliance": "Cumplimiento de formación",
+        "compliance_description": "La matriz de cumplimiento y sus disparadores.",
+        "certifications": "Certificaciones",
+        "certifications_description": "Certificaciones y quién las tiene.",
+        "recognitions": "Reconocimientos de formación",
+        "recognitions_description": "Formaciones hechas en otro lugar, por decidir.",
+        "settings": "Aprendizaje",
+        "settings_description": "Reglas y umbrales, recordatorios, plantillas de certificado y catálogos."
+      },
+      "breadcrumbs": {
+        "enrolment": "Inscripción",
+        "session": "Sesión de formación",
+        "item": "Elemento de aprendizaje"
+      },
+      "profiles": { "administrator": "Administrador de formación" },
+      "privacy": { "instructors": "Administración de instructores y equipos de sesión", "training_records": "Asistencia, resultados y certificados de formación" },
+      "history": { "label": "Historial de formación", "legal_entity_tax_id": "Identificador fiscal de la entidad legal", "registration_number": "Número de registro", "reference": "Referencia de origen", "title": "Título de la formación", "completed_on": "Fecha de finalización", "entity_unknown": "No se encontró la entidad legal", "relationship_unknown": "No se encontró la relación laboral", "reference_conflict": "Esta referencia pertenece a otro registro" },
+      "certificate": { "learner": "Participante", "item": "Formación", "programme": "Programa de formación", "completed_on": "Fecha de finalización", "duration": "Horas de formación", "place": "Lugar", "instructors": "Instructores", "technical_responsible": "Responsable técnico", "issuer": "Emisor", "verification_code": "Código de verificación", "worker": "Trabajador" },
+      "state": { "draft": "Borrador", "published": "Publicado", "retired": "Retirado", "planned": "Planificada", "open": "Abierta", "closed": "Cerrada", "held": "Realizada", "sealed": "Finalizada", "cancelled": "Cancelada", "present": "Presente", "absent": "Ausente", "excused": "Ausencia justificada", "partial": "Asistencia parcial", "completed": "Completado", "passed": "Aprobado", "failed": "No aprobado", "unknown": "Desconocido", "pending": "Pendiente", "signed": "Firmado", "refused": "Rechazado", "unable": "Imposibilidad de firmar", "superseded": "Sustituido", "withdrawn": "Retirado" },
+      "screen": { "empty": "No hay registros para mostrar", "discreet": "Detalles reservados", "meeting": "Fecha de la sesión", "present_count": "{present} de {total} presentes", "save_roll_call": "Guardar asistencia", "seal": "Finalizar sesión y crear registros", "certificate": "Certificado", "issue": "Emitir certificado", "signers_complete": "Todas las firmas obligatorias están registradas", "signers_pending": "Hay firmas obligatorias pendientes", "recorded_by": "Registrado por {name}", "incomplete_evidence": "Evidencia incompleta para inspección", "publish": "Publicar versión", "version": "Versión {number}" },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. El aprendizaje aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

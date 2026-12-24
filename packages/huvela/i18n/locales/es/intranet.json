@@ -1,0 +1,66 @@
+{
+  "huvela": {
+    "intranet": {
+      "analytics": {
+        "readership": "Puntos de medición del alcance de los comunicados",
+        "rule": "Solo se muestran mediciones en momentos fijos. Se mantienen ocultos los recuentos que las reglas de alcance no permiten mostrar.",
+        "fixedScope": "Las mediciones del alcance no se pueden recalcular para otro ámbito."
+      },
+      "permissions": {
+        "view": "Leer la intranet",
+        "post": "Publicar y comentar en la intranet",
+        "attest": "Registrar que un colaborador a cargo fue informado en persona",
+        "events_manage": "Gestionar eventos de la empresa",
+        "announce": "Publicar comunicados oficiales",
+        "spaces_manage": "Gestionar espacios",
+        "library_manage": "Gestionar la biblioteca",
+        "moderate": "Moderar el contenido de la intranet",
+        "readership_view": "Ver la lectura y el seguimiento de las confirmaciones",
+        "configure": "Configurar la intranet",
+        "boards_manage": "Gestionar los tablones de los representantes",
+        "alert": "Enviar alertas urgentes de seguridad",
+        "moderation_access": "Decidir accesos de moderación"
+      },
+      "nav": {
+        "intranet": "Intranet",
+        "intranet_description": "Novedades, comunicados oficiales, espacios, eventos y biblioteca.",
+        "my_confirmations": "Confirmaciones",
+        "my_confirmations_description": "Lo que me pidieron confirmar y lo que confirmé.",
+        "group": "Intranet",
+        "planning": "Planificación",
+        "planning_description": "Elementos programados, en revisión, publicados y por vencer.",
+        "moderation": "Moderación",
+        "moderation_description": "Denuncias, casos y restricciones de publicación.",
+        "moderation_access": "Accesos de moderación",
+        "moderation_access_description": "Solicitudes para leer contenido en moderación.",
+        "spaces": "Espacios",
+        "spaces_description": "Todos los espacios, solicitudes y espacios sin responsable.",
+        "boards": "Tablones de los representantes",
+        "boards_description": "Tablones de los representantes de los trabajadores y sus nombramientos.",
+        "library": "Biblioteca",
+        "library_description": "Carpetas, responsables y revisiones pendientes.",
+        "settings": "Intranet",
+        "settings_description": "Quién publica dónde, pautas, motivos de denuncia, reglas de revisión y retención."
+      },
+      "breadcrumbs": {
+        "publication": "Publicación",
+        "spaces": "Espacios",
+        "space": "Espacio",
+        "events": "Eventos",
+        "event": "Evento",
+        "library": "Biblioteca",
+        "library_item": "Elemento de la biblioteca",
+        "team_confirmations": "Seguimiento de confirmaciones",
+        "attest": "Informado en persona",
+        "new_announcement": "Nuevo comunicado",
+        "announcement": "Comunicado",
+        "readership": "Lectura",
+        "case": "Caso de moderación"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. La intranet aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

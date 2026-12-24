@@ -1,0 +1,231 @@
+{
+  "huvela": {
+    "time_off_requests": {
+      "request_types": {
+        "request": "Pedido de ausência"
+      },
+      "stages": {
+        "manager": "Gestor"
+      },
+      "kinds": {
+        "request": "Ausência",
+        "notice": "Aviso de ausência"
+      },
+      "states": {
+        "draft": "Rascunho",
+        "pending": "Aguardando decisão",
+        "returned": "Devolvido para ajustes",
+        "approved": "Aprovado",
+        "rejected": "Não aprovado",
+        "withdrawn": "Retirado",
+        "cancelled": "Cancelado"
+      },
+      "phases": {
+        "scheduled": "Programado",
+        "in_progress": "Em andamento",
+        "taken": "Usufruído"
+      },
+      "outcomes": {
+        "approved": "Aprovado por {name}",
+        "rejected": "Não aprovado por {name}",
+        "returned": "Devolvido por {name}"
+      },
+      "end_reasons": {
+        "withdrawn": "O pedido foi retirado.",
+        "expired": "Ninguém decidiu a tempo; o pedido expirou.",
+        "cancelled": "A aprovação foi cancelada."
+      },
+      "day_parts": {
+        "full": "Dias inteiros",
+        "first_half": "Primeira metade do dia",
+        "second_half": "Segunda metade do dia",
+        "interval": "De um horário a outro"
+      },
+      "day_parts_on": {
+        "full": "{date}",
+        "first_half": "{date}, primeira metade",
+        "second_half": "{date}, segunda metade",
+        "interval": "{date}, parte do dia"
+      },
+      "me": {
+        "ask": "Pedir ausência",
+        "balances": "Seu saldo",
+        "no_balances": "Nenhum saldo para mostrar. Ausências que não usam saldo ainda podem ser pedidas.",
+        "upcoming": "Próximas",
+        "no_upcoming": "Nada programado.",
+        "requests": "Seus pedidos",
+        "no_requests": "Nenhum pedido ainda. Use \"Pedir ausência\" para pedir dias ou avisar uma ausência.",
+        "past": "Ausências passadas ({n}) | Ausência passada ({n}) | Ausências passadas ({n})",
+        "empty": {
+          "title": "Nenhuma ausência ainda",
+          "description": "Seus saldos, pedidos e ausências aparecem aqui."
+        },
+        "unlinked": {
+          "title": "Nada aqui para você",
+          "description": "Seu usuário não está vinculado a uma pessoa com vínculo de trabalho, então não há ausências para mostrar. Peça ao RH para fazer o vínculo."
+        }
+      },
+      "form": {
+        "title": "Pedir ausência",
+        "title_edit": "Alterar o pedido",
+        "intro": "Escolha o tipo e as datas. Seu gestor decide; você é avisado quando ele decidir.",
+        "intro_notice": "Esta ausência é um direito seu: não precisa de aprovação. O RH confirma com o documento, se for necessário.",
+        "type": "Tipo",
+        "starts_on": "De",
+        "ends_on": "Até (último dia)",
+        "day_part": "Quanto do dia",
+        "start_time": "Das",
+        "end_time": "Às",
+        "note": "Observação para o gestor",
+        "note_help": "Opcional. Nunca escreva diagnóstico ou detalhes de saúde aqui.",
+        "send": "Enviar pedido",
+        "give_notice": "Avisar",
+        "save_draft": "Salvar como rascunho",
+        "ends_before_start": "O último dia vem antes do primeiro.",
+        "partial_one_day": "Parte do dia vale para uma data só.",
+        "times_required": "Informe os dois horários."
+      },
+      "preview": {
+        "counts": "Isto conta como {quantity}.",
+        "assumed": "Contado pela semana de trabalho usual, já que sua escala não está registrada: é uma suposição.",
+        "after": "Disponível agora: {before}. Depois deste pedido: {after}.",
+        "negative": "Isto deixa seu saldo negativo, o que a política da empresa permite até um limite.",
+        "shortfall": "Saldo insuficiente: você tem {available}. O pedido não pode ser enviado assim.",
+        "notice": "Isto é um aviso: não precisa de aprovação.",
+        "coverage": "{n} outras pessoas ausentes no período | {n} outra pessoa ausente no período | {n} outras pessoas ausentes no período"
+      },
+      "coverage": {
+        "title": "Quem mais está ausente",
+        "nobody": "Ninguém mais da equipe está ausente nesse período.",
+        "away": "{name}: ausente de {from} a {to}",
+        "pending": "{name}: pediu de {from} a {to}"
+      },
+      "list": {
+        "dates": "{from} a {to}",
+        "interval": "{date}, das {from} às {to}",
+        "away": "Ausente",
+        "part_of_day": "parte do dia",
+        "awaiting_confirmation": "Aguardando confirmação do RH"
+      },
+      "detail": {
+        "number": "Pedido {number}",
+        "requested_by": {
+          "manager": "Pedido pelo seu gestor em seu nome.",
+          "hr": "Registrado pelo RH em seu nome.",
+          "self": "Pedido por você."
+        },
+        "periods": "Datas",
+        "total": "No total: {quantity}.",
+        "note": "Observação: {note}",
+        "end_reason": "Motivo: {reason}",
+        "trail": "Decisões",
+        "someone": "alguém",
+        "edit": "Alterar",
+        "change_and_send": "Alterar e enviar de novo",
+        "withdraw": "Retirar",
+        "cancel": "Cancelar estes dias",
+        "not_found": {
+          "title": "Pedido não encontrado",
+          "description": "Ele não existe ou você não pode vê-lo."
+        }
+      },
+      "withdraw": {
+        "title": "Retirar este pedido?",
+        "description": "Ninguém mais vai decidir sobre ele, e os dias reservados voltam para o seu saldo.",
+        "confirm": "Retirar"
+      },
+      "cancel": {
+        "title": "Cancelar dias aprovados",
+        "intro": "A ausência é removida e os dias voltam para o seu saldo. Isso só é possível antes do início.",
+        "reason": "Motivo",
+        "confirm": "Cancelar os dias"
+      },
+      "toasts": {
+        "sent": "Pedido enviado",
+        "draft_saved": "Rascunho salvo",
+        "withdrawn": "Pedido retirado",
+        "cancelled": "Dias cancelados"
+      },
+      "team": {
+        "to_decide": "Pedidos para decidir ({n}) | Pedido para decidir ({n}) | Pedidos para decidir ({n})",
+        "nothing_to_decide": "Nenhum pedido aguarda você.",
+        "away": "Quem está ausente",
+        "from": "De",
+        "to": "Até",
+        "nobody_away": "Ninguém da sua equipe está ausente nessas datas.",
+        "empty": {
+          "title": "Nenhuma ausência da equipe",
+          "description": "Ausências e pedidos das pessoas que você gerencia aparecem aqui."
+        },
+        "nobody": {
+          "title": "Nada aqui para você",
+          "description": "Você não gerencia ninguém no momento. Quando houver pessoas sob sua gestão, as ausências delas aparecem aqui."
+        },
+        "timeline_title": "Quem está ausente, por pessoa",
+        "pending_segment": "Pedido aguardando decisão",
+        "count_strip": "Pessoas ausentes por dia",
+        "away_on_day": "{date}: ninguém ausente | {date}: {count} pessoa ausente | {date}: {count} pessoas ausentes",
+        "by_day": "Quem está ausente, por dia"
+      },
+      "notifications": {
+        "request_decided": {
+          "label": "Pedido de ausência decidido",
+          "description": "Quando uma solicitação de ausência sua é aprovada ou recusada.",
+          "title": "Uma atualização sobre suas ausências",
+          "body": "Seu pedido de {startsOn} a {endsOn} foi decidido."
+        },
+        "request_for_you": {
+          "label": "Pedido de ausência feito em seu nome",
+          "description": "Quando alguém solicita uma ausência em seu nome.",
+          "title": "Uma atualização sobre suas ausências",
+          "body": "Um pedido de {startsOn} a {endsOn} foi feito em seu nome."
+        },
+        "team_member_away": {
+          "label": "Alguém da sua equipe avisou uma ausência",
+          "description": "Quando alguém da sua equipe avisa de uma ausência.",
+          "title": "Um item de ausência precisa da sua atenção",
+          "body": "Alguém da sua equipe estará ausente de {startsOn} a {endsOn}."
+        }
+      },
+      "privacy": {
+        "requests": "Pedidos e avisos de ausência, com datas e decisões"
+      },
+      "errors": {
+        "already_started": "Estes dias já começaram; peça ao RH para alterá-los.",
+        "no_approver": "Ninguém pode decidir este pedido; fale com o RH.",
+        "no_linked_person": "Seu usuário não está vinculado a uma pessoa.",
+        "not_cancellable": "Só um pedido aprovado pode ser cancelado.",
+        "not_editable": "Só um rascunho ou um pedido devolvido pode ser alterado.",
+        "not_found_or_hidden": "Este pedido não existe ou você não pode vê-lo.",
+        "nothing_to_take": "Estas datas não contam nada: caem em dias de folga.",
+        "notice_too_old": "Um aviso alcança no máximo {days} dias para trás; fale com o RH para datas mais antigas.",
+        "not_submittable": "Só um rascunho ou um pedido devolvido pode ser enviado.",
+        "not_withdrawable": "Este pedido não pode mais ser retirado.",
+        "outside_relationship": "As datas ficam fora do vínculo de trabalho.",
+        "overlaps_absence": "Você já está ausente entre {from} e {to}.",
+        "overlaps_request": "Outro pedido já cobre de {from} a {to}.",
+        "periods_overlap": "Dois dos períodos se sobrepõem.",
+        "periods_required": "Informe pelo menos uma data.",
+        "quantity_unknown": "{date} ainda não pode ser contado (o calendário dessa data não está disponível).",
+        "range_too_long": "Escolha um intervalo de no máximo 120 dias, que termine depois de começar.",
+        "reason_required": "Informe o motivo.",
+        "relationship_required": "Escolha para qual vínculo de trabalho é.",
+        "too_many_periods": "No máximo dez períodos.",
+        "type_not_requestable": "Este tipo é registrado somente pelo RH.",
+        "unknown_type": "Este tipo de ausência não existe.",
+        "vacation_use_proposal": "Use Minhas férias para propor as datas das férias anuais.",
+        "use_notice": "Esta ausência não precisa de aprovação: faça um aviso.",
+        "use_request": "Este tipo precisa de aprovação: envie um pedido.",
+        "ends_before_start": "O último dia vem antes do primeiro.",
+        "partial_not_allowed": "Este tipo é usado em dias inteiros.",
+        "partial_spans_days": "Parte do dia vale para uma data só.",
+        "interval_times_required": "Informe os dois horários.",
+        "interval_ends_before_start": "O horário final vem antes do inicial.",
+        "insufficient_balance": "Saldo insuficiente: faltam {missing} (disponível: {available})."
+      },
+      "permissions": {
+        "request": "Pedir ausências (próprias e para a equipe)"
+      }
+    }
+  }
+}

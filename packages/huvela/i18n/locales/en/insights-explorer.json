@@ -1,0 +1,24 @@
+{
+  "huvela": { "insights": { "explorer": {
+    "heading": "Explore metrics", "intro": "Choose up to two compatible metrics, two dimensions and three filters. Results are limited to your access.",
+    "metrics": "Metrics", "dimensions": "Dimensions", "display": "Display", "table": "Table", "line": "Line", "bar": "Bar",
+    "comparison": "Comparison", "none": "No comparison", "previous_period": "Previous period", "same_period_last_year": "Same period last year", "scope": "Another scope of the same kind",
+    "current": "Selected period and scope", "filter_dimension": "Filter dimension", "filter_values": "Allowed values (comma separated)", "add_filter": "Add filter",
+    "remove": "Remove", "run": "Run exploration", "title": "Title (do not name individuals)", "save_view": "Save as view", "reason": "Reason for freezing",
+    "freeze": "Freeze result", "export": "Export CSV", "stored": "Stored result IDs: {ids}", "bucket": "Period", "value": "Value", "unknown": "Unknown", "total": "Total", "provisional": "Provisional",
+    "saved_views": "Saved Views", "saved_intro": "Views store settings. Each reader sees only what their access allows.", "mine": "Mine", "shared": "Shared with me", "no_views": "No Saved Views yet",
+    "pinboards": "Pinboards", "create_pinboard": "Create Pinboard", "save_pinboard": "Save Pinboard", "add_view": "Add view", "reorder": "Drag tiles or use the move buttons, then save the new order.",
+    "earlier": "Move {name} up", "later": "Move {name} down", "moved": "Moved {name} to position {position} of {total}",
+    "share": "Save sharing", "share_intro": "Sharing grants no access to the underlying data. Clear both lists to stop sharing.",
+    "people": "Person IDs (comma separated)", "profiles": "Access Profile codes (comma separated)", "delete": "Delete view", "delete_confirm": "Confirm deletion for everyone", "cancel": "Cancel",
+    "confirm": "Accept these definition versions", "needs_review": "A breaking Metric Definition change paused this view until its owner confirms the new versions.", "broken": "A Metric or its pinned definition is no longer available.",
+    "states": { "ok": "Ready", "needs_review": "Needs review", "broken": "Broken" },
+    "privacy": "Keep Saved Views, their sharing recipients and Pinboards", "analyst": "People analyst",
+    "errors": {
+      "shape": "Use registered Metrics with their own formulas. Check the selected period and options.", "dimensions": "Choose no more than two dimensions.", "filters": "Choose no more than three filters.",
+      "person": "A person cannot be a dimension or filter.", "protected": "Protected attributes cannot be dimensions or filters.", "open_filters": "Filters must use open dimensions.",
+      "comparison_scope": "Choose a different scope of the same kind.", "grain": "The two Metrics must have the same grain.", "cells": "Narrow the query to no more than {cap} cells, including the comparison.",
+      "title": "Enter a title of up to 120 characters.", "confirm_first": "Review and confirm the current Metric Definitions first.", "share_targets": "Enter at most 50 valid sharing recipients.", "pinboard_items": "Choose at most 30 different Saved Views."
+    }
+  } } }
+}

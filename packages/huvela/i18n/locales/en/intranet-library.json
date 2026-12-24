@@ -1,0 +1,16 @@
+{
+  "huvela": { "intranetLibrary": {
+    "items": "Library items", "articles": "Articles", "folders": "Folders", "folder": "Folder", "count": "{count} item | {count} items",
+    "empty": "Nothing to show", "empty_description": "Published content addressed to you appears here.",
+    "title": "Title", "summary": "Summary", "kind": "Item type", "entity": "Legal Entity ID", "steward": "Steward Person ID", "unit": "Steward Unit ID", "review_by": "Review by", "url": "HTTPS address", "policy": "Policy Document ID", "audience": "Set a narrower Audience",
+    "new_folder": "New folder", "save_folder": "Edit folder", "new_item": "New item", "edit_draft": "Edit draft", "save": "Save", "publish": "Publish draft", "move": "Move to folder", "archive": "Archive item", "archive_description": "Readers will no longer see this item or be able to request its file.",
+    "open_link": "Open external link", "download": "Download file", "change_note": "What changed?", "version": "Version {number}", "history": "Published versions",
+    "states": { "draft": "Draft", "published": "Published", "archived": "Archived" },
+    "kinds": { "document": "File", "link": "External link", "policy_reference": "Policy Document" },
+    "acceptance": { "pending": "Acceptance pending", "accepted": "Accepted", "not_required": "Acceptance not required" },
+    "search": { "publications": "Publications", "spaces": "Spaces", "events": "Events", "library_items": "Library items", "articles": "Articles" },
+    "tasks": { "review": "Review Library Item", "reassign": "Reassign Library Item" },
+    "privacy": "Managing and sharing Library content with the addressed workers across the Organization's Legal Entities.",
+    "errors": { "invalid_text": "Enter a title within the length limit.", "invalid_parent": "Choose an existing parent folder outside this branch.", "invalid_position": "Choose a valid folder position.", "invalid_variants": "Each language needs one valid title and summary.", "invalid_link": "Enter a valid HTTPS link.", "item_details_required": "Complete the details for this item type.", "cannot_edit": "You cannot edit this item.", "archived": "This item is archived.", "invalid_steward": "Choose one active Person or a unit with an active head in the Legal Entity.", "file_required": "Add a file.", "invalid_policy": "Choose a published Policy Document in this Legal Entity.", "no_draft": "There is no draft to publish.", "change_note_required": "Describe the changes before publishing a new version." }
+  } }
+}

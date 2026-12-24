@@ -1,0 +1,127 @@
+{
+  "huvela": {
+    "timeclock": {
+      "files": {
+        "purposes": {
+          "recorder_files": "Arquivos brutos de registradores de ponto externos, suas importações e a atribuição das marcações aos trabalhadores."
+        },
+        "errors": {
+          "builtin_recorder": "Um registrador do Huvela recebe as marcações no momento em que são feitas; só um relógio ou programa externo importa arquivos.",
+          "recorder_closed": "Este registrador está encerrado e não registra mais nada.",
+          "file_name_required": "Escolha o arquivo a enviar.",
+          "file_empty": "O arquivo está vazio.",
+          "file_too_large": "O arquivo tem mais de {megabytes} MB. Exporte um período menor do relógio.",
+          "file_unreadable": "Não foi possível ler o arquivo.",
+          "files_unsupported": "Este país não tem um leiaute de arquivo bruto que o Huvela leia.",
+          "file_refused": "O arquivo foi recusado: {count} linhas não puderam ser lidas, a primeira na linha {line}.",
+          "employer_mismatch": "O arquivo indica outro empregador.",
+          "recorder_mismatch": "O arquivo vem de outro registrador (número {number}).",
+          "file_missing": "A cópia guardada do arquivo não foi encontrada.",
+          "import_failed": "A importação parou por um erro inesperado.",
+          "reason_required": "Informe por que este trabalhador é o dono do identificador.",
+          "not_attributable": "Só uma marcação importada sem trabalhador identificado pode ser atribuída.",
+          "relationship_of_another_legal_entity": "Esse trabalhador é de outra pessoa jurídica que não a do registrador.",
+          "already_attributed": "Estas marcações já estão atribuídas a esse trabalhador.",
+          "outside_relationship_dates": "As marcações estão fora das datas desse vínculo.",
+          "acquisition_range": "Escolha um período de até {days} dias.",
+          "acquisition_scope": "Escolha um estabelecimento ou um registrador.",
+          "demo_only": "Só numa organização de demonstração."
+        },
+        "schemes": {
+          "cpf": "CPF",
+          "pis": "PIS"
+        },
+        "recorder": {
+          "not_found": {
+            "title": "Registrador não encontrado",
+            "description": "Ele pode ter sido removido ou o link está errado. Volte aos registradores."
+          },
+          "serial": "Série {serial}",
+          "backing": "Autorizado pelo instrumento coletivo {reference}"
+        },
+        "acquisition": {
+          "title": "Coleta das marcações",
+          "description_external": "Se as marcações de cada um dos últimos catorze dias chegaram: um arquivo cobre o dia, não falta nenhum número do relógio e nada espera atribuição.",
+          "description_builtin": "Este registrador recebe as marcações no momento em que são feitas.",
+          "empty": {
+            "title": "Nada a mostrar ainda",
+            "description": "Os dias aparecem aqui quando o registrador tiver marcações ou arquivos."
+          },
+          "states": {
+            "complete": "Completo",
+            "waiting": "Aguardando atribuição",
+            "gap": "Faltando",
+            "not_due": "Ainda não esperado",
+            "direct": "Marcado diretamente"
+          },
+          "marks": "Nenhuma marcação | 1 marcação | {n} marcações",
+          "unattributed": "Nenhuma aguardando | 1 aguardando | {n} aguardando",
+          "sequence_gap": "Os números do relógio de {after} a {before} pulam {missing}: esses registros nunca chegaram.",
+          "covered_through": "Os arquivos recebidos cobrem até {date}."
+        },
+        "list": {
+          "title": "Arquivos recebidos",
+          "description": "Cada arquivo é guardado como foi recebido e pode ser baixado de novo, idêntico.",
+          "file": "Arquivo",
+          "range": "Período",
+          "import": "Importação",
+          "queued": "Importando…",
+          "counts": "{journalled} registrados, {skipped} já existentes, {unmatched} sem trabalhador",
+          "layout": "{layout}, versão {version}",
+          "numbers": "Números {first} a {last}",
+          "warnings": "Nenhum aviso | 1 aviso guardado com o arquivo | {n} avisos guardados com o arquivo",
+          "download": "Baixar",
+          "empty": {
+            "title": "Nenhum arquivo ainda",
+            "description": "Exporte o arquivo do relógio e envie aqui; as marcações entram no registro sequencial do registrador."
+          }
+        },
+        "states": {
+          "queued": "Na fila",
+          "imported": "Importado",
+          "failed": "Falhou"
+        },
+        "upload": {
+          "button": "Enviar arquivo",
+          "title": "Enviar arquivo de {name}",
+          "submit": "Enviar",
+          "intro": "O Huvela lê o leiaute e a versão do próprio arquivo, confere se é deste empregador e deste relógio e importa em segundo plano. O mesmo arquivo de novo não muda nada.",
+          "file": "Arquivo",
+          "file_help": "O arquivo de texto exportado do relógio (no Brasil, o AFD).",
+          "received": "{name} foi recebido e está sendo importado.",
+          "replayed": "{name} já tinha sido recebido: nada mudou."
+        },
+        "inbox": {
+          "title": "Marcações sem vínculo",
+          "description": "Marcações importadas cujo identificador nenhum registrador conhece ainda. Diga uma vez quem é o trabalhador: todas as marcações desse identificador são atribuídas e os próximos arquivos o reconhecem sozinhos.",
+          "worker": "Identificador",
+          "recorder": "Registrador",
+          "marks": "Marcações",
+          "identifier": "{scheme} {value}",
+          "reasons": {
+            "unknown_identifier": "Ninguém disse ainda quem é",
+            "outside_enrolment": "Conhecido, mas não nestas datas"
+          },
+          "waiting": "Nenhuma marcação aguarda trabalhador | 1 marcação aguarda trabalhador | {n} marcações aguardam trabalhador",
+          "open": "Abrir a lista",
+          "empty": {
+            "title": "Toda marcação tem seu trabalhador",
+            "description": "Aparecem aqui as marcações de um arquivo importado cujo identificador nenhum registrador conhece."
+          }
+        },
+        "attribute": {
+          "button": "Atribuir",
+          "title": "Quem é este trabalhador?",
+          "submit": "Atribuir as marcações",
+          "intro": "{count} marcações em {recorder}, de {from} a {to}, aguardam um trabalhador. As marcações nunca mudam: a atribuição fica registrada ao lado delas.",
+          "worker": "Trabalhador",
+          "worker_help": "Alguém com vínculo na pessoa jurídica do registrador nessas datas.",
+          "reason": "Motivo",
+          "reason_help": "Como você sabe: o cadastro do relógio, o crachá entregue, a confirmação do próprio trabalhador.",
+          "done": "Nenhuma marcação foi atribuída | 1 marcação foi atribuída | {n} marcações foram atribuídas",
+          "left_out": "Nenhuma ficou aguardando | 1 marcação fora das datas desse vínculo continua aguardando | {n} marcações fora das datas desse vínculo continuam aguardando"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "services": {
+      "analytics": {
+        "board": "Service reports",
+        "volume": "Request volume",
+        "backlog": "Current backlog",
+        "backlog_age": "Age of current backlog (days)",
+        "first_answer": "Time to first answer (business days)",
+        "time_to_resolve": "Time to resolution (business days)",
+        "first_answer_on_time": "Share of first answers on time",
+        "resolution_on_time": "Share of resolutions on time",
+        "reopen_rate": "Reopen rate (share)",
+        "resolution_codes": "Resolution outcomes",
+        "ratings": "Share of satisfied ratings",
+        "rule": "The service report covers requests submitted in a complete calendar month. Restricted requests and small groups are withheld.",
+        "backlogRule": "Shows requests submitted in a complete calendar month that are still open today. Restricted requests and small groups are withheld.",
+        "fixedScope": "Service reports cannot be recalculated for another scope."
+      },
+      "permissions": {
+        "handle": "Answer requests as a Desk Agent",
+        "knowledge_write": "Write Articles of the knowledge base",
+        "configure": "Configure Desks, services, routing and appointment types",
+        "report": "See service measures across Desks"
+      },
+      "nav": {
+        "my_services": "Services and help",
+        "my_services_description": "What I can ask HR, with search, bulletins and Articles.",
+        "my_requests": "My requests",
+        "my_requests_description": "Every request I made, in one list, with its protocol and status.",
+        "desk": "Service desk",
+        "desk_description": "Requests to answer, appointments, Articles and reports.",
+        "settings": "Services",
+        "settings_description": "Desks, services, routing, bulletins, appointment types and service levels."
+      },
+      "breadcrumbs": {
+        "service": "Service",
+        "request": "Request",
+        "help": "Help",
+        "article": "Article",
+        "appointments": "Appointments",
+        "new_request": "New request",
+        "desk_appointments": "Desk calendar",
+        "articles": "Articles",
+        "reports": "Reports",
+        "accessibility": "Accessibility"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Services and help will appear here as soon as it is ready."
+      }
+    }
+  }
+}

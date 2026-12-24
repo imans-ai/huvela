@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "categories": {
+            "category_101": "Empleado general (Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT)",
+            "category_102": "Empleado rural por corto plazo (Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008)",
+            "category_103": "Aprendiz (Empregado - Aprendiz)",
+            "category_104": "Empleado doméstico (Empregado - Doméstico)",
+            "category_105": "Empleado a plazo según la Lei 9.601/1998 (Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998)",
+            "category_106": "Trabajador temporal según la Lei 6.019/1974 (Trabalhador temporário - Contrato nos termos da Lei 6.019/1974)",
+            "category_107": "Empleado, contrato Verde y Amarillo, sin anticipo mensual de la multa del FGTS (Empregado - Contrato de trabalho Verde e Amarelo - sem acordo para antecipação mensal da multa rescisória do FGTS)",
+            "category_108": "Empleado, contrato Verde y Amarillo, con anticipo mensual de la multa del FGTS (Empregado - Contrato de trabalho Verde e Amarelo - com acordo para antecipação mensal da multa rescisória do FGTS)",
+            "category_111": "Empleado intermitente (Empregado - Contrato de trabalho intermitente)",
+            "category_201": "Trabajador eventual portuario (Trabalhador avulso portuário)",
+            "category_202": "Trabajador eventual no portuario (Trabalhador avulso não portuário)",
+            "category_301": "Servidor público de carrera (Servidor público titular de cargo efetivo, magistrado, ministro de Tribunal de Contas, conselheiro de Tribunal de Contas e membro do Ministério Público)",
+            "category_302": "Servidor público en cargo de confianza exclusivo (Servidor público ocupante de cargo exclusivo em comissão)",
+            "category_303": "Titular de mandato electivo (Exercente de mandato eletivo)",
+            "category_304": "Servidor público con mandato electivo (Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão)",
+            "category_305": "Servidor público designado en un consejo como representante del gobierno (Servidor público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública)",
+            "category_306": "Servidor público a plazo en régimen especial (Servidor público contratado por tempo determinado, sujeito a regime administrativo especial definido em lei própria)",
+            "category_307": "Militar de los estados o del Distrito Federal (Militar dos Estados e Distrito Federal)",
+            "category_308": "Conscripto (Conscrito)",
+            "category_309": "Agente público, otros (Agente público - Outros)",
+            "category_310": "Servidor público eventual (Servidor público eventual)",
+            "category_311": "Funcionario judicial a disposición de la Justicia Electoral (Ministros, juízes, procuradores, promotores ou oficiais de justiça à disposição da Justiça Eleitoral)",
+            "category_312": "Auxiliar local (Auxiliar local)",
+            "category_313": "Servidor público convocado para docencia, concursos o pericias (Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio)",
+            "category_314": "Militar de las Fuerzas Armadas (Militar das Forças Armadas)",
+            "category_401": "Dirigente sindical, informado por el sindicato (Dirigente sindical - Informação prestada pelo sindicato)",
+            "category_410": "Trabajador cedido, informado por el destino (Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino)",
+            "category_501": "Dirigente sindical, asegurado especial (Dirigente sindical - Segurado especial)",
+            "category_701": "Trabajador autónomo en general (Contribuinte individual - Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual)",
+            "category_711": "Transportista autónomo de pasajeros (Contribuinte individual - Transportador autônomo de passageiros)",
+            "category_712": "Transportista autónomo de carga (Contribuinte individual - Transportador autônomo de carga)",
+            "category_721": "Director no empleado, con FGTS (Contribuinte individual - Diretor não empregado, com FGTS)",
+            "category_722": "Director no empleado, sin FGTS (Contribuinte individual - Diretor não empregado, sem FGTS)",
+            "category_723": "Empresario, socio o miembro de consejo (Contribuinte individual - Empresário, sócio e membro de conselho de administração ou fiscal)",
+            "category_731": "Cooperativista que presta servicios por una cooperativa de trabajo (Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho)",
+            "category_734": "Transportista cooperativista de una cooperativa de trabajo (Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho)",
+            "category_738": "Cooperativista de una cooperativa de producción (Contribuinte individual - Cooperado filiado a cooperativa de produção)",
+            "category_741": "Microemprendedor individual (Contribuinte individual - Microempreendedor individual)",
+            "category_751": "Juez clasista temporal jubilado (Contribuinte individual - Magistrado classista temporário da Justiça do Trabalho ou da Justiça Eleitoral que seja aposentado de qualquer regime previdenciário)",
+            "category_761": "Directivo electo de cooperativa, asociación o condominio (Contribuinte individual - Associado eleito para direção de cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração)",
+            "category_771": "Miembro de consejo tutelar (Contribuinte individual - Membro de conselho tutelar, nos termos da Lei 8.069/1990)",
+            "category_781": "Ministro religioso o miembro de orden religiosa (Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa)",
+            "category_901": "Pasante (Estagiário)",
+            "category_902": "Residente médico o de salud (Médico residente, residente em área profissional de saúde ou médico em curso de formação)",
+            "category_903": "Becario (Bolsista)",
+            "category_904": "Participante de curso de formación de un concurso público (Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário)",
+            "category_906": "Participante del Programa Nacional de Servicio Civil Voluntario (Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário)"
+          },
+          "contract_types": {
+            "indefinite": "Por tiempo indefinido",
+            "fixed_term": "A plazo fijo",
+            "trial": "Contrato de prueba (Contrato de experiência)",
+            "apprenticeship": "Contrato de aprendizaje (Contrato de aprendizagem)",
+            "temporary": "Trabajo temporal según la Lei 6.019/1974",
+            "internship": "Acuerdo de pasantía (Termo de compromisso de estágio)",
+            "mandate": "Mandato o plazo fijo"
+          },
+          "datasets": {
+            "worker_categories": "eSocial, tabla 01, categorías de trabajadores (eSocial, Tabela 01 — Categorias de Trabalhadores)",
+            "termination_motives": "eSocial, tabla 19, motivos de desvinculación (eSocial, Tabela 19 — Motivos de Desligamento)",
+            "admission_types": "eSocial S-2200, tipos de admisión (eSocial, S-2200 — tipos de admissão)"
+          },
+          "notes": {
+            "no_employment_filing": "Solo los empleados tienen admisión en el eSocial (S-2200); pasantes, directivos y contratistas no tienen vínculo laboral."
+          }
+        }
+      }
+    }
+  }
+}

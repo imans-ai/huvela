@@ -1,0 +1,162 @@
+{
+  "huvela": {
+    "documents": {
+      "permissions": {
+        "view": "View documents about people",
+        "manage": "Manage documents (store, review, request)"
+      },
+      "nav": {
+        "mine": "My documents"
+      },
+      "catalog": {
+        "document_type": "Document types"
+      },
+      "entity": "Document",
+      "types": {
+        "payslip": "Payslip (holerite)",
+        "assets_responsibility_term": "Equipment responsibility agreement",
+        "employment_contract": "Employment contract",
+        "contract_amendment": "Contract amendment",
+        "proof_of_address": "Proof of address",
+        "education_certificate": "Education certificate",
+        "training_certificate": "Training certificate",
+        "medical_certificate": "Occupational health certificate (atestado de saúde ocupacional, ASO)",
+        "policy": "Policy document",
+        "generated_letter": "Generated document",
+        "other": "Other document",
+        "identity_document": "Identity document",
+        "work_permit": "Work permit",
+        "internship_agreement": "Internship agreement",
+        "service_contract": "Service contract",
+        "signed_copy": "Signed copy (scanned)",
+        "intranet_attachment": "Intranet attachment",
+        "profile_photo": "Profile photo",
+        "sick_note": "Medical certificate (atestado médico)",
+        "library_item": "Library item"
+      },
+      "privacy": {
+        "document": "Keeping the documents of the employment relationship: contracts, certificates and proofs people provide, with their versions and requests"
+      },
+      "notifications": {
+        "requested": {
+          "label": "A document was requested from you",
+          "description": "When a document is requested from you, with the date it is due.",
+          "title": "A document was requested from you",
+          "body": "Upload it by {dueOn} in My documents."
+        }
+      },
+      "states": {
+        "draft": "Awaiting review",
+        "issued": "Issued"
+      },
+      "version_states": {
+        "draft": "Draft",
+        "issued": "Issued",
+        "rejected": "Rejected"
+      },
+      "request_states": {
+        "open": "Waiting for you",
+        "submitted": "In review",
+        "fulfilled": "Received",
+        "cancelled": "Cancelled",
+        "overdue": "Overdue"
+      },
+      "expiry": {
+        "none": "No expiry",
+        "valid": "Valid until {date}",
+        "expiring": "Expires on {date}",
+        "expired": "Expired on {date}"
+      },
+      "errors": {
+        "file_empty": "The file {file} is empty.",
+        "file_too_large": "The file {file} is larger than 5 MB.",
+        "file_unsupported_type": "The file {file} is not a PDF, PNG, JPEG or WebP file.",
+        "file_not_base64": "The file {file} could not be read. Try choosing it again.",
+        "draft_pending": "This document already has a version waiting for review. Issue or reject it first.",
+        "reason_required": "Say why this version replaces the issued one.",
+        "reason_not_expected": "A first version replaces nothing, so it takes no reason.",
+        "version_not_draft": "This version was already issued or rejected.",
+        "request_closed": "This request is no longer waiting for a document.",
+        "subject_required": "Choose whose documents to show.",
+        "unknown_relationship": "That employment relationship does not exist.",
+        "relationship_of_another_person": "That employment relationship belongs to another person.",
+        "relationship_of_another_entity": "That employment relationship belongs to another legal entity.",
+        "legal_entity_required": "Choose the legal entity the document belongs to.",
+        "person_required": "Choose the person to ask for the document.",
+        "due_not_covered": "The calendar is not known beyond {coverageUntil}, so the due date cannot be computed.",
+        "not_linked": "Your account is not linked to a person, so the document cannot be kept under your name.",
+        "no_employment": "You have no current employment to keep the document under.",
+        "write_only": "This file was sent write-only, so it cannot be opened by whoever sent it.",
+        "clinical_review_pending": "Before issuing this document, confirm that the file has no clinical content or flag it as clinical.",
+        "clinical_review_not_pending": "This document is not waiting for a clinical review.",
+        "already_clinical": "This document is already classed as clinical health data.",
+        "delegated_subject": "This document belongs to a record whose own area decides who reads it, so it cannot be flagged here.",
+        "file_rendition_not_image": "The preview {file} must be a PNG, JPEG or WebP image.",
+        "type_class_mismatch": "A document of this type holds only the Data Class of its type.",
+        "subject_not_delegated": "This record does not take attachments kept apart.",
+        "type_class_required": "This document type has no Data Class of its own.",
+        "too_many_links": "Ask for at most {limit} files at once."
+      },
+      "upload": {
+        "title_request": "Send the requested document",
+        "title_version": "New version",
+        "intro_request": "Your file is reviewed by HR before it counts as received.",
+        "intro_version": "A new version keeps the earlier ones. Once a version was issued, say why this one replaces it.",
+        "submit": "Upload",
+        "file": "File",
+        "file_help": "PDF, PNG, JPEG or WebP, up to 5 MB.",
+        "drop": "Drop the file here or choose it",
+        "drop_help": "One file",
+        "document_title": "Title (optional)",
+        "reason": "Reason",
+        "reason_help": "Required when this version replaces an issued one.",
+        "expires_on": "Expires on (optional)",
+        "expires_on_help": "When the document stops being valid, if it does.",
+        "no_file": "Choose a file to upload.",
+        "too_large": "The file is larger than 5 MB.",
+        "title_own": "Upload a document",
+        "intro_own": "HR reviews your file before keeping it as your document.",
+        "type": "Document type"
+      },
+      "viewer": {
+        "crumb": "Document",
+        "versions": "Versions",
+        "version": "Version {number}",
+        "reason": "Why it replaced the previous version: {reason}",
+        "rejected": "Rejected: {reason}",
+        "download": "Download",
+        "view": "Open",
+        "not_found": {
+          "title": "Document not found",
+          "description": "It does not exist or is not yours to see."
+        },
+        "back": "Back to my documents"
+      },
+      "list": {
+        "empty": {
+          "title": "No documents yet",
+          "description": "Documents stored about this person appear here."
+        },
+        "version": "Version {number}"
+      },
+      "mine": {
+        "empty": {
+          "title": "No documents yet",
+          "description": "Documents HR stores about you, and documents they ask you for, appear here."
+        },
+        "unlinked": {
+          "title": "Your account is not linked to a person",
+          "description": "Your documents appear here once HR links your account to your record."
+        },
+        "requests": "Requested from you",
+        "due": "Due on {date}",
+        "upload": "Upload",
+        "documents": "Your documents",
+        "no_documents": "No documents stored about you yet.",
+        "in_review": "a new version is in review",
+        "upload_own": "Upload a document",
+        "sent": "Document sent. It shows here until HR reviews it."
+      }
+    }
+  }
+}

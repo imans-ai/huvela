@@ -1,0 +1,359 @@
+{
+  "huvela": {
+    "time_off_programming": {
+      "ports": {
+        "vacation": "Statutory vacation: checks, settlement and deadlines"
+      },
+      "parameters": {
+        "notice_days": "Vacation notice (days)",
+        "extra_days": "Vacation days above the statutory band",
+        "start_restricted_days": "Days before a holiday or rest day a vacation may not start",
+        "alert_lead_days": "First alert before the latest notice date (days)"
+      },
+      "errors": {
+        "no_periods": "Add at least one period.",
+        "period_dates": "A period ends before it starts.",
+        "sold_days": "The days sold must be a whole number.",
+        "sold_with_period": "Choose one of the periods for the days sold.",
+        "regime_unsupported": "Statutory vacation is not computed for this person.",
+        "stale_dataset": "The legal tables do not cover these dates yet: update Huvela.",
+        "review_errors": "Some checks do not allow this vacation. | Some checks do not allow this vacation.",
+        "exceptions_undecided": "Give a reason for each exception.",
+        "override_required": "Only someone allowed to override statutory exceptions can program this.",
+        "not_editable": "This proposal can no longer be edited.",
+        "not_withdrawable": "This proposal can no longer be withdrawn.",
+        "route_not_coverable": "Nobody can decide this proposal: ask HR.",
+        "not_awaiting_programming": "This vacation is not waiting to be programmed.",
+        "lot_unknown": "The vacation period is unknown: record the opening state first.",
+        "not_awaiting_acceptance": "This vacation is not waiting for your agreement.",
+        "acceptance_missing": "Your agreement has not been given yet.",
+        "notice_not_due": "The notice has been issued already or is not due.",
+        "documents_permission": "Issuing the notice needs permission to manage documents.",
+        "reason_required": "Give a reason.",
+        "already_closed": "This programming is already closed.",
+        "already_started": "This vacation has started: change the absence instead.",
+        "thirteenth_not_elected": "The 13th-salary advance was not asked for in January of that year.",
+        "relationship_unknown": "This employment relationship was not found.",
+        "requested_in_future": "The request date cannot be in the future.",
+        "election_window_closed": "The 13th-salary advance can only be asked for between {from} and {to}.",
+        "election_unknown": "This request was not found.",
+        "opening_row": "The opening state is not valid: {code}"
+      },
+      "request_types": {
+        "vacation_proposal": "Vacation proposal",
+        "stages": {
+          "manager": "Manager"
+        }
+      },
+      "notifications": {
+        "programmed": {
+          "label": "Vacation programmed by the employer",
+          "title": "Your vacation was programmed or changed",
+          "body": "It starts on {startsOn}."
+        },
+        "acceptance": {
+          "label": "Your agreement to a vacation",
+          "title": "Your agreement is needed for your vacation",
+          "body": "Vacation from {startsOn}: split, days sold or a short notice."
+        },
+        "decided": {
+          "label": "Vacation proposal decided",
+          "title": "Your vacation proposal was decided",
+          "body": "Open it to see what happens next."
+        },
+        "risk_hr": {
+          "label": "Vacation to program",
+          "title": "Vacation must be programmed",
+          "body": "Notice by {latestNoticeOn}; deadline {useByOn}."
+        },
+        "risk_manager": {
+          "label": "Propose vacation dates for your team",
+          "title": "Propose vacation dates for a report",
+          "body": "The notice must be given by {latestNoticeOn}."
+        },
+        "must_start": {
+          "label": "Your vacation deadline",
+          "title": "Your vacation must start by {latestStartOn}",
+          "body": "Propose your dates or talk to your manager."
+        }
+      },
+      "document_types": {
+        "vacation_notice": "Vacation notice (aviso de férias)",
+        "vacation_agreement": "Agreement to a vacation programming"
+      },
+      "privacy": {
+        "vacation_programming": "Programming statutory vacation: periods, choices, deadlines and the opening state"
+      },
+      "import": {
+        "sheet": "Vacation opening state",
+        "columns": {
+          "legal_entity_country": "Legal entity country",
+          "legal_entity_tax_id": "Legal entity tax ID",
+          "registration_number": "Registration number",
+          "regime": "Regime",
+          "sequence": "Period number",
+          "earn_from": "Period start",
+          "days_taken": "Days taken",
+          "days_sold": "Days sold",
+          "unjustified_absences": "Unjustified absences"
+        },
+        "issues": {
+          "legal_entity_unknown": "No legal entity has this country and tax ID.",
+          "relationship_unknown": "No relationship has this registration number.",
+          "regime_unsupported": "This regime is not offered for this legal entity."
+        }
+      },
+      "settlement": {
+        "title": "Reconcile vacation days for termination",
+        "blockers": {
+          "opening_missing": "The vacation opening state is missing.",
+          "lot_needs_review": "A vacation period waits for review."
+        }
+      },
+      "lot": {
+        "accruing": "About {days} more day is being earned and cannot be booked yet. | About {days} more days are being earned and cannot be booked yet.",
+        "needs_review": "This period waits for HR to review it.",
+        "available": "You have {days} day to take. | You have {days} days to take.",
+        "start_by": "They must start by {date}.",
+        "cash_out": "You may turn up to {days} day into pay; ask by {date}. | You may turn up to {days} days into pay; ask by {date}.",
+        "details": "Details",
+        "states": {
+          "forfeited": "No vacation from this period.",
+          "expired": "This period can no longer be used.",
+          "closed": "This period is closed."
+        },
+        "figures": {
+          "taken": "Taken",
+          "scheduled": "Programmed",
+          "reserved": "Reserved",
+          "sold": "Sold"
+        }
+      },
+      "risk": {
+        "title": "Vacation at risk",
+        "buckets": {
+          "to_program": "To program",
+          "notice_due": "Notice due",
+          "expiring": "Expiring",
+          "overdue": "Overdue",
+          "cash_out_window_open": "Selling days can be asked"
+        },
+        "columns": {
+          "person": "Person",
+          "bucket": "Situation",
+          "days": "Days to program",
+          "latest_notice": "Notice by",
+          "use_by": "Deadline"
+        },
+        "card": {
+          "days": "{days} day to program | {days} days to program",
+          "latest_notice": "Notice by {date}",
+          "use_by": "Deadline {date}"
+        },
+        "empty": {
+          "title": "No vacation at risk",
+          "description": "Vacation appears here as its deadline approaches."
+        }
+      },
+      "checks": {
+        "title": "Checks",
+        "none": "Every check passes.",
+        "period": "Period {number}",
+        "levels": {
+          "error": "Not allowed",
+          "exception": "Exception",
+          "warning": "Warning",
+          "needs_review": "Needs review"
+        }
+      },
+      "choices": {
+        "split": "the split into periods",
+        "cash_out": "the days sold",
+        "short_notice": "the short notice"
+      },
+      "states": {
+        "draft": "Draft",
+        "pending": "Waiting for the manager",
+        "returned": "Returned for changes",
+        "awaiting_programming": "Waiting for HR",
+        "awaiting_acceptance": "Waiting for the worker's agreement",
+        "confirmed": "Confirmed",
+        "rejected": "Rejected",
+        "withdrawn": "Withdrawn",
+        "cancelled": "Cancelled"
+      },
+      "doors": {
+        "proposal": "Proposed by the worker or their manager",
+        "employer": "Programmed by the employer"
+      },
+      "actions": {
+        "place": "Place a period",
+        "place_for": "Place a period for {name}",
+        "propose": "Propose dates",
+        "open": "Open",
+        "review_and_accept": "Review and agree",
+        "manage": "Withdraw",
+        "confirm": "Confirm programming",
+        "issue_notice": "Issue the notice",
+        "cancel": "Cancel vacation"
+      },
+      "form": {
+        "lot": "Vacation period",
+        "lot_option": "Period {sequence}: {days} day free | Period {sequence}: {days} days free",
+        "periods": "Periods",
+        "starts_on": "Start of period {number}",
+        "days": "Calendar days",
+        "remove_period": "Remove",
+        "add_period": "Add a period",
+        "sold_days": "Days to turn into pay",
+        "sold_days_help": "Up to {days} day. | Up to {days} days.",
+        "sold_with_period": "Pay the days sold with",
+        "thirteenth_advance": "Receive half your 13th salary with this vacation",
+        "student": "Student under 18",
+        "student_help": "The vacation must match the school holidays.",
+        "school_holidays_from": "School holidays from",
+        "school_holidays_to": "School holidays to",
+        "notice_on": "Notice given on",
+        "notice_on_help": "Today when left empty.",
+        "note": "Note",
+        "optional": "Optional",
+        "period_summary": "Period {number}: {days} day, pay by {payBy}. | Period {number}: {days} days, pay by {payBy}.",
+        "late_days": "{days} day after the deadline. | {days} days after the deadline.",
+        "acceptances": "The worker must agree to {choices}.",
+        "exception_reason": "Reason to proceed: {check}",
+        "exception_reason_required": "Enter a reason of up to 1,000 characters.",
+        "program_title": "Program vacation",
+        "propose_title": "Propose vacation dates",
+        "program_submit": "Program",
+        "propose_submit": "Send proposal",
+        "program_intro": "The checks run as you type. A split, days sold or a short notice wait for the worker's agreement.",
+        "propose_intro": "Your manager decides; HR then confirms and sends the notice.",
+        "fix_errors": "Change the dates: some checks do not allow them."
+      },
+      "thirteenth": {
+        "title": "13th salary with your vacation",
+        "sentence": "Receive half your 13th salary with your vacation.",
+        "requested": "Asked for on {date}.",
+        "open_until": "You can ask until {date}.",
+        "closed": "It can be asked for from {from} to {to}.",
+        "ask": "Ask for it",
+        "withdraw": "Withdraw the request"
+      },
+      "list": {
+        "sold": "{days} day sold | {days} days sold"
+      },
+      "unknown_person": "Person not shown",
+      "me": {
+        "title": "My vacation",
+        "intro": "What you have to take, by when, and your proposals.",
+        "breadcrumb": "Vacation",
+        "lots_title": "Your vacation",
+        "programmings_title": "Proposals and programmed vacation",
+        "acceptance_missing": "The agreement is not ready yet; try again in a moment.",
+        "withdrawn": "Proposal withdrawn.",
+        "withdraw_confirm": {
+          "title": "Withdraw this proposal?",
+          "description": "Your manager will no longer see it. You can propose new dates later."
+        },
+        "after_acceptance": {
+          "confirmed": "Your vacation is confirmed.",
+          "waiting": "Thanks: HR will finish the programming."
+        },
+        "proposed": "Proposal sent to your manager.",
+        "saved_draft": "Proposal saved.",
+        "empty": {
+          "title": "No vacation yet",
+          "description": "Your vacation appears here once you have earned it."
+        },
+        "not_linked": {
+          "title": "Your account is not linked to a person",
+          "description": "Ask HR to link your user to your record."
+        },
+        "unsupported": {
+          "title": "Statutory vacation is not computed here",
+          "description": "Your company's own leave policy, if any, appears in My time off."
+        }
+      },
+      "board": {
+        "caption": "Vacation programming board",
+        "away": "Away",
+        "deadline": "Deadline {date}",
+        "previous": "Earlier",
+        "next": "Later",
+        "empty": {
+          "title": "Nobody to program",
+          "description": "People with statutory vacation appear here."
+        },
+        "lot": "Period {sequence}: {days} day free | Period {sequence}: {days} days free",
+        "period": "Vacation, {days} day | Vacation, {days} days",
+        "late": "{days} day after the deadline | {days} days after the deadline",
+        "must_start": "Period {sequence}: last day to start",
+        "list": "Lots by person"
+      },
+      "page": {
+        "intro": "Program vacation, see what is at risk and finish what waits for HR.",
+        "tabs": {
+          "board": "Board",
+          "risks": "At risk",
+          "worklist": "To do"
+        },
+        "programmed": "Vacation programmed.",
+        "load_failed": "Could not open this person's vacation. Try again."
+      },
+      "worklist": {
+        "toProgram": "To program ({count}) | To program ({count})",
+        "awaitingAcceptance": "Waiting for the worker ({count}) | Waiting for the worker ({count})",
+        "noticeToIssue": "Notice to issue ({count}) | Notices to issue ({count})",
+        "pending": "With managers ({count}) | With managers ({count})",
+        "empty": {
+          "title": "Nothing waits for HR",
+          "description": "Proposals and programmings that need HR appear here."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Programming",
+        "thirteenth": "13th advance",
+        "exception_decided": "Exception decided on {date}: {reason}",
+        "paperwork": "Agreement and notice",
+        "choices": {
+          "pending": "The worker has not agreed yet.",
+          "accepted": "The worker agreed.",
+          "superseded": "The agreement was replaced by a newer one.",
+          "withdrawn": "The request for agreement was withdrawn."
+        },
+        "notice": {
+          "pending": "Notice issued; not acknowledged yet.",
+          "accepted": "Notice acknowledged.",
+          "superseded": "A newer notice replaced it.",
+          "withdrawn": "The notice's acknowledgement was withdrawn.",
+          "missing": "The notice has not been issued yet."
+        },
+        "confirmed": "Programming confirmed.",
+        "notice_issued": "Notice issued.",
+        "cancelled": "Vacation cancelled.",
+        "cancel_title": "Cancel this vacation?",
+        "cancel_reason": "Reason"
+      },
+      "team": {
+        "title": "Team vacation",
+        "intro": "Reports whose vacation must be programmed: propose their dates.",
+        "proposed": "Proposal sent.",
+        "empty": {
+          "title": "Nothing to program in your team",
+          "description": "Reports appear here as their vacation deadline approaches."
+        }
+      },
+      "basis": {
+        "opening_anchor": "Opening state: period {sequence} from {from}"
+      },
+      "reasons": {
+        "opening": "Opening state recorded before Huvela",
+        "before_opening": "Before the recorded opening state"
+      },
+      "nav": {
+        "my_vacation": "My vacation",
+        "team_vacation": "Team vacation"
+      }
+    }
+  }
+}

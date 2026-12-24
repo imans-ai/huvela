@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "time_off": {
+          "types": {
+            "annual_leave": "Vacaciones anuales",
+            "sickness": "Enfermedad",
+            "parental": "Licencia parental",
+            "bereavement": "Duelo",
+            "family_care": "Cuidado familiar",
+            "civic_duty": "Deber cívico",
+            "unpaid_leave": "Licencia sin goce de sueldo",
+            "unjustified": "Ausencia injustificada",
+            "other": "Otra ausencia"
+          },
+          "errors": {
+            "fraction_between_zero_and_one": "La parte pagada es un número entre 0 y 1."
+          },
+          "notes": {
+            "records_only": "Solo registros y políticas propias: sin reglas legales para este país."
+          },
+          "treatment": {
+            "declared": "Como su organización declaró para este tipo; no se verifica nada legal.",
+            "undeclared": "Este tipo no declara efectos: el tratamiento necesita revisión."
+          },
+          "collisions": {
+            "overlap": "Dos ausencias no pueden cubrir el mismo día."
+          }
+        }
+      }
+    }
+  }
+}

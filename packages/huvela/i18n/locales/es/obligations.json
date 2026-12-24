@@ -1,0 +1,32 @@
+{
+  "huvela": {
+    "obligations": {
+      "ports": { "filings": "Declaraciones legales" },
+      "filing_flow": {
+        "notice_only": "Comunicación de hechos para quien presenta la declaración. Huvela no la transmite.", "revision": "Versión {number}",
+        "draft": "Borrador", "blocked": "Preparación bloqueada", "ready": "Lista", "approved": "Paquete aprobado",
+        "pending": "Sin entrega", "dispatched": "Entrega registrada", "unknown": "Sin respuesta de la autoridad",
+        "processing": "En trámite", "acknowledged": "Confirmada sin recibo", "accepted": "Aceptada con recibo",
+        "rejected": "Rechazada", "excluded": "Excluida"
+      },
+      "permissions": {
+        "view": "Ver obligaciones y declaraciones",
+        "manage": "Gestionar obligaciones",
+        "filings_approve": "Aprobar paquetes de declaraciones",
+        "configure": "Configurar obligaciones"
+      },
+      "nav": {
+        "obligations": "Obligaciones",
+        "obligations_description": "Obligaciones legales y contractuales por plazo, responsable y estado.",
+        "filings": "Declaraciones",
+        "filing": "Declaración",
+        "settings": "Configuración de obligaciones",
+        "settings_description": "Quién presenta cada familia y las obligaciones que define la organización."
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. Las obligaciones aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

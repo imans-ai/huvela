@@ -1,0 +1,252 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": {
+        "template_history": "Histórico dos modelos e escalas de avaliação: quem publicou cada versão"
+      },
+      "template_states": {
+        "draft": "Rascunho",
+        "published": "Publicado",
+        "retired": "Retirado"
+      },
+      "templates": {
+        "heading": "Modelos",
+        "new": "Novo modelo",
+        "new_title": "Novo modelo de avaliação",
+        "new_intro": "Comece de um modelo pronto. Depois você revisa a prévia de cada formulário e publica.",
+        "create": "Criar rascunho",
+        "name": "Nome",
+        "code": "Código",
+        "code_help": "Letras minúsculas, números, hífen ou sublinhado; não muda depois.",
+        "code_is": "Código: {code}",
+        "preset": "Ponto de partida",
+        "presets": {
+          "leadership_360": "Avaliação de liderança 360",
+          "annual_180": "Avaliação anual 180 (autoavaliação e gestor)",
+          "operational_90": "Avaliação operacional 90 (só o gestor)",
+          "development": "Conversa de desenvolvimento (sem nota)"
+        },
+        "preset_help": {
+          "leadership_360": "Autoavaliação e avaliação do gestor, com contribuições anônimas de pares, liderados diretos e outros avaliadores. Sem nota final.",
+          "annual_180": "Resultados, competências e uma nota final; a pessoa e o gestor respondem.",
+          "operational_90": "Para quem não tem acesso ao Huvela: só o gestor responde.",
+          "development": "Resultados e competências, sem nota final nem cálculo."
+        },
+        "preset_copy": {
+          "results": "Resultados do período",
+          "delivery": "Entrega o que foi combinado, no prazo",
+          "quality": "Cuida da qualidade do próprio trabalho",
+          "highlights": "O que marcou o período?",
+          "competencies": "Competências",
+          "overall": "Conclusão",
+          "points": {
+            "p1": "Raramente",
+            "p2": "Às vezes",
+            "p3": "Com frequência",
+            "p4": "Quase sempre",
+            "p5": "Sempre"
+          }
+        },
+        "rating_scale": "Escala de notas",
+        "version": "Versão em vigor",
+        "version_number": "Versão {number}",
+        "never_published": "Nunca publicado",
+        "unpublished_changes": "Alterações não publicadas",
+        "empty": {
+          "title": "Nenhum modelo ainda",
+          "description": "Crie um modelo a partir de um ponto de partida pronto e publique-o para lançar ciclos."
+        },
+        "problems_title": "Nada impede a publicação | 1 coisa impede a publicação | {count} coisas impedem a publicação",
+        "publish": "Publicar",
+        "publish_confirm_title": "Publicar {name}?",
+        "publish_confirm_description": "O rascunho vira uma nova versão que não muda mais. Ciclos já lançados continuam na versão que usaram.",
+        "published": "Versão {number} publicada",
+        "options": "Opções do rascunho",
+        "development_only": "Este modelo não tem nota final: é uma conversa de desenvolvimento.",
+        "release_mode": "Como os resultados são divulgados",
+        "release_modes": {
+          "manager_within_window": "Pelo gestor, dentro da janela de divulgação",
+          "all_at_once": "Pelo RH, todos de uma vez"
+        },
+        "conclusion_approval": "A conclusão precisa da aprovação do gestor do gestor",
+        "conclusion_approval_help": "Sem esta opção, a avaliação fica pronta assim que o gestor envia a conclusão.",
+        "save": "Salvar rascunho",
+        "saved": "Rascunho salvo",
+        "versions": "Versões publicadas",
+        "preview": {
+          "heading": "Prévia do formulário",
+          "relation": "Formulário de",
+          "nothing": "Esta relação não responde nada neste modelo.",
+          "free_text": "Resposta livre",
+          "not_applicable": "Aceita \"não se aplica\"",
+          "comment_at": "Pede comentário na nota {point} ou abaixo"
+        }
+      },
+      "scales": {
+        "heading": "Escalas de notas",
+        "new": "Nova escala",
+        "new_title": "Publicar escala de notas",
+        "new_intro": "Uma escala publicada não muda. Para mudá-la, publique uma nova versão na mesma família.",
+        "publish": "Publicar escala",
+        "name": "Nome",
+        "family": "Família",
+        "family_help": "Um código que liga as versões da mesma escala (letras minúsculas, números e hífen).",
+        "labels": "Notas, da mais baixa para a mais alta",
+        "labels_help": "Cada nota vale a partir de uma pontuação de 0 a 100; a primeira começa em 0.",
+        "label_name": "Nota {index}",
+        "label_from": "A partir de",
+        "remove_label": "Remover a nota {index}",
+        "add_label": "Adicionar nota",
+        "comparable": "Comparável com a versão anterior",
+        "comparable_help": "Permite comparar resultados desta versão com os da anterior no histórico.",
+        "comparable_short": "comparável com a anterior",
+        "version": "{family}, versão {number}",
+        "from": "a partir de {from}",
+        "empty": {
+          "title": "Nenhuma escala ainda",
+          "description": "Publique uma escala de notas para os modelos com nota final."
+        }
+      },
+      "problems": {
+        "comment_options": "Um comentário não tem escala nem \"não se aplica\".",
+        "comment_point_outside_scale": "O pedido de comentário aponta para uma nota fora da escala.",
+        "computable_without_ratings": "Uma seção calculada precisa de ao menos uma pergunta com nota.",
+        "item_repeated": "Duas perguntas da mesma seção têm o mesmo código.",
+        "manager_relation_required": "O gestor precisa responder o formulário.",
+        "no_rated_section": "Um modelo com nota final precisa de uma seção calculada.",
+        "one_overall": "Só pode haver uma seção de conclusão.",
+        "rating_scale_required": "Escolha a escala de notas.",
+        "rating_scale_unknown": "A escala de notas escolhida não existe.",
+        "rating_scale_without_overall": "Um modelo sem seção de conclusão não usa escala de notas.",
+        "relation_not_in_use": "Uma seção é respondida por quem não participa do modelo.",
+        "relations_repeated": "Uma relação aparece duas vezes.",
+        "anonymous_form_must_match": "Todas as relações anônimas devem responder às mesmas seções.",
+        "nomination_limits": "O mínimo de pares não pode superar o máximo.",
+        "section_repeated": "Duas seções têm o mesmo código.",
+        "section_unanswered": "Uma seção não é respondida por ninguém."
+      },
+      "errors": {
+        "template_incomplete": "O modelo ainda não pode ser publicado; veja o que falta.",
+        "code_invalid": "O código usa letras minúsculas, números, hífen ou sublinhado.",
+        "definition_invalid": "A definição do modelo não é válida.",
+        "family_invalid": "A família usa letras minúsculas, números e hífen.",
+        "label_count": "Uma escala tem de duas a sete notas.",
+        "label_invalid": "Uma das notas não é válida.",
+        "label_repeated": "Duas notas têm o mesmo código.",
+        "first_label_from_zero": "A primeira nota começa em 0.",
+        "cut_offs_ascending": "Cada nota começa acima da anterior.",
+        "nothing_to_publish": "Não há alterações para publicar.",
+        "relation_invalid": "A relação não é válida.",
+        "text_invalid": "Um dos textos não é válido.",
+        "text_required": "Preencha o texto.",
+        "opens_after_due": "A avaliação precisa abrir até a data de prazo das respostas.",
+        "offset_invalid": "Informe um número inteiro de dias entre -730 e 730.",
+        "anchor_unknown": "Escolha um marco da lista.",
+        "anchor_parameters_invalid": "Estas configurações não servem para o marco escolhido.",
+        "min_days_invalid": "Informe um número inteiro de dias entre 0 e 3650.",
+        "preset_unknown": "Nenhum pacote de país das suas pessoas jurídicas oferece este modelo de programa.",
+        "preset_outside_pack": "Este modelo de programa vale só para as pessoas jurídicas cujo pacote de país o oferece.",
+        "preset_manager_only": "Este modelo de programa exige um modelo de avaliação respondido só pelo gestor.",
+        "programme_retired": "Este programa está encerrado e não pode mudar.",
+        "template_not_published": "Publique o modelo de avaliação antes de ativar o programa.",
+        "programme_state_invalid": "Um programa não pode passar deste estado para esse."
+      },
+      "nav": {
+        "programmes": "Programas de avaliação",
+        "programmes_description": "Regras permanentes que incluem cada pessoa numa avaliação a partir de um marco: admissão, aniversário de empresa ou fim de cada período de experiência."
+      },
+      "anchors": {
+        "admission": "Data de admissão",
+        "anniversary": "Aniversário de empresa",
+        "trial_term_end": "Fim de cada período de experiência"
+      },
+      "ports": {
+        "programme_presets": "Modelos de programa de avaliação"
+      },
+      "pack_br": {
+        "presets": {
+          "early_tenure": {
+            "name": "Avaliação de início de vínculo",
+            "description": "Vence dez dias antes do fim de cada período de experiência e é escrita só pelo gestor. Não decide nada: o resultado da experiência é da avaliação do período de experiência."
+          }
+        }
+      },
+      "programme_states": {
+        "draft": "Rascunho",
+        "active": "Ativo",
+        "paused": "Pausado",
+        "retired": "Encerrado"
+      },
+      "programmes": {
+        "name": "Nome",
+        "anchor": "Marco",
+        "template": "Modelo",
+        "reviews": "Avaliações",
+        "actions": "Ações",
+        "new": "Novo programa",
+        "edit": "Editar",
+        "menu": "Ações do programa {name}",
+        "from_preset": "A partir do modelo: {preset}",
+        "after_admission": "Admissão + {months} meses e {days} dias",
+        "reviews_count": "Pendentes: {pending} · Em andamento: {running} · Encerradas: {ended}",
+        "empty": {
+          "title": "Nenhum programa de avaliação ainda",
+          "description": "Um programa inclui cada pessoa numa avaliação quando ela chega a um marco, como seis meses depois da admissão. Crie um a partir de um modelo de avaliação publicado ou de um modelo de programa."
+        },
+        "offsets": {
+          "opens": "Abertura",
+          "answeringDue": "Prazo das respostas",
+          "answeringCutoff": "Fim das respostas",
+          "conclusionDue": "Prazo da conclusão",
+          "releaseFrom": "Divulgação a partir de",
+          "releaseUntil": "Divulgação até",
+          "on_anchor": "Na data do marco",
+          "before": "{count} dia antes do marco | {count} dias antes do marco",
+          "after": "{count} dia depois do marco | {count} dias depois do marco"
+        },
+        "form": {
+          "new_title": "Novo programa de avaliação",
+          "edit_title": "Editar programa de avaliação",
+          "intro": "Cada pessoa que a regra alcança é incluída quando a data do marco é conhecida, no ciclo do mês do marco. Uma alteração vale para as próximas inclusões; as avaliações já incluídas mantêm as datas.",
+          "create": "Criar programa",
+          "save": "Salvar programa",
+          "source": "Começar de",
+          "source_help": "Um programa próprio ou um modelo de um pacote de país.",
+          "custom": "Um programa próprio",
+          "template_help": "Cada avaliação fixa a versão vigente no momento da inclusão.",
+          "template_unpublished": "{name} (ainda não publicado)",
+          "manager_only": "Este modelo de programa exige um modelo de avaliação respondido só pelo gestor.",
+          "choose": "Escolha…",
+          "anchor_help": "Quando a pessoa chega ao marco, uma avaliação é incluída com as datas abaixo.",
+          "months": "Meses depois da admissão",
+          "days": "Dias depois disso",
+          "offsets": "Datas das etapas",
+          "offsets_help": "Dias a partir da data do marco: negativos antes, positivos depois.",
+          "preset_dates": "Datas das etapas a partir do marco: {anchor}",
+          "min_days": "Mínimo de dias desde a admissão",
+          "min_days_help": "Contados na data do marco. 0: sem mínimo."
+        },
+        "move": {
+          "active": "Ativar",
+          "active_title": "Ativar {name}?",
+          "active_description": "Todos que a regra alcança são incluídos agora, e todo dia depois, quando o marco for conhecido.",
+          "resume": "Retomar",
+          "resume_title": "Retomar {name}?",
+          "resume_description": "As inclusões recomeçam hoje e seguem todo dia.",
+          "paused": "Pausar",
+          "paused_title": "Pausar {name}?",
+          "paused_description": "Ninguém mais é incluído até a retomada. As avaliações já incluídas seguem o seu curso.",
+          "retired": "Encerrar",
+          "retired_title": "Encerrar {name}?",
+          "retired_description": "Ninguém mais é incluído, e as avaliações que ainda não abriram são canceladas. Não é possível desfazer."
+        },
+        "moved": {
+          "draft": "Programa {name} em rascunho",
+          "active": "Programa {name} ativo",
+          "paused": "Programa {name} pausado",
+          "retired": "Programa {name} encerrado"
+        }
+      }
+    }
+  }
+}

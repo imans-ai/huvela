@@ -1,0 +1,90 @@
+{
+  "huvela": {
+    "org": {
+      "import_sheets": {
+        "legal_entities": {
+          "label": "Legal entities",
+          "columns": {
+            "country": "Country",
+            "tax_id": "Tax identifier",
+            "tax_id_kind": "Kind of tax identifier",
+            "legal_name": "Legal name",
+            "trade_name": "Trade name",
+            "currency": "Currency",
+            "time_zone": "Time zone"
+          }
+        },
+        "establishments": {
+          "label": "Establishments",
+          "columns": {
+            "legal_entity_country": "Company country",
+            "legal_entity_tax_id": "Company tax identifier",
+            "registration_number": "Registration number",
+            "registration_kind": "Kind of registration",
+            "name": "Name",
+            "head_office": "Head office",
+            "street": "Street",
+            "street_number": "Number",
+            "complement": "Complement",
+            "district": "District",
+            "city": "City",
+            "postal_code": "Postal code",
+            "subdivision": "State or region",
+            "municipality_code": "Municipality code",
+            "time_zone": "Time zone",
+            "opened_on": "Opened on"
+          }
+        },
+        "cost_centres": {
+          "label": "Cost centres",
+          "columns": {
+            "code": "Code",
+            "name": "Name",
+            "parent_code": "Parent code",
+            "legal_entity_country": "Company country",
+            "legal_entity_tax_id": "Company tax identifier",
+            "valid_from": "Valid from",
+            "valid_until": "Valid until"
+          }
+        },
+        "units": {
+          "label": "Units",
+          "columns": {
+            "path": "Path (Company / Area / Team)",
+            "type_code": "Unit type",
+            "default_cost_centre_code": "Default cost centre code",
+            "legal_entity_country": "Company country",
+            "legal_entity_tax_id": "Company tax identifier",
+            "opened_on": "Opened on"
+          }
+        },
+        "jobs": {
+          "label": "Jobs",
+          "columns": {
+            "code": "Code",
+            "title": "Title",
+            "description": "Description",
+            "usable_as_function": "Usable as a function",
+            "legal_entity_country": "Company country",
+            "legal_entity_tax_id": "Company tax identifier",
+            "valid_from": "Valid from"
+          }
+        },
+        "issues": {
+          "legal_entity_incomplete": "Give both the company country and its tax identifier, or neither.",
+          "legal_entity_unknown": "No company with this country and tax identifier exists or is in this import.",
+          "parent_unknown": "The parent does not exist and is not in this file.",
+          "parent_later_in_file": "The parent appears later in the file. List parents before the records under them.",
+          "cost_centre_unknown": "No cost centre has this code, here or in this import.",
+          "path_empty": "Write the unit's path, its names from the top unit separated by \"/\".",
+          "path_segment_too_long": "Each name in the path has at most {max} characters.",
+          "unit_type_unknown": "This unit type is not in the list of unit types.",
+          "country": "Use the two-letter country code (BR, PT).",
+          "currency": "Use the three-letter currency code (BRL, EUR).",
+          "time_zone": "This time zone is not recognised. Use a name such as America/Sao_Paulo.",
+          "address_incomplete": "An address needs at least the street and the city."
+        }
+      }
+    }
+  }
+}

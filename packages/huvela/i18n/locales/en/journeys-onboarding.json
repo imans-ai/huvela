@@ -1,0 +1,265 @@
+{
+  "huvela": {
+    "journeys": {
+      "onboarding": {
+        "nav": {
+          "trial_reviews": "Trial Reviews"
+        },
+        "hidden": "Hidden",
+        "ruler": "Onboarding milestones",
+        "start_date": "First day",
+        "starts_on": "Starts on {date}",
+        "team_title": "Onboarding",
+        "team_description": "Choose the Buddy, prepare the First-day Brief, hold the Check-ins and recommend a trial outcome.",
+        "not_found_title": "Onboarding not found",
+        "not_found_description": "This Journey is not an onboarding you take part in, or it is not open yet.",
+        "as": {
+          "subject": "Your onboarding",
+          "manager": "As the manager",
+          "buddy": "As the Buddy",
+          "hr": "As HR"
+        },
+        "mine": {
+          "own": "My onboarding",
+          "buddy_description": "You are this newcomer's Buddy."
+        },
+        "brief": {
+          "title": "First-day Brief",
+          "form_title": "First-day Brief",
+          "form_intro": "What the newcomer needs to arrive well. A draft may have gaps; to release it, give the arrival time and a place or a link.",
+          "save": "Save the brief",
+          "arrival_time": "Arrival time",
+          "arrival_in_zone": "{time} ({zone})",
+          "time_zone": "Time zone",
+          "time_zone_help": "An IANA time zone, such as America/Sao_Paulo.",
+          "place": "Place",
+          "place_help": "The address or the room. Leave it empty for a remote first day with a link.",
+          "link": "Link",
+          "contact": "Whom to ask for",
+          "contact_note": "How to find them",
+          "what_to_bring": "What to bring",
+          "agenda": "Agenda",
+          "support": "Support channels",
+          "released_on": "Released to the newcomer on {date}.",
+          "draft_help": "A draft: the newcomer sees it once it is released.",
+          "not_ready": "Your First-day Brief is not ready yet. You will be told when it is.",
+          "none": "No First-day Brief yet.",
+          "empty": "Nothing filled in yet.",
+          "edit": "Edit the brief",
+          "fill": "Fill in the brief",
+          "release": "Release to the newcomer"
+        },
+        "buddy": {
+          "title": "Buddy",
+          "description": "A colleague who welcomes the newcomer. They see the journey card, the brief and their own Tasks, never the Check-ins.",
+          "none": "No Buddy chosen yet.",
+          "choose": "Choose a Buddy",
+          "change": "Change the Buddy",
+          "form_title": "Choose a Buddy",
+          "form_intro": "The Buddy keeps the role until the Journey ends. Choosing someone else replaces them.",
+          "person": "Colleague",
+          "submit": "Choose"
+        },
+        "check_ins": {
+          "title": "Check-ins",
+          "description": "Conversations at milestones after the first day, with notes from both sides. There is no score.",
+          "empty": "No Check-ins on this onboarding.",
+          "milestone": "{days}-day Check-in",
+          "required": "Required",
+          "optional": "Optional",
+          "due": "Due on {date}",
+          "overdue": "Overdue",
+          "held_on_date": "Held on {date}",
+          "skipped_because": "Did not happen: {reason}",
+          "notes_hidden": "Notes are hidden: your access does not include performance data.",
+          "manager_notes": "Manager's notes",
+          "newcomer_notes": "Newcomer's notes",
+          "skip_note": "Note",
+          "follow_up_on": "follow up on {date}",
+          "hold": "Hold the Check-in",
+          "skip": "Did not happen",
+          "write_own": "Write my notes",
+          "edit_own": "Edit my notes",
+          "hold_title": "{days}-day Check-in",
+          "own_title": "My notes for the {days}-day Check-in",
+          "save_own": "Save my notes",
+          "hold_intro": "Record that the conversation took place, your notes and any attention points to follow up. The newcomer reads your notes.",
+          "own_intro": "What you want to say about these first days. Your manager reads your notes.",
+          "no_health": "Do not record health information here.",
+          "held_on": "Held on",
+          "held_on_help": "Leave it empty for today.",
+          "points": "Attention points",
+          "points_help": "Something to follow up, with a topic and, if useful, a day to look at it again.",
+          "topic": "Topic",
+          "point_note": "What to follow up",
+          "follow_up": "Follow up on",
+          "add_point": "Add an attention point",
+          "remove_point": "Remove this point",
+          "skip_title": "{days}-day Check-in did not happen",
+          "skip_intro": "Say why. The item is then done; the reason stays on the record.",
+          "skip_reason": "Reason"
+        },
+        "check_in_states": {
+          "scheduled": "Scheduled",
+          "held": "Held",
+          "skipped": "Did not happen"
+        },
+        "skip_reasons": {
+          "absent": "The newcomer was away",
+          "rescheduled_outside": "Held outside Huvela",
+          "not_needed": "Not needed",
+          "left": "The newcomer left"
+        },
+        "attention_topics": {
+          "tools_and_access": "Tools and access",
+          "workload": "Workload",
+          "team_integration": "Fitting in with the team",
+          "role_clarity": "Clarity about the role",
+          "training": "Training",
+          "schedule": "Working hours and shifts"
+        },
+        "catalogs": {
+          "attention_topic": "Attention point topics"
+        },
+        "trial": {
+          "title": "Trial Review",
+          "description": "Opened before each trial term ends. The manager recommends, HR decides; silence decides nothing.",
+          "none": "No Trial Review: the contract terms carry no trial end.",
+          "term": "Trial term {sequence}, ends on {date}",
+          "term_end": "End of trial term {sequence}",
+          "decide_by": "Decision due by {date}",
+          "decided": "Decided: {outcome}",
+          "lapsed": "The term ended without a decision. HR records what happened.",
+          "escalated": "HR alerted",
+          "recommended": "Recommendation: {outcome}",
+          "recommended_extend": "Recommendation: extend the trial to {date}",
+          "recommend": "Recommend",
+          "change": "Change the recommendation",
+          "recommend_title": "Recommend a trial outcome",
+          "cite_performance": "Cite the released early-tenure review as evidence",
+          "performance_contested": "The early-tenure result is under contest and cannot be cited.",
+          "recommend_intro": "The trial term ends on {date}. HR decides on your recommendation.",
+          "outcome": "Outcome",
+          "extend_to": "New end of the trial",
+          "extend_to_help": "The Country Pack checks the limit (in Brazil, 90 days in all and one extension).",
+          "note": "Reasons",
+          "filter": "Show",
+          "filters": {
+            "pending": "Waiting for a decision",
+            "decided": "Decided",
+            "lapsed": "Lapsed"
+          },
+          "empty_title": "No Trial Reviews here",
+          "empty_description": "A Trial Review opens ten days before a trial term ends.",
+          "page_title": "Trial Reviews",
+          "page_description": "Reviews opened before each trial term ends, the soonest first. Decide them in the Approval Case from the Inbox."
+        },
+        "trial_outcomes": {
+          "extend": "Extend the trial",
+          "keep": "Keep after the trial",
+          "end": "End at the term"
+        },
+        "trial_outcome_help": {
+          "extend": "A contract change to a later end of the same trial.",
+          "keep": "A contract change to an indefinite term from the day after the term ends.",
+          "end": "An Offboarding Case for the end of the term."
+        },
+        "trial_states": {
+          "open": "Waiting for a recommendation",
+          "recommended": "Waiting for HR",
+          "decided": "Decided",
+          "lapsed": "Lapsed"
+        },
+        "request_types": {
+          "trial_decision": "Trial Review decision"
+        },
+        "stages": {
+          "hr": "HR"
+        },
+        "notifications": {
+          "brief_released": {
+            "label": "First-day Brief released",
+            "description": "When your First-day Brief is ready.",
+            "title": "Your First-day Brief is ready",
+            "body": "See when and where to arrive on {startOn}."
+          },
+          "trial_review_due": {
+            "label": "Trial Review due",
+            "description": "When a report's Trial Review opens.",
+            "title": "A Trial Review is waiting for your recommendation",
+            "body": "The trial term ends on {termEndOn}."
+          },
+          "trial_review_escalated": {
+            "label": "Trial Review without a decision",
+            "description": "When nothing was decided three days before a trial term ends.",
+            "title": "A Trial Review has no decision yet",
+            "body": "The trial term ends on {termEndOn}. Nothing is decided without HR."
+          }
+        },
+        "privacy": {
+          "briefs": "First-day Briefs of onboardings",
+          "check_ins": "Onboarding Check-ins and their attention points",
+          "trial_reviews": "Trial Reviews before the end of a trial term"
+        },
+        "template": {
+          "phases": {
+            "before_start": "Before the start",
+            "first_week": "First week",
+            "first_months": "First months"
+          },
+          "items": {
+            "verify_start": "Check the start details",
+            "choose_buddy": "Choose a Buddy",
+            "first_day_brief": "Fill in the First-day Brief",
+            "equipment": "Provide the equipment",
+            "work_access": "Provide the work access",
+            "welcome_conversation": "Welcome conversation",
+            "accept_policies": "Accept the company policies",
+            "complete_profile": "Complete my profile",
+            "check_in_7": "7-day Check-in",
+            "check_in_30": "30-day Check-in",
+            "check_in_60": "60-day Check-in",
+            "check_in_90": "90-day Check-in"
+          }
+        },
+        "errors": {
+          "attention_by_manager": "Only the manager raises attention points.",
+          "attention_follow_up": "The follow-up day cannot be in the past.",
+          "attention_note": "Write what to follow up (at most 1,000 characters).",
+          "attention_too_many": "At most 20 attention points.",
+          "attention_topic": "Choose a topic from the list.",
+          "brief_contact_unknown": "This person is not known.",
+          "brief_empty": "Fill in the brief before releasing it.",
+          "brief_released": "The brief was already released.",
+          "brief_time_zone": "Not a known time zone.",
+          "brief_link": "A link starts with https://.",
+          "brief_place_required": "Give a place or a link before releasing the brief.",
+          "brief_time": "Write the time as HH:MM.",
+          "brief_time_required": "Give the arrival time before releasing the brief.",
+          "brief_too_long": "This field is too long.",
+          "buddy_is_manager": "The manager cannot be the Buddy.",
+          "buddy_unknown": "This person is not known.",
+          "check_in_not_yours": "Only the newcomer, the manager and HR write on a Check-in.",
+          "check_in_held": "This Check-in was already held.",
+          "check_in_skipped": "This Check-in was recorded as not having happened.",
+          "extend_to_after_end": "The new end must be after the current end of the trial.",
+          "extend_to_required": "Give the new end of the trial.",
+          "extend_to_not_allowed": "Only an extension has a new end.",
+          "review_closed": "This Trial Review was already decided.",
+          "review_lapsed": "The trial term has ended; the review lapsed.",
+          "held_on": "The day held must be between the first day and today.",
+          "journey_not_open": "This onboarding is not open.",
+          "milestone": "A Check-in milestone is a whole number of days from 1 to 365.",
+          "notes_too_long": "The notes are too long.",
+          "note_too_long": "The note is too long.",
+          "not_the_manager": "Only the manager or HR does this.",
+          "skip_by_manager": "Only the manager or HR records that a Check-in did not happen.",
+          "skip_reason": "Choose a reason.",
+          "trial_movements_unavailable": "The contract change cannot be drafted in this installation.",
+          "trial_not_coverable": "Nobody can decide this Trial Review: check the approval route.",
+          "trial_outcome": "Choose an outcome."
+        }
+      }
+    }
+  }
+}

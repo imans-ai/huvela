@@ -1,0 +1,92 @@
+{
+  "huvela": {
+    "insights": {
+      "permissions": {
+        "view": "Ver os painéis de indicadores, o catálogo e os números oficiais",
+        "explore": "Explorar métricas e guardar visões salvas",
+        "views_share": "Compartilhar visões salvas e murais de visões",
+        "workforce_view": "Ver a ponte do quadro e as projeções",
+        "export": "Exportar e congelar resultados de indicadores",
+        "alerts_manage": "Gerir regras de alerta",
+        "plans_manage": "Gerir os planos de ação de indicadores",
+        "aggregate_guarded": "Ver dimensões resguardadas em agregados",
+        "aggregate_absence_health": "Ver categorias de saúde das ausências em agregados",
+        "diversity_view": "Ver as divulgações de composição",
+        "audit": "Ler o registro de consultas de indicadores",
+        "configure": "Configurar os indicadores"
+      },
+      "queryLog": {
+        "empty": "Ainda não há consultas registradas",
+        "operation": "Operação",
+        "period": "Data do evento (UTC)",
+        "occurred": "Registrado em",
+        "actor": "Agente",
+        "user": "Usuário",
+        "machine": "Serviço",
+        "scheduler": "Tarefa agendada",
+        "actor_id": "Identificador do autor",
+        "metric_code": "Código do indicador",
+        "behalf": "Em nome de",
+        "metric": "Métrica",
+        "version": "Versão da métrica",
+        "tier": "Nível de acesso",
+        "open": "Aberto",
+        "sensitive": "Sensível",
+        "scope": "Escopo",
+        "organization": "Organização",
+        "legal_entity": "Entidade legal",
+        "establishment": "Estabelecimento",
+        "unit": "Unidade",
+        "reference": "Data de referência",
+        "dimensions": "Dimensões",
+        "filters": "Filtros",
+        "returned": "Células retornadas",
+        "suppressed": "Células suprimidas",
+        "kinds": {
+          "evaluate": "Avaliação",
+          "export": "Exportação",
+          "release_read": "Leitura de publicação",
+          "refusal": "Recusa"
+        }
+      },
+      "nav": {
+        "team_insights": "Indicadores da minha equipe",
+        "team_insights_description": "Números só da minha equipe atual.",
+        "landing": "Indicadores",
+        "landing_description": "Os painéis que posso abrir, os alertas disparados e as entregas recentes.",
+        "explore": "Explorar",
+        "explore_description": "Fazer novas perguntas ao catálogo de métricas.",
+        "views": "Visões salvas",
+        "views_description": "Minhas visões salvas e as compartilhadas, murais de visões e suas entregas.",
+        "catalogue": "Catálogo de métricas",
+        "catalogue_description": "Cada métrica com sua fórmula, versões, responsável e fontes.",
+        "workforce": "Plano do quadro",
+        "workforce_description": "A ponte do quadro, do orçamento ao realizado, e as projeções.",
+        "diversity": "Diversidade",
+        "diversity_description": "Divulgações de composição ao fim de cada trimestre, acima do tamanho mínimo de grupo.",
+        "figures": "Números oficiais",
+        "figures_description": "Números legais com sua situação e os registros congelados.",
+        "alerts": "Regras de alerta",
+        "alerts_description": "Regras sobre uma métrica, seus modelos e o histórico de disparos.",
+        "action_plans": "Planos de ação",
+        "action_plans_description": "Os planos de ação de todas as áreas e os abertos a partir de uma constatação.",
+        "settings": "Indicadores",
+        "settings_description": "Tamanho mínimo de grupo, blocos ocultos, escopos padrão e estatísticas do quadro.",
+        "query_log": "Registro de consultas de indicadores",
+        "query_log_description": "Cada cálculo, exportação, leitura de divulgação e recusa do motor."
+      },
+      "breadcrumbs": {
+        "board": "Painel",
+        "view": "Visão salva",
+        "metric": "Métrica",
+        "result": "Resultado guardado",
+        "alert": "Regra de alerta",
+        "action_plan": "Plano de ação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Os indicadores aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Education levels (ISCED 2011)"
+          },
+          "education_level": {
+            "isced_0": "Early childhood education",
+            "isced_1": "Primary education",
+            "isced_2": "Lower secondary education",
+            "isced_3": "Upper secondary education",
+            "isced_4": "Post-secondary non-tertiary education",
+            "isced_5": "Short-cycle tertiary education",
+            "isced_6": "Bachelor's or equivalent level",
+            "isced_7": "Master's or equivalent level",
+            "isced_8": "Doctoral or equivalent level"
+          }
+        }
+      }
+    }
+  }
+}

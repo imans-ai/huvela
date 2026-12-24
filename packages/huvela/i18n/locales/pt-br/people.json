@@ -1,0 +1,67 @@
+{
+  "huvela": {
+    "people": {
+      "permissions": {
+        "directory_view": "Ver o diretório e o organograma",
+        "movements_request": "Solicitar movimentações para a própria equipe",
+        "people_view": "Ver fichas de pessoas",
+        "people_manage": "Gerenciar fichas de pessoas",
+        "people_export": "Exportar dados de pessoas",
+        "movements_manage": "Gerenciar movimentações",
+        "protected_read": "Ler registros protegidos (declarações para fins legais, elegibilidade à cota)",
+        "protected_manage": "Registrar registros protegidos (declarações para fins legais, elegibilidade à cota)",
+        "people_configure": "Configurar a área de pessoas",
+        "people_merge": "Unificar pessoas duplicadas",
+        "registration_number_correct": "Corrigir uma matrícula",
+        "visibility_restrict": "Restringir a visibilidade de uma pessoa",
+        "classification_review_manage": "Gerenciar revisões da natureza do vínculo",
+        "people_retained_read": "Ler registros retidos de ex-colaboradores"
+      },
+      "nav": {
+        "directory": "Diretório",
+        "my_record": "Minha ficha",
+        "my_record_description": "Seus dados pessoais, vínculos, histórico, dependentes e documentos.",
+        "my_privacy": "Minha privacidade",
+        "my_privacy_description": "O que os colegas veem sobre você no diretório.",
+        "my_requests": "Minhas solicitações",
+        "my_requests_description": "As mudanças que você pediu para a sua equipe e em que pé estão.",
+        "people": "Pessoas",
+        "movements": "Movimentações",
+        "batches": "Lotes",
+        "reorganizations": "Reorganizações",
+        "change_requests": "Solicitações de alteração",
+        "external_parties": "Entidades externas",
+        "settings": "Configurações de pessoas",
+        "settings_description": "Políticas, matrículas, diretório e padrões de reporte."
+      },
+      "breadcrumbs": {
+        "person": "Pessoa",
+        "new_person": "Nova pessoa",
+        "movement": "Movimentação",
+        "report": "Membro da equipe",
+        "colleague": "Colega",
+        "org_chart": "Organograma"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está em construção. As informações aparecem aqui assim que ela estiver pronta."
+      },
+      "contributions": {
+        "team_summary": {
+          "title": "Resumo da equipe",
+          "description": "O que está pendente em outras áreas para as pessoas que você gerencia hoje. Somente contagens."
+        },
+        "merge_fields": {
+          "registration_number": "Vínculo: matrícula",
+          "kind": "Vínculo: tipo de vínculo",
+          "start_date": "Vínculo: data de início",
+          "end_date": "Vínculo: data de término",
+          "job_title": "Vínculo: cargo",
+          "unit": "Vínculo: unidade",
+          "establishment": "Vínculo: estabelecimento",
+          "weekly_hours": "Vínculo: horas semanais"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": {
+        "one_on_ones": "Series de 1:1, reuniones, agenda, notas compartidas, acciones acordadas y notas de traspaso entre dos personas.",
+        "author_notes": "Notas personales: las notas de un participante sobre un 1:1, legibles en el producto solo por quien las escribió."
+      },
+      "errors": {
+        "meetings": {
+          "text_too_long": "Este texto supera los {max} caracteres.",
+          "text_required": "Escribe algo primero.",
+          "participants_only": "Solo las dos personas de esta serie de 1:1 pueden hacerlo.",
+          "series_ended": "Esta serie de 1:1 terminó.",
+          "series_not_active": "Esta serie de 1:1 aún no empezó.",
+          "no_person": "Tu usuario no está vinculado a una persona, así que no puedes participar en 1:1.",
+          "relationship_not_in_force": "Esta persona no tiene una relación laboral vigente hoy.",
+          "series_with_oneself": "Un 1:1 necesita dos personas distintas.",
+          "not_line_manager": "Solo el responsable directo actual inicia esta serie.",
+          "not_second_level": "Solo el responsable de segundo nivel propone una serie skip-level.",
+          "series_exists": "Ya existe una serie de 1:1 de este tipo entre ustedes.",
+          "counterpart_accepts": "Acepta la propuesta la otra persona, no quien la hizo.",
+          "handover_written": "La nota de traspaso ya se escribió.",
+          "report_shares": "Solo la persona a cargo comparte el historial de esta serie.",
+          "share_target": "Elige tu serie actual con el nuevo responsable.",
+          "already_shared": "Este historial ya se compartió.",
+          "unknown_cadence": "Elige una frecuencia.",
+          "unknown_kind": "Elige un tipo de 1:1.",
+          "date_required": "Elige una fecha.",
+          "invalid_time": "Esta hora no es válida.",
+          "invalid_zone": "Esta zona horaria no es conocida.",
+          "zone_required": "Una hora necesita su zona horaria.",
+          "meeting_closed": "Esta reunión se saltó o se canceló.",
+          "unknown_reference": "Esta referencia no puede ir en la agenda.",
+          "agenda_item_not_yours": "Solo quien añadió este punto puede cambiarlo o quitarlo.",
+          "unknown_state": "Este estado no es conocido.",
+          "state_change": "Esta reunión no puede pasar a ese estado.",
+          "owner_not_participant": "Una acción pertenece a una de las dos personas del 1:1.",
+          "meeting_of_another_series": "Esta reunión es de otra serie."
+        }
+      },
+      "meetings": {
+        "kinds": {
+          "manager_report": "Responsable y persona a cargo",
+          "skip_level": "Skip-level (segundo nivel)",
+          "peer": "Pares",
+          "mentor": "Mentoría"
+        },
+        "cadences": {
+          "weekly": "Semanal",
+          "biweekly": "Quincenal",
+          "monthly": "Mensual",
+          "none": "Sin frecuencia fija"
+        },
+        "series_states": {
+          "proposed": "Propuesta",
+          "active": "Activa",
+          "ended": "Terminada"
+        },
+        "meeting_states": {
+          "planned": "Planificada",
+          "held": "Realizada",
+          "skipped": "Saltada",
+          "cancelled": "Cancelada"
+        },
+        "action_states": {
+          "open": "Abierta",
+          "done": "Hecha",
+          "cancelled": "Cancelada"
+        },
+        "end_reasons": {
+          "reporting_line_changed": "cambió la línea de reporte",
+          "ended_by_participant": "terminada por un participante",
+          "declined": "la propuesta fue rechazada",
+          "mentoring_closed": "la mentoría terminó"
+        },
+        "reference_kinds": {
+          "goal": "meta",
+          "feedback": "feedback",
+          "review": "evaluación",
+          "development_action": "acción de desarrollo"
+        },
+        "health": {
+          "states": {
+            "healthy": "Al día",
+            "stale": "Ningún 1:1 realizado en 60 días",
+            "not_started": "Sin iniciar"
+          },
+          "last_held": "último realizado el {date}",
+          "never_held": "ninguno realizado aún"
+        },
+        "list": {
+          "heading": "1:1",
+          "propose": "Proponer un 1:1",
+          "empty_title": "Aún no hay 1:1",
+          "empty_description": "Tu responsable inicia una serie de 1:1 contigo, o puedes proponer una a un colega.",
+          "awaiting_you": "esperando tu respuesta",
+          "awaiting_them": "esperando que la otra persona acepte",
+          "next": "próximo el {date}",
+          "none_planned": "ninguna reunión planificada",
+          "open_items": "{count} acción abierta | {count} acciones abiertas",
+          "ended": "{count} serie terminada | {count} series terminadas"
+        },
+        "proposal": {
+          "accept": "Aceptar",
+          "decline": "Rechazar",
+          "accepted": "La serie de 1:1 empezó.",
+          "decline_title": "¿Rechazar este 1:1?",
+          "decline_description": "La propuesta aparecerá como rechazada para {name}."
+        },
+        "start": {
+          "title": "Proponer un 1:1",
+          "title_with": "Iniciar serie de 1:1: {name}",
+          "submit": "Iniciar",
+          "propose": "Proponer",
+          "intro_manager": "La serie empieza en el acto. Solo ustedes dos leen la agenda y las notas compartidas; tu responsable y RR. HH. ven solo fechas y frecuencia.",
+          "intro_proposed": "La otra persona acepta o rechaza. Solo ustedes dos leen la agenda y las notas compartidas.",
+          "kind": "Tipo",
+          "kind_help": {
+            "manager_report": "Con una persona a tu cargo.",
+            "peer": "Con un colega.",
+            "mentor": "Eres mentor de la otra persona.",
+            "skip_level": "Con alguien a cargo de una persona de tu equipo."
+          },
+          "person": "Persona",
+          "cadence": "Frecuencia",
+          "cadence_help": "Cuando una reunión se marca como realizada, la siguiente se planifica con esta frecuencia."
+        },
+        "team": {
+          "heading": "1:1 con mi equipo",
+          "empty_title": "Nadie a cargo hoy",
+          "empty_description": "Cuando alguien esté a tu cargo, puedes iniciar una serie de 1:1 aquí.",
+          "unnamed": "Persona sin nombre",
+          "no_series": "Aún no hay serie de 1:1",
+          "start": "Iniciar 1:1",
+          "further_heading": "Más abajo en la línea",
+          "further_help": "Solo fechas y frecuencia: lo que se habla en un 1:1 queda entre sus dos personas.",
+          "pair": "{manager} y {report}"
+        },
+        "meeting": {
+          "label": "Reunión: {date}",
+          "recorded_by_manager": "registrada por el responsable, sin acceso para {name}",
+          "mark_held": "Marcar como realizada",
+          "mark_skipped": "Saltada",
+          "cancel": "Cancelar reunión",
+          "replan": "Planificar de nuevo",
+          "calendar": "Añadir al calendario",
+          "calendar_failed": "No se pudo generar el archivo de calendario.",
+          "observer": "Ves las fechas y la frecuencia de este 1:1, nunca lo que se dijo.",
+          "agenda": "Agenda",
+          "agenda_empty": "Aún no hay nada en la agenda. Cualquiera de ustedes puede añadir un punto.",
+          "tick": "Tratado: {item}",
+          "added_by": "añadido por {name}",
+          "reference_hidden": "{kind}: sin acceso para ti",
+          "remove_item": "Quitar punto: {item}",
+          "new_item": "Nuevo punto de la agenda",
+          "add_item": "Añadir",
+          "goals": "Metas: {name}",
+          "unmeasured": "sin medición",
+          "shared_notes": "Notas compartidas",
+          "shared_notes_help": "Ustedes dos leen y escriben estas notas; nadie más. No registres salud, religión, actividad sindical ni otros asuntos sensibles.",
+          "save_notes": "Guardar notas",
+          "notes_saved": "Notas compartidas guardadas.",
+          "author_note": "Mi nota personal",
+          "author_note_notice": "Solo tú abres esta nota en Huvela. Es un dato personal de las personas que menciona y puede revelarse en una solicitud de datos o en un proceso judicial. Mantenla objetiva.",
+          "save_author_note": "Guardar mi nota",
+          "author_note_saved": "Tu nota personal se guardó.",
+          "author_note_until": "Sigues leyendo tu nota durante 30 días tras el fin de la serie.",
+          "moved": {
+            "planned": "La reunión se planificó de nuevo.",
+            "held": "Marcada como realizada. La siguiente sigue la frecuencia.",
+            "skipped": "Marcada como saltada.",
+            "cancelled": "La reunión se canceló."
+          }
+        },
+        "actions": {
+          "heading": "Acciones acordadas",
+          "none_open": "Ninguna acción abierta.",
+          "close": "Hecha: {item}",
+          "due": "vence el {date}",
+          "carried": "traída de la serie anterior",
+          "new": "Nueva acción",
+          "owner": "Responsable",
+          "due_on": "Fecha límite",
+          "add": "Añadir acción",
+          "all": "{count} acción | Las {count} acciones"
+        },
+        "plan": {
+          "open": "Planificar reunión",
+          "title": "Planificar reunión",
+          "submit": "Planificar",
+          "intro": "Marcar una reunión como realizada planifica la siguiente según la frecuencia; planifica aquí la primera o una adicional.",
+          "date": "Fecha",
+          "time": "Hora",
+          "time_help": "Opcional, en tu zona horaria ({zone})."
+        },
+        "series": {
+          "with": "1:1 con {name}",
+          "end_title": "¿Terminar esta serie de 1:1?",
+          "end_description": "No se planificarán más reuniones. Ambos conservan el historial.",
+          "end": "Terminar serie",
+          "ended_on": "terminada el {date}: {reason}",
+          "no_account": "{name} no tiene acceso a Huvela: lo que registras aquí esa persona no lo ve.",
+          "observer": "Ves solo las fechas y la frecuencia de este 1:1. Lo que se habla queda entre sus dos personas.",
+          "former": "Cambió la línea de reporte: ya no lees esta serie, salvo tus notas personales durante 30 días y la nota de traspaso que puedes escribir.",
+          "meetings": "Reuniones",
+          "no_meetings": "Aún no hay reuniones planificadas."
+        },
+        "handover": {
+          "heading": "Nota de traspaso: {name}",
+          "write": "Nota de traspaso",
+          "help": "Una nota para el nuevo responsable. La persona a cargo siempre la ve. No registres salud, religión, actividad sindical ni otros asuntos sensibles.",
+          "submit": "Escribir la nota de traspaso",
+          "written": "La nota de traspaso se escribió."
+        },
+        "share": {
+          "heading": "Compartir este historial",
+          "help": "Tu nuevo responsable no ve estas reuniones salvo que las compartas. Tus notas personales nunca se comparten.",
+          "shared": "Compartiste la agenda y las notas compartidas de esta serie con tu nuevo responsable.",
+          "with": "Compartir: {name}",
+          "confirm_title": "¿Compartir este historial? ({name})",
+          "confirm_description": "Esa persona leerá la agenda y las notas compartidas de estas reuniones. No se puede deshacer.",
+          "action": "Compartir",
+          "done": "Historial compartido ({name}).",
+          "history_heading": "Reuniones anteriores, compartidas por la persona a cargo"
+        }
+      }
+    }
+  }
+}

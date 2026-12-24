@@ -1,0 +1,423 @@
+{
+  "huvela": {
+    "competencies": {
+      "permissions": {
+        "view": "Ver o catálogo de competências",
+        "manage": "Gerenciar o catálogo de competências",
+        "assess": "Avaliar competências diretamente"
+      },
+      "nav": {
+        "competencies": "Competências",
+        "library": "Catálogo",
+        "library_description": "Competências, comportamentos e versões.",
+        "profiles": "Níveis esperados",
+        "profiles_description": "O nível que cada cargo, família, nível ou liderança espera.",
+        "scales": "Escalas de proficiência",
+        "scales_description": "Os níveis e suas âncoras comportamentais.",
+        "my_competencies": "Minhas competências",
+        "my_competencies_description": "O que seu cargo espera, o que foi avaliado e o que você declarou.",
+        "team_competencies": "Competências da equipe",
+        "team_competencies_description": "Seus liderados diante dos conhecimentos e habilidades dos cargos deles."
+      },
+      "breadcrumbs": {
+        "competency": "Competência"
+      },
+      "tab": {
+        "label": "Competências",
+        "empty": {
+          "title": "Nenhuma competência esperada ainda",
+          "description": "As competências aparecem aqui quando o cargo ou o papel desta pessoa as espera, e os níveis avaliados depois que o resultado de uma avaliação é liberado ou de uma avaliação direta."
+        }
+      },
+      "groups": {
+        "kind": "Grupos de competências",
+        "values": "Valores",
+        "behavioural": "Comportamentais",
+        "technical": "Técnicas",
+        "leadership": "Liderança"
+      },
+      "kinds": {
+        "none": "Sem tipo",
+        "knowledge": "Conhecimento",
+        "knowledge_help": "O que a pessoa sabe.",
+        "skill": "Habilidade",
+        "skill_help": "O que a pessoa sabe fazer.",
+        "attitude": "Atitude",
+        "attitude_help": "Como a pessoa escolhe agir."
+      },
+      "states": {
+        "retired": "Desativada"
+      },
+      "scopes": {
+        "organization": "Toda a organização",
+        "organization_help": "Esperada de todas as pessoas.",
+        "leadership": "Liderança",
+        "leadership_help": "Esperada de quem lidera outras pessoas na data.",
+        "job_family": "Família de cargos",
+        "job_family_help": "Esperada de todos os cargos da família.",
+        "job_level": "Nível de cargo",
+        "job_level_help": "Esperada de todos os cargos do nível.",
+        "family_level": "Família e nível",
+        "family_level_help": "Esperada dos cargos de uma família em um nível.",
+        "job": "Cargo",
+        "job_help": "Esperada de um cargo; prevalece sobre os demais escopos."
+      },
+      "levels": {
+        "numbered": "{level}. {name}"
+      },
+      "picker": {
+        "placeholder": "Escolha uma competência"
+      },
+      "library": {
+        "search": "Buscar por nome ou código",
+        "show_retired": "Mostrar desativadas",
+        "new": "Nova competência",
+        "caption": "Catálogo de competências",
+        "code": "Código: {code}",
+        "scale_value": "{family}, versão {number}",
+        "version_value": "Versão {number}",
+        "columns": {
+          "name": "Competência",
+          "group": "Grupo",
+          "kind": "Tipo",
+          "scale": "Escala",
+          "version": "Versão"
+        },
+        "empty": {
+          "title": "Nenhuma competência ainda",
+          "description": "As competências que a sua organização descrever aparecerão aqui.",
+          "description_manage": "Descreva a primeira competência: seus comportamentos e a escala em que é avaliada.",
+          "description_no_scale": "Uma competência é avaliada em uma escala de proficiência. Publique uma escala primeiro.",
+          "action": "Criar uma competência",
+          "action_scale": "Ir para as escalas"
+        },
+        "no_company_value": "Sem valor da empresa"
+      },
+      "detail": {
+        "not_found": "Esta competência não existe",
+        "edit": "Escrever nova versão",
+        "retire": "Desativar",
+        "retire_title": "Desativar {name}?",
+        "retire_description": "Ela deixará de ser oferecida em perfis e avaliações. Suas versões e os níveis já avaliados são mantidos.",
+        "version": "Versão exibida",
+        "version_item": "Versão {number}, publicada em {date}",
+        "old_version": "Você está lendo a versão {number}, uma redação anterior. As avaliações encerradas que a usaram a mantêm.",
+        "behaviours": "Comportamentos",
+        "no_behaviours": "Nenhum comportamento descrito.",
+        "levels": "Níveis ({name}, versão {number})",
+        "own_anchor": "Âncora escrita para esta competência",
+        "company_value": "Valor da empresa: {value}"
+      },
+      "form": {
+        "create_title": "Nova competência",
+        "edit_title": "Nova versão: {name}",
+        "create_intro": "Os textos são salvos no idioma que você está usando. Cada alteração posterior gera uma nova versão.",
+        "edit_intro": "Salvar grava uma nova versão. As avaliações que já usaram a atual mantêm a redação dela.",
+        "create": "Criar",
+        "save": "Salvar versão"
+      },
+      "fields": {
+        "name": "Nome",
+        "code": "Código",
+        "code_help": "Letras, números, ponto, hífen e sublinhado; único no catálogo.",
+        "description": "Descrição",
+        "optional": "Opcional",
+        "group": "Grupo",
+        "kind": "Tipo (CHA)",
+        "kind_help": "Conhecimento, habilidade ou atitude; deixe sem tipo para valores.",
+        "scale": "Escala",
+        "scale_help": "Os níveis em que esta competência é avaliada.",
+        "behaviours": "Comportamentos",
+        "behaviours_help": "O que faz quem demonstra a competência, em palavras observáveis. Eles orientam a avaliação.",
+        "behaviour": "Comportamento {number}",
+        "add_behaviour": "Adicionar comportamento",
+        "remove_behaviour": "Remover comportamento {number}",
+        "anchors": "Âncoras desta competência",
+        "anchors_help": "Opcional: como cada nível se manifesta nesta competência, no lugar da descrição geral da escala.",
+        "company_value": "Valor da empresa",
+        "company_value_help": "O valor da organização que esta competência descreve. Só valores ativos podem ser escolhidos.",
+        "company_value_none": "Nenhum valor da empresa",
+        "company_value_missing": "Esta competência de valores não cita nenhum valor da empresa. Escolha o valor que ela descreve."
+      },
+      "scales": {
+        "new": "Nova escala",
+        "next_version": "Publicar próxima versão",
+        "family_line": "Código da família: {family}",
+        "version_line": "Versão {number}, publicada em {date}",
+        "version_label": "{name}, versão {number}",
+        "latest": "Mais recente",
+        "comparable_badge": "Comparável com a versão anterior",
+        "not_comparable_badge": "Não comparável com a versão anterior",
+        "empty": {
+          "title": "Nenhuma escala ainda",
+          "description": "As escalas de proficiência usadas para avaliar as competências aparecerão aqui.",
+          "description_manage": "Publique a primeira escala: de dois a sete níveis, cada um com nome e descrição do que significa."
+        },
+        "form": {
+          "create_title": "Nova escala",
+          "next_title": "Próxima versão de {family}",
+          "intro": "Uma versão publicada nunca muda. As competências mantêm a versão com que foram escritas até a próxima versão delas.",
+          "publish": "Publicar"
+        },
+        "fields": {
+          "name": "Nome",
+          "family": "Código da família",
+          "family_help": "Letras minúsculas, números e hífens; as versões de uma escala o compartilham.",
+          "comparable": "Comparável com a versão anterior",
+          "comparable_help": "Ative quando os níveis significam o mesmo que antes (só mudou a redação). Assim a evolução junta níveis avaliados nas duas versões.",
+          "level": "Nível {level}",
+          "level_name": "Nome",
+          "level_anchor": "Como se manifesta",
+          "level_anchor_help": "Comportamento observável neste nível.",
+          "add_level": "Adicionar nível",
+          "remove_level": "Remover último nível"
+        }
+      },
+      "profiles": {
+        "as_of": "Em",
+        "new": "Novo perfil",
+        "edit": "Alterar",
+        "since": "Em vigor desde {date}",
+        "not_yet": "Sem vigência nesta data",
+        "changes_on": "Muda em {date}",
+        "no_rows": "Nenhuma competência esperada nesta data.",
+        "empty": {
+          "title": "Nenhum nível esperado ainda",
+          "description": "Defina quais competências a organização, a liderança e cada cargo esperam, e em que nível."
+        },
+        "resolved": {
+          "title": "O que um cargo espera",
+          "description": "Todos os escopos que se aplicam, somados; prevalece o nível mais específico.",
+          "leads": "Como quem lidera outras pessoas",
+          "pick_job": "Escolha um cargo para ver o perfil dele.",
+          "empty": "Nada é esperado deste cargo nesta data.",
+          "overrides": "Substitui o nível {level} de {scope}"
+        },
+        "form": {
+          "create_title": "Novo perfil",
+          "edit_title": "Alterar níveis esperados",
+          "intro": "Liste todas as competências que o escopo espera. A partir da data escolhida, esta lista substitui a anterior; o passado é mantido.",
+          "scope": "A quem se aplica",
+          "job": "Cargo",
+          "kind": "Tipo de alteração",
+          "change": "Alteração a partir de uma data",
+          "change_help": "A nova lista vale a partir da data; antes dela, a antiga.",
+          "correction": "Correção",
+          "correction_help": "O que foi registrado estava errado: é substituído, com um motivo.",
+          "valid_from": "A partir de",
+          "valid_from_help": "O primeiro dia em que a lista vale.",
+          "rows": "Competências esperadas",
+          "competency": "Competência",
+          "expected_level": "Nível esperado",
+          "add_row": "Adicionar competência",
+          "remove_row": "Remover",
+          "reason": "Motivo",
+          "save": "Salvar",
+          "family": "Família de cargos",
+          "family_placeholder": "Escolha uma família de cargos",
+          "level": "Nível de cargo",
+          "level_placeholder": "Escolha um nível de cargo"
+        }
+      },
+      "standing": {
+        "expected": "Esperado: {level}. {name}",
+        "assessed": "Avaliado: {level}. {name} (em {date})",
+        "not_assessed": "Ainda não avaliado",
+        "not_expected": "Não é mais esperada",
+        "gap_none": "No nível esperado",
+        "gap_above": "Um nível acima do esperado | {n} níveis acima do esperado",
+        "gap_below": "Um nível abaixo do esperado | {n} níveis abaixo do esperado",
+        "incomparable": "Avaliado em uma escala que não pode ser comparada com a esperada",
+        "hidden_title": "Os níveis avaliados não são exibidos",
+        "hidden_description": "Seu acesso mostra o que é esperado, mas não os níveis avaliados nas avaliações.",
+        "source_direct": "Avaliação direta por {author}",
+        "source_review": "Resultado de avaliação",
+        "author_unknown": "o gestor direto",
+        "response": "Resposta: {response}"
+      },
+      "privacy": {
+        "assessments": "Níveis de competência avaliados em avaliações de desempenho liberadas ou diretamente pelo gestor direto, comparados com o que o cargo espera.",
+        "library_history": "Quem publicou cada versão do catálogo de competências, das escalas e dos níveis esperados.",
+        "observations": "Evidências de competências que a pessoa declarou ou que treinamentos, projetos e o processo seletivo registraram, sem nível, e as marcações de pessoa de referência que a própria pessoa define."
+      },
+      "errors": {
+        "required": "Preencha este campo.",
+        "code_format": "Use letras, números, ponto, hífen ou sublinhado, até 32.",
+        "family_format": "Use letras minúsculas, números e hífens.",
+        "scale_level_count": "Uma escala tem de dois a sete níveis.",
+        "scale_level_order": "Os níveis são numerados a partir de 1, em ordem.",
+        "scale_level_name_required": "Todo nível precisa de um nome.",
+        "scale_level_anchor_required": "Todo nível precisa de uma descrição de como se manifesta.",
+        "group_unknown": "Escolha um dos grupos oferecidos.",
+        "scale_unknown": "Esta escala não existe.",
+        "anchor_level_unknown": "Este nível não está na escala escolhida.",
+        "duplicate_code": "Outra competência já usa o código {code}.",
+        "competency_retired": "Esta competência está desativada.",
+        "nothing_changed": "Nada mudou: não há nova versão para salvar.",
+        "scope_ref_required": "Escolha a que este escopo se aplica.",
+        "scope_ref_not_allowed": "Este escopo se aplica a todos que ele abrange; não leva referência.",
+        "scope_second_ref_required": "Escolha o nível além da família.",
+        "scope_second_ref_not_allowed": "Somente o escopo família e nível leva um nível.",
+        "scope_job_unknown": "Este cargo não é oferecido nessa data.",
+        "duplicate_competency": "Uma competência aparece duas vezes.",
+        "level_invalid": "Escolha um nível.",
+        "competency_unknown": "Esta competência não existe.",
+        "level_beyond_scale": "A escala desta competência tem {max} níveis.",
+        "reason_required": "Diga por que o registro estava errado.",
+        "before_profile_start": "Este perfil começa em {from}; corrija-o em vez de alterar antes disso.",
+        "source_version_invalid": "A versão da origem deve ser um número inteiro positivo.",
+        "source_of_another_relationship": "Esta origem registrou níveis de outro vínculo.",
+        "source_version_outdated": "Uma versão mais nova desta origem já foi registrada.",
+        "competency_version_unknown": "Esta versão de competência não existe.",
+        "company_value_outside_values": "Só uma competência do grupo Valores cita um valor da empresa.",
+        "scope_family_unknown": "Esta família de cargos não está disponível nessa data.",
+        "scope_family_group": "Este é um grupo de famílias. Escolha uma das famílias dele.",
+        "scope_level_unknown": "Este nível de cargo não está disponível nessa data.",
+        "note_required": "Escreva uma observação que sustente o nível.",
+        "response_required": "Escreva sua resposta.",
+        "note_too_long": "Até {max} caracteres.",
+        "date_in_future": "Escolha hoje ou uma data anterior.",
+        "date_before_relationship": "Esta data é anterior ao início do vínculo.",
+        "levels_required": "Escolha pelo menos uma competência.",
+        "relationship_not_in_force": "Este vínculo não está em vigor hoje.",
+        "direct_about_oneself": "Ninguém avalia as próprias competências.",
+        "direct_not_line_manager": "Só o gestor direto atual avalia diretamente.",
+        "direct_kind_missing": "Esta competência não tem tipo, por isso só é avaliada em ciclos de avaliação.",
+        "direct_kind_not_allowed": "Só conhecimentos e habilidades são avaliados diretamente; atitudes são avaliadas em ciclos de avaliação.",
+        "competency_version_outdated": "Esta competência tem uma versão mais nova. Recarregue a página.",
+        "review_being_concluded": "Uma avaliação desta pessoa está sendo concluída. Avalie depois que ela for liberada.",
+        "response_only_direct": "Só uma avaliação direta pode ser respondida aqui.",
+        "already_responded": "Esta avaliação já foi respondida.",
+        "observation_source_not_allowed": "Esta origem não pode registrar observações.",
+        "observation_ref_invalid": "O registro desta observação não é válido.",
+        "tag_invalid": "Escreva uma etiqueta de até 64 caracteres.",
+        "tag_not_mapped": "Esta etiqueta não está mapeada.",
+        "reference_kind_not_allowed": "Pessoas de referência são marcadas só em conhecimentos e habilidades.",
+        "reference_not_set": "Você não está marcado como referência nesta competência.",
+        "not_linked": "Seu usuário não está vinculado a uma pessoa nesta organização.",
+        "not_own_team": "Esta é a matriz da equipe de outro gestor."
+      },
+      "notifications": {
+        "direct_assessment": {
+          "label": "Avaliação direta de uma competência",
+          "description": "Quando seu gestor registra o nível de uma das suas competências fora de um ciclo de avaliação.",
+          "title": "Seu gestor avaliou uma das suas competências",
+          "body": "Avaliação de {assessedOn}. Você pode ler a observação e respondê-la."
+        }
+      },
+      "sources": {
+        "review_result": "Resultado de avaliação",
+        "direct": "Avaliação direta",
+        "self_declared": "Declarada pela pessoa",
+        "learning_completed": "Treinamento concluído",
+        "experience": "Experiência de trabalho",
+        "selection": "Processo seletivo"
+      },
+      "observations": {
+        "title": "Observações",
+        "no_level": "Observações registram evidências de uma competência. Elas não têm nível e não mudam o que foi avaliado.",
+        "line": "{source} · {date}",
+        "none": "Nenhuma observação ainda.",
+        "hidden": "Há observações que seu acesso não mostra.",
+        "empty": {
+          "title": "Nenhuma observação ainda",
+          "description": "As observações aparecem quando a pessoa declara uma, conclui um treinamento ou participa de um projeto."
+        }
+      },
+      "declare": {
+        "action": "Declarar uma observação",
+        "title": "Declarar uma observação",
+        "intro": "Diga qual competência você praticou e como. Ela não tem nível: só seu gestor ou um ciclo de avaliação atribui um.",
+        "competency": "Competência",
+        "note": "O que você fez",
+        "note_help": "Opcional. Um curso, um projeto, uma tarefa que você assumiu.",
+        "save": "Declarar"
+      },
+      "direct": {
+        "action": "Avaliar",
+        "title": "{name}: {person}",
+        "intro": "Uma avaliação direta define o nível atual deste conhecimento ou habilidade. A pessoa vê o nível e sua observação na hora e pode responder.",
+        "level": "Nível",
+        "note": "Observação",
+        "note_help": "Obrigatória. O que você viu que sustenta este nível.",
+        "save": "Registrar avaliação"
+      },
+      "response": {
+        "action": "Responder",
+        "title": "Resposta: {name}",
+        "intro": "Sua resposta fica com a avaliação e é lida por quem a lê. Você pode responder uma vez.",
+        "field": "Sua resposta",
+        "save": "Enviar resposta"
+      },
+      "reference": {
+        "title": "Pessoa de referência",
+        "description": "Marque-se como alguém a quem os colegas podem perguntar sobre um conhecimento ou habilidade. É uma declaração sua, não tem nível e você pode removê-la quando quiser.",
+        "pick": "Competência",
+        "set": "Marcar-me como referência",
+        "since": "Desde {date}",
+        "stale": "Confirmada pela última vez em {date}: confirme que continua valendo",
+        "confirm": "Confirmar",
+        "remove": "Remover",
+        "remove_title": "Deixar de ser pessoa de referência? Competência: {name}",
+        "saved": "Salvo",
+        "removed": "Removido"
+      },
+      "matrix": {
+        "intro": "Seus liderados diretos em {date}. As linhas estão em ordem alfabética e não têm total.",
+        "caption": "Matriz de competências da equipe",
+        "list_caption": "Lacunas por pessoa",
+        "view_label": "Visualização",
+        "view_grid": "Matriz",
+        "view_list": "Por pessoa",
+        "column_coverage": "{name} · ninguém no nível {level} ou acima | {name} · {n} pessoa no nível {level} ou acima | {name} · {n} pessoas no nível {level} ou acima",
+        "column_assessed": "{name} · ninguém avaliado | {name} · {n} avaliada | {name} · {n} avaliadas",
+        "certification_column": "{name} · ninguém possui | {name} · {n} possui | {name} · {n} possuem",
+        "certifications_unavailable": "As certificações aparecem aqui quando os registros de treinamento forem mantidos no Huvela.",
+        "states": {
+          "met": "No nível esperado",
+          "below": "Abaixo do nível esperado",
+          "not_assessed": "Não avaliada",
+          "not_expected": "Não esperada pelo cargo",
+          "incomparable": "Escalas não comparáveis",
+          "hidden": "Não exibido"
+        },
+        "certification_states": {
+          "held": "Possui",
+          "expiring": "Vencendo",
+          "expired": "Vencida",
+          "not_held": "Não possui",
+          "unknown": "Desconhecida"
+        },
+        "hidden_reason": "Seu acesso não mostra os níveis avaliados.",
+        "expected": "Esperado: {level}. {name}",
+        "latest": "Último: {level}, {source}, em {date}",
+        "gap_chip": "{name}: {state}",
+        "no_gaps": "Nenhuma lacuna em relação ao cargo.",
+        "empty": {
+          "title": "Nenhum liderado hoje",
+          "description": "A matriz mostra as pessoas que se reportam a você hoje."
+        }
+      },
+      "comparison": {
+        "title": "Comparar com outro cargo",
+        "job": "Cargo",
+        "job_help": "O que este cargo espera, diante do que foi avaliado.",
+        "assessed": "Avaliado: {level}. {name} ({source})",
+        "empty": "Este cargo não espera nenhuma competência nesta data.",
+        "states": {
+          "met": "Atende",
+          "not_met": "Não atende",
+          "not_assessed": "Não avaliada"
+        }
+      },
+      "mine": {
+        "standing": "Esperado e avaliado",
+        "observations": "Minhas observações",
+        "empty": {
+          "title": "Nada aqui ainda",
+          "description": "As competências aparecem quando seu cargo as espera, e suas observações quando você declara uma."
+        }
+      }
+    }
+  }
+}

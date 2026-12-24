@@ -1,0 +1,267 @@
+{
+  "huvela": {
+    "recruiting": {
+      "candidacies": {
+        "privacy": {
+          "selection": "Selection record: each Candidacy with its stages, pauses, reasons, notes and Messages, kept to run the selection and, once closed, for its retention period."
+        },
+        "hidden_name": "Candidate {number}",
+        "origins": {
+          "applied": "Applied",
+          "sourced": "Sourced",
+          "referred": "Referral",
+          "internal": "Internal",
+          "agency": "Agency",
+          "transferred": "From another Opening",
+          "imported": "Imported"
+        },
+        "states": {
+          "active": "In progress"
+        },
+        "flags": {
+          "not_informed": "Not informed",
+          "on_hold": "On hold",
+          "on_hold_until": "On hold · review {date}",
+          "waiting": "Waiting for the candidate"
+        },
+        "clock": {
+          "no_target": "{count} business day in stage · no target | {count} business days in stage · no target",
+          "running": "{elapsed} / {expected} business days",
+          "paused": "Paused · {elapsed} / {expected} business days",
+          "overdue": "Overdue · {elapsed} / {expected} business days",
+          "unknown": "Business-day clock unavailable"
+        },
+        "hold": {
+          "title": "Put the Candidacy on hold",
+          "intro": "The Candidacy stays in its stage and its stage clock pauses.",
+          "submit": "Put on hold",
+          "reason": "Reason for the hold",
+          "review_on": "Review date",
+          "review_on_help": "Optional. The hold stays in place until you release it.",
+          "why": "On hold: {reason}"
+        },
+        "bulk": {
+          "title": "Action for {count} Candidacy | Action for {count} Candidacies",
+          "intro": "Check what will change before applying the action. Each Candidacy is checked separately.",
+          "action": "Action",
+          "check": "Check selection",
+          "apply": "Apply action",
+          "more": "More actions",
+          "tag": "Skill tag",
+          "message_help": "This prepares drafts. No message is sent.",
+          "consequence": "{applied} ready, {refused} refused",
+          "consequence_help": "Rules and versions are checked again when you apply the action.",
+          "refused_list": "Refused Candidacies",
+          "done": "{applied} applied, {refused} refused",
+          "actions": {
+            "move": "Move",
+            "close": "Close",
+            "hold": "Put on hold",
+            "release": "Release hold",
+            "wait": "Mark as waiting",
+            "stop_waiting": "Clear waiting flag",
+            "message": "Prepare Messages",
+            "add_tag": "Add tag",
+            "remove_tag": "Remove tag"
+          },
+          "explain": {
+            "release": "The stage clock resumes unless the Candidacy is still waiting for the candidate.",
+            "wait": "The Candidacy stays in its stage and its stage clock pauses.",
+            "stop_waiting": "The stage clock resumes unless the Candidacy is still on hold."
+          },
+          "codes": {
+            "version_conflict": "This Candidacy changed. Reload it before trying again.",
+            "not_found": "This Candidacy is no longer available to you.",
+            "no_permission": "You cannot make this change.",
+            "other": "This action could not be applied."
+          }
+        },
+        "notifications": {
+          "category": "Recruiting",
+          "daily_digest": {
+            "label": "Daily recruiting digest",
+            "title": "Candidacies overdue in their stage",
+            "body": "{digestOn}: {overdue} overdue across {openings} openings you lead. Check their pipelines for details.",
+            "description": "A daily reminder about Candidacies past their stage’s expected business days."
+          }
+        },
+        "fields": {
+          "legal_name": "Name",
+          "email": "E-mail",
+          "phone": "Phone",
+          "origin": "Origin",
+          "source": "Source",
+          "candidate": "Candidate",
+          "stage": "Stage",
+          "days_in_stage": "In stage",
+          "clock": "Stage clock",
+          "state": "Status",
+          "close_reason": "Close reason",
+          "close_note": "Internal note",
+          "opening": "Opening",
+          "contacts": "Contacts"
+        },
+        "add": {
+          "open": "Add a candidate",
+          "title": "Add a candidate",
+          "intro": "Type the name as the person gave it and at least one contact. Before anything is created we show similar people you already reach; nothing is linked by itself.",
+          "submit": "Continue",
+          "submit_reviewed": "Add",
+          "legal_name_help": "The legal name is checked later, at pre-admission, against the documents.",
+          "source_help": "For example, the channel or job board the person came through.",
+          "match_score": "{score}% alike",
+          "new_person": "It is someone else",
+          "new_person_help": "Creates a new person with these details.",
+          "duplicates_title": "We found similar people",
+          "duplicates_description": "Choose the person if it is someone already in Huvela, or confirm it is someone else.",
+          "unreachable_match": "One of the contacts matches a record you cannot open. Someone who reaches that record can resolve the match.",
+          "choice_legend": "Who is this person?"
+        },
+        "move": {
+          "title": "Move {candidate}",
+          "intro": "Choose the stage the Candidacy goes to, or close it with a reason. Moving back or skipping stages is allowed and recorded.",
+          "submit": "Move",
+          "submit_close": "Close",
+          "target": "To",
+          "close_target": "Close the Candidacy",
+          "reason": "Reason",
+          "reason_help": "Optional. It stays in the Candidacy’s history.",
+          "note_help": "Only recruiters read it; it is in the data copy the person may ask for. It never goes in the message to the candidate.",
+          "warnings": {
+            "backward": "The Candidacy goes back to an earlier stage.",
+            "skip": "The Candidacy skips one or more stages."
+          }
+        },
+        "pipeline": {
+          "title": "Candidacies",
+          "closed": "{count} closed, {uninformed} not informed",
+          "board": "Board",
+          "list": "List",
+          "states": {
+            "active": "In progress",
+            "closed": "Closed",
+            "all": "All"
+          },
+          "not_informed": "{count} rejected person not informed yet | {count} rejected people not informed yet",
+          "not_informed_help": "Record the rejection Message of each, or say why they could not be informed.",
+          "drop_here": "Dropping here opens the move",
+          "move_to": "Move {candidate} to…",
+          "days_in_stage": "{count} day in stage | {count} days in stage",
+          "stage_empty": "Nobody in this stage.",
+          "search": "Search by name",
+          "select": "Select Candidacies",
+          "stop_selecting": "Exit selection",
+          "select_column": "Selection",
+          "select_stage": "Select Candidacies in {stage}",
+          "select_card": "Select {candidate}",
+          "overdue_only": "Overdue only",
+          "empty_title": "No Candidacies here",
+          "empty_description": "This Opening’s Candidacies appear here as soon as someone is added."
+        },
+        "history": {
+          "tab": "Selection history",
+          "title": "Other Candidacies",
+          "empty_title": "No Candidacies",
+          "empty_description": "This person’s Candidacies that you reach appear here.",
+          "furthest": "Reached: {stage}"
+        },
+        "withdrawal": {
+          "title": "Record a withdrawal",
+          "intro": "The person said they withdraw. Record how they said it; the Candidacy closes on their initiative.",
+          "submit": "Record",
+          "means": "How the person told you",
+          "no_reason": "The person gave no reason"
+        },
+        "detail": {
+          "not_found_title": "Candidacy not found",
+          "not_found_description": "It does not exist or you do not take part in this selection.",
+          "my_role": "You: {role}",
+          "not_for_role": "Not shown to your role",
+          "cannot_inform": "Could not be informed: {reason}",
+          "reopen_intro": "The Candidacy returns to the stage it was in. Say why it is reopened.",
+          "cannot_inform_intro": "Use it when no contact worked. The Candidacy no longer counts as not informed."
+        },
+        "actions": {
+          "move": "Move",
+          "message": "Prepare a Message",
+          "close": "Close",
+          "withdraw": "Record a withdrawal",
+          "reopen": "Reopen",
+          "cannot_inform": "Could not be informed",
+          "hold": "Put on hold",
+          "release": "Release hold",
+          "wait": "Mark as waiting",
+          "stop_waiting": "Clear waiting flag"
+        },
+        "timeline": {
+          "title": "Timeline",
+          "events": {
+            "created": "Entered · {stage}",
+            "moved": "Moved · {stage}",
+            "closed": "Closed",
+            "reopened": "Reopened · {stage}",
+            "past_hire": "Hire recorded"
+          }
+        },
+        "notes": {
+          "title": "Notes",
+          "description": "Notes are never deleted: their author may retract them from the thread.",
+          "retracted": "Note retracted by its author",
+          "visibilities": {
+            "team": "Hiring team",
+            "recruiters": "Recruiters only"
+          },
+          "retract": "Retract the note",
+          "retract_intro": "The note leaves the thread and is kept, marked as retracted.",
+          "empty": "No notes yet.",
+          "new": "New note",
+          "visibility": "Who reads it",
+          "add": "Add the note"
+        },
+        "errors": {
+          "person_required": "Type the person’s name.",
+          "duplicates_to_review": "There are similar people: review them before adding.",
+          "already_a_candidate": "This person already has a Candidacy on this Opening.",
+          "opening_not_open": "The Opening is not open to new Candidacies.",
+          "opening_filled": "The Opening is already filled.",
+          "origin_invalid": "Choose an origin from the list.",
+          "stage_not_of_opening": "The stage is not one of this Opening’s.",
+          "offer_needs_decision": "Entering the offer stage needs a decision to advance.",
+          "no_application_stage": "The Opening has no application stage.",
+          "own_candidacy": "You cannot act on your own Candidacy.",
+          "candidacy_closed": "The Candidacy is closed: reopen it first.",
+          "same_stage": "The Candidacy is already in this stage.",
+          "stage_retired": "This stage was retired from the Opening.",
+          "opening_not_live": "The Opening is filled, closed or cancelled: Candidacies can only be closed.",
+          "reason_unknown": "Choose a reason from the list.",
+          "reason_outcome_mismatch": "This reason does not fit this outcome.",
+          "reason_required": "Give the reason.",
+          "reason_inactive": "This reason is no longer in use.",
+          "hired_needs_offer": "A hire is recorded only by an accepted offer.",
+          "note_required": "This reason needs a note.",
+          "means_invalid": "Choose how the person told you.",
+          "candidacy_active": "The Candidacy is already in progress.",
+          "hired_cannot_reopen": "A hired Candidacy is not reopened.",
+          "relationship_unknown": "Relationship not found.",
+          "relationship_of_another_person": "The relationship is another person’s.",
+          "relationship_of_another_entity": "The relationship is at another Legal Entity.",
+          "no_hired_reason": "There is no active hire reason.",
+          "visibility_invalid": "Choose who reads the note.",
+          "recruiters_only_note": "Only recruiters write recruiters-only notes.",
+          "body_required": "Write the note.",
+          "not_your_note": "Only its author may retract a note.",
+          "note_already_retracted": "The note was already retracted.",
+          "text_too_long": "The text is too long.",
+          "outside_your_grants": "This Opening is outside your Grants.",
+          "hold_reason_required": "Give the reason for the hold.",
+          "hold_reason_too_long": "The reason can contain up to 500 characters.",
+          "review_date_past": "Choose a review date today or later.",
+          "already_on_hold": "This Candidacy is already on hold.",
+          "not_on_hold": "This Candidacy is not on hold.",
+          "already_waiting": "This Candidacy is already marked as waiting.",
+          "not_waiting": "This Candidacy is not marked as waiting."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "huvela": {
+    "recruiting": {
+      "talent": {
+        "periods": "Prazos do banco de talentos",
+        "pool_consent": "Consentimento para o banco de talentos",
+        "pool": {
+          "search": "Buscar por nome, título profissional ou habilidade",
+          "empty": "Nenhuma participação ativa encontrada",
+          "review": "Revisão de participações e prospectos",
+          "review_empty": "Nenhuma participação ou prospecto para revisar",
+          "identity_hidden": "Identidade indisponível",
+          "active": "Consentimento registrado pela equipe",
+          "invited": "Aguardando consentimento",
+          "renewal": "Consentimento a renovar",
+          "expiry": "Consentimento vence em {date}",
+          "version": "Versão do texto de consentimento: {version}",
+          "notice_due": "Aviso a enviar até {date}",
+          "silence_due": "Aguardando resposta até {date}",
+          "prospect": "Adicionar prospecto",
+          "prospect_help": "Registre um contato de prospecção ou indicação. Envie o aviso de privacidade antes da inclusão no banco.",
+          "invite": "Registrar convite",
+          "invite_help": "Registre um convite feito fora do Huvela. A pessoa só aparece na busca após o registro do consentimento.",
+          "notice": "Registrar envio do aviso",
+          "notice_help": "Informe a versão emitida da política de privacidade enviada fora do Huvela. O prazo de resposta começa hoje.",
+          "consent": "Registrar consentimento",
+          "consent_help": "Use o documento emitido que comprova o consentimento e a versão exata da política aceita. A renovação exige nova evidência.",
+          "withdraw": "Retirar do banco de talentos",
+          "withdraw_help": "A participação sai da busca e começa o prazo de retenção.",
+          "suppress": "Bloquear contato",
+          "suppress_help": "O contato não voltará a ser sugerido em toda a organização.",
+          "save": "Salvar registro",
+          "sourced": "Prospecção",
+          "referred": "Indicação",
+          "objection": "Oposição",
+          "erasure": "Pedido de eliminação",
+          "fields": {
+            "legalEntityId": "ID da entidade legal",
+            "personId": "ID da pessoa",
+            "prospectId": "ID do prospecto",
+            "origin": "Origem",
+            "name": "Nome",
+            "email": "E-mail",
+            "phone": "Telefone",
+            "documentId": "ID do documento do aviso",
+            "versionId": "ID da versão do aviso",
+            "textDocumentId": "ID do documento de consentimento",
+            "textVersionId": "ID da versão do texto de consentimento",
+            "evidenceDocumentId": "ID do documento de evidência",
+            "expiresOn": "Vencimento do consentimento",
+            "reason": "Motivo"
+          }
+        },
+        "privacy": {
+          "pool": "Perfil profissional do candidato: experiências, formação, idiomas, competências e o currículo atual."
+        },
+        "catalogs": {
+          "tag": "Competências de candidatos"
+        },
+        "document_types": {
+          "cv": "Currículo"
+        },
+        "tags": {
+          "forklift": "Empilhadeira",
+          "quality_control": "Controle de qualidade",
+          "spreadsheets": "Planilhas",
+          "customer_service": "Atendimento ao cliente",
+          "english": "Inglês",
+          "spanish": "Espanhol",
+          "leadership": "Liderança",
+          "maintenance": "Manutenção"
+        },
+        "levels": {
+          "basic": "Básico",
+          "intermediate": "Intermediário",
+          "advanced": "Avançado",
+          "fluent": "Fluente",
+          "native": "Nativo"
+        },
+        "fields": {
+          "headline": "Título profissional",
+          "summary": "Resumo",
+          "experience": "Experiência",
+          "experience_title": "Cargo",
+          "organization": "Empresa",
+          "from": "Desde",
+          "to": "Até",
+          "languages": "Idiomas",
+          "language": "Idioma",
+          "level": "Nível",
+          "tags": "Competências",
+          "cv": "Novo currículo"
+        },
+        "form": {
+          "title": "Perfil profissional",
+          "submit": "Salvar",
+          "intro": "O que a pessoa contou sobre a trajetória dela. Não registre idade, estado civil, família, religião, foto, saúde ou antecedentes.",
+          "remove": "Remover",
+          "add_experience": "Adicionar experiência",
+          "add_language": "Adicionar idioma",
+          "cv_help": "PDF ou imagem, até 5 MB. Passa a ser o currículo atual.",
+          "cv_drop": "Solte o arquivo aqui",
+          "file_too_large": "O arquivo passa de 5 MB."
+        },
+        "section": {
+          "title": "Perfil profissional",
+          "edit": "Editar perfil",
+          "current": "atual",
+          "empty": "Nenhuma informação profissional ainda.",
+          "open_cv": "Abrir currículo {file}",
+          "cv_hidden": "O currículo aparece quando a identidade for revelada para o seu papel."
+        },
+        "errors": {
+          "contact_required": "Informe um e-mail ou telefone.",
+          "invalid_contact": "Informe um contato válido.",
+          "contact_suppressed": "Este contato está bloqueado.",
+          "prospect_name_too_long": "Informe um nome de até 160 caracteres.",
+          "invalid_policy_version": "Use uma versão emitida da política desta entidade legal.",
+          "notice_unavailable": "O envio do aviso já foi registrado ou o prazo venceu.",
+          "prospect_not_eligible": "O contato não coincide, o aviso não foi enviado ou o prazo de resposta venceu.",
+          "own_pool_membership": "Você não pode gerenciar sua própria participação.",
+          "minor_pool_unavailable": "Este processo não permite incluir uma pessoa que se declarou menor de idade.",
+          "already_in_pool": "Já há uma participação vigente nesta entidade legal.",
+          "pool_not_available": "Esta participação já terminou.",
+          "invalid_pool_evidence": "Use um documento de evidência emitido para esta pessoa nesta entidade legal.",
+          "invalid_pool_expiry": "Escolha uma data futura dentro do prazo de consentimento.",
+          "renewal_not_due": "O prazo para renovação ainda não começou.",
+          "new_pool_evidence_required": "Registre uma nova evidência para a renovação.",
+          "too_many_entries": "Há itens demais nesta lista.",
+          "text_too_long": "O texto é longo demais.",
+          "entry_title_required": "Preencha o nome do item.",
+          "month_invalid": "Use mês e ano válidos.",
+          "months_reversed": "O fim vem antes do início.",
+          "link_invalid": "Use um endereço https.",
+          "notice_invalid": "Use um número de dias entre 0 e 365.",
+          "too_many_tags": "Use no máximo 30 competências.",
+          "unknown_tag": "Esta competência não está na lista da organização."
+        }
+      }
+    }
+  }
+}

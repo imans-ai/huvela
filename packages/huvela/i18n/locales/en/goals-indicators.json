@@ -1,0 +1,24 @@
+{
+  "huvela": { "goals_indicators": {
+    "create": "New Indicator", "empty": "No Indicators yet", "definition": "Indicator details", "reading": "Record a Reading", "correction": "Correct Reading",
+    "history": "Reading history", "no_readings": "No Readings in this period", "excludes": "Superseded Readings are excluded from the chart.",
+    "from": "From", "to": "To", "observedOn": "Date observed", "value": "Value", "reason": "Reason for correction", "sourceRef": "Source reference",
+    "code": "Code", "name": "Name", "kind": "Measurement", "unitLabel": "Unit", "currency": "Currency", "direction": "Direction", "cadence": "Reading cadence",
+    "ownerUnitId": "Owning unit ID (blank for Organization)", "maintainerIds": "Maintainer relationship IDs (comma-separated)",
+    "smallPopulationJustification": "Justification for a small population", "small_population": "This Indicator may identify individuals.",
+    "attentionLower": "Lower attention limit", "attentionUpper": "Upper attention limit", "percentage": "Percentage", "number": "Number",
+    "higher_better": "Higher is better", "lower_better": "Lower is better", "band": "Stay within a range", "weekly": "Weekly", "monthly": "Monthly", "quarterly": "Quarterly",
+    "privacy": "Record who maintains and records business Indicator Readings",
+    "source": "Measurement source", "source_update": "Goal Update", "source_indicator": "Indicator", "source_goal": "Collective goal",
+    "source_indicator_id": "Indicator ID", "source_goal_id": "Source goal ID", "binding_mode": "Reading aggregation", "mode_latest": "Latest", "mode_sum": "Sum", "mode_average": "Average"
+  }, "goals": { "errors": {
+    "invalid_indicator": "Check the Indicator details.", "unknown_indicator": "The Indicator does not exist.", "cannot_manage_indicator": "You cannot manage this Indicator.",
+    "indicator_small_population": "Give a reason for using an Indicator for a unit with fewer than five active relationships.",
+    "indicator_unit_required": "Specify a unit or currency appropriate to the measurement.", "indicator_attention_limits": "The lower limit cannot exceed the upper limit.",
+    "indicator_measure_fixed": "The measurement kind and unit cannot change.", "indicator_code_taken": "This Indicator code is already used.",
+    "indicator_maintainer_inactive": "Choose active relationships as maintainers.", "cannot_record_indicator": "You cannot record Readings for this Indicator.",
+    "future_indicator_reading": "The observation date cannot be in the future.", "indicator_reading_exists": "Correct the existing Reading to change its value.",
+    "indicator_reading_not_current": "Choose a current Reading to correct.", "indicator_window": "The end date precedes the start date.",
+    "indicator_measure_mismatch": "Choose an Indicator with the same measurement kind and unit."
+  } } }
+}

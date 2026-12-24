@@ -1,0 +1,62 @@
+{
+  "huvela": {
+    "climate": {
+      "analytics": {
+        "results": "Resultados publicados de las encuestas",
+        "rule": "Los resultados, la participación y la cobertura siguen las reglas de publicación de la ronda.",
+        "fixedScope": "Los resultados solo se pueden consultar tal como se publicaron, sin elegir otro alcance."
+      },
+      "permissions": {
+        "view": "Ver encuestas, series y rondas",
+        "manage": "Diseñar encuestas, abrir y cerrar rondas",
+        "configure": "Configurar la escucha",
+        "results_team": "Ver los resultados de los grupos que dirijo",
+        "results_read": "Leer resultados publicados de las encuestas",
+        "results_export": "Exportar resultados de las encuestas",
+        "plans_team": "Gestionar planes de acción de los grupos que dirijo",
+        "plans_manage": "Gestionar todos los planes de acción",
+        "comments_review": "Revisar comentarios de las encuestas"
+      },
+      "engagement": {
+        "title": "Configuración de escucha",
+        "separation": "Separación estricta en la revisión de comentarios",
+        "separation_help": "Quienes abrieron la ronda y quienes dirigen o sustituyen a un responsable de una unidad del público no pueden revisar sus comentarios.",
+        "relax": "¿Desactivar la separación estricta?",
+        "relax_help": "Las personas excluidas por la separación podrán revisar si son designadas y tienen el acceso necesario. El cambio queda en el registro de auditoría.",
+        "saved": "Configuración de escucha guardada",
+        "fatigue": "Límite de invitaciones",
+        "fatigue_help": "Tras tres invitaciones en 30 días, se omiten las nuevas de ánimo, pulso y trayectoria. Las encuestas generales de clima, eNPS y salida cuentan para el límite, pero nunca se omiten.",
+        "share": "Fecha para compartir resultados",
+        "share_help": "Define la fecha prometida a los participantes al programar cada ronda. El valor previsto es 30 días después del cierre."
+      },
+      "nav": {
+        "my_listening": "Escucha",
+        "my_listening_description": "Encuestas abiertas, resultados compartidos, lo que cambió y dónde expresarse.",
+        "team_listening": "Escucha del equipo",
+        "team_listening_description": "Resultados de mis grupos y sus planes de acción.",
+        "group": "Escucha",
+        "surveys": "Encuestas y series",
+        "surveys_description": "Encuestas, sus rondas y series de recorrido.",
+        "plans": "Planes de acción",
+        "plans_description": "Lo que cada grupo decidió hacer con sus resultados.",
+        "bank": "Banco de preguntas",
+        "bank_description": "Preguntas compartidas entre encuestas, para comparar.",
+        "settings": "Escucha y reconocimiento",
+        "settings_description": "Ajustes de encuestas, de reconocimiento y valores de la empresa."
+      },
+      "breadcrumbs": {
+        "suggest": "Enviar sugerencia",
+        "survey": "Encuesta",
+        "series": "Serie",
+        "round": "Ronda",
+        "results": "Resultados",
+        "comments": "Comentarios",
+        "plan": "Plan de acción"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. Las encuestas de escucha aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

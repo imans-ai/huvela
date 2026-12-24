@@ -1,0 +1,38 @@
+{
+  "huvela": {
+    "time_off": {
+      "categories": {
+        "vacation": "Férias",
+        "sickness": "Doença",
+        "work_accident": "Acidente de trabalho",
+        "parental": "Licença parental",
+        "bereavement": "Luto",
+        "family_care": "Cuidado familiar",
+        "civic_duty": "Dever cívico",
+        "study": "Estudo",
+        "unpaid": "Licença não remunerada",
+        "unjustified": "Falta injustificada",
+        "disciplinary_suspension": "Suspensão disciplinar",
+        "contract_suspension": "Suspensão do contrato",
+        "compensatory": "Folga compensatória",
+        "other": "Outro"
+      },
+      "types": {
+        "ports": {
+          "types": "Tipos de ausência"
+        },
+        "catalog_kind": "Tipos de ausência",
+        "privacy": {
+          "history": "Histórico das configurações dos tipos de ausência: quem registrou cada versão"
+        },
+        "errors": {
+          "type_not_found": "Este tipo de ausência não é oferecido para este empregador nessa data.",
+          "code_taken": "Este código já é usado por outro tipo.",
+          "effects_required": "Diga se os dias deste tipo são pagos e se contam como tempo de serviço.",
+          "labels_required": "Dê um nome ao tipo.",
+          "delivery_days_negative": "Os dias para entregar o comprovante não podem ser negativos."
+        }
+      }
+    }
+  }
+}

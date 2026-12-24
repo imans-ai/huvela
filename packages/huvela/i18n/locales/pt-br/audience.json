@@ -1,0 +1,118 @@
+{
+  "huvela": {
+    "audience": {
+      "permissions": {
+        "use": "Definir públicos e ver quem eles alcançam"
+      },
+      "privacy": {
+        "addressing": "Dirigir comunicados e outros conteúdos às pessoas que um público nomeia ou deixa de fora"
+      },
+      "errors": {
+        "forbidden_criterion": "Um público não pode usar este critério. Dados protegidos, de saúde, de remuneração, de desempenho e disciplinares, idade, sexo, nacionalidade, filiação sindical ou representação e campos personalizados nunca são permitidos.",
+        "unknown_criterion": "Este critério não é um dos que o público oferece.",
+        "invalid_criterion": "Complete este critério: escolha pelo menos um valor.",
+        "invalid_definition": "Não foi possível ler o público. Confira os grupos e as pessoas.",
+        "empty_audience": "Adicione pelo menos um grupo ou uma pessoa: este público não se dirige a ninguém.",
+        "unknown_person": "Uma das pessoas escolhidas não existe mais.",
+        "archived": "Este público está arquivado e não pode ser alterado.",
+        "name_required": "Dê um nome ao público.",
+        "name_too_long": "Use no máximo 120 caracteres no nome.",
+        "name_taken": "Já existe um público salvo com o nome \"{name}\".",
+        "nothing_to_save": "Nada mudou.",
+        "version_or_definition": "Pré-visualize uma versão salva ou uma definição, não as duas."
+      },
+      "criteria": {
+        "legal_entity": "Empresa",
+        "establishment": "Estabelecimento",
+        "work_location": "Local de trabalho",
+        "unit": "Unidade",
+        "job": "Cargo",
+        "relationship_kind": "Tipo de vínculo",
+        "worker_category": "Categoria do trabalhador",
+        "work_arrangement": "Modelo de trabalho",
+        "tenure": "Tempo de casa",
+        "manages_people": "Lidera uma unidade ou tem liderados"
+      },
+      "values": {
+        "relationship_kind": {
+          "employee": "Empregado",
+          "intern": "Estagiário",
+          "officer": "Diretor estatutário",
+          "contractor": "Prestador de serviços",
+          "external_worker": "Trabalhador externo"
+        },
+        "work_arrangement": {
+          "on_site": "Presencial",
+          "hybrid": "Híbrido",
+          "remote": "Remoto"
+        },
+        "tenure": {
+          "under_3_months": "Menos de 3 meses",
+          "months_3_to_12": "De 3 a 12 meses",
+          "years_1_to_3": "De 1 a 3 anos",
+          "years_3_to_5": "De 3 a 5 anos",
+          "over_5_years": "5 anos ou mais"
+        }
+      },
+      "picker": {
+        "addresses_only": "Um público diz a quem algo se dirige. Ele não dá acesso a nada a ninguém.",
+        "start_from": "Começar de um público salvo",
+        "start_from_placeholder": "Escolha um público salvo",
+        "start_failed": "Não foi possível ler o público salvo. Tente de novo.",
+        "include": "Quem entra",
+        "include_help": "Entra quem tem um vínculo atual que atende a todos os critérios de um grupo. Os grupos se somam.",
+        "exclude": "Quem fica de fora",
+        "exclude_help": "Quem atende a uma exclusão fica de fora, mesmo que outro critério o inclua.",
+        "listed": "Pessoas incluídas pelo nome",
+        "listed_help": "Entram enquanto tiverem um vínculo atual.",
+        "excluded": "Pessoas excluídas pelo nome",
+        "excluded_help": "Nunca entram, quaisquer que sejam os critérios.",
+        "or": "ou",
+        "and": "e",
+        "group": "Grupo {number}",
+        "remove_group": "Remover grupo",
+        "everyone": "Todos com vínculo atual",
+        "criterion": "Critério",
+        "values": "Valores",
+        "codes": "Digite um código e tecle Enter",
+        "choose": "Escolha um ou mais",
+        "remove_criterion": "Remover critério",
+        "descendants": "Incluir as unidades abaixo",
+        "add_criterion": "Adicionar critério",
+        "add_group": "Adicionar grupo",
+        "add_exclusion_group": "Adicionar exclusão",
+        "search_people": "Buscar pelo nome",
+        "remove_person": "Remover pessoa"
+      },
+      "preview": {
+        "title": "Pré-visualização",
+        "nobody_yet": "Adicione um grupo ou uma pessoa para ver a quem este público se dirige.",
+        "total": "Ninguém | 1 pessoa | {count} pessoas",
+        "breakdown": "Detalhar por",
+        "by_none": "Sem detalhamento",
+        "by": {
+          "legal_entity": "Empresa",
+          "establishment": "Estabelecimento",
+          "unit": "Unidade"
+        },
+        "unknown": "Não informado",
+        "fewer_than": "menos de {minimum}",
+        "hidden": "oculto",
+        "names": "Pessoas às quais você tem acesso",
+        "more_names": "e mais ninguém | e mais 1 pessoa | e mais {count} pessoas",
+        "outside_cover": "Ninguém fora do seu acesso | 1 pessoa fora do seu acesso, sem nome | {count} pessoas fora do seu acesso, sem nome"
+      },
+      "summary": {
+        "version": "Versão {number}",
+        "superseded": "Há uma versão mais nova",
+        "everyone": "todos com vínculo atual",
+        "criterion": "{kind}: {values}",
+        "unknown_value": "um registro que você não vê",
+        "listed": "Também: {names}",
+        "excluded_groups": "Exceto: {groups}",
+        "excluded_persons": "Nunca: {names}",
+        "outside_cover": "uma pessoa fora do seu acesso"
+      }
+    }
+  }
+}

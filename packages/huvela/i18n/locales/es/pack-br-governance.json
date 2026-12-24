@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "governance": {
+          "datasets": {
+            "deadlines": "Plazos legales de solicitudes de titulares e incidentes (prazos da LGPD e da ANPD)"
+          }
+        }
+      }
+    }
+  }
+}

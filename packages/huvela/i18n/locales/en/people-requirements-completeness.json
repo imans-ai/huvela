@@ -1,0 +1,90 @@
+{
+  "huvela": {
+    "people": {
+      "requirements_completeness": {
+        "section": {
+          "title": "What is missing for confirmation",
+          "description": "The same rules the confirmation checks.",
+          "blocking": "One item blocks the confirmation. | {count} items block the confirmation."
+        },
+        "list": {
+          "complete": "Nothing is missing.",
+          "worklist": "Incomplete records"
+        },
+        "badge": "Incomplete record | Incomplete record: {count} items",
+        "team": {
+          "blocking": "1 item missing | {count} items missing",
+          "warnings": "1 warning | {count} warnings"
+        },
+        "statuses": {
+          "missing": "Missing",
+          "invalid": "Invalid",
+          "unverified": "Not verified",
+          "expiring": "Expiring"
+        },
+        "severities": {
+          "block": "Blocks",
+          "warn": "Warning"
+        },
+        "sources": {
+          "pack": "Country rules",
+          "organization": "Organization rule",
+          "area": "Huvela"
+        },
+        "fixes": {
+          "request_document": "Ask the person for the document",
+          "review_document": "Review the upload",
+          "renew_document": "Ask for a new document",
+          "edit_record": "Fill it in the record",
+          "configure_pack": "Needs the country rules",
+          "field_unsupported": "Huvela cannot check this field yet",
+          "records_only": "Country rules not available: records only",
+          "purpose_unsupported": "No area answers this purpose yet"
+        },
+        "capability": {
+          "records_only": "Country document rules",
+          "purpose_unsupported": "Purpose not available"
+        },
+        "tasks": {
+          "manager_missing": "Choose a manager",
+          "choose_manager": "Choose a manager for this relationship",
+          "exemption_follow_up": "Review a requirement exemption",
+          "review_exemption": "Review the exemption: keep it, or lift it and ask for what is missing"
+        },
+        "errors": {
+          "relationship_cancelled": "This relationship is cancelled.",
+          "reason_required": "Give a reason.",
+          "unknown_purpose": "Choose what the exemption is for.",
+          "follow_up_not_ahead": "Choose a follow-up date after today.",
+          "nothing_to_exempt": "Nothing is missing for this requirement now.",
+          "never_exempted": "This requirement can never be exempted.",
+          "already_exempted": "This requirement is already exempted.",
+          "already_lifted": "This exemption was already lifted."
+        },
+        "privacy": {
+          "requirement_exemptions": "Exceptions to record completeness: which requirement a relationship is exempted from, why, and until when it is followed up"
+        },
+        "exemptions": {
+          "title": "Exemptions",
+          "badge": "Exempted",
+          "exempt_open": "Exempt a requirement",
+          "lift_open": "Lift",
+          "follow_up_on": "Follow up by {date}",
+          "no_longer_missing": "No longer missing",
+          "exempt_title": "Exempt a requirement",
+          "exempt_intro": "The requirement stops counting for the confirmation of this relationship only. On the follow-up date HR gets a task to review it.",
+          "exempt_submit": "Exempt",
+          "lift_title": "Lift the exemption",
+          "lift_intro": "The requirement counts again for the confirmation.",
+          "lift_submit": "Lift exemption",
+          "requirement": "Requirement",
+          "follow_up_by": "Follow up by",
+          "follow_up_by_help": "A date after today. The exemption does not end by itself.",
+          "reason": "Reason",
+          "reason_required": "Give a reason.",
+          "fields_required": "Choose the requirement and the follow-up date."
+        }
+      }
+    }
+  }
+}

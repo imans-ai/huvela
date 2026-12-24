@@ -1,0 +1,230 @@
+{
+  "huvela": {
+    "people": {
+      "requirements_documents": {
+        "tab": {
+          "label": "Documentos",
+          "title": "Documentos exigidos",
+          "description": "O que cada vínculo precisa e todos os documentos guardados.",
+          "description_self": "Os documentos que a empresa pede a você e os que ela guarda.",
+          "empty": {
+            "title": "Nenhum documento exigido",
+            "description": "Nenhuma exigência se aplica a estes vínculos."
+          },
+          "relationship": "Vínculo",
+          "request_missing": "Pedir documentos que faltam",
+          "requested": "Nenhum pedido foi necessário. | Um pedido foi enviado, com uma tarefa para a pessoa. | {count} pedidos foram enviados, cada um com uma tarefa para a pessoa.",
+          "documents": "Documentos guardados",
+          "document": "Documento"
+        },
+        "states": {
+          "satisfied": "Em dia",
+          "held_outside": "Guardado fora do Huvela",
+          "missing": "Faltando",
+          "invalid": "Vencido",
+          "unverified": "Aguardando revisão",
+          "expiring": "Vence em breve"
+        },
+        "list": {
+          "blocks": "Impede a confirmação",
+          "held_outside": "Guardado fora do Huvela: {reason}",
+          "request_open": "Pedido, prazo {date}",
+          "request_submitted": "Enviado, aguardando revisão (prazo {date})",
+          "request_overdue": "Pedido, atrasado desde {date}",
+          "renew_on": "Renovar até {date}",
+          "pending_review": "Envios para revisar"
+        },
+        "review": {
+          "open": "Revisar",
+          "title": "Revisar o envio",
+          "intro": "Abra o arquivo e aceite ou recuse com um motivo. Um documento aceito não pode mais ser alterado.",
+          "decision": "Decisão",
+          "accept": "Aceitar",
+          "reject": "Recusar",
+          "reason": "Motivo",
+          "reason_help": "A pessoa vê o motivo e pode enviar um novo arquivo.",
+          "submit": "Registrar decisão",
+          "nothing_pending": "Nada aguarda revisão neste documento."
+        },
+        "policies": {
+          "title": "Políticas de documentos",
+          "description": "Para cada tipo: a quem se refere, classe de dados, retenção, validade, quem envia e quem lê.",
+          "empty": {
+            "title": "Nenhum tipo de documento ainda",
+            "description": "Os tipos de documento vêm do catálogo e das regras do país."
+          },
+          "summary": "Refere-se a: {subject} · Classe de dados: {class}",
+          "tracks_expiry": "validade acompanhada",
+          "edit": "Editar política",
+          "save": "Salvar política",
+          "form_intro": "Estas regras valem para todos os documentos deste tipo na organização.",
+          "no_acceptance": "Sem aceite",
+          "subjects": {
+            "person": "A pessoa",
+            "relationship": "Um vínculo",
+            "dependant": "Um dependente"
+          },
+          "uploaders": {
+            "self": "A própria pessoa",
+            "hr": "RH",
+            "guest": "Um convidado (ainda indisponível)"
+          },
+          "readers": {
+            "self": "A própria pessoa",
+            "manager": "A gestão direta",
+            "hr": "RH"
+          },
+          "restrictions": {
+            "forbidden": "Proibido por lei",
+            "needs_justification": "Exige justificativa"
+          },
+          "sources": {
+            "organization": "Organização",
+            "pack": "Padrão do país",
+            "fallback": "Padrão do Huvela"
+          },
+          "fields": {
+            "subject": "Refere-se a",
+            "data_class": "Classe de dados",
+            "data_class_help": "Quem pode ver o documento depende da classe.",
+            "retention_rule": "Regra de retenção",
+            "tracks_expiry": "Acompanhar a data de validade",
+            "expiry_lead_days": "Pedir um novo quantos dias antes",
+            "acceptance_level": "Aceite da pessoa",
+            "uploaded_by": "Quem envia",
+            "read_by": "Quem lê",
+            "evidences": "Comprova o grupo de dados",
+            "evidences_help": "Por exemplo address: um documento aceito pode comprovar um pedido de alteração desse grupo.",
+            "optional": "Opcional"
+          }
+        },
+        "requirements": {
+          "title": "Exigências de documentos",
+          "description": "Quais documentos cada vínculo precisa. Exigências do país não podem ser removidas, apenas guardadas fora do Huvela com um motivo.",
+          "empty": {
+            "title": "Nenhuma exigência ainda",
+            "description": "Inclua os documentos que a organização pede."
+          },
+          "add": "Incluir exigência",
+          "edit": "Editar",
+          "hold": "Guardar fora do Huvela",
+          "new": "Nova exigência",
+          "save": "Salvar exigência",
+          "everyone": "Todos",
+          "inactive": "Desligada",
+          "held_outside": "Guardado fora do Huvela: {reason}",
+          "form_intro": "Escolha o documento, quando ele é pedido e as condições em que se aplica.",
+          "pack_intro": "Esta exigência vem das regras do país e não pode ser removida. Se o documento fica em outro lugar, diga por quê.",
+          "add_predicate": "Incluir condição",
+          "remove_predicate": "Remover condição",
+          "sources": {
+            "pack": "País",
+            "organization": "Organização"
+          },
+          "severities": {
+            "block": "Impede a confirmação",
+            "warn": "Apenas alerta"
+          },
+          "triggers": {
+            "at_confirmation": "Na confirmação",
+            "before_start": "Antes do primeiro dia",
+            "every_months": "A cada alguns meses",
+            "before_expiry": "Antes de vencer"
+          },
+          "trigger_text": {
+            "at_confirmation": "Na confirmação",
+            "before_start": "No primeiro dia | 1 dia antes do primeiro dia | {count} dias antes do primeiro dia",
+            "before_expiry": "Na data de validade | 1 dia antes de vencer | {count} dias antes de vencer",
+            "every_months": "Todo mês | Todo mês | A cada {count} meses"
+          },
+          "predicates": {
+            "relationship_kind": "Tipo de vínculo",
+            "worker_category": "Categoria do trabalhador",
+            "job": "Cargo",
+            "job_attribute": "Atributo do cargo",
+            "establishment": "Estabelecimento",
+            "legal_entity": "Empresa",
+            "foreign_national": "Nacionalidade diferente do país da empresa",
+            "work_arrangement": "Modalidade de trabalho"
+          },
+          "fields": {
+            "type": "Documento",
+            "predicates": "Condições",
+            "predicates_help": "Todas as condições precisam valer. Sem nenhuma, a exigência vale para todos.",
+            "predicate_kind": "Condição",
+            "attribute": "Código do atributo",
+            "codes": "Códigos",
+            "codes_help": "Separe os códigos com vírgulas.",
+            "values": "Vale para",
+            "trigger": "Quando é pedido",
+            "days": "Dias",
+            "months": "Meses",
+            "severity": "Se faltar",
+            "due_days": "Dias que a pessoa tem para enviar",
+            "justification": "Justificativa ligada ao cargo",
+            "justification_help": "O país só permite este documento com um motivo. Indique o cargo nas condições.",
+            "active": "Em vigor",
+            "held_outside": "Guardado fora do Huvela",
+            "held_outside_reason": "Motivo",
+            "held_outside_reason_help": "Onde o documento fica e por quê."
+          }
+        },
+        "tasks": {
+          "template": "Enviar um documento",
+          "send": "Enviar o documento pedido"
+        },
+        "notifications": {
+          "missing": {
+            "label": "Um documento exigido foi pedido",
+            "description": "Quando um documento obrigatório é solicitado a uma pessoa, para você acompanhar.",
+            "title": "Um documento exigido foi pedido",
+            "body": "Prazo {dueOn}. Acompanhe o envio e revise quando chegar."
+          }
+        },
+        "ports": {
+          "requirements": "Documentos: tipos, tipos proibidos, exigências e completude"
+        },
+        "privacy": {
+          "document_rules": "Manter as políticas e exigências de documentos da organização (sem dados pessoais)."
+        },
+        "errors": {
+          "type_required": "Escolha um tipo de documento.",
+          "unknown_type": "Este tipo de documento não está no catálogo.",
+          "policy_subject": "Escolha a quem o documento se refere.",
+          "policy_data_class": "Escolha uma classe de dados.",
+          "policy_retention": "Digite o código de uma regra de retenção, como labour.records.",
+          "policy_lead_days": "Use um número de dias de 0 a 365.",
+          "policy_acceptance_level": "Escolha um nível de aceite da lista.",
+          "policy_uploaded_by": "Escolha quem envia o documento.",
+          "policy_read_by": "Escolha leitores da lista.",
+          "policy_evidences": "Digite o código de um grupo de dados, como address.",
+          "predicate_kind": "Esta condição não é uma das que o Huvela oferece.",
+          "predicate_repeated": "Cada condição só pode aparecer uma vez.",
+          "predicate_attribute": "Digite o código do atributo com letras minúsculas, dígitos e sublinhados.",
+          "predicate_values_required": "Escolha pelo menos um valor para esta condição.",
+          "predicate_too_many_values": "Uma condição aceita no máximo 50 valores.",
+          "predicate_value": "Um valor desta condição está vazio.",
+          "trigger_days": "Use um número de dias de 0 a 365.",
+          "trigger_months": "Use um número de meses de 1 a 120.",
+          "trigger_kind": "Escolha quando o documento é pedido.",
+          "severity": "Escolha o que acontece se faltar.",
+          "due_days": "Use um número de dias de 0 a 365.",
+          "justification_too_long": "A justificativa está longa demais.",
+          "reason_too_long": "O motivo está longo demais.",
+          "type_forbidden": "As regras do país proíbem pedir este documento.",
+          "justification_required": "Este documento só pode ser pedido com uma justificativa ligada ao cargo.",
+          "justification_job_required": "Indique nas condições o cargo a que a justificativa se refere.",
+          "unknown_pack_requirement": "Esta exigência do país não existe.",
+          "relationship_cancelled": "Este vínculo foi cancelado.",
+          "review_decision": "Escolha aceitar ou recusar.",
+          "review_reason_required": "Diga por que o documento foi recusado.",
+          "review_not_pending": "Este envio não aguarda mais revisão.",
+          "confirmation_incomplete": "O cadastro não está completo. Exigências que impedem a confirmação: {count}."
+        },
+        "mine": {
+          "open": "Abrir meus documentos"
+        }
+      }
+    }
+  }
+}

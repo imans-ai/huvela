@@ -1,0 +1,25 @@
+{
+  "huvela": { "issuance": {
+    "device_capabilities": { "confirm_receipt": "Confirmar itens recebidos no balcão" },
+    "kiosk": {
+      "title": "Quiosque do almoxarifado",
+      "description": "Confira os itens entregues e confirme de uma vez tudo o que recebeu.",
+      "evidence": "O PIN confirma o recebimento, mas não é uma assinatura. A validade como comprovante na ficha de EPI ainda precisa de avaliação especializada. Se necessário, peça a opção em papel no balcão.",
+      "countdown": "A tela será limpa em {seconds} s",
+      "finish": "Limpar tela",
+      "registration": "Número de matrícula",
+      "pin": "PIN do trabalhador",
+      "confirmPin": "Digite seu PIN novamente para confirmar",
+      "open": "Ver meus itens",
+      "empty": "Você não tem entregas aguardando confirmação.",
+      "sitting": "Entrega {index} · {place}",
+      "notReceived": "Não recebi este item",
+      "account": "O que aconteceu?",
+      "higherLevel": "Esta entrega inclui uma declaração que não pode ser assinada com PIN. Pergunte no balcão sobre a opção em papel.",
+      "confirm": "Confirmar meu recebimento",
+      "receipt": "Recebimento registrado",
+      "result": "Itens confirmados: {confirmed}. Itens encaminhados para análise: {disputed}.",
+      "line": { "awaiting": "Aguardando confirmação", "confirmed": "Confirmado", "disputed": "Em análise", "withdrawn": "Retirado" }
+    }
+  } }
+}

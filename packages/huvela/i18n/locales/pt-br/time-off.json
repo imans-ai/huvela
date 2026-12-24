@@ -1,0 +1,53 @@
+{
+  "huvela": {
+    "time_off": {
+      "settings": {
+        "createType": "Adicionar tipo de ausência", "typeName": "Nome", "typeCode": "Código interno",
+        "reachTitle": "Comunicação de ausências em atraso", "reachSummary": "Trabalhadores: {workerDays} dias corridos. Gestores: {managerDays} dias úteis.", "workerDays": "Aviso do trabalhador (dias corridos)", "managerDays": "Comunicação do gestor (dias úteis)", "reachHelp": "Casos mais antigos vão para o RH. Esses limites nunca permitem comunicar ausências em períodos fechados.",
+        "inactiveType": "Inativo", "policyAudience": "A quem a política se aplica", "policyAudienceHelp": "Deixe um campo vazio para permitir todos os valores desse campo.",
+        "absenceCategory": "Categoria da ausência", "absenceUnit": "Unidade de contagem", "requestMode": "Como comunicar a ausência", "evidence": "Comprovante", "documentTypeCode": "Código do tipo de documento", "deliveryDays": "Prazo para entregar comprovante em dias", "protected": "Ausência protegida", "active": "Ativo", "payEffect": "Tratamento salarial", "paidFraction": "Fração paga (0–1)", "countsAsService": "Conta como tempo de serviço",
+        "vacation": "Férias", "sickness": "Doença", "work_accident": "Acidente de trabalho", "parental": "Licença parental", "bereavement": "Luto", "family_care": "Cuidados familiares", "civic_duty": "Dever cívico", "study": "Estudo", "unpaid": "Licença não remunerada", "unjustified": "Falta injustificada", "disciplinary_suspension": "Suspensão disciplinar", "contract_suspension": "Suspensão contratual", "compensatory": "Folga compensatória", "other": "Outra", "calendar_days": "Dias corridos", "working_days": "Dias úteis", "hours": "Horas", "approval": "Pedir aprovação", "notification": "Enviar aviso", "hr_only": "Só RH", "none": "Nenhum", "optional": "Opcional", "required": "Obrigatório", "paid": "Remunerado", "unpaidPay": "Não remunerado", "fraction": "Remuneração parcial",
+        "method": "Método de aquisição", "front_loaded": "Concessão no início", "periodic": "Aquisição periódica", "per_hours_worked": "Aquisição por hora trabalhada", "manual": "Manual", "ratePerHour": "Direito adquirido por hora trabalhada", "frequency": "Frequência de aquisição", "monthly": "Mensal", "quarterly": "Trimestral", "pausingCategories": "Ausências que suspendem a aquisição", "cycleAnchor": "Início do ciclo", "calendar_date": "Data fixa no calendário", "hire_anniversary": "Aniversário da admissão", "cycleMonth": "Mês (1–12)", "cycleDay": "Dia (1–28)", "prorate": "Proporcional em ciclos parciais", "roundingMode": "Modo de arredondamento", "roundingStep": "Incremento de arredondamento", "nearest": "Mais próximo", "up": "Para cima", "down": "Para baixo", "negativeLimit": "Saldo negativo permitido", "seniorityTiers": "Faixas de tempo de serviço", "afterYears": "Após anos de serviço", "tierExtra": "Direito adicional", "removeTier": "Remover faixa", "addTier": "Adicionar faixa", "carryOver": "Transferir saldo não utilizado", "carryCap": "Limite de transferência (em branco: sem limite)", "carryExpiry": "Expira após meses (em branco: nunca)",
+        "alertPolicies": "Antecedência dos alertas de férias", "addAlert": "Definir antecedência", "defaultAlert": "Padrão: 90 dias antes da data-limite de aviso", "alertDays": "{days} dias antes da data-limite de aviso",
+        "editType": "Editar tipo de ausência", "editPolicy": "Publicar versão da política", "effectiveFrom": "Vigente a partir de", "confirmDate": "Aplicar estas alterações a partir de {date}?", "managerVisibility": "Visibilidade para gestores", "partialDays": "Permitir dias parciais", "openEnd": "Permitir data final desconhecida", "policyName": "Nome da política", "policyState": "Situação", "draft": "Rascunho", "active": "Ativa", "retired": "Desativada", "quantity": "Quantidade do direito", "waitingDays": "Carência (dias)", "note": "Nota da versão",
+        "types": "Tipos de ausência", "entity": "Pessoa Jurídica", "category": "Gestores veem a categoria", "dates_only": "Gestores veem apenas as datas",
+        "policies": "Políticas de direito", "noPolicies": "Nenhuma política de direito", "simulate": "Simular",
+        "result": "Vínculos encontrados: {count} · Data de consulta: {date}", "projection": "Previsto: {planned} · Total do ciclo: {total} · Horas desconhecidas: {unknown}",
+        "blackouts": "Períodos bloqueados", "addBlackout": "Adicionar bloqueio", "noBlackouts": "Nenhum período bloqueado", "edit": "Editar"
+      },
+      "permissions": {
+        "view": "Ver férias e afastamentos",
+        "manage": "Registrar e gerenciar afastamentos",
+        "program": "Programar férias",
+        "export": "Exportar dados de férias e afastamentos",
+        "override": "Prosseguir apesar de uma exceção legal",
+        "backdate": "Alterar afastamentos em períodos fechados",
+        "balances_adjust": "Ajustar saldos",
+        "configure": "Configurar férias e afastamentos",
+        "certificates_review": "Analisar atestados médicos"
+      },
+      "nav": {
+        "my_time_off": "Minhas férias e ausências",
+        "my_time_off_description": "Seus saldos, próximas ausências e pedidos.",
+        "team_time_off": "Férias e ausências da equipe",
+        "team_time_off_description": "Quem está ausente, aprovações pendentes e férias em risco.",
+        "time_off": "Férias e afastamentos",
+        "time_off_description": "Ausências, afastamentos, atestados e saldos.",
+        "vacation": "Férias",
+        "vacation_description": "Programação de férias e férias em risco.",
+        "settings": "Férias e afastamentos",
+        "settings_description": "Tipos de ausência, políticas, períodos bloqueados e visibilidade.",
+        "request": "Pedido",
+        "absences": "Ausências",
+        "absence": "Ausência",
+        "leaves": "Afastamentos",
+        "certificates": "Atestados",
+        "balances": "Saldos"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está em construção. As férias e os afastamentos aparecem aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

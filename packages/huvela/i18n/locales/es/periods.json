@@ -1,0 +1,15 @@
+{
+  "huvela": {
+    "periods": {
+      "errors": {
+        "reason_required": "Indique por qué se reabre el período.",
+        "not_locked": "Este período no está cerrado.",
+        "already_resolved": "Este impacto ya se ha resuelto.",
+        "unknown_stream": "Este no es un flujo de registros declarado que un período cerrado pueda observar."
+      },
+      "privacy": {
+        "locks": "Períodos cerrados y sus impactos: quién cerró o reabrió un período y quién resolvió un cambio posterior, para que los resultados cerrados puedan explicarse."
+      }
+    }
+  }
+}

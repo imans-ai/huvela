@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "agenda": {
+          "datasets": {
+            "statutory_calendar": "Calendário legal do departamento pessoal"
+          },
+          "families": {
+            "payroll": "Folha de pagamento",
+            "esocial": "eSocial",
+            "fgts": "FGTS",
+            "taxes": "Tributos e contribuições",
+            "thirteenth": "13º salário",
+            "annual_statements": "Declarações anuais"
+          },
+          "deadlines": {
+            "salary_payment": {
+              "title": "Pagar os salários de {period}",
+              "rule": "Até o 5º dia útil do mês seguinte; sábado conta como dia útil."
+            },
+            "esocial_periodic": {
+              "title": "Enviar e fechar os eventos periódicos do eSocial de {period}",
+              "rule": "S-1200, S-1210 e S-1299 até o dia 15 do mês seguinte, adiado para o próximo dia útil se não for dia útil."
+            },
+            "fgts_monthly": {
+              "title": "Recolher o FGTS de {period}",
+              "rule": "Até o dia 20 do mês seguinte pelo FGTS Digital, antecipado se não for dia bancário."
+            },
+            "contributions_payment": {
+              "title": "Recolher as contribuições previdenciárias e o IRRF de {period}",
+              "rule": "Até o dia 20 do mês seguinte (DARF da DCTFWeb), antecipado se não for dia bancário."
+            },
+            "dctfweb_filing": {
+              "title": "Transmitir a DCTFWeb de {period}",
+              "rule": "Até o último dia útil do mês seguinte."
+            },
+            "efd_reinf_monthly": {
+              "title": "Enviar a EFD-Reinf de {period}, quando aplicável",
+              "rule": "Só se a empresa tiver retenções ou outros fatos da EFD-Reinf: até o dia 15 do mês seguinte."
+            },
+            "thirteenth_first_instalment": {
+              "title": "Pagar a 1ª parcela do 13º salário ({period})",
+              "rule": "Entre fevereiro e 30 de novembro, ou com as férias quando pedida em janeiro."
+            },
+            "thirteenth_second_instalment": {
+              "title": "Pagar a 2ª parcela do 13º salário ({period})",
+              "rule": "Até 20 de dezembro."
+            },
+            "income_statement": {
+              "title": "Entregar o informe de rendimentos de {period}",
+              "rule": "Até o último dia útil de fevereiro, conforme o ato anual da Receita Federal."
+            }
+          }
+        }
+      }
+    }
+  }
+}

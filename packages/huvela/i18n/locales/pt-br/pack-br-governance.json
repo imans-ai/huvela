@@ -1,0 +1,13 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "governance": {
+          "datasets": {
+            "deadlines": "Prazos legais de requisições de titulares e de incidentes"
+          }
+        }
+      }
+    }
+  }
+}

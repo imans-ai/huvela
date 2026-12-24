@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "capture": {
+        "errors": {
+          "notice_required": "Escribe el aviso que el trabajador lee antes de cualquier captura.",
+          "assessment_required": "Registra que existe una evaluación de impacto antes de capturar coordenadas o fotos.",
+          "retention_out_of_bounds": "Conserva las evidencias de captura entre 4 y 60 meses.",
+          "no_method": "Permite al menos un medio de fichaje."
+        },
+        "purposes": {
+          "capture_evidence": "Conservar la ubicación, la foto o la dirección tomadas al fichar, cuando la política del centro lo pide, para respaldar el lugar registrado.",
+          "punch_policies": "Registrar quién fijó cada política de fichaje y su evaluación de impacto."
+        }
+      }
+    }
+  }
+}

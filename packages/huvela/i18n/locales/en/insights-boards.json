@@ -1,0 +1,34 @@
+{
+  "huvela": { "insights": { "boards": {
+    "intro": "Explore workforce trends and the definitions behind them.",
+    "hr": "HR workforce board",
+    "executive": "Executive board",
+    "executive_intro": "Review headcount, turnover and people cost within your access, alongside twelve months of projections.",
+    "turnover_twelve_months": "Turnover · 12 months",
+    "projections": {
+      "label": "Projection",
+      "horizon": "The next twelve full calendar months.",
+      "excludes": "Population totals only. No individual predictions or scores.",
+      "unavailable": "No projection is available for this history or access scope.",
+      "unsupported": "This metric or breakdown cannot be projected.",
+      "recorded_future": "Recorded future",
+      "run_rate": "Run-rate estimate",
+      "same_period_last_year": "Last-year estimate",
+      "approved_plan": "Approved hiring plan (FTE target)",
+      "attrition_assumption": "Headcount with an attrition assumption",
+      "explain_recorded_future": "Current stock plus confirmed starts and minus applied exits, at each future month end. Any plan target or attrition assumption is shown separately.",
+      "explain_run_rate": "The mean of the last three closed months, carried forward.",
+      "explain_same_period_last_year": "Each month uses its value from the prior year. At least thirteen closed months are required.",
+      "metrics": { "headcount": "Headcount", "fte": "Full-time equivalents", "absence_rate": "Absence rate" }
+    },
+    "history": "Twelve months of workforce history within your access. The latest month may still be open.",
+    "reporting_cycle": "A cycle in the reporting lines prevents this calculation.",
+    "kinds": { "employee": "Employee", "officer": "Officer", "intern": "Intern", "contractor": "Contractor", "external_worker": "External worker" },
+    "reconciliation": {
+      "title": "Headcount reconciliation",
+      "opening": "Opening", "hires": "Hires", "exits": "Exits", "inbound": "Transfers in", "outbound": "Transfers out", "otherChanges": "Other changes (net)", "closing": "Closing",
+      "formula": "Opening + hires − exits + transfers in − transfers out + net changes in headcount eligibility and continuity = closing. Departures reduce headcount the day after their last active day.",
+      "balanced": "Headcount reconciles.", "unbalanced": "Headcount does not reconcile.", "unavailable": "Reconciliation is unavailable for this period or access scope."
+    }
+  } } }
+}

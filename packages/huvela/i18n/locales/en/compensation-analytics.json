@@ -1,0 +1,20 @@
+{
+  "huvela": { "compensation": { "analytics": {
+    "board": "People cost and budget",
+    "initial": "Initial definition.",
+    "currency": "Currency",
+    "compaBand": "Pay as a share of the range midpoint",
+    "noCoverage": "Cost data is incomplete or not available for this scope, period or single currency.",
+    "exclusions": "Restricted records are excluded. Missing cost components are not counted as zero; currencies are never combined.",
+    "costRule": "Uses the same closed-month disclosure decisions as People Cost.",
+    "budgetVariance": "Actual cost against approved budget",
+    "budgetRule": "Actual cost minus the approved budget for each plan line group and currency. Unbudgeted amounts are not zero.",
+    "contractual_people_cost": { "label": "Contractual people cost", "formula": "Sum of estimated contractual cost components in one currency." },
+    "actual_people_cost": { "label": "Actual people cost", "formula": "Sum of reported actual cost components in one currency." },
+    "contractual_cost_snapshot": { "label": "Contractual cost snapshot", "formula": "Sum of contractual cost in the latest frozen revision of each month, in one currency." },
+    "actual_cost_snapshot": { "label": "Actual cost snapshot", "formula": "Sum of actual cost in the latest frozen revision of each month, in one currency." },
+    "accrued_vacation_cost": { "label": "Accrued vacation cost", "formula": "Value of accrued vacation reported by the leave provider at month end." },
+    "cost_per_fte": { "label": "Contractual cost per FTE", "formula": "Contractual cost in one currency divided by the sum of month-end FTE." },
+    "compa_ratio_distribution": { "label": "Compa-ratio distribution", "formula": "Count of relationships with known reference pay by pay-to-midpoint band at the end of the period." }
+  } } }
+}

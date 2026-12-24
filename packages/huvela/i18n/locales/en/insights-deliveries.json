@@ -1,0 +1,14 @@
+{
+  "huvela": { "insights": { "deliveries": {
+    "title": "Scheduled Deliveries", "create": "Schedule Delivery", "schedule": "Schedule", "view": "Saved View", "cadence": "Cadence",
+    "recipients": "Recipient account IDs, separated by commas", "last_run": "Last period: {date}", "pause": "Pause delivery", "privacy": "Insights schedules and recipients",
+    "cadences": { "week": "Weekly", "month": "Monthly" }, "states": { "active": "Active", "paused": "Paused" },
+    "reasons": { "manual": "Paused by owner", "access_changed": "Access changed or could not be verified", "definition_changed": "Definition changed" },
+    "notifications": {
+      "delivery": { "title": "Scheduled Delivery ran", "body": "Open Insights to see any result available to you." },
+      "alert_firing": { "title": "Insights alert fired", "body": "Open the rule to see the details available to you." },
+      "definition_changed": { "title": "A definition changed", "body": "Review the Saved View before scheduling it again." },
+      "schedule_paused": { "title": "An Insights schedule was paused", "body": "Check current access before scheduling it again." }
+    }
+  } } }
+}

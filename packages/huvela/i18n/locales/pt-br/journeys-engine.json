@@ -1,0 +1,507 @@
+{
+  "huvela": {
+    "journeys": {
+      "engine": {
+        "kinds": {
+          "hiring": "Admissão",
+          "onboarding": "Integração",
+          "offboarding": "Desligamento",
+          "move": "Movimentação interna",
+          "return": "Retorno"
+        },
+        "states": {
+          "proposed": "Proposto",
+          "open": "Em andamento",
+          "completed": "Concluído",
+          "cancelling": "Em cancelamento",
+          "cancelled": "Cancelado"
+        },
+        "task_states": {
+          "open": "Aberta",
+          "done": "Concluída",
+          "waived": "Dispensada",
+          "cancelled": "Cancelada"
+        },
+        "classes": {
+          "statutory": "Legal",
+          "operational": "Operacional"
+        },
+        "origins": {
+          "pack": "Pacote do país",
+          "template": "Modelo",
+          "ad_hoc": "Incluída neste plano",
+          "reversal": "Reversão"
+        },
+        "outcomes": {
+          "included": "Incluído",
+          "excluded": "Não incluído",
+          "unresolved": "Aplicabilidade a resolver"
+        },
+        "reasons": {
+          "pack_block": "Vem do pacote do país",
+          "template": "Vem do modelo",
+          "condition_failed": "Uma condição não se aplica",
+          "condition_unknown": "Um dado ainda não é conhecido",
+          "reference_missing": "O prazo conta de uma data de referência que este plano não tem",
+          "due_item_excluded": "O prazo contava de um item que não foi incluído",
+          "dependency_excluded": "Um item de que dependia não foi incluído",
+          "action_unsupported": "A ação do plano não é suportada nesta instalação: concluída por confirmação"
+        },
+        "predicates": {
+          "legal_entity": "Empresa",
+          "establishment": "Estabelecimento",
+          "work_location": "Local de trabalho",
+          "unit": "Unidade organizacional",
+          "job": "Cargo",
+          "relationship_kind": "Tipo de vínculo",
+          "worker_category": "Categoria de trabalhador",
+          "work_arrangement": "Modalidade de trabalho",
+          "tenure": "Tempo de casa",
+          "manages_people": "Gere pessoas"
+        },
+        "predicate_values": {
+          "employee": "Empregado",
+          "intern": "Estagiário",
+          "officer": "Diretor estatutário",
+          "contractor": "Prestador de serviços",
+          "external_worker": "Terceirizado",
+          "on_site": "Presencial",
+          "hybrid": "Híbrido",
+          "remote": "Remoto"
+        },
+        "reference_dates": {
+          "start_date": "Data de início",
+          "case_opened": "Abertura da admissão",
+          "last_day_worked": "Último dia trabalhado",
+          "termination_date": "Data do desligamento",
+          "communicated_at": "Data da comunicação",
+          "projected_end": "Fim projetado",
+          "effective_date": "Data de vigência"
+        },
+        "waiver_classes": {
+          "not_applicable": "Não se aplica",
+          "held_outside": "Registrado fora do Huvela",
+          "superseded": "Substituído",
+          "exception": "Exceção, com acompanhamento"
+        },
+        "reversal": {
+          "reversed": "Revertido pelo responsável",
+          "needs_human": "Alguém precisa desfazer: uma tarefa de reversão foi aberta",
+          "nothing_to_reverse": "Nada a reverter",
+          "review": "Feito à mão: o RH revisa numa tarefa de reversão"
+        },
+        "owners": {
+          "line_manager": "Gestor direto",
+          "unit_head": "Responsável pela unidade",
+          "hr": "RH",
+          "role": "Um papel do plano"
+        },
+        "roles": {
+          "subject": "A pessoa",
+          "title": "Definir um papel do plano",
+          "intro": "Escolha quem tem um papel neste plano, como o padrinho. As tarefas abertas desse papel passam para essa pessoa.",
+          "submit": "Definir o papel",
+          "role": "Papel",
+          "role_help": "Um nome curto em minúsculas, como padrinho.",
+          "known": "Papéis deste plano: {roles}.",
+          "person": "Pessoa"
+        },
+        "hidden_name": "Não visível para você",
+        "no_due": "Sem prazo",
+        "progress": "{done} de {total} concluídas",
+        "findings": {
+          "needs_template": "Nenhum modelo se aplicou",
+          "unresolved": "{count} item a resolver | {count} itens a resolver",
+          "applicability_unresolved": "Aplicabilidade a resolver"
+        },
+        "worklists": {
+          "startingSoon": "Começam em breve ({count})",
+          "leavingSoon": "Saem em breve ({count})",
+          "proposed": "A liberar ({count})",
+          "needsTemplate": "Sem modelo ({count})",
+          "unresolved": "A resolver ({count})"
+        },
+        "board": {
+          "all_kinds": "Todos os tipos",
+          "kind_filter": "Tipo de plano",
+          "worklists": "Listas de trabalho",
+          "empty_title": "Nenhum plano em andamento",
+          "empty_description": "Os planos aparecem aqui quando uma admissão, um desligamento ou uma movimentação abre um, ou quando o RH abre um à mão.",
+          "worklist_empty": "Nenhum plano nesta lista.",
+          "no_phase": "Sem fase",
+          "overdue_role": "Atrasada: {role}",
+          "overdue_other": "Atrasada",
+          "reference": {
+            "hiring": "Começa em {date}",
+            "onboarding": "Começa em {date}",
+            "offboarding": "Último dia: {date}",
+            "move": "Vigência: {date}",
+            "return": "Retorna em {date}"
+          }
+        },
+        "view": {
+          "phases": "Fases",
+          "ruler": "Tarefas no calendário",
+          "tasks": "Tarefas",
+          "roles": "Papéis do plano",
+          "progress": "Andamento",
+          "template": "Modelo {name}, versão {number}",
+          "pack_only": "Só os itens do pacote do país",
+          "open_tasks": "{count} aberta | {count} abertas",
+          "no_owner": "Ainda sem responsável",
+          "due": "prazo: {date}",
+          "was_due": "prazo anterior: {date}",
+          "overdue": "Atrasada",
+          "waived": "Dispensada: {reason}. {note}",
+          "cancel_reason": "Cancelado porque: {reason}",
+          "action_unsupported": "Não suportada nesta instalação",
+          "action_blocked": "Bloqueada no módulo responsável",
+          "explanations": "Itens não incluídos ou a resolver",
+          "explanations_help": "O que o modelo tinha e este plano não recebeu, e por quê.",
+          "not_found_title": "Este plano não existe",
+          "not_found_description": "Ele pode estar fora das pessoas que você vê."
+        },
+        "release": {
+          "title": "Liberar este plano?",
+          "description": "As tarefas vão para a Caixa de entrada dos responsáveis, que são avisados. As ações do plano começam.",
+          "submit": "Liberar"
+        },
+        "cancel": {
+          "title": "Cancelar o plano",
+          "intro": "As tarefas abertas são canceladas. O que já foi feito é desfeito pelo responsável ou vira uma tarefa de reversão para o RH. Documentos assinados e aceites ficam.",
+          "submit": "Cancelar o plano"
+        },
+        "dates": {
+          "title": "Mudar uma data",
+          "intro": "Mude uma data de referência e veja quais tarefas mudam antes de aplicar. As datas com que o plano abriu ficam registradas.",
+          "preview": "Ver o que muda",
+          "what_moves": "O que muda",
+          "nothing_moves": "Nenhuma tarefa aberta muda.",
+          "becomes": "passa a ser",
+          "already_missed": "Este prazo já tinha passado.",
+          "missed_after": "O novo prazo já passou.",
+          "preview_first": "Veja o que muda antes de aplicar a mudança.",
+          "apply": "Aplicar a mudança",
+          "original": "abriu com {date}"
+        },
+        "add_task": {
+          "title": "Incluir uma tarefa",
+          "submit": "Incluir a tarefa"
+        },
+        "waive": {
+          "title": "Dispensar",
+          "submit": "Dispensar o item",
+          "reason_class": "Motivo",
+          "note": "Observação",
+          "follow_up": "Acompanhamento em",
+          "follow_up_help": "Uma tarefa para o RH vence neste dia."
+        },
+        "fields": {
+          "reason": "Motivo",
+          "title": "Título",
+          "phase": "Fase",
+          "owner": "Responsável",
+          "offset": "Prazo, em dias da data de referência",
+          "offset_help": "Negativo antes, positivo depois da data de referência ({reference}); vazio para sem prazo."
+        },
+        "conditions": {
+          "kind": "Critério",
+          "values": "Valores",
+          "add": "Incluir um critério",
+          "remove": "Remover o critério"
+        },
+        "editor": {
+          "name": "Nome",
+          "catch_all": "Este é o modelo padrão do tipo: é usado quando nenhum outro se aplica, por isso não tem seleção.",
+          "selection": "Usado para",
+          "selection_none": "Todos os vínculos: o modelo é escolhido quando os anteriores não se aplicam.",
+          "auto_open": "Abrir o plano na hora",
+          "auto_open_help": "Senão, o plano da movimentação espera no quadro até o RH liberar.",
+          "phases": "Fases e itens",
+          "phases_help": "As fases agrupam os itens; a ordem vem do que cada item espera. A régua vai de 10 dias antes a 90 dias depois da data de referência ({reference}).",
+          "phase_title": "Título da fase",
+          "phase_up": "Subir a fase",
+          "phase_down": "Descer a fase",
+          "remove_phase": "Remover a fase",
+          "add_phase": "Incluir uma fase",
+          "first_phase": "Primeiros passos",
+          "new_phase": "Nova fase",
+          "ruler": "Onde caem os itens da fase, de 10 dias antes a 90 dias depois da data de referência",
+          "offset": "Dia {sign}{days}",
+          "after": "{days} dias depois de outro item",
+          "from_reference": "Conta da data de referência: {reference}",
+          "no_due": "Sem prazo",
+          "optional": "Opcional",
+          "conditional": "{count} condição | {count} condições",
+          "move_to": "Mover para a fase",
+          "item_up": "Subir o item",
+          "item_down": "Descer o item",
+          "edit_item": "Editar o item",
+          "new_item": "Incluir um item",
+          "item_intro": "O que é uma tarefa do plano: responsável, prazo, condições e o que a conclui.",
+          "remove": "Remover",
+          "remove_title": "Remover {title}?",
+          "save": "Salvar o rascunho",
+          "publish": "Publicar",
+          "retire": "Aposentar o modelo",
+          "retire_intro": "Um modelo aposentado não é mais escolhido. Os planos que o usam continuam com ele.",
+          "in_force": "A versão {number} está em vigor; os planos em andamento mantêm a versão com que começaram.",
+          "never_published": "Ainda não publicado: nenhum plano o usa.",
+          "problem_item": "Confira o item {title}",
+          "problem_phase": "Confira a fase {title}",
+          "problem_selection": "Confira a seleção",
+          "problem_other": "Confira o modelo",
+          "required": "Obrigatório para concluir o plano",
+          "statutory": "Item legal",
+          "statutory_help": "Uma obrigação legal. Nunca espera um item operacional.",
+          "level": "Nível do gestor",
+          "profile": "Perfil de acesso",
+          "due": "Prazo",
+          "days": "Dias",
+          "unit": "Contados em",
+          "direction": "Antes ou depois",
+          "reference": "Data de referência",
+          "after_item": "Depois do item",
+          "depends_on": "Espera",
+          "conditions": "Só quando",
+          "conditions_none": "Sempre incluído.",
+          "completion": "Concluído por",
+          "document_type": "Tipo de documento",
+          "action": "Ação do plano",
+          "action_help": "O módulo responsável prepara o trabalho e diz quando está pronto.",
+          "action_not_provided": "{key} (não suportada nesta instalação)",
+          "keep_item": "Manter o item",
+          "cancel": "Cancelar",
+          "owner_kinds": {
+            "line_manager": "Gestor direto",
+            "unit_head": "Responsável pela unidade",
+            "profile_holders": "Quem tem um perfil de acesso",
+            "role": "Um papel do plano"
+          },
+          "due_kinds": {
+            "none": "Sem prazo",
+            "reference": "De uma data de referência",
+            "after_item": "Depois de outro item"
+          },
+          "completion_kinds": {
+            "confirmation": "Uma confirmação",
+            "document": "Um documento",
+            "acceptance": "Um aceite",
+            "questionnaire": "Um questionário",
+            "action": "Uma ação do plano"
+          },
+          "units": {
+            "calendar": "Dias corridos",
+            "business": "Dias úteis"
+          },
+          "directions": {
+            "before": "Antes",
+            "after": "Depois"
+          }
+        },
+        "preview": {
+          "title": "Prévia",
+          "intro": "O que um plano receberia para uma pessoa numa data, com o rascunho salvo.",
+          "save_first": "Salve o rascunho para ver a prévia.",
+          "person": "Pessoa",
+          "date": "Em",
+          "run": "Ver a prévia",
+          "on": "Dados lidos em {date}",
+          "template_outcomes": {
+            "selected": "Escolhido",
+            "not_matched": "Não se aplica",
+            "unresolved": "Indefinido: um dado é desconhecido",
+            "not_tried": "Não testado"
+          }
+        },
+        "templates": {
+          "empty_title": "Nenhum modelo de plano ainda",
+          "empty_description": "Os modelos padrão de cada tipo são instalados com os padrões de referência.",
+          "new": "Novo modelo",
+          "published": "Versão {number} em vigor desde {date}",
+          "has_draft": "Rascunho em edição",
+          "catch_all": "Usado quando nenhum outro se aplica",
+          "earlier": "Testar antes",
+          "later": "Testar depois",
+          "not_found_title": "Este modelo não existe",
+          "not_found_description": "Ele pode ter sido removido.",
+          "states": {
+            "draft": "Rascunho, nunca publicado",
+            "published": "Publicado",
+            "retired": "Aposentado"
+          }
+        },
+        "holdings": {
+          "empty_title": "Nada a listar",
+          "empty_description": "Nenhum módulo que lista o que uma pessoa detém está instalado.",
+          "nothing": "Este vínculo não detém nada que um módulo liste.",
+          "unanswered": "O módulo {owner} não respondeu: o que ele registra não é conhecido.",
+          "actions": {
+            "reassign": "Reatribuir",
+            "appoint_acting": "Nomear um substituto",
+            "end": "Encerrar",
+            "revoke": "Revogar",
+            "return": "Devolver",
+            "carry_over": "Transferir"
+          }
+        },
+        "tab": {
+          "title": "Planos",
+          "empty_title": "Nenhum plano",
+          "empty_description": "Admissões, integrações, desligamentos e movimentações desta pessoa aparecem aqui."
+        },
+        "mine": {
+          "empty_title": "Nenhum plano para você agora",
+          "empty_description": "Quando você começar, sair ou mudar de posição, seu plano e suas tarefas aparecem aqui.",
+          "unlinked_title": "Seu usuário não está ligado a uma pessoa",
+          "unlinked_description": "Peça ao RH para ligar seu usuário ao seu cadastro.",
+          "as_role": "{role} de {name}",
+          "yours": "Sua"
+        },
+        "team": {
+          "empty_title": "Nenhum plano na sua equipe",
+          "empty_description": "Integrações, desligamentos e movimentações dos seus liderados aparecem aqui quando o RH os libera.",
+          "overdue": "{count} tarefa atrasada | {count} tarefas atrasadas"
+        },
+        "home": {
+          "my_plan": "Meu plano",
+          "open_plan": "Abrir meu plano",
+          "my_tasks": "Você tem {count} tarefa no seu plano | Você tem {count} tarefas no seu plano",
+          "starting_title": "Começam esta semana",
+          "leaving_title": "Saem esta semana",
+          "starting": "{count} pessoa começa nos próximos 7 dias | {count} pessoas começam nos próximos 7 dias",
+          "leaving": "{count} pessoa sai nos próximos 7 dias | {count} pessoas saem nos próximos 7 dias",
+          "open_board": "Abrir o quadro"
+        },
+        "privacy": {
+          "journeys": "Execução dos planos de integração, desligamento, movimentação e retorno de cada vínculo"
+        },
+        "ports": {
+          "blocks": "Itens de plano do pacote do país"
+        },
+        "defaults": {
+          "hiring": {
+            "phases": {
+              "collection": "Coleta",
+              "contract": "Contrato"
+            },
+            "items": {
+              "collect_documents": "Conferir dados e documentos",
+              "sign_contract": "Colher a assinatura do contrato"
+            }
+          },
+          "onboarding": {
+            "phases": {
+              "before_start": "Antes do início",
+              "first_day": "Primeiro dia",
+              "first_month": "Primeiro mês"
+            },
+            "items": {
+              "prepare_workplace": "Preparar o posto de trabalho",
+              "welcome": "Receber a pessoa e apresentar a equipe",
+              "read_policies": "Ler as políticas da empresa",
+              "first_month_talk": "Conversa do primeiro mês"
+            }
+          },
+          "offboarding": {
+            "phases": {
+              "handover": "Passagem de trabalho",
+              "last_day": "Último dia"
+            },
+            "items": {
+              "handover_plan": "Combinar a passagem de trabalho",
+              "farewell": "Despedida da equipe"
+            }
+          },
+          "move": {
+            "phases": {
+              "preparation": "Preparação",
+              "after_move": "Depois da mudança"
+            },
+            "items": {
+              "brief_new_manager": "Apresentar a pessoa à nova liderança",
+              "settle_in": "Conversa de acompanhamento"
+            }
+          },
+          "return": {
+            "phases": {
+              "return": "Retorno"
+            },
+            "items": {
+              "welcome_back": "Receber a pessoa de volta",
+              "catch_up": "Atualizar a pessoa sobre o que mudou"
+            }
+          }
+        },
+        "errors": {
+          "template_name_required": "Dê um nome ao modelo.",
+          "template_kind_fixed": "Um modelo mantém o seu tipo.",
+          "template_retired": "Este modelo está aposentado.",
+          "template_no_draft": "Não há rascunho para publicar.",
+          "reason_required": "Informe um motivo.",
+          "note_required": "Escreva uma observação.",
+          "order_incomplete": "Liste uma vez cada modelo ativo do tipo.",
+          "kind_required": "Escolha o tipo de plano.",
+          "kind_mismatch": "O modelo é de outro tipo.",
+          "reference_unknown": "Este tipo de plano não tem essa data de referência.",
+          "reference_date": "Informe uma data.",
+          "reference_required": "Informe a data de referência principal do plano.",
+          "role_name": "Um papel é um nome curto em minúsculas; o papel da própria pessoa não pode ser definido.",
+          "role_holder_unknown": "Esta pessoa não foi encontrada.",
+          "role_holder_subject": "A pessoa do plano não pode ter outro papel nele.",
+          "trigger_ref": "Informe uma referência de até 200 caracteres.",
+          "journey_not_open": "Este plano não está em andamento.",
+          "journey_not_proposed": "Este plano já foi liberado.",
+          "nothing_to_do": "Nenhum modelo se aplicou e o pacote do país não inclui nada: não há plano para abrir.",
+          "item_title": "Dê um título à tarefa.",
+          "item_phase": "Escolha uma fase deste plano.",
+          "owner_role": "Um papel é um nome curto em minúsculas.",
+          "due_reference": "Este plano não tem essa data de referência.",
+          "due_unknown_item": "Esse item não existe.",
+          "waiver_own_journey": "Você não pode dispensar um item de um plano sobre você ou um liderado seu.",
+          "item_not_open": "Este item já está encerrado.",
+          "waiver_never": "O pacote do país nunca permite dispensar este item.",
+          "waiver_held_outside_only": "Este item só pode ser registrado como feito fora do Huvela.",
+          "waiver_subject_acceptance": "O aceite obrigatório da própria pessoa não pode ser dispensado.",
+          "follow_up_required": "Informe uma data de acompanhamento a partir de hoje.",
+          "date_change": {
+            "unknown_reference": "Este tipo de plano não tem essa data de referência.",
+            "reference_not_set": "Este plano foi aberto sem essa data.",
+            "nothing_changes": "As datas informadas são as que já valem."
+          },
+          "template": {
+            "catch_all_selection": "O modelo padrão não tem seleção.",
+            "selection": "Um critério da seleção não é válido.",
+            "phases_required": "Inclua pelo menos uma fase.",
+            "too_many_phases": "Um modelo tem no máximo 12 fases.",
+            "phase_key": "A chave de uma fase usa minúsculas e sublinhados.",
+            "phase_duplicate_key": "Duas fases têm a mesma chave.",
+            "phase_title": "Dê um título a cada fase.",
+            "items_required": "Inclua pelo menos um item.",
+            "too_many_items": "Um modelo tem no máximo 80 itens.",
+            "item_key": "A chave de um item usa minúsculas e sublinhados e não começa com pack_.",
+            "item_duplicate_key": "Dois itens têm a mesma chave.",
+            "item_title": "Dê um título a cada item.",
+            "item_phase": "Um item está numa fase que não existe.",
+            "item_class": "Um item não é nem legal nem operacional.",
+            "owner_role": "Um papel é um nome curto em minúsculas.",
+            "owner_level": "O nível do gestor vai de 1 a 5.",
+            "owner_profile": "Informe o perfil de acesso.",
+            "due_offset": "Um prazo conta um número inteiro de dias, até 550.",
+            "due_reference": "Este tipo não tem essa data de referência.",
+            "due_after_itself": "Um item não pode contar a partir de si mesmo.",
+            "due_unknown_item": "Um item conta a partir de um item que não existe.",
+            "depends_on_itself": "Um item não pode esperar por si mesmo.",
+            "unknown_dependency": "Um item espera por um item que não existe.",
+            "item_conditions": "Uma condição de um item não é válida.",
+            "completion_document_type": "Informe o tipo de documento.",
+            "action_unknown": "Esta ação do plano não está no catálogo.",
+            "action_statutory": "Uma ação legal pertence a um item legal.",
+            "statutory_waits_on_operational": "Um item legal nunca espera por um operacional.",
+            "circular_dependency": "Alguns itens esperam uns pelos outros em círculo."
+          }
+        }
+      }
+    }
+  }
+}

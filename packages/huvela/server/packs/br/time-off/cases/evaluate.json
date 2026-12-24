@@ -1,0 +1,162 @@
+[
+  {
+    "id": "clt-evaluate-01-full-period-four-absences",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 130, I", "CLT art. 134, caput"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "The compliance document's example: admission on 2025-04-10, four unjustified absences, the first period vests 30 days with a concession deadline a year after it ends; the second has one month counted so far.",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000001", "start": "2025-04-10", "end": null, "kind": "employee", "category": "101" },
+      "anchor": null,
+      "segments": [],
+      "unjustifiedDays": ["2025-06-02", "2025-08-11", "2025-10-20", "2026-01-12"],
+      "parameters": {},
+      "asOf": "2026-05-01"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2025-04-10", "earnTo": "2026-04-09", "availableFrom": "2026-04-10", "useBy": "2027-04-09", "state": "vested", "entitled": "30" },
+        { "sequence": 2, "earnFrom": "2026-04-10", "earnTo": "2027-04-09", "state": "accruing", "entitled": "2.5" }
+      ]
+    }
+  },
+  {
+    "id": "clt-evaluate-02-eighteen-absences",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 130, III", "CLT art. 130, §1º"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "Eighteen unjustified absences fall in the band of 15 to 23 and give 18 days; absences are never subtracted day by day.",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000002", "start": "2024-03-01", "end": null, "kind": "employee", "category": "101" },
+      "anchor": null,
+      "segments": [],
+      "unjustifiedDays": ["2024-03-04", "2024-03-11", "2024-03-18", "2024-04-01", "2024-04-08", "2024-04-15", "2024-05-06", "2024-05-13", "2024-05-20", "2024-06-03", "2024-06-10", "2024-07-01", "2024-07-08", "2024-08-05", "2024-09-02", "2024-10-07", "2024-11-04", "2024-12-02"],
+      "parameters": {},
+      "asOf": "2025-03-15"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2024-03-01", "earnTo": "2025-02-28", "useBy": "2026-02-28", "state": "vested", "entitled": "18" },
+        { "sequence": 2, "earnFrom": "2025-03-01", "state": "accruing", "entitled": "2.5" }
+      ]
+    }
+  },
+  {
+    "id": "clt-evaluate-03-more-than-thirty-two",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 130, IV"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "Thirty-three unjustified absences give no vacation for the period; the next period starts the day after it ends, as usual (needs-validation br.time-off.vacation-more-than-32).",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000003", "start": "2024-01-01", "end": null, "kind": "employee", "category": "101" },
+      "anchor": null,
+      "segments": [],
+      "unjustifiedDays": ["2024-01-08", "2024-01-09", "2024-01-10", "2024-01-11", "2024-01-12", "2024-02-05", "2024-02-06", "2024-02-07", "2024-02-08", "2024-02-09", "2024-03-04", "2024-03-05", "2024-03-06", "2024-03-07", "2024-03-08", "2024-04-01", "2024-04-02", "2024-04-03", "2024-04-04", "2024-04-05", "2024-05-06", "2024-05-07", "2024-05-08", "2024-05-09", "2024-05-10", "2024-06-03", "2024-06-04", "2024-06-05", "2024-06-06", "2024-06-07", "2024-07-01", "2024-07-02", "2024-07-03"],
+      "parameters": {},
+      "asOf": "2025-01-10"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2024-01-01", "earnTo": "2024-12-31", "state": "forfeited", "entitled": "0", "reasonKey": "huvela.pack.br.time_off.vacation.reasons.band_exhausted" },
+        { "sequence": 2, "earnFrom": "2025-01-01", "state": "accruing" }
+      ]
+    }
+  },
+  {
+    "id": "clt-evaluate-04-benefit-over-six-months",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 133, IV", "CLT art. 133, §2º", "Lei 8.213/1991, art. 60, §3º"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "Two sickness spells whose benefit days (after the 15 employer-paid days of each) add up to 183, more than the 182 days of six months from the start of the period: the right is lost on 2024-09-30 and a new period starts on the return (needs-validation br.time-off.vacation-benefit-six-months).",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000004", "start": "2024-01-01", "end": null, "kind": "employee", "category": "101" },
+      "anchor": null,
+      "segments": [
+        { "startsOn": "2024-02-01", "endsOn": "2024-05-31", "category": "sickness", "provisional": false },
+        { "startsOn": "2024-07-01", "endsOn": "2024-09-30", "category": "sickness", "provisional": false }
+      ],
+      "unjustifiedDays": [],
+      "parameters": {},
+      "asOf": "2025-11-01"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2024-01-01", "earnTo": "2024-09-30", "state": "forfeited", "entitled": "0", "reasonKey": "huvela.pack.br.time_off.vacation.reasons.loss_benefit" },
+        { "sequence": 2, "earnFrom": "2024-10-01", "earnTo": "2025-09-30", "useBy": "2026-09-30", "state": "vested", "entitled": "30" },
+        { "sequence": 3, "earnFrom": "2025-10-01", "state": "accruing", "entitled": "2.5" }
+      ]
+    }
+  },
+  {
+    "id": "clt-evaluate-05-benefit-pending",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 133, IV"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "The same spells with the benefit still pending: the loss is not asserted, the period waits for review.",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000005", "start": "2024-01-01", "end": null, "kind": "employee", "category": "101" },
+      "anchor": null,
+      "segments": [
+        { "startsOn": "2024-02-01", "endsOn": "2024-05-31", "category": "sickness", "provisional": false },
+        { "startsOn": "2024-07-01", "endsOn": "2024-09-30", "category": "sickness", "provisional": true }
+      ],
+      "unjustifiedDays": [],
+      "parameters": {},
+      "asOf": "2024-12-01"
+    },
+    "expected": {
+      "status": "needs_review",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2024-01-01", "earnTo": "2024-09-30", "state": "needs_review", "reasonKey": "huvela.pack.br.time_off.vacation.reasons.loss_provisional" },
+        { "sequence": 2, "earnFrom": "2024-10-01", "state": "accruing", "entitled": "5" }
+      ]
+    }
+  },
+  {
+    "id": "clt-evaluate-06-opening-anchor-and-extra-days",
+    "regime": "br.clt_vacation",
+    "law": ["CLT art. 130, I", "CLT art. 611-A"],
+    "dataset": { "key": "time-off.clt-vacation", "version": "2017.1" },
+    "description": "A relationship imported mid-history starts from its opening anchor (sequence 9) and an agreement adds two days above the band.",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000006", "start": "2016-10-15", "end": null, "kind": "employee", "category": "101" },
+      "anchor": { "sequence": 9, "earnFrom": "2024-10-15" },
+      "segments": [],
+      "unjustifiedDays": [],
+      "parameters": { "time-off.vacation_extra_days": 2 },
+      "asOf": "2025-11-14"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 9, "earnFrom": "2024-10-15", "earnTo": "2025-10-14", "useBy": "2026-10-14", "state": "vested", "entitled": "32" },
+        { "sequence": 10, "earnFrom": "2025-10-15", "state": "accruing", "entitled": "2.6666" }
+      ]
+    }
+  },
+  {
+    "id": "recess-evaluate-01-proportional",
+    "regime": "br.intern_recess",
+    "law": ["Lei 11.788/2008, art. 13, caput e §2º"],
+    "dataset": { "key": "time-off.intern-recess", "version": "2008.1" },
+    "description": "An internship of seven counted months has 17.5 days of proportional recess, usable before the year completes.",
+    "input": {
+      "relationship": { "id": "00000000-0000-7000-8000-000000000007", "start": "2026-04-14", "end": "2027-04-13", "kind": "intern", "category": "901" },
+      "anchor": null,
+      "segments": [],
+      "unjustifiedDays": [],
+      "parameters": {},
+      "asOf": "2026-11-14"
+    },
+    "expected": {
+      "status": "evaluated",
+      "periods": [
+        { "sequence": 1, "earnFrom": "2026-04-14", "earnTo": "2027-04-13", "availableFrom": "2026-04-14", "useBy": "2027-04-13", "state": "accruing", "entitled": "17.5" }
+      ]
+    }
+  }
+]

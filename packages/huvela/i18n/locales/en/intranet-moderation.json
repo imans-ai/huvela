@@ -1,0 +1,240 @@
+{
+  "huvela": {
+    "intranet": {
+      "moderation": {
+        "profiles": {
+          "community_moderator": "Community moderator"
+        },
+        "privacy": {
+          "moderation": "Intranet moderation: Content Reports, cases and decisions, appeals, hand-overs to the ethics channel and Publishing Restrictions"
+        },
+        "reasons": {
+          "offensive": "Offensive or disrespectful",
+          "harassment": "Harassment or discrimination",
+          "my_image": "My image or my personal data",
+          "private_matter": "Someone else's health or private matter",
+          "confidential": "Confidential information",
+          "spam": "Spam or off-topic",
+          "other": "Other"
+        },
+        "reason_help": {
+          "offensive": "Insults, mockery or language that offends.",
+          "harassment": "Harassment or discrimination against someone.",
+          "my_image": "A photo of me or my data, posted without my agreement. It is hidden at once.",
+          "private_matter": "Someone's health, family or private life. It is hidden at once.",
+          "confidential": "Information the company keeps confidential.",
+          "spam": "Advertising, chains or content that does not belong here.",
+          "other": "Something else the moderators should look at."
+        },
+        "report": {
+          "open": "Report",
+          "title": "Report content",
+          "intro": "Moderators look at what you report. The author never learns who reported it.",
+          "reason": "Why are you reporting it?",
+          "reason_required": "Choose a reason.",
+          "note": "Anything the moderators should know",
+          "note_help": "Optional. Moderators read it; the author does not.",
+          "submit": "Send report",
+          "sent": "Report sent",
+          "hidden": "It is hidden while the moderators review it.",
+          "queued": "The moderators will review it.",
+          "ethics_title": "This is not the ethics channel",
+          "ethics_notice": "A report here goes to the intranet moderators. To report harassment or discrimination, use the ethics channel: it accepts anonymous reports and follows a procedure of its own.",
+          "ethics_address": "The ethics channel: {address}. It accepts anonymous reports.",
+          "ethics_no_address": "Ask the people team how to reach the ethics channel. It accepts anonymous reports.",
+          "share": "If the moderators hand this to the ethics channel, they may say it was me",
+          "share_help": "Without this, your name never reaches the ethics channel."
+        },
+        "appeal": {
+          "open": "Appeal",
+          "title": "Appeal the removal",
+          "intro": "You can appeal once. Someone who did not remove it and did not report it decides.",
+          "removed_for": "It was removed for: {reason}",
+          "text": "Why it should come back",
+          "submit": "Send appeal",
+          "pending": "Your appeal is waiting for a decision."
+        },
+        "queue": {
+          "description": "Reported and held posts and comments, appeals, and Publishing Restrictions.",
+          "pending": "To decide",
+          "decided": "Decided",
+          "cases": "Cases",
+          "no_cases": "Nothing waits for a decision.",
+          "empty_title": "Nothing to moderate",
+          "empty_description": "Reported and held content will appear here.",
+          "urgent": "Decide first",
+          "reports": "No reports | 1 report | {count} reports"
+        },
+        "held_by": {
+          "threshold": "Hidden by reports",
+          "immediate": "Hidden at once",
+          "word_list": "Held by the word list"
+        },
+        "states": {
+          "open": "Open",
+          "decided": "Decided",
+          "appealed": "Appealed",
+          "closed": "Closed"
+        },
+        "stages": {
+          "first": "Decision",
+          "appeal": "Appeal decision"
+        },
+        "attachments": {
+          "report": "Report attachment",
+          "report_named": "Report attachment: {name}",
+          "removed": "An attachment was removed by moderation.",
+          "appeal": "Appeal attachment removal",
+          "open": "Open reported attachment"
+        },
+        "targets": {
+          "attachment": "Attachment",
+          "post": "Post",
+          "announcement": "Announcement",
+          "event": "Event",
+          "comment": "Comment"
+        },
+        "outcomes": {
+          "dismiss": "Keep it",
+          "hide": "Hide while reviewing",
+          "remove": "Remove",
+          "lock_comments": "Close comments",
+          "uphold": "Keep it removed",
+          "reverse": "Bring it back"
+        },
+        "outcome_help": {
+          "dismiss": "Nothing breaks the guidelines. It is shown again if it was hidden.",
+          "hide": "Hide it while you look into it. The case stays open.",
+          "remove": "Remove it. The reason is shown in its place and to the author, who may appeal once.",
+          "lock_comments": "Keep it, and close its comments.",
+          "uphold": "The removal stands.",
+          "reverse": "The removal is undone and it is shown again."
+        },
+        "decision": {
+          "title": "Decide",
+          "appeal_title": "Decide the appeal",
+          "intro": "Your decision and its reason are recorded. The author sees the reason of a removal; reporters learn that the case was decided.",
+          "outcome": "Decision",
+          "outcome_required": "Choose a decision.",
+          "reason": "Reason",
+          "reason_help": "Needed to remove, to hide and on an appeal. Write it for the author to read.",
+          "submit": "Record decision"
+        },
+        "case": {
+          "not_found_title": "Case not found",
+          "not_found_description": "This moderation case does not exist or is no longer kept.",
+          "open_target": "Open where it was posted",
+          "reports": "Reports",
+          "reporters_notice": "Who reported is shown to the moderators deciding, never to the author.",
+          "no_reports": "Nobody reported it: it was held by the word list.",
+          "shares_with_ethics": "agrees to be named to the ethics channel",
+          "history": "Decisions",
+          "appeal": "The author's appeal",
+          "actions": "What you can do",
+          "ethics_title": "This report describes harassment or discrimination",
+          "ethics_address": "You can hand the case to the ethics channel ({address}). The reporter is named only if they agreed.",
+          "ethics_no_intake": "The ethics channel does not take hand-overs now. Tell the reporter how to reach it.",
+          "hand_over": "Hand over to the ethics channel",
+          "handed_over": "Handed over to the ethics channel",
+          "handed_with_reporter": "Handed over to the ethics channel on {date}, with the reporter's name, as they agreed.",
+          "handed_without_reporter": "Handed over to the ethics channel on {date}, without the reporter's name."
+        },
+        "restriction_reasons": {
+          "repeated_offence": "Repeated breaches of the guidelines",
+          "harassment": "Harassment or discrimination",
+          "spam": "Spam",
+          "other": "Other breach of the guidelines"
+        },
+        "restriction": {
+          "open": "Restrict posting",
+          "title": "Restrict posting",
+          "intro": "{name} will not be able to post or comment for the days you choose. Reading and confirmations are not affected, and this is not a disciplinary record.",
+          "scope": "Where",
+          "this_space": "In {space}",
+          "all_spaces": "In every Space",
+          "all_spaces_help": "Takes effect once a second moderator confirms it.",
+          "days": "For how many days",
+          "days_help": "From 1 to 30 days.",
+          "reason": "Reason, shown to the person",
+          "reason_required": "Choose a reason.",
+          "note": "Note for the moderators",
+          "submit": "Restrict",
+          "list": "Publishing Restrictions",
+          "none": "No Publishing Restrictions.",
+          "until": "until {date}",
+          "confirm": "Confirm as the second moderator",
+          "confirmed": "Restriction confirmed",
+          "end": "End now",
+          "ended": "Restriction ended",
+          "states": {
+            "proposed": "Waiting for a second moderator",
+            "active": "In force",
+            "ended": "Ended"
+          }
+        },
+        "word_list": {
+          "title": "Word list",
+          "help": "Words or short phrases, one per line, that hold a post or comment for a moderator before it appears. Case and accents do not matter. Nothing is refused or rewritten.",
+          "save": "Save the word list",
+          "saved": "Word list saved"
+        },
+        "notifications": {
+          "queue": {
+            "label": "Moderation queue",
+            "title": "Something waits for moderation",
+            "body": "A post or comment was hidden or held, or an author appealed."
+          },
+          "report_decided": {
+            "label": "Decisions on my reports",
+            "title": "Your report was decided",
+            "body": "The moderators looked at what you reported."
+          },
+          "content_removed": {
+            "label": "Removal of my content",
+            "title": "Moderation removed something you posted",
+            "body": "Reason: {reason}. You can appeal once."
+          },
+          "appeal_decided": {
+            "label": "Decisions on my appeals",
+            "title": "Your appeal was decided",
+            "body": "See the decision where it was posted."
+          },
+          "restricted": {
+            "label": "Publishing Restrictions on me",
+            "title": "You cannot post or comment for a while",
+            "body": "Moderation restricted your posting until {endsAt}."
+          }
+        },
+        "errors": {
+          "no_person": "Your user is not linked to a person in this company.",
+          "unknown_reason": "Choose one of the reasons.",
+          "note_too_long": "The text is too long (at most {max} characters).",
+          "reason_too_long": "The reason is too long (at most {max} characters).",
+          "own_content": "You cannot report what you posted. Delete it instead.",
+          "already_reported": "You already reported this.",
+          "party_to_case": "You are a party to this case: another moderator decides it.",
+          "appeal_decider_excluded": "Someone who did not remove it, did not report it and does not manage the people involved decides this appeal.",
+          "reason_required": "Give a reason.",
+          "case_closed": "This case is closed.",
+          "outcome_not_for_stage": "This decision does not fit the case now.",
+          "outcome_not_for_target": "Comments can be closed on a publication, not on a comment.",
+          "not_appealable": "Only a removal can be appealed.",
+          "already_appealed": "You already appealed.",
+          "appeal_text_required": "Say why it should come back.",
+          "already_handed_over": "This case was already handed to the ethics channel.",
+          "ethics_intake_unavailable": "The ethics channel does not take hand-overs yet.",
+          "ethics_channel_not_receiving": "The ethics channel is not receiving now.",
+          "unknown_restriction_reason": "Choose one of the reasons.",
+          "restriction_days": "Choose from 1 to {max} days.",
+          "unknown_person": "This person was not found.",
+          "restrict_self": "You cannot restrict yourself.",
+          "restriction_not_proposed": "This restriction is not waiting for confirmation.",
+          "second_person_required": "A second moderator, not the one who proposed it, confirms it.",
+          "restriction_ended": "This restriction already ended.",
+          "word_list_too_long": "The word list holds at most {max} entries.",
+          "word_too_long": "An entry has at most {max} characters."
+        }
+      }
+    }
+  }
+}

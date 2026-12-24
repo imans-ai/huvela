@@ -1,0 +1,150 @@
+{
+  "huvela": {
+    "pay": {
+      "permissions": {
+        "request_account": "Pedir cambio de la propia cuenta de pago"
+      },
+      "accounts": {
+        "request_type": "Cambio de cuenta de pago",
+        "stages": {
+          "payroll_approver": "Aprobación de nómina"
+        },
+        "privacy": {
+          "accounts": "Cuentas de pago, destinos del salario y solicitudes de cambio"
+        },
+        "ports": {
+          "payment_schemes": "Medios de pago del país"
+        },
+        "schemes": {
+          "iban": "IBAN",
+          "free_reference": "Referencia libre"
+        },
+        "notifications": {
+          "request": {
+            "label": "Solicitudes de cambio de cuenta de pago",
+            "title": "Su solicitud de cambio de cuenta",
+            "body": "El estado de su solicitud de cambio de cuenta de pago cambió. Véalo en Mi pago."
+          }
+        },
+        "states": {
+          "pending": "Esperando decisión",
+          "approved": "Aprobada",
+          "refused": "Rechazada",
+          "withdrawn": "Retirada"
+        },
+        "fields": {
+          "bankCode": "Código del banco",
+          "branch": "Sucursal",
+          "account": "Cuenta",
+          "checkDigit": "Dígito de control",
+          "accountType": "Tipo de cuenta",
+          "keyKind": "Tipo de clave",
+          "key": "Clave Pix",
+          "iban": "IBAN",
+          "bic": "BIC (opcional)",
+          "reference": "Referencia"
+        },
+        "options": {
+          "accountType": {
+            "checking": "Cuenta corriente",
+            "savings": "Cuenta de ahorro",
+            "salary": "Cuenta sueldo"
+          },
+          "keyKind": {
+            "cpf": "CPF",
+            "cnpj": "CNPJ",
+            "email": "Correo electrónico",
+            "phone": "Teléfono móvil",
+            "random": "Clave aleatoria"
+          }
+        },
+        "form": {
+          "title": "Pedir cambio de cuenta de pago",
+          "intro_own": "El salario pasa a la nueva cuenta solo después de que otra persona compruebe y apruebe la solicitud.",
+          "intro_hr": "En nombre del trabajador, con la nota de cómo lo pidió. Otra persona lo comprueba y aprueba.",
+          "relationship": "Empresa",
+          "scheme": "Medio de pago",
+          "effective_from": "A partir de",
+          "effective_from_help": "Vacío: en cuanto se apruebe.",
+          "note": "Cómo lo pidió el trabajador",
+          "note_help": "Por ejemplo: en persona en RR. HH., con documento.",
+          "holder_own": "Confirmo que soy el titular de esta cuenta.",
+          "holder_hr": "Confirmo que el trabajador es el titular de esta cuenta.",
+          "four_eyes": "Para evitar el desvío del salario, quien pide nunca decide: alguien de nómina comprueba la cuenta con el trabajador antes de aprobar.",
+          "submit": "Enviar solicitud"
+        },
+        "panel": {
+          "title": "Cuenta de pago",
+          "description_own": "Adónde va su salario en cada empresa.",
+          "description_hr": "Adónde va el salario en cada empresa, siempre enmascarado.",
+          "request": "Pedir cambio de cuenta",
+          "none": "Ninguna relación laboral vigente.",
+          "no_destination": "Ninguna cuenta registrada.",
+          "since": "desde {date}",
+          "asked_on": "pedida el {date}",
+          "pending": "Hay una solicitud esperando decisión: nada cambia hasta que alguien de nómina la compruebe y apruebe."
+        },
+        "list": {
+          "intro": "Solicitudes de cambio de cuenta de pago. Ni quien pide ni el propio trabajador deciden nunca.",
+          "filter": "Mostrar",
+          "filter_pending": "Esperando decisión",
+          "filter_decided": "Decididas",
+          "person": "Persona",
+          "account": "Nueva cuenta",
+          "effective_from": "A partir de",
+          "asked": "Solicitud",
+          "by_worker": "Por el trabajador",
+          "on_behalf": "Por RR. HH. en nombre del trabajador",
+          "note": "Nota",
+          "state": "Estado",
+          "waiting_for_you": "Espera su decisión",
+          "empty_pending_title": "Ninguna solicitud esperando",
+          "empty_pending_description": "Cuando alguien pida un cambio de cuenta, la solicitud aparece aquí.",
+          "empty_decided_title": "Ninguna solicitud decidida",
+          "empty_decided_description": "Las solicitudes aprobadas, rechazadas o retiradas aparecen aquí."
+        },
+        "decide": {
+          "open": "Decidir",
+          "open_named": "Decidir solicitud: {name}",
+          "title": "Decidir cambio de cuenta",
+          "outcome": "Decisión",
+          "outcomes": {
+            "approved": "Aprobar",
+            "rejected": "Rechazar"
+          },
+          "verification": "Cómo se comprobó la cuenta",
+          "verification_help": "Por ejemplo: llamada al teléfono registrado y comprobante de titularidad.",
+          "comment": "Motivo del rechazo",
+          "comment_help": "El trabajador lee este motivo.",
+          "approve": "Aprobar",
+          "refuse": "Rechazar"
+        },
+        "errors": {
+          "comment_required": "Indique el motivo del rechazo.",
+          "holder_not_confirmed": "Confirme que el trabajador es el titular de la cuenta.",
+          "not_a_decider": "Esta decisión no le corresponde.",
+          "not_coverable": "Nadie puede decidir esta solicitud: falta quien apruebe la nómina en esta empresa.",
+          "note_required": "Indique cómo lo pidió el trabajador.",
+          "not_pending": "Esta solicitud ya fue decidida.",
+          "not_the_requester": "Solo quien pidió puede retirar la solicitud.",
+          "past_date": "La fecha no puede ser anterior a hoy.",
+          "request_pending": "Ya hay una solicitud esperando decisión.",
+          "scheme": "Elija un medio de pago aceptado.",
+          "verification_required": "Indique cómo se comprobó la cuenta.",
+          "own_account": "No puede decidir sobre su propia cuenta.",
+          "own_request": "Quien pidió no puede decidir su propia solicitud.",
+          "iban": "IBAN no válido.",
+          "bic": "BIC no válido.",
+          "reference": "Indique al menos 4 caracteres.",
+          "bank_code": "El código del banco tiene 3 dígitos.",
+          "branch": "La sucursal tiene hasta 5 dígitos.",
+          "account": "La cuenta tiene hasta 13 dígitos.",
+          "check_digit": "El dígito tiene 1 o 2 caracteres (números o X).",
+          "account_type": "Elija el tipo de cuenta.",
+          "pix_kind": "Elija el tipo de clave Pix.",
+          "pix_key": "Clave Pix no válida para el tipo elegido."
+        }
+      }
+    }
+  }
+}

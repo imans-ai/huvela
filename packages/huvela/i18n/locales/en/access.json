@@ -1,0 +1,487 @@
+{
+  "huvela": {
+    "access": {
+      "permissions": {
+        "view": "View access profiles, Grants and links",
+        "manage": "Manage access profiles, Grants and links",
+        "break_glass": "Open break-glass access in an emergency",
+        "compensation_read": "Read compensation data",
+        "payroll_financial_read": "Read payroll financial data (payslips, bank, tax)",
+        "disciplinary_read": "Read disciplinary records",
+        "health_occupational_read": "Read occupational health data (fitness, restrictions, dates)",
+        "health_clinical_read": "Read clinical health data",
+        "whistleblowing_identity_read": "Read the identity of whistleblowers",
+        "payroll_restricted_read": "Read restricted payroll data (court orders, payees, loans, advances)",
+        "payroll_restricted_manage": "Change restricted payroll data (court orders, payees, loans, advances)",
+        "compensation_planning_read": "Read compensation planning (proposals, budgets, planning notes)",
+        "candidate_pay_read": "Read candidate pay (expected pay and offers)",
+        "talent_read": "Read talent data (potential, placements, succession)",
+        "talent_manage": "Change talent data (potential, placements, succession)"
+      },
+      "nav": {
+        "profiles": "Access profiles",
+        "profiles_description": "The bundles of permissions and data classes that Grants give.",
+        "grants": "Grants",
+        "grants_description": "Who may act on whose data, over which population, until when.",
+        "users": "Users and links",
+        "users_description": "The users who signed in, and the person each one is.",
+        "break_glass": "Break-glass",
+        "break_glass_description": "Short emergency access to yourself, with a reason reviewers see."
+      },
+      "privacy": {
+        "control": "Control who may see and change personal data, and prove who could see what."
+      },
+      "classes": {
+        "directory": "Directory",
+        "employment": "Employment",
+        "personal_identity": "Personal identity",
+        "compensation": "Compensation",
+        "payroll_financial": "Payroll financial",
+        "time": "Time",
+        "performance": "Performance",
+        "recruitment": "Recruitment",
+        "disciplinary": "Disciplinary",
+        "health_occupational": "Occupational health",
+        "health_clinical": "Clinical health",
+        "protected": "Protected characteristics",
+        "whistleblowing_identity": "Whistleblower identity",
+        "payroll_restricted": "Restricted payroll",
+        "compensation_planning": "Compensation planning",
+        "candidate_pay": "Candidate pay",
+        "talent": "Talent",
+        "development": "Development",
+        "internal_content": "Internal content",
+        "intranet_activity": "Intranet activity"
+      },
+      "kinds": {
+        "standard": "Standard",
+        "temporary": "Temporary",
+        "break_glass": "Break-glass"
+      },
+      "fields": {
+        "user": "User",
+        "user_help": "Only users who have signed in to Huvela at least once are listed.",
+        "profile": "Access profile",
+        "kind": "Kind",
+        "every_legal_entity": "Every legal entity",
+        "every_legal_entity_help": "Otherwise choose the legal entities the Grant covers.",
+        "legal_entities": "Legal entities",
+        "justification": "Justification",
+        "justification_help": "Why this Grant spans more than one legal entity.",
+        "from": "From",
+        "from_hint": "Today if empty",
+        "until": "Until",
+        "reason": "Reason",
+        "note": "Note",
+        "optional": "Optional",
+        "capabilities": "Permissions",
+        "data_classes": "Data classes",
+        "data_classes_help": "The kinds of personal data holders of this profile may read.",
+        "person": "Person",
+        "person_help": "Type at least two letters of the name.",
+        "population": "Population",
+        "period": "Period",
+        "state": "State",
+        "linked_at": "Linked on",
+        "grants": "Grants",
+        "last_seen": "Last seen",
+        "break_glass_reason": "What is the emergency?",
+        "break_glass_reason_help": "Reviewers read this at once. Name the incident or ticket.",
+        "hours": "Hours",
+        "hours_help": "Break-glass ends by itself after this many hours (eight at most)."
+      },
+      "profiles": {
+        "defaults": {
+          "employee": "Employee",
+          "manager": "Manager",
+          "hr_generalist": "HR generalist",
+          "payroll_analyst": "Payroll analyst",
+          "recruiter": "Recruiter",
+          "health_professional": "Health professional",
+          "privacy_officer": "Privacy officer",
+          "administrator": "Administrator",
+          "employee_description": "What every person uses about themself: their own records, requests and the directory.",
+          "manager_description": "The team pages of a manager, Movement requests and the directory.",
+          "hr_generalist_description": "Records, Movements and the organisation of the people in the population.",
+          "payroll_analyst_description": "Pay, payroll and protected data of the people in the population, with exports.",
+          "recruiter_description": "Hiring records and the personal identity of candidates.",
+          "health_professional_description": "Occupational and clinical health records, for the occupational physician.",
+          "privacy_officer_description": "Restricted and retained records, and data-subject work.",
+          "administrator_description": "Everything but clinical health and whistleblower identity."
+        },
+        "version": "Version {number}",
+        "default": "Default",
+        "custom": "Your own",
+        "grants_in_force": "Grants in force",
+        "capability_count": "{count} permission | {count} permissions",
+        "new_version": "New version",
+        "empty": {
+          "title": "No access profiles yet",
+          "description": "The default profiles appear here after the first request of the organization."
+        },
+        "search": "Search profiles",
+        "new": "New profile",
+        "clear_search": "Clear search",
+        "open": "Open",
+        "menu": "Actions for {name}",
+        "grant_count": "No Grants in force | {count} Grant in force | {count} Grants in force",
+        "class_count": "{count} data class | {count} data classes",
+        "states": {
+          "in_force": "In force",
+          "retired": "Retired"
+        },
+        "duplicate": {
+          "action": "Duplicate as a new profile",
+          "copy_name": "{name} (copy)",
+          "copy_name_numbered": "{name} (copy {n})",
+          "done": "{name} was created. Open it to change its permissions."
+        },
+        "retire": {
+          "action": "Retire",
+          "title": "Retire {name}?",
+          "description": "A retired profile gives no new Grants and takes no new versions. It can be retired only when none of its Grants is in force or scheduled.",
+          "confirm": "Retire profile",
+          "done": "{name} was retired."
+        }
+      },
+      "grants": {
+        "new": "New Grant",
+        "end": "End",
+        "every_legal_entity": "Every legal entity",
+        "legal_entity_count": "{count} legal entity | {count} legal entities",
+        "filters": {
+          "current": "In force and scheduled",
+          "in_force": "In force",
+          "scheduled": "Scheduled",
+          "ended": "Ended",
+          "expired": "Expired",
+          "all": "All",
+          "title": "Filter Grants",
+          "any": "Any",
+          "legal_entity": "Population reaches",
+          "legal_entity_help": "Grants over this legal entity, and Grants over every legal entity."
+        },
+        "states": {
+          "scheduled": "Scheduled",
+          "in_force": "In force",
+          "expired": "Expired",
+          "ended": "Ended"
+        },
+        "empty": {
+          "title": "No Grants here",
+          "description": "Give a user an access profile over the people they work with.",
+          "description_view": "Grants given by an administrator appear here."
+        },
+        "form": {
+          "title": "New Grant",
+          "submit": "Give access",
+          "unnamed_user": "User name unavailable",
+          "intro": "A Grant gives one user one access profile over a population, for a period and a reason. Nobody can give themselves a Grant."
+        },
+        "search": "Search by user or profile",
+        "clear_filters": "Clear search and filters",
+        "details": "Details",
+        "menu": "Actions for the Grant of {name}: {profile}",
+        "open_named": "Details of the Grant of {name}: {profile}",
+        "detail_title": "Grant of {name}",
+        "period": "{from} to {until}",
+        "period_open": "From {from}, no end",
+        "period_hours": "{from} to {until}",
+        "unit_count": "{count} organizational unit | {count} organizational units",
+        "unknown_legal_entity": "Legal entity no longer listed",
+        "justification": "Justification: {text}",
+        "granted": "Given",
+        "granted_by": "By {name} on {date}",
+        "ended": "Ended",
+        "ended_by": "By {name} on {date}",
+        "user_id": "User id: {id}",
+        "issued_by": "Issued by an area",
+        "issued_bound": "Bound to one of the area's records and ended with it. If you end it here, the area is told.",
+        "issued_record": "Record {kind} · {id}",
+        "area_population": "People that the {area} area assigns"
+      },
+      "links": {
+        "title": "Links",
+        "description": "Each link says which person a user is. A link is made by hand, never by matching e-mail.",
+        "new": "Link a user",
+        "end": "Unlink",
+        "end_named": "Unlink {name}",
+        "unnamed_person": "Unnamed person",
+        "empty": {
+          "title": "No links yet",
+          "description": "Link a user to their person so they see their own records and their team."
+        },
+        "form": {
+          "title": "Link a user to a person",
+          "submit": "Link",
+          "intro": "The user will see their own records and, if the person manages anyone, their team. Nobody can link themselves."
+        }
+      },
+      "users": {
+        "title": "Users who signed in",
+        "description": "Huvela knows a user once they sign in. Only these users can be linked or given a Grant.",
+        "not_linked": "Not linked",
+        "empty": {
+          "title": "Nobody has signed in yet",
+          "description": "Users appear here after their first visit to Huvela."
+        },
+        "search": "Search by name, e-mail or person",
+        "clear_filters": "Clear filters",
+        "details": "Details",
+        "menu": "Actions for {name}",
+        "open_named": "Open {name}",
+        "grant_count": "No Grants | {count} Grant | {count} Grants",
+        "filters": {
+          "title": "Filter users",
+          "linked": "Linked to a person",
+          "not_linked": "Not linked",
+          "with_grants": "With Grants",
+          "without_grants": "Without Grants"
+        },
+        "detail": {
+          "last_seen": "Last seen {date}",
+          "linked_on": "Linked on {date}",
+          "no_grants": "No Grants",
+          "no_grants_description": "This user holds no access profile now.",
+          "open_grants": "See on the Grants page"
+        }
+      },
+      "end": {
+        "grants": {
+          "title": "End the Grant of {name}?",
+          "description": "{name} loses the access profile {profile} now. The Grant stays in the history.",
+          "confirm": "End Grant",
+          "done": "The Grant of {name} was ended."
+        },
+        "break-glass": {
+          "title": "Close break-glass opened on {name}?",
+          "description": "Your emergency access stops now.",
+          "confirm": "Close",
+          "done": "Break-glass was closed."
+        },
+        "links": {
+          "title": "Unlink {name}?",
+          "description": "The user stops seeing their own records and team until linked again.",
+          "confirm": "Unlink",
+          "done": "{name} was unlinked."
+        }
+      },
+      "break_glass": {
+        "warning_title": "Emergency access only",
+        "warning": "Break-glass gives you the administrator profile over everyone for a few hours. Reviewers are told at once and a review is opened. It never reaches clinical health or whistleblower identity.",
+        "open_title": "Your open break-glass",
+        "until": "Open until {time}",
+        "close": "Close now",
+        "request_title": "Open break-glass",
+        "request_description": "Say what the emergency is and for how long you need access.",
+        "submit": "Open break-glass"
+      },
+      "personas": {
+        "title": "Demo personas",
+        "description": "This is a demo organization. Act as one of its people to see Huvela through their eyes.",
+        "done": "You now act as {name}.",
+        "keys": {
+          "administrator": "Administrator: {name}",
+          "hr_generalist": "HR generalist: {name}",
+          "payroll_analyst": "Payroll analyst: {name}",
+          "payroll_approver": "Payroll approver: {name}",
+          "manager": "Manager: {name}",
+          "employee": "Employee: {name}",
+          "processor": "External payroll processor: {name}"
+        },
+        "left": "You are acting as yourself again.",
+        "leave": "Back to myself"
+      },
+      "home": {
+        "claim": {
+          "title": "Become the first administrator",
+          "description": "Nobody has access to people data yet. Claim the administrator profile to start giving access to others.",
+          "action": "Claim administrator access",
+          "done": "You are the administrator. Give others access under Settings."
+        },
+        "personas": {
+          "title": "See the demo through a person's eyes",
+          "description": "This is a demo organization: you see people's data by acting as one of them (employee, manager, HR and others), or go back to being yourself."
+        }
+      },
+      "errors": {
+        "self_grant": "You cannot give yourself a Grant. Ask another administrator, or use break-glass in an emergency.",
+        "self_link": "You cannot link yourself to a person. Ask another administrator.",
+        "unknown_user": "This user has not signed in to Huvela yet.",
+        "unknown_person": "This person was not found.",
+        "unknown_profile": "This access profile was not found.",
+        "unknown_legal_entity": "Choose at least one legal entity of this organization.",
+        "unknown_unit": "Choose at least one organizational unit.",
+        "required": "Fill in this field.",
+        "justification_required": "Say why this Grant spans more than one legal entity.",
+        "until_required": "A temporary Grant needs an end date.",
+        "until_before_from": "The end date is before the start date.",
+        "already_ended": "This Grant has already ended.",
+        "already_claimed": "The administrator profile was already claimed in this organization.",
+        "break_glass_reason": "Describe the emergency in at least ten characters.",
+        "break_glass_hours": "Break-glass lasts from one to {max} hours.",
+        "no_capability": "Give the profile at least one permission.",
+        "capability_code": "Write each permission as a code such as huvela.people.view.",
+        "administrator_classes": "The administrator profile never includes clinical health or whistleblower identity.",
+        "nothing_changed": "Nothing was changed.",
+        "user_already_linked": "This user is already linked to a person. Unlink them first.",
+        "person_already_linked": "This person is already linked to a user. Unlink that user first.",
+        "reason_required": "Give a reason to read this record.",
+        "export_not_covered": "Your access does not cover every kind of data in this export.",
+        "no_self_write": "You cannot change your own data through an access Grant.",
+        "outside_population": "This person is outside the people you have access to.",
+        "classes_not_covered": "Your access does not cover this kind of data for this person.",
+        "max_duration_months": "The maximum duration is a whole number of months from 1 to 12.",
+        "acceptance_policy_required": "Choose the confidentiality policy the holder must accept before this Grant takes effect.",
+        "acceptance_policy_conflict": "This profile already names another confidentiality policy.",
+        "max_duration_until_required": "This Grant needs an end date.",
+        "grant_too_long": "This Grant can last at most {months} months.",
+        "stage": "Before your employment starts, or after it ends, Huvela shows only what concerns you at this stage.",
+        "entitlement_code": "Write each aggregate entitlement as a code such as huvela.people_cost.view.",
+        "aggregate_not_covered": "Your access does not cover these figures for this population.",
+        "not_own_relationship": "You can see departures only from your own team.",
+        "exit_window": "Choose a period that starts before it ends and does not end after today.",
+        "reference_basics": "The name and description of a default profile cannot be changed. Duplicate it to make one of your own.",
+        "reference_retire": "A default profile cannot be retired.",
+        "profile_retired": "This access profile is retired. It gives no new Grants and takes no new versions.",
+        "profile_in_use": "Grants of this profile still in force or scheduled: {count}. End them before retiring it.",
+        "unknown_population_kind": "This population is not one an area registered.",
+        "population_ref": "The population is named by ids written as text.",
+        "unknown_resource": "The record this access is bound to was not recognised.",
+        "holder_not_linked": "This person cannot sign in to Huvela yet: link them to a user first.",
+        "area_profile": "An area gives only its own access profiles.",
+        "not_area_grant": "This Grant was given in Settings, not by an area."
+      },
+      "editor": {
+        "new": "New access profile",
+        "detail": "Access profile",
+        "create": "Create profile",
+        "save": "Save new version",
+        "discard": "Discard changes",
+        "created": "{name} was created.",
+        "saved": "Version {number} of {name} was saved. Grants given from now on get it.",
+        "not_found": {
+          "title": "This access profile was not found",
+          "description": "It may belong to another organization, or the link is wrong.",
+          "action": "Back to access profiles"
+        },
+        "retired": {
+          "title": "This profile is retired",
+          "description": "Retired on {date}. It gives no new Grants and takes no new versions. You can still duplicate it."
+        },
+        "read_only": {
+          "title": "You can view this profile",
+          "description": "Changing access profiles needs the permission to manage access."
+        },
+        "basics": {
+          "title": "Basics",
+          "description": "What the profile is called and what it is for.",
+          "description_default": "Huvela ships this profile. Its name and description are fixed; duplicate it to make one of your own."
+        },
+        "fields": {
+          "name": "Name",
+          "name_placeholder": "Benefits analyst",
+          "description": "Description",
+          "description_placeholder": "Who holds it and why",
+          "no_description": "No description.",
+          "note": "Why this change",
+          "note_help": "Kept with the version, for whoever reads its history.",
+          "version": "Current version",
+          "kind": "Kind"
+        },
+        "capabilities": {
+          "title": "Permissions",
+          "description": "What holders may do over the people of their Grant. Saving makes a new version; Grants already given keep theirs."
+        },
+        "classes": {
+          "title": "Data classes",
+          "description": "The kinds of personal data holders may read. A permission reaches only the fields of the classes listed here."
+        }
+      },
+      "presets": {
+        "title": "Start from a default profile",
+        "description": "Fill the permissions and data classes from one of the profiles Huvela ships, then adjust them.",
+        "browse": "Browse default profiles",
+        "slideover_title": "Default profiles",
+        "slideover_description": "Choosing one fills permissions and data classes only. Name and description stay as they are.",
+        "search": "Search default profiles",
+        "apply": "Start from {name}",
+        "applied": "Permissions and data classes of {name} filled in. Review them before saving.",
+        "replace": {
+          "title": "Replace your selection?",
+          "description": "The permissions and data classes you chose will be replaced by those of {name}.",
+          "confirm": "Replace"
+        }
+      },
+      "picker": {
+        "search": "Search by name or code",
+        "clear_search": "Clear search",
+        "counter": "{selected} of {total} selected",
+        "only_selected": "Only selected",
+        "select_all": "Select all",
+        "clear": "Clear",
+        "select_all_group": "Select all in {group}",
+        "clear_group": "Clear {group}",
+        "select_group": "Every permission in {group}",
+        "group_count": "{selected} of {total} selected",
+        "code": "Code: {code}",
+        "grant_only": "Only by Grant",
+        "show_all": "Show all",
+        "no_results": {
+          "title": "No permission matches",
+          "description": "Try another name or part of a code.",
+          "none_selected": "Nothing is selected yet."
+        }
+      },
+      "coherence": {
+        "title": "{count} pick may not work | {count} picks may not work",
+        "description": "You can still save: Huvela checks every read. Each fix adds what is missing.",
+        "needs_read": "{capability} without {read}",
+        "needs_class": "{capability} without the data class {dataClass}",
+        "add": "Add {item}",
+        "fix_all": "Add everything missing"
+      },
+      "catalogue": {
+        "groups": {
+          "questionnaire": "Questionnaires",
+          "self": "For me",
+          "team": "My team",
+          "people": "People",
+          "org": "Organisation",
+          "administration": "Personnel administration",
+          "time": "Time",
+          "pay": "Pay",
+          "payroll": "Payroll",
+          "compensation": "Compensation",
+          "benefits": "Benefits",
+          "documents": "Documents",
+          "issuance": "Document issuance",
+          "obligations": "Obligations",
+          "journeys": "Journeys",
+          "recruiting": "Recruiting",
+          "performance": "Performance",
+          "goals": "Goals",
+          "competencies": "Competencies",
+          "learning": "Learning",
+          "career": "Career",
+          "succession": "Succession",
+          "assessments": "Assessments",
+          "climate": "Climate",
+          "recognition": "Recognition",
+          "intranet": "Intranet",
+          "services": "Services",
+          "safety": "Safety",
+          "occupational-health": "Occupational health",
+          "wellbeing": "Wellbeing",
+          "assets": "Assets",
+          "audience": "Audiences",
+          "insights": "Insights",
+          "governance": "Governance",
+          "import": "Import",
+          "settings": "Settings",
+          "other": "Other"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "journeys": {
+      "permissions": {
+        "offboarding_request": "Ask to end a report's relationship",
+        "journeys_view": "View Journeys",
+        "journeys_manage": "Manage Journeys",
+        "hiring_view": "View Hiring Cases",
+        "hiring_manage": "Review and formalize Hiring Cases",
+        "offboarding_view": "View Offboarding Cases",
+        "offboarding_manage": "Plan and close Offboarding Cases",
+        "alumni_manage": "Manage Alumni Memberships",
+        "journeys_configure": "Configure Journey Templates",
+        "journeys_waive": "Waive a Journey item",
+        "offboarding_undisclosed": "See offboardings not yet communicated",
+        "offboarding_legal_review": "Give the legal review of an offboarding",
+        "exit_interviews_read": "Read Exit Conversations",
+        "rehire_notes_read": "Read Rehire Notes",
+        "rehire_notes_manage": "Write and confirm Rehire Notes",
+        "offboarding_early_revocation": "Revoke access before an offboarding is communicated"
+      },
+      "nav": {
+        "my_hiring": "My hiring",
+        "my_hiring_description": "What I still owe before my first day.",
+        "my_journey": "My journey",
+        "my_journey_description": "My onboarding or offboarding plan, my tasks and Check-ins.",
+        "team_journeys": "Team journeys",
+        "team_journeys_description": "Onboardings, offboardings and moves of my reports.",
+        "group": "Hiring and journeys",
+        "board": "Journeys",
+        "board_description": "Journeys by kind and Phase, what is overdue and the worklists.",
+        "hiring": "Hiring Cases",
+        "hiring_description": "Assisted entry and review, the kit, clearance and formalization.",
+        "offboarding": "Offboarding",
+        "offboarding_description": "Plans, assessments, communication, Holdings and closing.",
+        "alumni": "Alumni",
+        "alumni_description": "Alumni Memberships and the export.",
+        "settings": "Journeys",
+        "settings_description": "Journey Templates, milestones, lead days and employer signatories."
+      },
+      "breadcrumbs": {
+        "journey": "Journey",
+        "new_offboarding": "Request an offboarding",
+        "hiring_case": "Hiring Case",
+        "offboarding_case": "Offboarding Case",
+        "template": "Journey Template"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Hiring and journeys will appear here as soon as it is ready."
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "huvela": {
+    "time_off": {
+      "handoffs": {
+        "compensatory_type": "Folga compensatória",
+        "use_hours": "Usar estas horas",
+        "available_hours": "Disponíveis no seu banco de horas: {hours} h.",
+        "payroll_time": "Controle de ponto",
+        "payroll_time_off": "Ausências",
+        "time_reopened": "Uma folha de ponto foi reaberta após o envio.",
+        "obligations": "Registro de obrigações",
+        "compensatory_released": "A reserva do banco de horas foi liberada",
+        "privacy": {
+          "purpose": "Classificação de dias sem marcação e folgas do banco de horas"
+        },
+        "gaps": {
+          "title": "Dias sem marcação",
+          "intro": "Dias em que o ponto esperava alguém e nada foi registrado. Cada um aguarda uma pessoa dizer o que foi.",
+          "classify": "Classificar",
+          "classify_title": "O que foi este dia?",
+          "classify_intro": "{name}, {date}.",
+          "hours": "{hours} h previstas",
+          "decisions": {
+            "justified": "Uma ausência justificada",
+            "unjustified": "Uma falta injustificada",
+            "no_absence": "Não foi ausência: volta para o ponto"
+          },
+          "fields": {
+            "person": "Pessoa",
+            "date": "Dia",
+            "expected": "Previsto",
+            "decision": "Decisão",
+            "type": "Tipo",
+            "note": "Observação"
+          },
+          "source": {
+            "connected": "Ligado ao ponto",
+            "not_connected": "O ponto ainda não está ligado: nenhum dia é listado.",
+            "unavailable": "O ponto não respondeu. Tente mais tarde."
+          },
+          "empty": {
+            "title": "Nada a classificar",
+            "description": "Dias sem marcação aparecem aqui quando o ponto os fecha."
+          }
+        },
+        "errors": {
+          "bank_not_connected": "O banco de horas não está conectado.",
+          "work_pattern_unknown": "É necessária uma jornada para reservar essas horas.",
+          "gap_changed": "Este dia mudou. Atualize a lista e tente novamente.",
+          "bank_ref_required": "Falta a referência do banco de horas.",
+          "gap_already_classified": "Este dia já foi classificado.",
+          "gaps_not_connected": "O ponto não está ligado.",
+          "intervals_required": "Informe pelo menos um dia.",
+          "no_compensatory_type": "Esta empresa não tem tipo para folga do banco de horas.",
+          "no_unjustified_type": "Esta empresa não tem tipo para falta injustificada.",
+          "range_too_long": "Peça no máximo {days} dias por vez.",
+          "relationship_not_found": "Vínculo não encontrado.",
+          "type_not_justified": "Escolha um tipo justificado.",
+          "type_required": "Escolha o tipo."
+        }
+      }
+    }
+  }
+}

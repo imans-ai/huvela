@@ -1,0 +1,181 @@
+{
+  "huvela": {
+    "services": {
+      "desk": {
+        "service": {
+          "label": "Serviço do RH",
+          "summary": "Peça à central de RH."
+        },
+        "errors": {
+          "desk_key": "A chave da central usa letras minúsculas, números e sublinhado.",
+          "name_required": "Dê um nome à central.",
+          "name_too_long": "Um nome tem no máximo {max} caracteres.",
+          "profile_list": "Escolha perfis de acesso pela chave.",
+          "profile_required": "Indique ao menos um perfil de acesso cujos titulares atendem aqui.",
+          "too_many": "No máximo {max}.",
+          "profile_never_agent": "O perfil de administrador nunca torna alguém atendente.",
+          "person_list": "Escolha pessoas do diretório.",
+          "lead_not_member": "Um responsável de uma central com lista de membros é um dos membros.",
+          "fallback_flag": "Informe se esta é a central de reserva.",
+          "unknown_person": "Esta pessoa não está no diretório.",
+          "fallback_taken": "Outra central já é a de reserva ({desk}).",
+          "service_key": "A chave do serviço é services. seguida de letras minúsculas, números e sublinhado.",
+          "service_retired": "Este serviço foi desativado.",
+          "order_out_of_range": "A ordem é um número inteiro até {max}.",
+          "unknown_desk": "Escolha uma das centrais.",
+          "restricted_needs_member_list": "Um serviço confidencial vai para uma central com lista de membros.",
+          "nothing_to_publish": "Não há rascunho para publicar.",
+          "label_required": "Dê um nome ao serviço.",
+          "desk_required": "Escolha a central que responde.",
+          "manager_status_not_allowed": "O gestor só pode ver o estado de um serviço não confidencial da classe vínculo.",
+          "restricted_manager_on_behalf": "Um gestor não pode abrir um serviço confidencial por alguém.",
+          "not_retirable": "Este serviço é sempre oferecido.",
+          "reason_required": "Informe um motivo.",
+          "terms_required": "Descreva o formulário e as regras do serviço.",
+          "form_required": "Inclua ao menos uma pergunta.",
+          "form_item": "Cada pergunta tem um tipo e um texto.",
+          "item_id": "O código da pergunta usa letras minúsculas, números e sublinhado.",
+          "item_id_taken": "Duas perguntas têm o mesmo código.",
+          "item_type": "Escolha texto, uma escolha ou várias escolhas.",
+          "text_required": "Escreva o texto.",
+          "unknown_locale": "Escreva os textos em português, inglês ou espanhol.",
+          "text_too_long": "No máximo {max} caracteres.",
+          "item_flag": "Responda sim ou não.",
+          "options_on_text": "Uma pergunta de texto não tem opções.",
+          "max_length": "A resposta mais longa tem no máximo {max} caracteres.",
+          "options_required": "Uma escolha oferece ao menos duas opções.",
+          "option_id": "Cada opção tem seu próprio código.",
+          "data_class": "Escolha uma classe de dados que um serviço pode usar.",
+          "flag": "Responda sim ou não.",
+          "openers": "Escolha quem pode abrir.",
+          "manager_sees": "Escolha o que o gestor vê.",
+          "approval": "Escolha se precisa de aprovação.",
+          "stages": "Escolha para quem está aberto.",
+          "keywords": "No máximo 20 palavras de busca de 40 caracteres cada.",
+          "unknown_category": "Escolha uma categoria.",
+          "label_too_long": "Um nome tem no máximo 120 caracteres.",
+          "label_not_text": "Escreva o nome como texto."
+        },
+        "settings": {
+          "title": "Serviços",
+          "description": "As centrais que atendem os pedidos ao RH e os serviços que as pessoas pedem a elas.",
+          "tabs": {
+            "desks": "Centrais",
+            "services": "Serviços das centrais"
+          },
+          "desks": {
+            "add": "Nova central",
+            "edit": "Editar a central {name}",
+            "empty": {
+              "title": "Nenhuma central ainda",
+              "description": "Uma central atende os pedidos dos serviços encaminhados a ela."
+            },
+            "columns": {
+              "name": "Central",
+              "profiles": "Atendentes",
+              "members": "Lista de membros",
+              "leads": "Responsáveis"
+            },
+            "every_holder": "Todos os titulares dos perfis",
+            "members_count": "{count} pessoa nomeada | {count} pessoas nomeadas",
+            "nobody_named": "Ninguém nomeado ainda: os pedidos aqui aguardam alguém ser nomeado.",
+            "fallback": "Central de reserva",
+            "key": "Código",
+            "key_hint": "Letras minúsculas, números e sublinhado; não pode mudar depois.",
+            "name": "Nome",
+            "profiles": "Perfis de acesso dos atendentes",
+            "profiles_hint": "Códigos de perfil, um por linha. Os titulares desses perfis atendem aqui; o perfil de administrador nunca.",
+            "narrow": "Só pessoas nomeadas",
+            "narrow_hint": "Necessário para serviços confidenciais.",
+            "members": "Membros",
+            "leads": "Responsáveis",
+            "remove": "Remover {name}",
+            "save": "Salvar central",
+            "saved": "Central salva"
+          },
+          "services": {
+            "add": "Novo serviço",
+            "edit": "Editar {name}",
+            "empty": {
+              "title": "Nenhum serviço de central ainda",
+              "description": "Um serviço de central é um formulário para pedir a uma central algo que nenhuma área atende."
+            },
+            "columns": {
+              "name": "Serviço",
+              "desk": "Central",
+              "state": "Estado",
+              "version": "Versão"
+            },
+            "states": {
+              "draft": "Rascunho",
+              "published": "Publicado",
+              "retired": "Desativado"
+            },
+            "pending_draft": "Alterações não publicadas",
+            "never": "Não publicado",
+            "version": "Versão {number}",
+            "code": "Código",
+            "code_hint": "Letras minúsculas, números e sublinhado; não pode mudar depois.",
+            "sections": {
+              "settings": "Como aparece",
+              "terms": "Regras da próxima versão",
+              "form": "Perguntas"
+            },
+            "label": "Nome ({locale})",
+            "summary": "Uma linha ({locale})",
+            "category": "Categoria",
+            "desk": "Central que responde",
+            "data_class": "Classe de dados do que as pessoas escrevem",
+            "restricted": "Confidencial: só os membros nomeados da central leem",
+            "openers": "Quem pode abrir",
+            "opener": {
+              "self": "A pessoa, para si",
+              "agent_on_behalf": "Um atendente, por uma pessoa",
+              "manager_on_behalf": "Um gestor, por alguém da equipe",
+              "manager_about": "Um gestor, sobre alguém da equipe",
+              "agent_only": "Só atendentes"
+            },
+            "subject_sees": "A pessoa da equipe vê o pedido sobre ela",
+            "manager_sees": "O gestor direto vê o estado",
+            "approval": "Precisa de aprovação do gestor antes do atendimento",
+            "former": "Também aberto a ex-colaboradores",
+            "classes": {
+              "employment": "Vínculo",
+              "personal_identity": "Identidade pessoal",
+              "compensation": "Remuneração",
+              "payroll_financial": "Folha e dados bancários",
+              "time": "Ponto e ausências",
+              "health_occupational": "Saúde ocupacional",
+              "disciplinary": "Disciplinar"
+            },
+            "question": "Pergunta {number}",
+            "question_text": "Pergunta ({locale})",
+            "question_type": "Resposta",
+            "types": {
+              "text": "Texto livre",
+              "single_choice": "Uma escolha",
+              "multi_choice": "Várias escolhas"
+            },
+            "options": "Opções, uma por linha",
+            "required": "Obrigatória",
+            "other_party": "Cita outra pessoa (a pessoa não vê de volta)",
+            "add_question": "Incluir pergunta",
+            "remove_question": "Remover a pergunta {number}",
+            "save": "Salvar",
+            "saved": "Serviço salvo",
+            "publish": "Publicar",
+            "publish_title": "Publicar {name}?",
+            "publish_description": "Os novos pedidos usam a nova versão. Os pedidos já abertos mantêm a deles.",
+            "published": "Serviço publicado",
+            "retire": "Desativar",
+            "retire_title": "Desativar {name}?",
+            "retire_description": "Ele sai do catálogo. Os pedidos abertos continuam.",
+            "retire_reason": "Desativado na página de configurações",
+            "retired": "Serviço desativado",
+            "actions": "Ações de {name}"
+          }
+        }
+      }
+    }
+  }
+}

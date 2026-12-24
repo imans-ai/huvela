@@ -1,0 +1,161 @@
+{
+  "huvela": {
+    "inbox": {
+      "nav": {
+        "inbox": "Pendientes",
+        "inbox_description": "Aprobaciones, tareas, aceptaciones y otros trabajos que esperan por usted"
+      },
+      "kinds": {
+        "approval": "Aprobación",
+        "task": "Tarea",
+        "acceptance": "Aceptación",
+        "work": "Por hacer",
+        "acknowledgement": "Aviso"
+      },
+      "party": {
+        "requester": "Solicitado por {name}",
+        "subject": "Sobre {name}"
+      },
+      "on_behalf_of": "En sustitución de {name}",
+      "actions": {
+        "approval": "Decidir",
+        "task": "Abrir tarea",
+        "acceptance": "Leer y aceptar",
+        "work": "Abrir",
+        "acknowledgement": "Marcar como visto",
+        "open": "Abrir",
+        "named": "{action}: {name}"
+      },
+      "due": {
+        "none": "Sin plazo",
+        "on": "Plazo: {date}",
+        "overdue_since": "Plazo vencido: {date}"
+      },
+      "filters": {
+        "label": "Mostrar",
+        "all": "Todo ({count})",
+        "approval": "Aprobaciones ({count})",
+        "task": "Tareas ({count})",
+        "acceptance": "Aceptaciones ({count})",
+        "work": "Por hacer ({count})",
+        "acknowledgement": "Avisos ({count})",
+        "any": "Todo"
+      },
+      "page": {
+        "empty": {
+          "title": "Nada espera por usted",
+          "description": "Aquí aparecerán las aprobaciones que piden su decisión, las tareas asignadas a usted, los documentos que necesitan su aceptación y los avisos que debe ver."
+        },
+        "waiting": "Ningún elemento en espera | 1 elemento en espera | {count} elementos en espera",
+        "no_kind": "Nada de este tipo espera por usted.",
+        "pages": "Páginas",
+        "previous": "Anteriores",
+        "next": "Siguientes",
+        "unavailable": {
+          "title": "Algunos elementos no se pudieron cargar",
+          "description": "Parte de lo que espera por usted falta en esta lista ahora. Todo lo demás está aquí; vuelva a intentarlo en unos minutos."
+        },
+        "list_label": "Elementos de pendientes",
+        "pane_label": "Elemento elegido",
+        "more": "Se muestran los primeros {count} elementos. Resuelva estos o vaya a la página siguiente."
+      },
+      "home": {
+        "title": "Pendientes",
+        "waiting": "Ningún elemento espera por usted | 1 elemento espera por usted | {count} elementos esperan por usted",
+        "nothing": "Nada espera por usted ahora.",
+        "overdue": "Ninguno atrasado | 1 atrasado | {count} atrasados",
+        "open": "Ver pendientes"
+      },
+      "errors": {
+        "cursor_invalid": "Esta página de la lista ya no existe. Vuelva al inicio de los pendientes.",
+        "acknowledgement_key_invalid": "La clave del aviso debe nombrar su módulo, como goals.assigned_goal.",
+        "acknowledgement_title_missing": "Dé un título al aviso.",
+        "acknowledgement_title_too_long": "El título del aviso tiene como máximo 300 caracteres.",
+        "acknowledgement_link_invalid": "El enlace del aviso debe ser una página de Huvela.",
+        "acknowledgement_recipients_missing": "Indique al menos una persona que deba ver el aviso."
+      },
+      "privacy": {
+        "acknowledgements": "Mostrar a las personas los avisos que deben ver y registrar cuándo dijeron que los vieron"
+      },
+      "tabs": {
+        "pending": "Pendientes",
+        "history": "Historial"
+      },
+      "groups": {
+        "overdue": "Atrasados",
+        "today": "Hoy",
+        "this_week": "Próximos 7 días",
+        "later": "Más adelante"
+      },
+      "bulk": {
+        "approve": "Aprobar",
+        "select_item": "Seleccionar: {name}",
+        "needs_input": "Este elemento necesita un dato suyo: ábralo para decidir.",
+        "refused": "No se pudo aprobar este elemento.",
+        "approved": "Ningún elemento aprobado | 1 elemento aprobado | {count} elementos aprobados",
+        "failed": "Ningún elemento rechazado | 1 elemento no aprobado | {count} elementos no aprobados",
+        "failed_help": "Los elementos no aprobados siguen seleccionados, cada uno con su motivo."
+      },
+      "keys": {
+        "label": "Atajos de teclado",
+        "move": "Mover",
+        "open": "Abrir",
+        "select": "Seleccionar",
+        "list": "Volver a la lista"
+      },
+      "pane": {
+        "full_page": "Abrir página completa",
+        "what": "Qué es",
+        "due": "Plazo",
+        "since": "En espera desde",
+        "for": "En nombre de",
+        "decided_at": "Cuándo",
+        "asked_on": "Solicitado el",
+        "document_type": "Tipo de documento",
+        "level": "Nivel de aceptación",
+        "not_found": {
+          "title": "Este elemento ya no espera por usted",
+          "description": "Se decidió, se completó o se retiró, o ahora espera por otra persona.",
+          "history": "Ver historial"
+        },
+        "empty": {
+          "title": "Elija un elemento",
+          "description": "Elija un elemento de la lista, o muévase con j y k y ábralo con Enter."
+        }
+      },
+      "focus": {
+        "progress": "{position} de {total}",
+        "show_list": "Ver como lista",
+        "one_at_a_time": "Uno por vez",
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "approve": "Aprobar",
+        "approved": "Aprobado",
+        "all_clear": {
+          "title": "Todo al día",
+          "description": "Nada espera por usted ahora. Las nuevas aprobaciones, tareas y avisos aparecerán aquí.",
+          "history": "Ver historial"
+        }
+      },
+      "outcomes": {
+        "approved": "Aprobado",
+        "returned": "Devuelto",
+        "rejected": "Rechazado",
+        "completed": "Completada",
+        "accepted": "Aceptado",
+        "seen": "Visto",
+        "done": "Hecho"
+      },
+      "history": {
+        "empty": {
+          "title": "Nada resuelto todavía",
+          "description": "Lo que apruebe, complete, acepte o marque como visto aparecerá aquí, de lo más reciente a lo más antiguo."
+        },
+        "no_kind": "Todavía no resolvió nada de este tipo.",
+        "older": "Más antiguos",
+        "newer": "Más recientes",
+        "back": "Volver al historial"
+      }
+    }
+  }
+}

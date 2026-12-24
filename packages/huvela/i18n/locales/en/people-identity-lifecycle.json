@@ -1,0 +1,139 @@
+{
+  "huvela": {
+    "people": {
+      "identity_lifecycle": {
+        "tabs": {
+          "access": "Access"
+        },
+        "badges": {
+          "merged": "Merged into another record"
+        },
+        "privacy": {
+          "merges": "Merges of duplicate records of one person"
+        },
+        "errors": {
+          "reason_required": "Say why these records are merged.",
+          "same_person": "A record cannot be merged with itself.",
+          "already_merged": "One of these records was merged already.",
+          "identifier_conflict": "The records hold different values of a unique identifier ({schemes}): they may be two people.",
+          "both_linked": "Both records sign in as a user: they may be two people.",
+          "record_in_use": "This record is still in ordinary use: open it from People.",
+          "deletion_reason_required": "Say why this draft is deleted.",
+          "not_a_draft": "Only a draft can be deleted.",
+          "draft_submitted": "This draft was submitted for approval: cancel it instead.",
+          "draft_too_old": "A draft can be deleted only within {days} days of its creation: cancel it instead.",
+          "draft_referenced": "Other records refer to this draft: cancel it instead."
+        },
+        "settings": {
+          "title": "Former workers",
+          "description": "How long a former worker's record stays in ordinary HR use after their last day, for final pay and filing corrections. The profile and emergency contacts leave ordinary use the day after the last day.",
+          "operational_window_days": "Operational window (days)",
+          "operational_window_days_help": "After it, the record is restricted: out of search and lists, read only with the retained-records Permission and a reason.",
+          "operational_window_days_invalid": "Between {min} and {max} days.",
+          "save": "Save window",
+          "validation_note": "The 180-day default is a policy, not a legal period, and is listed for validation by a specialist."
+        },
+        "access": {
+          "title": "Who can see this person",
+          "description": "Today: the person themself, their line managers and every Grant whose population covers one of their relationships.",
+          "self": "The person themself",
+          "self_detail": "Signs in as a user and reads their own record.",
+          "rule_self": "Own record",
+          "rule_manager": "Reporting line",
+          "no_manager": "No manager today",
+          "sources": {
+            "explicit": "Named line manager",
+            "unit_head": "Head of the unit",
+            "inherited": "Head of a unit above (vacant headship)",
+            "acting": "Acting Manager",
+            "none": "Nobody resolves as manager"
+          },
+          "until": "until {date}",
+          "kinds": {
+            "standard": "Grant",
+            "temporary": "Temporary Grant",
+            "break_glass": "Break-glass"
+          },
+          "profile_unnamed": "Unnamed profile",
+          "nobody": "Nobody reaches this person today.",
+          "empty": {
+            "title": "Nothing to show",
+            "description": "Who can see this person appears here."
+          }
+        },
+        "stage": {
+          "title": "Record retention",
+          "description": "After the last relationship ends, the record stays in ordinary HR use for {days} days, then it is restricted until the end of its retention.",
+          "active": "In ordinary use",
+          "ended": "Former worker",
+          "restricted": "Restricted",
+          "active_detail": "A relationship is in force, still to start, or there is none yet.",
+          "ended_detail": "Profile and emergency contacts out of use since {since}. The rest is restricted from {restrictedFrom}.",
+          "restricted_detail": "Out of search and lists; read only with the retained-records Permission and a reason."
+        },
+        "merge": {
+          "review": "Review merge",
+          "breadcrumb": "Merge review",
+          "title": "Merge two records of one person",
+          "description": "Compare the two records. If they are the same human, merge them: the absorbed record becomes a pointer to the one that stays, and both histories are kept.",
+          "swap": "Swap which stays",
+          "open_form": "Merge…",
+          "refused": "These records cannot be merged",
+          "refusals": {
+            "same_person": "It is the same record twice.",
+            "already_merged": "One of them was merged already.",
+            "identifier_conflict": "They hold different values of a unique identifier ({schemes}).",
+            "both_linked": "Both sign in as a user."
+          },
+          "roles": {
+            "survivor": "Stays",
+            "absorbed": "Is absorbed"
+          },
+          "person_code": "Person Code",
+          "none": "None",
+          "birth_date": "Birth date",
+          "signs_in": "Signs in as a user",
+          "yes": "Yes",
+          "no": "No",
+          "identifiers": "Identification documents",
+          "no_identifiers": "None recorded.",
+          "match": {
+            "same": "Same value",
+            "differs": "Different value",
+            "only_here": "Only on this record"
+          },
+          "relationships": "Relationships",
+          "no_relationships": "No relationship.",
+          "unknown_entity": "Another Legal Entity",
+          "period_ended": "{start} to {end}",
+          "period_open": "since {start}",
+          "moves_title": "What the merge does",
+          "moves_description": "Everything that refers to the absorbed record ({name}) is moved to the one that stays, in one step.",
+          "moves_relationships": "No relationship moves | 1 relationship moves, with its history | {count} relationships move, with their history",
+          "moves_identifiers": "No identification document moves | 1 identification document moves | {count} identification documents move",
+          "moves_references": "Documents, dependants, requests, tasks, approvals, notifications and the user link follow.",
+          "moves_kept": "The absorbed record's own names, contacts and addresses stay on it as history; audit evidence is never rewritten.",
+          "done": "Records merged",
+          "form_title": "Merge the records",
+          "submit": "Merge",
+          "consequence": "{absorbed} is absorbed into {survivor}.",
+          "no_undo": "A merge cannot be undone.",
+          "reason": "Reason",
+          "reason_help": "Kept in the audit trail with the merge."
+        },
+        "retained": {
+          "breadcrumb": "Retained record",
+          "title": "Read a retained record",
+          "description": "This former worker's record is restricted. Say why you need it: the reason is logged with the read.",
+          "reason": "Reason",
+          "reason_help": "For example a data-subject request, a labour claim or a filing correction.",
+          "open": "Open the record",
+          "no_name": "Name not available",
+          "logged": "This read was logged with your reason.",
+          "last_day": "Last day of the last relationship",
+          "number": "No. {number}"
+        }
+      }
+    }
+  }
+}

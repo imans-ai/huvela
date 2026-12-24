@@ -1,0 +1,99 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "vacation": {
+            "datasets": {
+              "clt_vacation": "CLT vacation (férias): periods, bands, splits, notice and cash-out",
+              "intern_recess": "Intern recess (recesso de estágio)"
+            },
+            "regimes": {
+              "clt_vacation": {
+                "label": "CLT vacation (férias)",
+                "split_rule": "You may split this into up to three parts; one must have at least 14 days and the others at least 5."
+              },
+              "intern_recess": {
+                "label": "Intern recess (recesso de estágio)",
+                "split_rule": "Take your recess during the internship, preferably in school holidays."
+              }
+            },
+            "capability": {
+              "domestic_intermittent": "Domestic and intermittent workers have regimes of their own that Huvela does not compute."
+            },
+            "details": {
+              "acquisition": "Acquisition period (período aquisitivo)",
+              "concession": "Concession period (período concessivo)"
+            },
+            "reasons": {
+              "loss_paid_leave": "Lost: paid leave of more than 30 days in the period (CLT art. 133, II).",
+              "loss_paid_stoppage": "Lost: paid stoppage of more than 30 days (CLT art. 133, III).",
+              "loss_benefit": "Lost: accident or sickness benefit for more than six months (CLT art. 133, IV).",
+              "loss_provisional": "A loss depends on a benefit not yet decided: HR reviews it.",
+              "band_exhausted": "More than 32 unjustified absences: no vacation for the period (CLT art. 130).",
+              "stale_dataset": "The legal tables do not cover these dates yet.",
+              "no_dataset": "No legal table covers these dates.",
+              "unknown_regime": "Unknown vacation regime.",
+              "category_unsupported": "This worker category has a vacation regime Huvela does not compute."
+            },
+            "basis": {
+              "period": "Period from {from} to {to}.",
+              "band": "{unjustified} unjustified absences: {days} days ({reference}).",
+              "extra": "{days} days above the band, from an agreement or policy.",
+              "so_far": "{avos} of {months} months counted so far ({reference}).",
+              "recess": "Recess of {days} days for the year from {from} to {to} ({reference}).",
+              "recess_so_far": "{avos} of {months} months counted so far ({reference}).",
+              "loss_paid_leave": "Lost on {on} ({reference}).",
+              "loss_paid_stoppage": "Lost on {on} ({reference}).",
+              "loss_benefit": "Lost on {on} ({reference})."
+            },
+            "settlement": {
+              "unknown": "Unknown: the opening state is missing or the period waits for review.",
+              "forfeited": "No days owed ({state}).",
+              "vested": "{entitled} days, {taken} taken, {sold} sold ({reference}).",
+              "overdue": "Past the concession deadline: every remaining day is late ({reference}).",
+              "for_cause": "Dismissal for cause: no proportional vacation ({reference}).",
+              "proportional": "{avos} of {months} months, band of {band} days, {unjustified} unjustified absences ({reference}).",
+              "recess": "Recess not taken ({reference}).",
+              "recess_proportional": "{avos} of {months} months of recess ({reference})."
+            },
+            "opening": {
+              "sequence": "The period number must be 1 or more.",
+              "before_start": "The period starts before the relationship.",
+              "after_cutover": "The period starts after the cutover date.",
+              "days_taken": "Days taken and sold cannot exceed {max}.",
+              "days_sold": "At most {max} days may be sold.",
+              "unjustified": "Unjustified absences cannot be negative."
+            },
+            "checks": {
+              "lot_unknown": "The vacation period is unknown: the opening state is missing.",
+              "lot_needs_review": "The vacation period waits for HR review.",
+              "lot_not_usable": "Period {sequence} gives no vacation to take.",
+              "period_dates": "The period ends before it starts.",
+              "lot_not_vested": "The vacation can only start from {availableFrom}, when the period is complete.",
+              "periods_overlap": "This period overlaps another one.",
+              "inside_worked_notice": "The vacation falls inside the worked notice period ({from} to {to}).",
+              "exceeds_balance": "{requested} days asked, {free} free.",
+              "too_many_periods": "At most {max} periods ({count} placed).",
+              "split_not_possible": "{days} days cannot be split: one part of {minLongest} and the others of {minOthers} do not fit. Take them in one period.",
+              "period_too_short": "Each period must have at least {min} days.",
+              "no_long_period": "One period must have at least {min} days.",
+              "remainder_too_short": "The {remaining} days left would be shorter than {min} days.",
+              "remainder_unplaceable": "{remaining} days would be left with no period to place them in (at most {max}).",
+              "cash_out_over_limit": "At most {max} days can be sold ({requested} asked).",
+              "cash_out_late": "Selling days was asked on {askedOn}, after the deadline of {requestBy}.",
+              "start_before_holiday": "The vacation cannot start in the two days before the holiday of {date}.",
+              "start_before_rest_day": "The vacation cannot start in the two days before the weekly rest day ({date}).",
+              "start_rest_day_unknown": "The weekly rest day is only assumed: confirm the start is not two days before it.",
+              "student_school_calendar": "Record the school holidays: a student under 18 takes vacation in them.",
+              "student_outside_school_holidays": "A student under 18 must take vacation during school holidays.",
+              "short_notice": "Notice of {given} day, {required} required: needs an exception and the worker's agreement. | Notice of {given} days, {required} required: needs an exception and the worker's agreement.",
+              "after_concession_deadline": "{lateDays} days after the deadline of {useBy}: payroll decides the double pay.",
+              "cash_out_not_allowed": "The recess cannot be sold."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": {
+        "template_history": "Historial de plantillas y escalas de evaluación: quién publicó cada versión"
+      },
+      "template_states": {
+        "draft": "Borrador",
+        "published": "Publicada",
+        "retired": "Retirada"
+      },
+      "templates": {
+        "heading": "Plantillas",
+        "new": "Nueva plantilla",
+        "new_title": "Nueva plantilla de evaluación",
+        "new_intro": "Empiece con una plantilla lista. Luego revisa la vista previa de cada formulario y publica.",
+        "create": "Crear borrador",
+        "name": "Nombre",
+        "code": "Código",
+        "code_help": "Minúsculas, números, guion o guion bajo; no cambia después.",
+        "code_is": "Código: {code}",
+        "preset": "Punto de partida",
+        "presets": {
+          "leadership_360": "Evaluación de liderazgo 360",
+          "annual_180": "Evaluación anual 180 (autoevaluación y gestor)",
+          "operational_90": "Evaluación operativa 90 (solo el gestor)",
+          "development": "Conversación de desarrollo (sin nota)"
+        },
+        "preset_help": {
+          "leadership_360": "Autoevaluación y evaluación del gestor, con aportes anónimos de pares, colaboradores directos y otros evaluadores. Sin nota final.",
+          "annual_180": "Resultados, competencias y una nota final; responden la persona y el gestor.",
+          "operational_90": "Para quien no tiene acceso a Huvela: solo responde el gestor.",
+          "development": "Resultados y competencias, sin nota final ni cálculo."
+        },
+        "preset_copy": {
+          "results": "Resultados del período",
+          "delivery": "Entrega lo acordado, a tiempo",
+          "quality": "Cuida la calidad de su propio trabajo",
+          "highlights": "¿Qué destacó en el período?",
+          "competencies": "Competencias",
+          "overall": "Conclusión",
+          "points": {
+            "p1": "Rara vez",
+            "p2": "A veces",
+            "p3": "Con frecuencia",
+            "p4": "Casi siempre",
+            "p5": "Siempre"
+          }
+        },
+        "rating_scale": "Escala de notas",
+        "version": "Versión vigente",
+        "version_number": "Versión {number}",
+        "never_published": "Nunca publicada",
+        "unpublished_changes": "Cambios sin publicar",
+        "empty": {
+          "title": "Ninguna plantilla aún",
+          "description": "Cree una plantilla a partir de un punto de partida listo y publíquela para lanzar ciclos."
+        },
+        "problems_title": "Nada impide la publicación | 1 cosa impide la publicación | {count} cosas impiden la publicación",
+        "publish": "Publicar",
+        "publish_confirm_title": "¿Publicar {name}?",
+        "publish_confirm_description": "El borrador se convierte en una nueva versión que ya no cambia. Los ciclos ya lanzados siguen con la versión que usaron.",
+        "published": "Versión {number} publicada",
+        "options": "Opciones del borrador",
+        "development_only": "Esta plantilla no tiene nota final: es una conversación de desarrollo.",
+        "release_mode": "Cómo se divulgan los resultados",
+        "release_modes": {
+          "manager_within_window": "Por el gestor, dentro de la ventana de divulgación",
+          "all_at_once": "Por RR. HH., todos a la vez"
+        },
+        "conclusion_approval": "La conclusión necesita la aprobación del gestor del gestor",
+        "conclusion_approval_help": "Sin esta opción, la evaluación queda lista en cuanto el gestor envía la conclusión.",
+        "save": "Guardar borrador",
+        "saved": "Borrador guardado",
+        "versions": "Versiones publicadas",
+        "preview": {
+          "heading": "Vista previa del formulario",
+          "relation": "Formulario de",
+          "nothing": "Esta relación no responde nada en esta plantilla.",
+          "free_text": "Respuesta libre",
+          "not_applicable": "Acepta \"no aplica\"",
+          "comment_at": "Pide comentario en la nota {point} o inferior"
+        }
+      },
+      "scales": {
+        "heading": "Escalas de notas",
+        "new": "Nueva escala",
+        "new_title": "Publicar escala de notas",
+        "new_intro": "Una escala publicada no cambia. Para cambiarla, publique una nueva versión en la misma familia.",
+        "publish": "Publicar escala",
+        "name": "Nombre",
+        "family": "Familia",
+        "family_help": "Un código que une las versiones de una escala (minúsculas, números y guion).",
+        "labels": "Notas, de la más baja a la más alta",
+        "labels_help": "Cada nota rige a partir de una puntuación de 0 a 100; la primera empieza en 0.",
+        "label_name": "Nota {index}",
+        "label_from": "A partir de",
+        "remove_label": "Quitar la nota {index}",
+        "add_label": "Añadir nota",
+        "comparable": "Comparable con la versión anterior",
+        "comparable_help": "Permite comparar en el historial los resultados de esta versión con los de la anterior.",
+        "comparable_short": "comparable con la anterior",
+        "version": "{family}, versión {number}",
+        "from": "a partir de {from}",
+        "empty": {
+          "title": "Ninguna escala aún",
+          "description": "Publique una escala de notas para las plantillas con nota final."
+        }
+      },
+      "problems": {
+        "comment_options": "Un comentario no tiene escala ni \"no aplica\".",
+        "comment_point_outside_scale": "El pedido de comentario apunta a una nota fuera de la escala.",
+        "computable_without_ratings": "Una sección calculada necesita al menos una pregunta con nota.",
+        "item_repeated": "Dos preguntas de la misma sección tienen el mismo código.",
+        "manager_relation_required": "El gestor debe responder el formulario.",
+        "no_rated_section": "Una plantilla con nota final necesita una sección calculada.",
+        "one_overall": "Solo puede haber una sección de conclusión.",
+        "rating_scale_required": "Elija la escala de notas.",
+        "rating_scale_unknown": "La escala de notas elegida no existe.",
+        "rating_scale_without_overall": "Una plantilla sin sección de conclusión no usa escala de notas.",
+        "relation_not_in_use": "Una sección la responde quien no participa en la plantilla.",
+        "relations_repeated": "Una relación aparece dos veces.",
+        "anonymous_form_must_match": "Todas las relaciones anónimas deben responder las mismas secciones.",
+        "nomination_limits": "El mínimo de pares no puede superar el máximo.",
+        "section_repeated": "Dos secciones tienen el mismo código.",
+        "section_unanswered": "Una sección no la responde nadie."
+      },
+      "errors": {
+        "template_incomplete": "La plantilla aún no se puede publicar; vea lo que falta.",
+        "code_invalid": "El código usa minúsculas, números, guion o guion bajo.",
+        "definition_invalid": "La definición de la plantilla no es válida.",
+        "family_invalid": "La familia usa minúsculas, números y guion.",
+        "label_count": "Una escala tiene de dos a siete notas.",
+        "label_invalid": "Una de las notas no es válida.",
+        "label_repeated": "Dos notas tienen el mismo código.",
+        "first_label_from_zero": "La primera nota empieza en 0.",
+        "cut_offs_ascending": "Cada nota empieza por encima de la anterior.",
+        "nothing_to_publish": "No hay cambios que publicar.",
+        "relation_invalid": "La relación no es válida.",
+        "text_invalid": "Uno de los textos no es válido.",
+        "text_required": "Complete el texto.",
+        "opens_after_due": "La evaluación debe abrirse a más tardar en la fecha de plazo de las respuestas.",
+        "offset_invalid": "Indique un número entero de días entre -730 y 730.",
+        "anchor_unknown": "Elija un hito de la lista.",
+        "anchor_parameters_invalid": "Estos ajustes no sirven para el hito elegido.",
+        "min_days_invalid": "Indique un número entero de días entre 0 y 3650.",
+        "preset_unknown": "Ningún paquete de país de sus personas jurídicas ofrece esta plantilla de programa.",
+        "preset_outside_pack": "Esta plantilla de programa vale solo para las personas jurídicas cuyo paquete de país la ofrece.",
+        "preset_manager_only": "Esta plantilla de programa exige una plantilla de evaluación que responda solo el responsable.",
+        "programme_retired": "Este programa está retirado y no puede cambiar.",
+        "template_not_published": "Publique la plantilla de evaluación antes de activar el programa.",
+        "programme_state_invalid": "Un programa no puede pasar de este estado a ese."
+      },
+      "nav": {
+        "programmes": "Programas de evaluación",
+        "programmes_description": "Reglas permanentes que incluyen a cada persona en una evaluación a partir de un hito: admisión, aniversario en la empresa o fin de cada período de prueba."
+      },
+      "anchors": {
+        "admission": "Fecha de admisión",
+        "anniversary": "Aniversario en la empresa",
+        "trial_term_end": "Fin de cada período de prueba"
+      },
+      "ports": {
+        "programme_presets": "Plantillas de programa de evaluación"
+      },
+      "pack_br": {
+        "presets": {
+          "early_tenure": {
+            "name": "Evaluación de inicio del vínculo (avaliação de início de vínculo)",
+            "description": "Vence diez días antes del fin de cada período de prueba y la escribe solo el responsable. No decide nada: el resultado del período de prueba es de su propia revisión."
+          }
+        }
+      },
+      "programme_states": {
+        "draft": "Borrador",
+        "active": "Activo",
+        "paused": "En pausa",
+        "retired": "Retirado"
+      },
+      "programmes": {
+        "name": "Nombre",
+        "anchor": "Hito",
+        "template": "Plantilla",
+        "reviews": "Evaluaciones",
+        "actions": "Acciones",
+        "new": "Nuevo programa",
+        "edit": "Editar",
+        "menu": "Acciones del programa {name}",
+        "from_preset": "A partir de la plantilla: {preset}",
+        "after_admission": "Admisión + {months} meses y {days} días",
+        "reviews_count": "Pendientes: {pending} · En curso: {running} · Terminadas: {ended}",
+        "empty": {
+          "title": "Todavía no hay programas de evaluación",
+          "description": "Un programa incluye a cada persona en una evaluación cuando llega a un hito, como seis meses después de la admisión. Cree uno a partir de una plantilla de evaluación publicada o de una plantilla de programa."
+        },
+        "offsets": {
+          "opens": "Apertura",
+          "answeringDue": "Plazo de las respuestas",
+          "answeringCutoff": "Cierre de las respuestas",
+          "conclusionDue": "Plazo de la conclusión",
+          "releaseFrom": "Publicación desde",
+          "releaseUntil": "Publicación hasta",
+          "on_anchor": "En la fecha del hito",
+          "before": "{count} día antes del hito | {count} días antes del hito",
+          "after": "{count} día después del hito | {count} días después del hito"
+        },
+        "form": {
+          "new_title": "Nuevo programa de evaluación",
+          "edit_title": "Editar programa de evaluación",
+          "intro": "Cada persona que la regla alcanza se incluye cuando se conoce la fecha del hito, en el ciclo del mes del hito. Un cambio vale para las próximas inclusiones; las evaluaciones ya incluidas mantienen sus fechas.",
+          "create": "Crear programa",
+          "save": "Guardar programa",
+          "source": "Empezar desde",
+          "source_help": "Un programa propio o una plantilla de un paquete de país.",
+          "custom": "Un programa propio",
+          "template_help": "Cada evaluación fija la versión vigente en el momento de la inclusión.",
+          "template_unpublished": "{name} (todavía sin publicar)",
+          "manager_only": "Esta plantilla de programa exige una plantilla de evaluación que responda solo el responsable.",
+          "choose": "Elija…",
+          "anchor_help": "Cuando la persona llega al hito, se incluye una evaluación con las fechas de abajo.",
+          "months": "Meses después de la admisión",
+          "days": "Días después de eso",
+          "offsets": "Fechas de las etapas",
+          "offsets_help": "Días desde la fecha del hito: negativos antes, positivos después.",
+          "preset_dates": "Fechas de las etapas desde el hito: {anchor}",
+          "min_days": "Mínimo de días desde la admisión",
+          "min_days_help": "Contados en la fecha del hito. 0: sin mínimo."
+        },
+        "move": {
+          "active": "Activar",
+          "active_title": "¿Activar {name}?",
+          "active_description": "Todas las personas que la regla alcanza se incluyen ahora, y cada día después, cuando se conozca su hito.",
+          "resume": "Reanudar",
+          "resume_title": "¿Reanudar {name}?",
+          "resume_description": "Las inclusiones vuelven a empezar hoy y siguen cada día.",
+          "paused": "Pausar",
+          "paused_title": "¿Pausar {name}?",
+          "paused_description": "No se incluye a nadie más hasta que se reanude. Las evaluaciones ya incluidas siguen su curso.",
+          "retired": "Retirar",
+          "retired_title": "¿Retirar {name}?",
+          "retired_description": "No se incluye a nadie más y las evaluaciones que todavía no se abrieron se cancelan. No se puede deshacer."
+        },
+        "moved": {
+          "draft": "Programa {name} en borrador",
+          "active": "Programa {name} activo",
+          "paused": "Programa {name} en pausa",
+          "retired": "Programa {name} retirado"
+        }
+      }
+    }
+  }
+}

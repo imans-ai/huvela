@@ -1,0 +1,25 @@
+{
+  "huvela": { "insights": { "diversity": {
+    "intro": "See published workforce composition for the whole organization. Releases are scheduled for five days after quarter end.",
+    "period": "Quarter",
+    "steward": "Diversity steward",
+    "latest": "Latest eligible quarter",
+    "dimension": "Breakdown",
+    "dimensions": { "race": "Race or colour", "gender_identity": "Gender identity", "sexual_orientation": "Sexual orientation", "disability": "Disability" },
+    "category": "Category",
+    "count": "People",
+    "total": "Total",
+    "declined": "Prefer not to say",
+    "not_asked": "No answer recorded",
+    "minimum": "A category needs at least {minimum} people to be shown. Other counts may also be hidden to protect privacy.",
+    "not_published": "No release has been published for this quarter.",
+    "withdrawn": "Counts were removed after consent was withdrawn.",
+    "withheld": "This release was withheld to protect privacy.",
+    "insufficient": "Too few people to show a breakdown.",
+    "stands_small_change": "The {period} release still stands. The population changed by too few people for a new release.",
+    "stands_unchanged": "The {period} release still stands. The population did not change.",
+    "below_minimum": "— Below the minimum",
+    "complementary": "— Hidden to protect another category",
+    "membership_change": "— Too little change since the previous release"
+  } } }
+}

@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "org": {
+      "permissions": {
+        "view": "Ver la estructura organizativa",
+        "manage": "Gestionar la estructura organizativa"
+      },
+      "nav": {
+        "structure": "Estructura",
+        "units": "Unidades",
+        "jobs": "Puestos",
+        "job_families": "Familias de puestos",
+        "job_levels": "Niveles de puestos",
+        "cost_centres": "Centros de costo",
+        "positions": "Posiciones",
+        "company_values": "Valores de la empresa",
+        "company_values_description": "Los principios que su organización declara, citados por competencias y reconocimientos."
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. La estructura organizativa aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

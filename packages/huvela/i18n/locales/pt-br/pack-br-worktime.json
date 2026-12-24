@@ -1,0 +1,19 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "worktime": {
+          "datasets": {
+            "limits": "Limites da jornada (CLT, Lei 605, TST)"
+          },
+          "reasons": {
+            "fixed_by_law": "A lei fixa este valor; outro valor precisa de decisão de uma pessoa."
+          },
+          "notes": {
+            "classification": "Classificação brasileira da jornada: tolerância, hora noturna reduzida, intervalos, horas extras e descansos (CLT, TST). Não é aconselhamento jurídico."
+          }
+        }
+      }
+    }
+  }
+}

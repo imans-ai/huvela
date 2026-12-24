@@ -1,0 +1,241 @@
+{
+  "huvela": {
+    "people": {
+      "management": {
+        "unknown_person": "Persona sin nombre",
+        "privacy": {
+          "management": "Registrar quién dirige cada unidad y quién sustituye como responsable interino, y conservar el historial de quién gestionó cada relación laboral."
+        },
+        "sources": {
+          "explicit": "Responsable designado",
+          "unit_head": "Jefatura de la unidad",
+          "inherited": "Por la unidad superior",
+          "acting": "Responsable interino",
+          "none": "Sin responsable"
+        },
+        "roles": {
+          "head": "Jefatura",
+          "acting": "Interino"
+        },
+        "states": {
+          "active": "Activo",
+          "pre_hire": "Empieza pronto",
+          "ended": "Finalizado",
+          "cancelled": "Cancelado"
+        },
+        "errors": {
+          "cycle": "Este cambio haría que una cadena de responsables vuelva sobre sí misma (desde {on}). Cambie antes una de las líneas.",
+          "self_appointment": "No puede designarse a sí mismo. Pida a otra persona de RR. HH.",
+          "appointee_not_in_force": "Esta persona no tiene una relación laboral vigente el {on}.",
+          "appointment_outlasts_relationship": "La designación duraría más allá del fin de la relación laboral ({end}).",
+          "may_not_manage": "Este tipo de relación no puede gestionar personas.",
+          "until_before_from": "El último día es anterior al primero.",
+          "unit_not_open": "La unidad no está abierta el {on}.",
+          "unit_closes_before_until": "La unidad ya no está abierta el {on}.",
+          "headship_taken": "La unidad ya tiene jefatura en este periodo (desde {from}). Finalice antes esa designación.",
+          "target_required": "Elija qué cubre la persona interina: la unidad o un responsable.",
+          "until_required": "Una designación interina necesita un último día.",
+          "cover_self": "Un responsable no puede sustituirse a sí mismo.",
+          "covered_not_in_force": "La relación de la persona a sustituir no está vigente el {on}.",
+          "cover_taken": "Alguien ya sustituye en este periodo (desde {from}).",
+          "pack_refused": "Las reglas del país no permiten esta designación.",
+          "already_cancelled": "Esta designación ya fue cancelada.",
+          "already_ends": "Esta designación ya termina el {until}. Elija un último día anterior.",
+          "manager_required": "Indique el responsable.",
+          "manager_self": "Una persona no puede reportar a sí misma.",
+          "manager_not_in_force": "La relación del responsable no está vigente en esa fecha."
+        },
+        "notifications": {
+          "report_incoming": {
+            "label": "Alguien empieza a reportarle",
+            "description": "Cuando alguien está por empezar a reportarte.",
+            "title": "{name} le reporta a partir del {startsOn}",
+            "body": "Abra Mi equipo para ver quién se incorpora."
+          },
+          "report_leaving": {
+            "label": "Alguien deja de reportarle",
+            "description": "Cuando alguien está por dejar de reportarte.",
+            "title": "{name} le reporta hasta el {endsOn}",
+            "body": "Después de ese día ya no verá los datos de la relación laboral."
+          },
+          "acting_started": {
+            "label": "Ha sido designado responsable interino",
+            "description": "Cuando se te designa para dirigir un equipo durante un período.",
+            "title": "Es responsable interino del {fromOn} al {untilOn}",
+            "body": "En ese periodo ve al equipo y decide sus aprobaciones."
+          },
+          "acting_ending": {
+            "label": "Su designación interina está terminando",
+            "description": "Cuando está por terminar el período en que diriges un equipo de forma interina.",
+            "title": "Su designación interina termina el {untilOn}",
+            "body": "Después de ese día el equipo vuelve a su responsable."
+          }
+        },
+        "diff": {
+          "title": "Quién ve a quién",
+          "intro": "El {on}, este cambio pasa a las personas de abajo de un responsable a otro.",
+          "none": "Nadie cambia de responsable.",
+          "nobody": "Nadie",
+          "change": "Antes: {before}. Después: {after}.",
+          "hidden": "{count} cambio más sobre personas fuera de lo que puede ver: contado, no nombrado. | {count} cambios más sobre personas fuera de lo que puede ver: contados, no nombrados.",
+          "capability": {
+            "manager": "Acceso de responsable",
+            "manager_help": "Lo que los responsables ven y deciden sobre las personas que les reportan, entre las personas que toca este cambio."
+          },
+          "before": "Antes",
+          "after": "Después",
+          "count": "{count} persona | {count} personas",
+          "gained": "+{count} persona más | +{count} personas más",
+          "lost": "−{count} persona menos | −{count} personas menos",
+          "gained_label": "Ganadas",
+          "lost_label": "Perdidas",
+          "by_manager": "Por responsable",
+          "holder": "{name}: {gained}, {lost}",
+          "unmanaged": "Sin responsable",
+          "people": "Personas",
+          "as": {
+            "unit_head": "Como jefatura de la unidad",
+            "acting": "Como responsable interino",
+            "explicit": "Como responsable designado",
+            "inherited": "Por una unidad inferior sin jefatura",
+            "none": "Sin responsable"
+          },
+          "show_names": "Mostrar nombres",
+          "hide_names": "Ocultar nombres",
+          "named_title": "Personas que cambian de responsable"
+        },
+        "forms": {
+          "head": {
+            "title": "Designar la jefatura de la unidad",
+            "submit": "Designar",
+            "intro": "Todos en la unidad que reportan a su jefatura reportarán a esta persona desde el primer día."
+          },
+          "acting": {
+            "title": "Designar responsable interino",
+            "submit": "Designar",
+            "intro": "La persona interina sustituye a la jefatura en el periodo: ve al equipo y decide sus aprobaciones. La jefatura sigue registrada."
+          },
+          "end": {
+            "title": "Finalizar la designación",
+            "submit": "Finalizar",
+            "intro": "Elija el último día. Un día anterior al primero cancela la designación.",
+            "who": "{name}, desde el {from}."
+          },
+          "check": "Comprobar el cambio",
+          "check_first": "Compruebe el cambio para ver quién gana y pierde responsable antes de confirmar.",
+          "records_only": "Las reglas del país de esta empresa aún no están disponibles: solo se comprueban los registros."
+        },
+        "fields": {
+          "head": "Jefatura",
+          "acting": "Responsable interino",
+          "person_help": "Escriba parte del nombre.",
+          "from": "Primer día",
+          "until": "Último día",
+          "optional": "Opcional",
+          "until_acting_help": "Una designación interina siempre termina.",
+          "last_day": "Último día",
+          "last_day_help": "La designación vale hasta el final de este día.",
+          "reason": "Motivo"
+        },
+        "unit": {
+          "panel": "Jefatura y miembros",
+          "head": "Jefatura",
+          "vacant": "Vacante",
+          "acting": "Interino",
+          "members_report_to": "Los miembros reportan a",
+          "appoint_head": "Designar jefatura",
+          "appoint_acting": "Designar interino",
+          "appointments": "Designaciones",
+          "no_appointments": "Aún no hay designaciones. Designe una jefatura para que la unidad tenga responsable.",
+          "current": "Ahora",
+          "end": "Finalizar",
+          "period": "Del {from} al {until}",
+          "period_open": "Desde el {from}",
+          "members": "{count} miembro | {count} miembros",
+          "members_hidden": "Con acceso a los registros de personas, verá quiénes son los miembros."
+        },
+        "team": {
+          "not_linked": {
+            "title": "Su usuario aún no está vinculado a una persona",
+            "description": "Mi equipo muestra a quienes le reportan cuando RR. HH. vincule su usuario a su registro."
+          },
+          "nobody": {
+            "title": "Nadie le reporta hoy",
+            "description": "Las personas aparecen aquí cuando dirige una unidad, alguien le designa como responsable o le designan interino."
+          },
+          "reports": "{count} persona le reporta | {count} personas le reportan",
+          "reports_description": "Al {on}.",
+          "leaving_on": "Hasta el {on}",
+          "covered_by": "Sustitución: {name}",
+          "covering": "Usted sustituye a: {name}",
+          "incoming": "Llegan a su equipo",
+          "incoming_description": "Verá sus datos desde el primer día.",
+          "starts_on": "A partir del {on}",
+          "acting": "Periodos de interinidad",
+          "acting_description": "Cuando usted sustituye a un responsable, o alguien le sustituye.",
+          "acting_holding": "Usted sustituye: {target}, del {from} al {until}",
+          "acting_covered": "{name} le sustituye del {from} al {until}",
+          "acting_now": "Ahora",
+          "acting_upcoming": "Próximamente",
+          "coverage": {
+            "label": "Presencia hoy",
+            "in": "Presentes hoy",
+            "away": "Ausentes hoy",
+            "not_started": "Aún no empezaron"
+          },
+          "filter_status": "Mostrando {shown} de {total}",
+          "filtered_empty": "Nadie en este grupo hoy.",
+          "grid_label": "Su equipo a su alrededor",
+          "card": {
+            "you": "Usted",
+            "reports": "{count} persona | {count} personas",
+            "away_until": "Ausente hasta el {on}",
+            "away_until_estimate": "Ausente hasta aproximadamente el {on}",
+            "away_open": "Ausente, sin fecha de regreso registrada",
+            "leaving": "Último día en su equipo: {on}",
+            "acting_for_you": "Le sustituye del {from} al {until}",
+            "not_started": "Aún no empezó",
+            "starts": "Primer día en su equipo: {on}"
+          }
+        },
+        "member": {
+          "not_found": {
+            "title": "Esta persona no está en su equipo",
+            "description": "Puede haber cambiado de equipo o el enlace es incorrecto.",
+            "action": "Volver a Mi equipo"
+          },
+          "reports_to": "Reporta a: {name}",
+          "no_manager": "Nadie gestiona esta relación hoy.",
+          "covering_for": "En sustitución: {name}",
+          "fields": {
+            "legal_entity": "Empresa",
+            "unit": "Unidad",
+            "job": "Puesto",
+            "start": "Inicio",
+            "end": "Fin",
+            "state": "Situación",
+            "work_email": "Correo de trabajo",
+            "work_phone": "Teléfono de trabajo"
+          },
+          "hidden": "Algunos datos no se le muestran."
+        },
+        "settings": {
+          "title": "Línea de reporte",
+          "description": "A quién reportan por defecto las nuevas relaciones laborales. Cambiarlo nunca altera las ya registradas.",
+          "default_mode": "Por defecto para nuevas relaciones",
+          "modes": {
+            "unit_head": "Jefatura de la unidad",
+            "unit_head_help": "El responsable es la jefatura de la unidad de la persona; una jefatura vacante pasa a la unidad superior.",
+            "explicit": "Responsable designado",
+            "explicit_help": "RR. HH. designa al responsable en cada alta; si esa persona sale, nadie la reemplaza sin RR. HH."
+          },
+          "save": "Guardar",
+          "saved": "Guardado."
+        },
+        "list": {
+          "manager_missing": "Sin responsable"
+        }
+      }
+    }
+  }
+}

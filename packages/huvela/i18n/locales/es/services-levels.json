@@ -1,0 +1,42 @@
+{
+  "huvela": { "services": { "levels": {
+    "title": "Niveles de servicio",
+    "enabled": "Mostrar y seguir los objetivos de servicio",
+    "reopen_days": "Plazo para reabrir (días hábiles)",
+    "desk_calendar": "Calendario de la mesa de atención",
+    "request_calendar": "Usar la entidad legal de la solicitud",
+    "escalation_person": "Enviar alerta a",
+    "escalation_days": "Alertar después de (días hábiles)",
+    "save": "Guardar configuración",
+    "saved": "Configuración guardada",
+    "expected": "Esperamos resolver la solicitud a más tardar el {date}.",
+    "still_working": "Seguimos trabajando en tu solicitud. Última actualización: {date}.",
+    "reopen_until": "Puedes reabrir la solicitud hasta el {date}.",
+    "reopen_reason": "¿Por qué quieres reabrir la solicitud?",
+    "reopen": "Reabrir solicitud",
+    "rate": "¿Te ayudó la respuesta?",
+    "comment": "Comentario (opcional)",
+    "rating_hint": "RR. HH. puede ponerse en contacto contigo por tu respuesta.",
+    "satisfied": "Satisfecho",
+    "not_satisfied": "Insatisfecho",
+    "follow_up": "Abrir seguimiento",
+    "previous_request": "Abrir solicitud anterior",
+    "first_response_days": "Objetivo de primera respuesta (días hábiles)",
+    "resolution_days": "Objetivo de resolución (días hábiles)",
+    "optional_target": "Deja el campo vacío si no hay objetivo. Indica de 1 a 60 días hábiles.",
+    "first_response": "Primera respuesta hasta el {date}",
+    "resolution": "Resolución hasta el {date}",
+    "due_today": "Vence hoy",
+    "overdue": "Vencido",
+    "priority": "Prioridad",
+    "priority_reason": "Motivo para cambiar la prioridad",
+    "set_priority": "Cambiar prioridad",
+    "normal": "Normal",
+    "urgent": "Urgente",
+    "notices": {
+      "target_due": { "title": "Objetivo que vence hoy", "body": "Un objetivo de la solicitud {protocol} vence hoy." },
+      "target_missed": { "title": "Objetivo incumplido", "body": "No se cumplió un objetivo de la solicitud {protocol}." },
+      "target_escalated": { "title": "Solicitud vencida", "body": "Un objetivo de la solicitud {protocol} sigue vencido." }
+    }
+  } } }
+}

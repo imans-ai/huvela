@@ -1,0 +1,12 @@
+{
+  "huvela": { "insights": { "workforce": {
+    "intro": "Compare approved month-end staffing plans with actual FTE and the capacity still open to hire.",
+    "month": "Month", "key": "Plan group", "unassigned": "Unassigned", "fte": "FTE", "headcount": "Headcount",
+    "empty": "No workforce data for this month and scope", "noPlan": "No comparable approved plan for this group.",
+    "card": "Plan versus actual", "open": "Open the Workforce Bridge", "explanation": "How the bridge works",
+    "formula": "Planned stock minus actual FTE, net arrivals and committed slots gives open-to-hire FTE. Hires, exits and net transfers describe changes already reflected in actual FTE. A negative balance is over plan.",
+    "excluded": "Confidential openings, undisclosed decisions and restricted records are excluded. Net arrivals reflect confirmed starts and applied exits expected by month end.",
+    "positionLines": "Budget lines for planned positions", "line": "{key} · Line {n} · {fte} FTE", "create": "Create planned positions", "created": "No new positions created | One planned position created | {count} planned positions created",
+    "buckets": { "plan": "Plan", "actual": "Actual", "arriving": "Net arrivals", "committed": "Committed slots", "openToHire": "Open to hire", "hires": "Hires", "exits": "Exits", "transfers": "Net transfers" }
+  } } }
+}

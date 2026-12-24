@@ -1,0 +1,64 @@
+{
+  "huvela": {
+    "time_off": {
+      "handoffs": {
+        "compensatory_type": "Descanso compensatorio",
+        "use_hours": "Usar estas horas",
+        "available_hours": "Disponibles en tu banco de horas: {hours} h.",
+        "payroll_time": "Control horario",
+        "payroll_time_off": "Ausencias",
+        "time_reopened": "Se reabrió una hoja de horas después de la entrega.",
+        "obligations": "Registro de obligaciones",
+        "compensatory_released": "Se liberó la reserva de la bolsa de horas",
+        "privacy": {
+          "purpose": "Clasificación de días sin fichaje y días libres de la bolsa de horas"
+        },
+        "gaps": {
+          "title": "Días sin fichaje",
+          "intro": "Días en que el control horario esperaba a alguien y no hubo registro. Cada uno espera que una persona diga qué fue.",
+          "classify": "Clasificar",
+          "classify_title": "¿Qué fue este día?",
+          "classify_intro": "{name}, {date}.",
+          "hours": "{hours} h previstas",
+          "decisions": {
+            "justified": "Una ausencia justificada",
+            "unjustified": "Una ausencia injustificada",
+            "no_absence": "No fue ausencia: vuelve al control horario"
+          },
+          "fields": {
+            "person": "Persona",
+            "date": "Día",
+            "expected": "Previsto",
+            "decision": "Decisión",
+            "type": "Tipo",
+            "note": "Nota"
+          },
+          "source": {
+            "connected": "Conectado al control horario",
+            "not_connected": "El control horario aún no está conectado: no se lista ningún día.",
+            "unavailable": "El control horario no respondió. Inténtalo más tarde."
+          },
+          "empty": {
+            "title": "Nada que clasificar",
+            "description": "Los días sin fichaje aparecen cuando el control horario los cierra."
+          }
+        },
+        "errors": {
+          "bank_not_connected": "El banco de horas no está conectado.",
+          "work_pattern_unknown": "Se necesita un horario para reservar estas horas.",
+          "gap_changed": "Este día ha cambiado. Actualice la lista y vuelva a intentarlo.",
+          "bank_ref_required": "Falta la referencia de la bolsa de horas.",
+          "gap_already_classified": "Este día ya está clasificado.",
+          "gaps_not_connected": "El control horario no está conectado.",
+          "intervals_required": "Indica al menos un día.",
+          "no_compensatory_type": "Esta empresa no tiene tipo para días libres de la bolsa de horas.",
+          "no_unjustified_type": "Esta empresa no tiene tipo para ausencias injustificadas.",
+          "range_too_long": "Pide como máximo {days} días por vez.",
+          "relationship_not_found": "Relación laboral no encontrada.",
+          "type_not_justified": "Elige un tipo justificado.",
+          "type_required": "Elige el tipo."
+        }
+      }
+    }
+  }
+}

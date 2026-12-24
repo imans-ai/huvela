@@ -1,0 +1,110 @@
+{
+  "huvela": {
+    "questionnaire": {
+      "nav": {
+        "mine": "Questionnaires",
+        "mine_description": "Surveys, check-ins and forms waiting for your answer."
+      },
+      "identity_modes": {
+        "identified": "Identified",
+        "confidential": "Confidential",
+        "anonymous": "Anonymous"
+      },
+      "protocols": {
+        "survey": "Anonymous survey",
+        "rater_group": "Anonymous feedback"
+      },
+      "mine": {
+        "questions": "Questions: {count}",
+        "empty": {
+          "title": "Nothing to answer",
+          "description": "When you are invited to a survey, a check-in or a form, it appears here until you answer it."
+        }
+      },
+      "answer": {
+        "breadcrumb": "Questionnaire",
+        "notice": {
+          "identified": "Your answers are stored with your name, and the people who run this questionnaire can read them.",
+          "confidential": "Your answers are stored with your name, but the people who run this questionnaire only see results of groups of people, never your answers on their own.",
+          "anonymous": "Your answers are stored with no link to you, so nobody can tell which answers are yours, not even an administrator. We only record that you answered. Results are shown only for groups large enough to protect each person, and only after the questionnaire closes.",
+          "survey": "Your answers are stored without your name or anything that links them to you. Huvela records separately that you took part, so that you are not reminded again; that record is not linked to your answers. Results are computed once, after the survey closes, and only for groups of at least {minimum} answers; no screen shows an answer as yours, to HR or to administrators. If everyone in a small group answers the same way, the result shows how each of them answered. Comments are kept only when enough people wrote one, with no link to the rest of your answers: avoid details that identify you or others. This protects you from everyone who uses Huvela, not from someone with technical access to the database, its backups or the server's logs while the survey is open.",
+          "rater_group": "Your answers are stored without your name and are final: once sent, they cannot be changed or withdrawn. The person this feedback is about knows whom they asked and sees how many answered, never who. Results appear only after the form closes, pooled with the answers of at least {minimum} people, or not at all. In a group this small, your wording, a comment or a score everyone gives can still point to you. Whether you answered is recorded so that you can be reminded, with no link to your answers."
+        },
+        "optional": "(optional)",
+        "required": "Answer this question.",
+        "refused": "This answer does not fit the question. Check it and try again.",
+        "missing": "{count} required question is still unanswered. | {count} required questions are still unanswered.",
+        "max_selections": "Choose up to {max}.",
+        "scale_ends": "From {low} to {high}",
+        "nps_low": "Not at all likely",
+        "nps_high": "Extremely likely",
+        "submit": "Send answers",
+        "back": "Back to questionnaires",
+        "done": {
+          "title": "Thank you, your answers were sent",
+          "identified": "The people who run this questionnaire can now read them.",
+          "confidential": "They count in the results of your group; nobody sees them on their own.",
+          "anonymous": "They were stored with no link to you. Only the fact that you answered was recorded."
+        },
+        "closed": {
+          "title": "This questionnaire has closed",
+          "description": "It no longer takes answers."
+        },
+        "not_found": {
+          "title": "Questionnaire not found",
+          "description": "It may not exist, or it was sent to someone else."
+        },
+        "yes": "Yes",
+        "no": "No",
+        "not_applicable": "Not applicable",
+        "comment_required": "(required for this answer)",
+        "person_placeholder": "Search by name",
+        "person_empty": "Type at least two letters of a name.",
+        "person_none": "Nobody found with that name.",
+        "attachment_unavailable": "Files cannot be attached on this page yet. Ask whoever sent you this questionnaire how to send it."
+      },
+      "errors": {
+        "answers_invalid": "Some answers are missing or do not fit their question.",
+        "already_answered": "You have already answered this questionnaire. Answers cannot be sent twice.",
+        "already_admitted": "This person has already been invited to answer.",
+        "collection_closed": "This questionnaire has closed and no longer takes answers.",
+        "identity_mode_locked": "How answers are stored cannot change once someone has answered.",
+        "min_group_size": "The minimum group size must be a whole number of at least {floor}.",
+        "results_after_close": "Results of an anonymous or confidential questionnaire are available once it closes.",
+        "version_breaks_previous": "This version removes or changes questions or options of the previous one. Hide them instead.",
+        "no_individual_results": "Individual answers of this questionnaire are not available; only group results are.",
+        "no_anonymous_drafts": "Drafts of an anonymous questionnaire stay on your device; they are never stored with your name.",
+        "return_identified_only": "Only answers to an identified questionnaire can be handed back for changes.",
+        "already_returned": "These answers were already handed back and are waiting for new ones.",
+        "anonymous_not_per_person": "Answers to an anonymous questionnaire have no link to a person, so they cannot be discarded for one person.",
+        "admission_withdrawn": "This invitation to answer was already withdrawn.",
+        "admission_answered": "This person has already answered, so the invitation cannot be withdrawn.",
+        "anonymous_about": "An anonymous questionnaire cannot ask about a particular person or record: its answers are pooled.",
+        "on_behalf_identified_only": "Only an identified questionnaire takes answers recorded on behalf of the person who answers.",
+        "on_behalf_not_declared": "This questionnaire does not take answers recorded on behalf of the person who answers.",
+        "identifying_items_anonymous": "An anonymous questionnaire cannot ask for a file or a person, since either would identify who answered.",
+        "release_plan_invalid": "This breakdown of the survey's results cannot be protected. Use the total, one breakdown at a time, or a breakdown nested in another.",
+        "survey_conditions": "An anonymous survey asks every question of everyone, so a question cannot depend on another answer ({items}).",
+        "survey_item_types": "An anonymous survey can ask only scales, recommendation scores, choices, yes or no, and comments ({items}).",
+        "protocol_anonymous_only": "Only an anonymous questionnaire is a survey or anonymous feedback.",
+        "survey_mode_fixed": "A survey is anonymous from the moment it opens, and stays so.",
+        "survey_release_only": "A survey's results are its one release, computed when it closes.",
+        "admission_status_survey": "A survey never tells whether one person answered. Send a reminder instead: it reaches only those who have not answered.",
+        "survey_only": "Only a survey has a release of its results.",
+        "minimum_unchanged": "The minimum group size is already {minimum}.",
+        "rater_group_only": "Only anonymous feedback from a group of raters has these results.",
+        "rater_group_one_dimension": "Anonymous feedback from raters is grouped by relation alone.",
+        "rater_relations_incomplete": "Every relation that gave feedback must be included, so the results are cut one way only."
+      },
+      "privacy": {
+        "participation": "Questionnaires: who was invited to answer each questionnaire and whether they answered.",
+        "identified_responses": "Questionnaires: answers given with the respondent's name (identified and confidential questionnaires).",
+        "anonymous_responses": "Questionnaires: answers to anonymous questionnaires, stored with no link to the respondent. They cannot be found, exported or erased per person; whether a person answered is recorded separately, as participation."
+      },
+      "permissions": {
+        "configure": "Raise the minimum group size of anonymous questionnaires",
+        "minimum_lower": "Lower the minimum group size of anonymous questionnaires"
+      }
+    }
+  }
+}

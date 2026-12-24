@@ -1,0 +1,16 @@
+{
+  "huvela": {
+    "name": "Huvela",
+    "errors": {
+      "not_found": "This record does not exist or was removed.",
+      "invalid_input": "Some of the information is not valid. Check the highlighted fields.",
+      "no_permission": "You do not have permission to do this.",
+      "no_access": "You do not have access to this information.",
+      "version_conflict": "Someone else changed this record in the meantime. Reload it and try again.",
+      "idempotency_replay": "This request was already sent with different information.",
+      "unsupported": "This is not supported for this country or configuration yet.",
+      "stale_dataset": "The legal tables do not cover this date yet. Update the country pack and try again.",
+      "domain_rule_violated": "This change breaks a rule of the record."
+    }
+  }
+}

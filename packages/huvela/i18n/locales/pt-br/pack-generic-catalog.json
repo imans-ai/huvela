@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Níveis de educação (ISCED 2011)"
+          },
+          "education_level": {
+            "isced_0": "Educação na primeira infância",
+            "isced_1": "Ensino primário",
+            "isced_2": "Primeiro ciclo do ensino secundário",
+            "isced_3": "Segundo ciclo do ensino secundário",
+            "isced_4": "Ensino pós-secundário não superior",
+            "isced_5": "Ensino superior de ciclo curto",
+            "isced_6": "Bacharelado ou equivalente",
+            "isced_7": "Mestrado ou equivalente",
+            "isced_8": "Doutorado ou equivalente"
+          }
+        }
+      }
+    }
+  }
+}

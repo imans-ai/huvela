@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "device_capabilities": { "punch": "Fichar la jornada" },
+      "capture": { "errors": { "invalid_zones": "Usa nombres de zona distintos y elige lugares de trabajo activos en este establecimiento." } },
+      "kiosk": {
+        "statement_purpose": "Mostrar los partes de jornada emitidos para acusar recibo en el quiosco.",
+        "errors": {
+          "kiosk_not_found": "No se encontró ningún quiosco activo con acceso al fichaje.",
+          "kiosk_not_bound": "Pide a la administración que vincule este quiosco a un registrador de jornada.",
+          "invalid_tap_key": "La referencia del fichaje no es válida o pertenece a otro registro.",
+          "relationship_unavailable": "Esta relación laboral no está disponible para el fichaje. Inténtalo desde el navegador o contacta con RR. HH.",
+          "unsupported_headers": "El quiosco debe verificar el PIN en cada solicitud. Vuelve a intentarlo desde los controles del quiosco."
+        }
+      }
+    }
+  }
+}

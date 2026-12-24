@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "timeclock": {
+      "journal": {
+        "page": {
+          "unlinked": {
+            "title": "Seu acesso ainda não está vinculado a uma pessoa",
+            "description": "Para registrar o ponto, sua conta precisa estar vinculada ao seu cadastro. Peça ao RH para vinculá-la."
+          },
+          "none": {
+            "title": "Nenhum vínculo aqui tem controle de jornada",
+            "description": "Você não tem vínculo atual com registro de ponto. Se isso estiver errado, fale com o RH."
+          },
+          "relationship": "Vínculo",
+          "today": "Marcações de hoje",
+          "today_empty": "Nenhuma marcação hoje ainda.",
+          "recent": "Últimas 48 horas",
+          "recent_description": "Todas as confirmações continuam disponíveis; as mais antigas estão na lista completa.",
+          "recent_empty": "Nenhuma marcação nas últimas 48 horas.",
+          "recent_count": "Nenhuma marcação | 1 marcação nas últimas 48 horas | {n} marcações nas últimas 48 horas",
+          "all_receipts": "Todas as confirmações"
+        },
+        "punch": {
+          "region": "Registro de ponto",
+          "server_time": "Horário do servidor",
+          "zone": "Registrado no fuso horário {zone}",
+          "button": "Registrar ponto",
+          "confirm_title": "Registrar o ponto agora, no horário mostrado acima?",
+          "confirm": "Confirmar registro",
+          "recording": "Registrando…",
+          "cancel": "Cancelar",
+          "failed": "O ponto não foi registrado",
+          "retry": "Tentar de novo",
+          "recorded_title": "Ponto registrado",
+          "replayed_title": "Este ponto já tinha sido registrado; nada foi registrado duas vezes",
+          "recorded_at": "Registrado às {time} ({zone}), número sequencial {sequence}.",
+          "location_notice_title": "Sua localização é lida só agora, para este registro",
+          "location_notice_default": "Sua localização é comparada com o local de trabalho apenas neste registro. Recusar nunca impede o registro do ponto.",
+          "location_unavailable": "Sua localização não foi compartilhada. O ponto foi registrado mesmo assim.",
+          "not_allowed": {
+            "title": "Você não pode registrar ponto nesta sessão",
+            "description": "Seu acesso não inclui o registro de ponto. Fale com o administrador."
+          }
+        },
+        "receipt": {
+          "title_confirmation": "Confirmação de marcação",
+          "title_receipt": "Comprovante de registro de ponto",
+          "aria": "Marcação às {time} em {date}",
+          "download": "Baixar confirmação",
+          "not_statutory": "Esta confirmação registra a marcação no Huvela. Não é comprovante de registro de ponto previsto em lei.",
+          "records_only": "Apenas registro: esta confirmação registra a marcação no Huvela e não tem forma legal neste país.",
+          "fields": {
+            "employer": "Empregador",
+            "worker": "Trabalhador",
+            "registration_number": "Matrícula",
+            "date": "Data",
+            "time": "Hora",
+            "zone": "Fuso horário",
+            "recorder": "Registrador",
+            "sequence": "Número sequencial",
+            "recorded_at": "Gravado pelo servidor",
+            "method": "Meio",
+            "hash": "Hash",
+            "previous_hash": "Hash anterior"
+          }
+        },
+        "receipts_page": {
+          "title": "Minhas confirmações de marcação",
+          "description": "Todas as marcações que você registrou, das mais recentes para as mais antigas, cada uma com seu arquivo de confirmação.",
+          "empty": {
+            "title": "Nenhuma marcação ainda",
+            "description": "Suas marcações aparecem aqui assim que você registrar o ponto."
+          },
+          "more": "Mostrar mais antigas"
+        },
+        "collectors": {
+          "web": "Navegador",
+          "mobile": "Celular",
+          "kiosk": "Quiosque",
+          "device": "Relógio de ponto",
+          "desktop": "Computador",
+          "other": "Outro"
+        },
+        "annotations": {
+          "outside_zone": "Fora da área",
+          "zone_unknown": "Local desconhecido",
+          "unknown_device": "Dispositivo desconhecido",
+          "clock_skew": "Relógio do dispositivo diferente",
+          "clock_untrusted": "Relógio do dispositivo não confiável",
+          "status_not_active": "Fora das datas do vínculo",
+          "probable_duplicate": "Provável repetição",
+          "device_zone_differs": "Dispositivo em outro fuso horário"
+        },
+        "errors": {
+          "not_linked": "Seu acesso não está vinculado a uma pessoa, então nenhum ponto pode ser registrado.",
+          "not_your_relationship": "Esse vínculo não é seu.",
+          "no_relationship": "Você não tem vínculo com controle de jornada.",
+          "choose_relationship": "Escolha para qual vínculo é este registro.",
+          "not_tracked": "Este vínculo não tem registro de jornada.",
+          "idempotency_key_required": "O registro foi enviado sem a sua chave. Recarregue a página e tente de novo.",
+          "demo_only": "Marcações de demonstração só podem ser criadas em uma organização de demonstração.",
+          "recorder_closed": "Este registrador está encerrado.",
+          "recorder_suspended": "Este registrador está suspenso até a recuperação da sequência.",
+          "relationship_cancelled": "Esse vínculo foi cancelado.",
+          "relationship_not_confirmed": "Esse vínculo ainda não foi confirmado."
+        },
+        "purposes": {
+          "punches": "Registrar quando cada trabalhador marcou entrada e saída, para apurar a jornada e mostrá-la a ele."
+        }
+      }
+    }
+  }
+}

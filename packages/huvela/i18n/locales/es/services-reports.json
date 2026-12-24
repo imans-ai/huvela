@@ -1,0 +1,21 @@
+{
+  "huvela": { "services": {
+    "reports": {
+      "title": "Informes de atención", "intro": "Compara solicitudes por fecha de envío (UTC). La cola muestra las solicitudes que siguen abiertas. Los servicios confidenciales quedan excluidos.",
+      "measure": "Medida", "group": "Agrupar por", "from": "Desde", "to": "Hasta", "apply": "Mostrar resultados", "empty": "No hay solicitudes en este período", "suppressed": "No se muestra: menos de cinco observaciones en un grupo o resultado", "p90": "Percentil 90: {value}",
+      "measures": { "volume": "Volumen de solicitudes", "backlog": "Solicitudes abiertas", "backlogAge": "Antigüedad mediana de las solicitudes abiertas (días)", "firstAnswer": "Tiempo mediano hasta la primera respuesta (días hábiles)", "timeToResolve": "Tiempo mediano hasta la resolución (días hábiles)", "firstAnswerOnTime": "Primeras respuestas a tiempo", "resolutionOnTime": "Resoluciones a tiempo", "reopenRate": "Solicitudes reabiertas", "resolutionCodes": "Resultados de resolución", "ratings": "Satisfacción" },
+      "dimensions": { "service": "Servicio", "category": "Categoría", "desk": "Mesa de atención", "origin": "Origen de la solicitud", "legalEntity": "Entidad legal" },
+      "groups": { "portal": "Portal", "counter": "Mostrador", "phone": "Teléfono", "paper": "Papel", "manager": "Responsable", "kiosk": "Quiosco", "my_data": "Mis datos", "time_off": "Ausencias", "pay": "Pago", "documents": "Documentos", "equipment": "Equipos", "learning": "Aprendizaje", "health_safety": "Salud y seguridad", "team": "Equipo", "other": "Otros" },
+      "codes": { "answered": "Respondida", "done": "Completada", "declined": "Rechazada", "referred": "Derivada", "duplicate": "Duplicada" },
+      "misses": { "title": "Búsquedas sin resultados", "intro": "Búsquedas en el catálogo en los últimos 90 días. Un término aparece solo después de al menos tres búsquedas sin resultados.", "empty": "No hay términos de búsqueda para mostrar" }
+    },
+    "desk": { "errors": { "report_period": "Elige un intervalo de fechas válido de un año como máximo." } },
+    "accessibility": {
+      "title": "Declaración de accesibilidad", "target": "Huvela se propone cumplir las WCAG 2.2 nivel AA. Usamos ABNT NBR 17225:2025 y EN 301 549 como referencias. No afirmamos tener certificación ni conformidad plena.",
+      "checks": { "title": "Qué comprobamos", "body": "Nuestra lista de verificación incluye navegación con teclado, foco visible, lectores de pantalla en equipos y móviles, contraste, reorganización a 320 px, ampliación al 200 % y recuperación de errores. El análisis de código comprueba algunas reglas de la interfaz, pero no sustituye estas comprobaciones." },
+      "automated": { "title": "Comprobaciones automatizadas", "body": "Planeamos comprobar páginas seleccionadas en tamaños de móvil y escritorio con datos ficticios cuando haya una etapa de navegador en la integración continua. La comprobación automatizada de accesibilidad aún no se ejecuta." },
+      "gaps": { "title": "Limitaciones conocidas", "body": "Algunos controles de la estructura de la aplicación tienen áreas táctiles de 32 px, por debajo del objetivo de 44 × 44 px en pantallas para trabajadores. Las comprobaciones no demuestran que todas las páginas funcionen con todas las tecnologías de asistencia." },
+      "contact": { "title": "Comunica una barrera de accesibilidad", "body": "Usa Hablar con RR. HH. o contacta directamente con tu mesa de atención si no puedes usar el portal. Indica la página y qué intentabas hacer. No incluyas información sensible.", "link": "Abrir Servicios y ayuda" }
+    }
+  } }
+}

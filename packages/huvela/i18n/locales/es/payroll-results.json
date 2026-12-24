@@ -1,0 +1,38 @@
+{
+  "huvela": { "payroll": {
+    "result_sheet": {
+      "title": "Líneas del resultado de nómina",
+      "import_help": "Usa la plantilla de líneas del resultado de nómina en Importaciones. Elige Cambios e indica el ID del paquete enviado.",
+      "open_imports": "Abrir Importaciones",
+      "package_id": "ID del paquete",
+      "row_number": "Número de fila",
+      "legal_entity_id": "ID de la entidad legal",
+      "registration_number": "Número de registro",
+      "processor_code": "Código del proveedor",
+      "quantity": "Cantidad",
+      "unit": "Unidad",
+      "amount": "Importe",
+      "currency": "Moneda",
+      "from": "Inicio del segmento",
+      "to": "Fin del segmento",
+      "origin_period": "Periodo de origen",
+      "gross": "Total bruto de control",
+      "deductions": "Total de descuentos de control",
+      "net": "Total neto de control",
+      "sent": "Enviado al proveedor",
+      "returned": "Devuelto por el proveedor",
+      "line_comparison": "Comparación de líneas",
+      "non_authoritative": "Comparación de los datos enviados y las líneas importadas. Los documentos del proveedor son oficiales.",
+      "deduction_without_authorisation": "No se encontró autorización en los datos congelados. Solicita un resultado de reemplazo.",
+      "control_totals": "Los totales de control importados no coinciden con las líneas devueltas. Solicita un resultado de reemplazo."
+    },
+    "errors": {
+      "result_package": "Usa el ID del paquete enviado vigente. Todas las filas deben corresponder al mismo paquete.",
+      "result_values": "Revisa las cantidades, los importes, las monedas y las fechas del resultado.",
+      "result_entity": "La entidad legal no coincide con el paquete enviado.",
+      "result_registration": "El número de registro no identifica un único vínculo en el paquete enviado.",
+      "result_code_mapping": "Asocia el código del proveedor en los ajustes de nómina y vuelve a validar la importación.",
+      "result_replacement_required": "Esta diferencia requiere un nuevo resultado del proveedor."
+    }
+  } }
+}

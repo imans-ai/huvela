@@ -1,0 +1,20 @@
+{
+  "huvela": { "compensation": { "analytics": {
+    "board": "Coste de personas y presupuesto",
+    "initial": "Definición inicial.",
+    "currency": "Moneda",
+    "compaBand": "Salario respecto al punto medio de la banda",
+    "noCoverage": "Los datos de coste están incompletos o no están disponibles para este alcance, periodo o moneda única.",
+    "exclusions": "Se excluyen los registros restringidos. Los componentes sin datos no se cuentan como cero y no se combinan monedas.",
+    "costRule": "Aplica las mismas decisiones de divulgación de meses cerrados que el coste de personas.",
+    "budgetVariance": "Coste real frente al presupuesto aprobado",
+    "budgetRule": "Coste real menos el presupuesto aprobado por grupo de partidas y moneda. Los importes no presupuestados no son cero.",
+    "contractual_people_cost": { "label": "Coste contractual de personas", "formula": "Suma de los componentes del coste contractual estimado en una sola moneda." },
+    "actual_people_cost": { "label": "Coste real de personas", "formula": "Suma de los componentes de coste real informados en una sola moneda." },
+    "contractual_cost_snapshot": { "label": "Registro congelado del coste contractual", "formula": "Suma del coste contractual de la última revisión congelada de cada mes, en una sola moneda." },
+    "actual_cost_snapshot": { "label": "Registro congelado del coste real", "formula": "Suma del coste real de la última revisión congelada de cada mes, en una sola moneda." },
+    "accrued_vacation_cost": { "label": "Coste de vacaciones devengadas", "formula": "Valor de las vacaciones devengadas informado por el proveedor de ausencias al cierre del mes." },
+    "cost_per_fte": { "label": "Coste contractual por ETC", "formula": "Coste contractual en una sola moneda dividido por la suma de los ETC al cierre de cada mes." },
+    "compa_ratio_distribution": { "label": "Distribución de la relación salarial", "formula": "Número de relaciones con salario de referencia conocido, por tramo respecto al punto medio al final del periodo." }
+  } } }
+}

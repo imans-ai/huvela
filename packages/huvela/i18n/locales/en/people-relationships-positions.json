@@ -1,0 +1,36 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_positions": {
+        "fields": {
+          "position": "Position",
+          "position_help": "The unit and the job follow the position."
+        },
+        "settings": {
+          "title": "Positions",
+          "description": "Control headcount with positions: slots with a unit, a job, an establishment and a capacity, which exist whether or not someone holds them.",
+          "switch": "Position management",
+          "on": "On. Every assignment references a position.",
+          "off": "Off. Each person's unit and job are recorded directly.",
+          "turn_on": "Switch on",
+          "open_page": "Open positions",
+          "confirm_title": "Switch position management on?",
+          "confirm_description": "One position is created for each current assignment and linked to it. From then on every new assignment needs a position. This cannot be switched off here.",
+          "enabled": "Position management is on; no position was needed | Position management is on; one position created | Position management is on; {count} positions created",
+          "backfill_title": "What switching on did",
+          "backfill_created": "No position created | One position created | {count} positions created",
+          "backfill_linked": "No assignment linked | One assignment linked to its position | {count} assignments linked to their positions",
+          "backfill_skipped": "No assignment left without a position | One assignment left without a position: no establishment is recorded for it | {count} assignments left without a position: no establishment is recorded for them"
+        },
+        "usage": {
+          "holders": "People in the position"
+        },
+        "errors": {
+          "assignment_already_linked": "An assignment already references another position.",
+          "assignment_without_origin": "An assignment has no movement or import behind it and cannot be linked.",
+          "holder_movement_refused": "The movement of someone who holds the position was refused; nothing was saved."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "learning_player": {
+      "online": "Online courses",
+      "empty": "No online courses yet",
+      "progress": "Required activities completed: {done} of {total}",
+      "pass_mark": "Pass mark: {mark}%",
+      "attempt": "Attempt {number} of {total}",
+      "passed_score": "Passed. Correct answers: {correct} of {total}.",
+      "failed_score": "Not passed. Correct answers: {correct} of {total}.",
+      "correct": "Correct",
+      "incorrect": "Incorrect",
+      "start": "Start quiz",
+      "resume": "Resume quiz",
+      "retry": "Try again",
+      "submit": "Submit answers",
+      "open": "Open activity",
+      "open_link": "Open link in a new tab",
+      "read_document": "Read and acknowledge the document",
+      "check_acceptance": "Check document acknowledgement",
+      "confirm": "Confirm completion",
+      "privacy": "Online learning progress, quiz attempts and activity access",
+      "states": {
+        "not_started": "Not started",
+        "opened": "Opened",
+        "retry": "Retry available",
+        "passed": "Passed",
+        "completed": "Completed",
+        "failed": "Not passed",
+        "enrolled": "Enrolled",
+        "in_progress": "In progress",
+        "withdrawn": "Withdrawn",
+        "cancelled": "Cancelled",
+        "no_show": "Did not attend",
+        "waitlisted": "On the waiting list"
+      }
+    }
+  }
+}

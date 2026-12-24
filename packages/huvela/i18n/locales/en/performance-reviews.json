@@ -1,0 +1,312 @@
+{
+  "huvela": {
+    "performance": {
+      "permissions": {
+        "adverse_impact_read": "Read performance adverse-impact analysis",
+        "participate": "Take part in one's own reviews and in those one conducts"
+      },
+      "request_types": {
+        "conclusion": "Performance review Conclusion"
+      },
+      "stages": {
+        "second_level": "Second-level manager approval"
+      },
+      "document_types": {
+        "performance_result": "Performance review result"
+      },
+      "privacy": {
+        "reviews": "Performance reviews and their results: identified answers, Conclusions, result versions with the Explanation of the computation, Result Documents, acknowledgements and replies"
+      },
+      "relations": {
+        "self": "Self",
+        "manager": "Manager",
+        "peer": "Peers",
+        "report": "Direct reports",
+        "other": "Other raters"
+      },
+      "anonymous": {
+        "noticeTitle": "Before you answer",
+        "noticeBody": "The reviewing manager and HR can see whether you answered, but your name is not stored with your answers. Results appear after input closes, either by group or pooled if a group is too small. If the pool is too small, nothing is shown. Comments are mixed; your wording may identify you. Avoid names and sensitive personal details. You cannot change or individually erase your answers after sending them. Unsent answers stay on this screen.",
+        "verbatim": "The person reviewed may read your exact words after release.",
+        "manager_summary": "The person reviewed receives the manager’s summary, not your exact words.",
+        "understood": "I understand",
+        "declineReason": "Reason for declining (visible to the reviewing manager and HR)",
+        "decline": "Decline invitation",
+        "reasons": { "not_enough_exposure": "Not enough contact to assess", "conflict_of_interest": "Conflict of interest", "workload": "Workload", "other": "Other reason" },
+        "nominations": "Anonymous raters",
+        "answered": "No responses | One response | {count} responses",
+        "added": "No other raters added | One other rater added | {count} other raters added",
+        "remove": "Remove rater",
+        "search": "Search by name",
+        "person": "Person",
+        "relation": "Relation",
+        "acceptWarnings": "Accept cross-entity participation or override a workload warning if allowed",
+        "add": "Add and confirm",
+        "propose": "Propose rater",
+        "confirm": "Confirm list and open forms",
+        "input": "Anonymous feedback",
+        "insufficient": "Anonymous feedback is hidden because the minimum of {minimum} responses was not met.",
+        "hidden": "Too few answers to show this item",
+        "pooled": "Pooled raters",
+        "redact": "Redact comment",
+        "redactReason": "Reason for redaction (do not quote the comment)",
+        "reminder_title": "Review form reminder",
+        "reminder_body": "You have an unanswered review form. Open Performance to see your work."
+      },
+      "review_states": {
+        "pending": "Not started",
+        "nominating": "Nominating raters",
+        "collecting": "Answering",
+        "concluding": "Concluding",
+        "calibrating": "Calibrating",
+        "ready": "Ready to release",
+        "released": "Released",
+        "interrupted": "Interrupted",
+        "cancelled": "Cancelled"
+      },
+      "rater_states": {
+        "proposed": "Proposed",
+        "confirmed": "Confirmed",
+        "invited": "To answer",
+        "in_progress": "In progress",
+        "submitted": "Sent",
+        "not_included": "Not included",
+        "declined": "Declined",
+        "withdrawn": "Withdrawn",
+        "not_answered": "Not answered",
+        "not_available": "No access to Huvela"
+      },
+      "conclusion_states": {
+        "none": "No Conclusion",
+        "awaiting_approval": "Awaiting approval",
+        "approved": "Approved",
+        "returned": "Returned"
+      },
+      "acknowledgements": {
+        "pending": "Acknowledgement pending",
+        "acknowledged": "Acknowledged",
+        "declined": "Acknowledgement declined",
+        "elapsed": "Acknowledgement window elapsed",
+        "unavailable": "Acknowledgement not available (no access to Huvela)"
+      },
+      "flags": {
+        "no_reviewing_manager": "No Reviewing Manager",
+        "manager_changed": "Manager changed",
+        "insufficient_input": "Insufficient input",
+        "insufficient_nominees": "Too few nominees",
+        "manager_answer_missing": "Manager's answers missing",
+        "away": "Away",
+        "context_changed": "Context changed",
+        "anchor_moved": "Anchor date moved"
+      },
+      "stage": {
+        "collecting": "Answers",
+        "concluding": "Conclusion",
+        "ready": "Release",
+        "released": "Released",
+        "until": "by {date}",
+        "status": {
+          "done": "done",
+          "current": "current step",
+          "upcoming": "upcoming",
+          "stopped": "stopped"
+        }
+      },
+      "goals": {
+        "title": "Goals in this review",
+        "empty": "No individual goals in this assessment period.",
+        "unmeasured": "Unmeasured",
+        "provisional": "Provisional",
+        "context": "Context goals (not scored)"
+      },
+      "form": {
+        "progress": "{done} of {total} answered",
+        "recognitions": "Recognitions to attach",
+        "saving": {
+          "idle": "Answers are saved automatically",
+          "saving": "Saving…",
+          "saved": "Saved",
+          "failed": "Not saved"
+        },
+        "section_of": "Section {index} of {count}",
+        "not_applicable": "Not applicable",
+        "expected_level": "Expected level: {level}",
+        "comment": "Comment",
+        "comment_required": "(required for this answer)",
+        "comment_missing": "Write a comment for this answer.",
+        "optional": "(optional)",
+        "required": "Answer this question.",
+        "section_missing": "Nothing missing in this section | 1 answer missing in this section | {count} answers missing in this section",
+        "missing": "Nothing missing | 1 answer missing | {count} answers missing",
+        "previous": "Previous",
+        "next": "Next",
+        "send": "Send answers",
+        "self_title": "My self-review",
+        "about_title": "Review of {name}",
+        "returned_title": "HR handed this form back",
+        "sent_title": "Answers sent",
+        "sent_description": "While the review is still collecting answers, you can take the submission back to correct something.",
+        "reopen": "Take back to edit",
+        "closed_title": "This form takes no more answers",
+        "closed_description": "The final cutoff was {date}, or the review has moved past answering.",
+        "not_found": {
+          "title": "Form not found",
+          "description": "This form does not exist or is not yours."
+        }
+      },
+      "me": {
+        "work_heading": "To answer",
+        "nothing_to_answer": "Nothing to answer right now.",
+        "self_form": "Self-review · {cycle}",
+        "form_about": "Review of {name}",
+        "due": "due {date}",
+        "returned": "Handed back by HR: {reason}",
+        "reviews_heading": "My reviews",
+        "empty": {
+          "title": "No review yet",
+          "description": "When a review cycle includes you, it appears here with its stage and, once released, its result."
+        }
+      },
+      "team": {
+        "nothing": {
+          "title": "No review to conduct",
+          "description": "The reviews in which you are the Reviewing Manager appear here once a cycle is launched."
+        },
+        "todo_heading": "Nothing to do | 1 thing to do | {count} things to do",
+        "reviews_heading": "No review conducted | 1 review I conduct | {count} reviews I conduct",
+        "work": {
+          "form": "Answer the review of {name}",
+          "conclusion": "Write the Conclusion of {name}",
+          "release": "Release the result of {name}"
+        },
+        "forms": "Self: {self} · Manager: {manager}"
+      },
+      "review": {
+        "conducted_by": "conducted by {name}",
+        "progress_only": "You see only the stage of this review.",
+        "not_released": "Results are being finalised.",
+        "not_found": {
+          "title": "Review not found",
+          "description": "This review does not exist or you have no access to it."
+        }
+      },
+      "own_form": {
+        "self": "Your self-review",
+        "manager": "Your review as manager",
+        "open": "Open the form"
+      },
+      "answers": {
+        "self": "Self-review",
+        "manager": "Manager's review",
+        "none": "No answer",
+        "not_available": "This person has no access to Huvela; the self-review was not available."
+      },
+      "computed": {
+        "heading": "Computed suggestion",
+        "suggested": "Suggestion: {label}",
+        "none": "No suggestion: the answers do not cover enough of the form.",
+        "value": "Computed Value: {value} of 100",
+        "help": "The suggestion comes from your ratings as manager. The person reviewed never sees this value."
+      },
+      "raters": {
+        "heading": "Who answered"
+      },
+      "conclusion": {
+        "title": "Review Conclusion",
+        "intro": "Summarise the review of {name} and choose the Decided Rating. Nothing is preselected.",
+        "submit": "Send Conclusion",
+        "summary": "Summary",
+        "summary_help": "What the person will read in the Result Document.",
+        "suggested": "Computed suggestion: {label}",
+        "no_suggestion": "There is no computed suggestion; justify the rating you choose.",
+        "decided": "Decided Rating",
+        "choose": "Choose",
+        "justification": "Justification",
+        "justification_help": "Required when the rating differs from the suggestion.",
+        "sensitive": "Do not write about health, religion, union activity or other sensitive matters. A rating is not, by itself, a reason for dismissal.",
+        "heading": "Conclusion (revision {revision})",
+        "decided_is": "Decided Rating: {label}",
+        "write": "Write the Conclusion",
+        "returned": "The Conclusion was returned at approval; write a new revision."
+      },
+      "release": {
+        "heading": "Release of the result",
+        "help": "Release after the feedback conversation, by {until}. The person receives the Result Document and may acknowledge it.",
+        "conversation": "Date of the feedback conversation",
+        "action": "Release the result",
+        "confirm_title": "Release the result of {name}?",
+        "confirm_description": "The Result Document is stored and no longer changes. The assessed competency levels take effect.",
+        "done": "Result of {name} released"
+      },
+      "result": {
+        "period": "period {from} to {to}",
+        "final_rating": "Final Rating",
+        "final_rating_is": "Final Rating: {label}",
+        "conclusion": "Conclusion",
+        "reviewing_manager": "Reviewing Manager",
+        "self_not_available": "The self-review was not available (no access to Huvela).",
+        "section_label": "Section result: {label}",
+        "summary_heading": "Result Summary"
+      },
+      "acknowledgement": {
+        "heading": "Acknowledgement",
+        "conversation": "Feedback conversation on {date}",
+        "reply": "Your reply",
+        "action": "I have read this (it does not mean I agree)",
+        "decline": "Decline to acknowledge",
+        "decline_title": "Decline to acknowledge this result?",
+        "decline_description": "The result still stands; your reply, if written, is recorded.",
+        "done": "Acknowledgement recorded"
+      },
+      "return": {
+        "action": "Hand back to the author",
+        "title": "Hand back the form of {name}",
+        "intro": "The author sees the reason and may correct and send again. A Conclusion already written is voided.",
+        "reason": "Reason",
+        "done": "Form of {name} handed back"
+      },
+      "errors": {
+        "goals_unavailable": "Connect the goals area before publishing a template with goals.",
+        "one_goals_section": "The template can have only one goals section.",
+        "goals_scale_required": "Choose a rating scale for the goals section.",
+        "goals_refresh_closed": "The goal snapshot can no longer be refreshed.",
+        "goals_section_missing": "This review has no goals section.",
+        "goals_form_started": "A form affected by the goal snapshot has already been started.",
+        "invalid_comment_handle": "This is not a valid comment reference.",
+        "anonymous_answer_final": "An anonymous response is final.",
+        "no_anonymous_drafts": "Anonymous drafts cannot be saved to the server.",
+        "notice_required": "Acknowledge the notice first.",
+        "invalid_nominee": "This person cannot be nominated in that role.",
+        "nomination_limit": "This group already has the maximum number of raters.",
+        "nomination_closed": "Rater nominations are closed.",
+        "rater_load_limit": "This person already has several forms to complete. A reviewing manager or HR can override the limit.",
+        "rater_cross_entity": "This person works for another legal entity. Confirm the warning to continue.",
+        "invalid_decline_reason": "Select a reason for declining.",
+        "results_after_close": "Anonymous feedback is available only after input closes.",
+        "acknowledgement_closed": "The acknowledgement of this review was already recorded or declined.",
+        "approval_not_coverable": "Nobody can approve this Conclusion; ask HR to review the route.",
+        "conclusion_awaiting_approval": "The Conclusion is awaiting approval.",
+        "cutoff_passed": "The final cutoff for answers was {cutoff}.",
+        "form_not_open": "This form takes no answers now.",
+        "manager_answer_missing": "The Conclusion needs the manager's answers.",
+        "not_reviewing_manager": "Only the Reviewing Manager writes the Conclusion.",
+        "nothing_submitted": "There is no submission to take back.",
+        "purpose_required": "Say what the result is used for.",
+        "rating_not_taken": "This template takes no rating.",
+        "rating_required": "Choose the Decided Rating from the template's scale.",
+        "reason_required": "Write the reason.",
+        "released_by_hr": "In this cycle HR releases every result at once.",
+        "release_window_closed": "The release window of this cycle has closed.",
+        "release_window_not_open": "Release opens on {from}.",
+        "review_not_collecting": "The review is no longer collecting answers.",
+        "review_not_concluding": "The review is not ready for its Conclusion yet.",
+        "review_not_ready": "The review is not ready to release yet.",
+        "review_not_released": "The result has not been released yet.",
+        "review_released": "The result was already released.",
+        "text_too_long": "The text is too long.",
+        "summary_required": "Write the summary.",
+        "justification_required": "Justify the rating: it differs from the suggestion, or there is none."
+      }
+    }
+  }
+}

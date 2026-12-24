@@ -1,0 +1,109 @@
+{
+  "huvela": {
+    "pay": {
+      "elements": {
+        "add": "Añadir concepto",
+        "add_starter": "Añadir el conjunto inicial",
+        "calculation_kinds": {
+          "fixed_amount": "Importe fijo",
+          "quantity_times_unit": "Cantidad por valor unitario",
+          "rate_of_base": "Porcentaje del salario base",
+          "table_lookup": "Valor de tabla"
+        },
+        "change_channels": {
+          "command": "Cambiado por nómina (operativo)",
+          "movement": "Cambiado por un movimiento (contractual)"
+        },
+        "classification": {
+          "approved": "Aprobada",
+          "missing": "Sin clasificar",
+          "not_applicable": "Solo registro",
+          "proposed": "Propuesta",
+          "refused": "Rechazada"
+        },
+        "code": "Código: {code}",
+        "description": "Los devengos, descuentos y líneas informativas de la organización y cómo se clasifica cada uno por empresa. Una nómina con un concepto sin clasificación aprobada no puede aprobarse donde el país lo exige.",
+        "empty_description": "Elija una empresa y añada el conjunto inicial, o añada sus propios conceptos.",
+        "empty_title": "Aún no hay conceptos",
+        "errors": {
+          "calculation_kinds": "Elija cálculos de la lista.",
+          "calculation_not_allowed": "Este concepto no permite ese cálculo.",
+          "change_channel": "Elija quién lo cambia.",
+          "classification_approved": "Una versión aprobada nunca se reescribe; proponga una desde un período posterior.",
+          "classification_not_applicable": "El país de esta empresa registra conceptos sin clasificación.",
+          "classification_not_proposed": "Solo una clasificación propuesta puede enviarse.",
+          "code": "Use minúsculas, dígitos y guion bajo (2 a 49).",
+          "code_taken": "Otro concepto ya tiene este código.",
+          "fixed_pay_earning": "Solo un devengo cuenta como pago fijo.",
+          "input_unit": "Elija la unidad.",
+          "kind": "Elija el tipo.",
+          "kind_fixed": "El tipo nunca cambia; añada un nuevo concepto.",
+          "movement_earning": "Solo un devengo se cambia por movimientos.",
+          "name": "Un nombre tiene como máximo 120 caracteres.",
+          "name_required": "Dé un nombre al concepto.",
+          "operand": "Un valor del cálculo no es un número válido.",
+          "recurrence": "Elija la recurrencia.",
+          "valid_from_period_start": "Una clasificación empieza el primer día de un período de pago.",
+          "dataset_unavailable": "La tabla con la que se verifica esta clasificación ({dataset}) no cubre esa fecha."
+        },
+        "form": {
+          "calculation_kinds": "Cálculos permitidos",
+          "calculation_kinds_help": "Huvela solo valora una línea a partir de un hecho contractual o un parámetro fijo.",
+          "change_channel": "Quién cambia una línea recurrente",
+          "code": "Código",
+          "code_help": "Minúsculas, dígitos y guion bajo; nunca cambia.",
+          "fixed_pay": "Cuenta como pago fijo",
+          "input_unit": "Insumos indicados en",
+          "intro": "Un nuevo significado económico es un nuevo concepto; su clasificación se propone después, por empresa.",
+          "kind": "Tipo",
+          "name": "Nombre",
+          "recurrence": "Recurrencia",
+          "submit": "Añadir concepto",
+          "title": "Añadir un concepto"
+        },
+        "input_units": {
+          "amount": "Importe",
+          "days": "Días",
+          "hours": "Horas",
+          "rate": "Porcentaje",
+          "units": "Unidades"
+        },
+        "kinds": {
+          "deduction": "Descuento",
+          "earning": "Devengo",
+          "employer_charge": "Cargo del empleador",
+          "informative": "Informativo"
+        },
+        "legal_entity": "Clasificación para la empresa",
+        "needs_specialist": "Para que lo complete un especialista: {fields}",
+        "ports": {
+          "elements": "Clasificación de conceptos"
+        },
+        "recurrences": {
+          "both": "Ambos",
+          "one_off": "Eventual",
+          "recurring": "Recurrente"
+        },
+        "request_type": "Clasificación de concepto",
+        "stages": {
+          "classify": "Aprobador de la nómina"
+        },
+        "starter": {
+          "advance_recovery": "Descuento de anticipo",
+          "base_salary": "Salario base",
+          "bonus": "Gratificación",
+          "commission": "Comisión",
+          "expense_reimbursement": "Reembolso de gastos",
+          "other_deduction": "Otro descuento",
+          "other_earning": "Otro devengo",
+          "overtime": "Horas extra",
+          "salary_advance": "Anticipo de salario",
+          "unpaid_absence": "Ausencia no remunerada"
+        },
+        "submit_classification": "Enviar a aprobación",
+        "title": "Conceptos de pago",
+        "validate_with_processor": "Las clasificaciones iniciales son solo propuestas: valídelas con quien procesa su nómina."
+      }
+    }
+  }
+}

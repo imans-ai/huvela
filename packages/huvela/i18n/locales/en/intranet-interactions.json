@@ -1,0 +1,146 @@
+{
+  "huvela": {
+    "intranet": {
+      "interactions": {
+        "composer": {
+          "title": "Write a post",
+          "mural": "Mural",
+          "space": "Where to post",
+          "placeholder": "Share something with your colleagues…",
+          "submit": "Post",
+          "images_notice": "Post about colleagues, and photos of them, only with their agreement. No children, no one's health or private matters.",
+          "held": "Your post is waiting for a moderator before it appears.",
+          "restricted": "You cannot post or comment until {date}."
+        },
+        "card": {
+          "comments": "No comments | 1 comment | {count} comments",
+          "reactions": "No reactions | 1 reaction | {count} reactions"
+        },
+        "post": {
+          "edit": "Edit",
+          "edit_label": "Your post",
+          "save": "Save",
+          "cancel": "Cancel",
+          "deleted": "You deleted this post. Only you see it, and you can restore it until {date}.",
+          "removed": "Moderation removed this post: {reason}",
+          "flagged": "Only you and the moderators see this post while it waits for a decision.",
+          "flagged_badge": "Waiting for moderation"
+        },
+        "own": {
+          "delete": "Delete",
+          "restore": "Restore"
+        },
+        "thread": {
+          "title": "Comments",
+          "none": "No comments yet.",
+          "closed": "Comments are closed.",
+          "nobody": "A former author",
+          "edited": "edited",
+          "deleted": "Deleted by the author.",
+          "deleted_mine": "You deleted this comment. Only you see it, and you can restore it for 30 days.",
+          "erased": "Removed at the author's request.",
+          "removed": "Removed by moderation.",
+          "removed_with_reason": "Removed by moderation: {reason}",
+          "hidden": "Hidden while moderation reviews it.",
+          "held": "Waiting for a moderator before it appears.",
+          "reply": "Reply",
+          "reply_label": "Your reply",
+          "send_reply": "Send reply",
+          "comment_label": "Your comment",
+          "placeholder": "Write a comment…",
+          "send": "Comment"
+        },
+        "reactions": {
+          "label": "Reactions",
+          "button": "{reaction} ({count})",
+          "codes": {
+            "like": "Like",
+            "celebrate": "Celebrate",
+            "support": "Support",
+            "thanks": "Thanks"
+          }
+        },
+        "mentions": {
+          "search": "Mention someone: type a name",
+          "results": "People you can mention",
+          "chosen": "People mentioned",
+          "remove": "Do not mention {name}"
+        },
+        "guidelines": {
+          "title": "Community Guidelines",
+          "intro": "Before your first post, comment or reaction, read how we talk to each other here and what the company can see.",
+          "confirm": "I agree to take part on these terms",
+          "rules_title": "How we talk to each other",
+          "rules": {
+            "respect": "Be respectful. Disagree with ideas, never attack people.",
+            "harassment": "No harassment, discrimination, threats or offensive language.",
+            "images": "Post photos of colleagues and talk about them only with their agreement.",
+            "children": "Do not post images of identifiable children.",
+            "private": "Do not share anyone's health, private life or personal data.",
+            "confidential": "Do not share confidential company information.",
+            "polls": "No polls on protected topics such as religion, politics or health.",
+            "screenshots": "What you post can be copied or photographed: the intranet cannot promise that it stays inside."
+          },
+          "notice_title": "What the company can see",
+          "notice": {
+            "who_reads": "Posts and comments are read by everyone in the Space where they are published.",
+            "moderation": "Moderators read what was reported, with who reported it, to decide. Authors never learn who reported them.",
+            "attachment_reads": "Opening or downloading an attachment is logged.",
+            "screenshots": "Screenshots and photos of the screen cannot be prevented; content may be copied outside the intranet.",
+            "confirmations": "For announcements that ask you to confirm reading, your manager and the publishing team see whether you opened and confirmed them, without dates or times.",
+            "not_ethics": "Reporting content is not the ethics channel. To report harassment or misconduct, use the ethics channel, which accepts anonymous reports.",
+            "retention": "Posts and comments are kept for 24 months; moderation records for 1 to 5 years, depending on the decision.",
+            "nothing_else": "None of this is used for performance reviews, pay or discipline."
+          }
+        },
+        "notifications": {
+          "mention": {
+            "label": "Mentions of me",
+            "title": "{author} mentioned you",
+            "body": "{excerpt}"
+          },
+          "reply": {
+            "label": "Replies to my comments",
+            "title": "{author} replied to your comment",
+            "body": "{excerpt}"
+          },
+          "comments_on_my_post": {
+            "label": "Comments on my posts",
+            "title": "New comments on your post",
+            "body": "{excerpt}"
+          }
+        },
+        "privacy": {
+          "social_participation": "Taking part in the intranet: posts, comments, reactions, mentions and confirmations of the Community Guidelines"
+        },
+        "errors": {
+          "guidelines_required": "Confirm the Community Guidelines first.",
+          "guidelines_version_not_current": "These guidelines changed. Read the current version (version {version}).",
+          "not_author": "Only its author can do this.",
+          "cannot_post_here": "You cannot post in this Space.",
+          "no_person": "Your user is not linked to a person in this company.",
+          "body_required": "Write something first.",
+          "body_too_long": "The text is too long (at most {max} characters).",
+          "too_many_mentions": "Mention at most {max} people.",
+          "unknown_person": "This person was not found.",
+          "unknown_locale": "Choose one of the languages offered.",
+          "unknown_reaction": "Choose one of the four reactions.",
+          "space_fixed": "A post stays in the Space it was published in.",
+          "post_deleted": "This post was deleted.",
+          "post_under_moderation": "This post is under moderation and cannot be edited.",
+          "already_deleted": "This was already deleted.",
+          "not_deleted": "This was not deleted.",
+          "restore_window_passed": "More than 30 days have passed: it can no longer be restored.",
+          "comments_closed": "Comments are closed here.",
+          "parent_elsewhere": "That comment belongs to another publication.",
+          "one_level_of_replies": "Reply to the first comment of the conversation.",
+          "comment_deleted": "This comment was deleted.",
+          "comment_under_moderation": "This comment is under moderation and cannot be edited.",
+          "publishing_restricted": "You cannot post or comment here until the restriction ends.",
+          "rate_limited": "You posted a lot in a short time. Try again in a little while.",
+          "attachments_not_in_communities": "For now, communities take text only."
+        }
+      }
+    }
+  }
+}

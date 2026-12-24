@@ -1,0 +1,14 @@
+{
+  "huvela": { "journeys": { "analytics": {
+    "board": "Journey insights",
+    "fixedScope": "Journey reports are released for the whole organization.",
+    "time_to_ready": "Time to hiring readiness",
+    "time_to_ready_rule": "Median days from opening the hiring case to recorded readiness.",
+    "cleared_on_time": "Cleared to start on time",
+    "cleared_on_time_rule": "Share cleared by the first day. Unavailable when the evidence does not establish clearance at the start.",
+    "early_exits": "Early exits",
+    "early_exits_rule": "Distinct people who left during trial or within 90 days, excluding internal succession.",
+    "departure_factors": "Departure factors",
+    "departure_factors_rule": "Distinct people per factor reported in a held conversation over the last 12 closed months. Small groups and small changes are withheld."
+  } } }
+}

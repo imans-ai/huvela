@@ -1,0 +1,18 @@
+{
+  "huvela": { "time_off": { "analytics": {
+    "initial": "Definición inicial",
+    "category": "Categoría de ausencia",
+    "dayPart": "Parte del día",
+    "startsAt": "Hora local de inicio",
+    "endsAt": "Hora local de fin",
+    "status": "Estado del segmento",
+    "phase": "Fase de las vacaciones",
+    "currentSegments": "Usa solo los segmentos vigentes por categoría. Excluye los registros cancelados o mantenidos solo como evidencia.",
+    "wholeVacationDays": "Incluye solo segmentos de vacaciones no provisionales de día completo.",
+    "statutoryLots": "Incluye solo lotes legales de vacaciones calculables con las reglas del país.",
+    "vacation_balances": { "label": "Lotes de vacaciones disponibles", "formula": "Cantidad de lotes de vacaciones devengados con días disponibles en la fecha de referencia." },
+    "vacation_at_risk": { "label": "Lotes de vacaciones en riesgo", "formula": "Cantidad de lotes con aviso pendiente, próximos a vencer o vencidos en la fecha de referencia." },
+    "vacation_days_taken": { "label": "Días de vacaciones disfrutados", "formula": "Días naturales completos de vacaciones no provisionales anteriores a hoy, dentro del período seleccionado." },
+    "vacation_days_scheduled": { "label": "Días de vacaciones programados", "formula": "Días naturales completos de vacaciones no provisionales desde hoy, dentro del período seleccionado." }
+  } } }
+}

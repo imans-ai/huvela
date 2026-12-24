@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "people": {
+      "movements_history": {
+        "tab": "Histórico",
+        "title": "Histórico profissional",
+        "description": "Cada vínculo e as mudanças decididas nele, das mais recentes para as mais antigas.",
+        "include_all": "Mostrar correções e movimentações canceladas",
+        "corrected": "Corrigida",
+        "migrated": "Migrado",
+        "hidden": "detalhes não exibidos",
+        "reason": "Motivo: {reason}",
+        "no_entries": "Nada registrado ainda neste vínculo.",
+        "unknown_group": "Outras informações",
+        "period": {
+          "since": "Desde {from}",
+          "between": "De {from} a {to}"
+        },
+        "empty": {
+          "title": "Sem histórico ainda",
+          "description_hr": "As mudanças decididas para esta pessoa aparecem aqui.",
+          "description_team": "As mudanças decididas para esta pessoa aparecem aqui.",
+          "description_self": "As mudanças decididas sobre o seu vínculo aparecem aqui."
+        },
+        "mine_title": "Minha trajetória",
+        "mine_description": "As mudanças decididas sobre o seu vínculo, das mais recentes para as mais antigas.",
+        "lanes": {
+          "title": "Fatos ao longo do tempo",
+          "hidden": "Não exibido",
+          "hidden_reason": "Seu acesso não cobre esta informação.",
+          "imported": "Importado",
+          "imported_details": "Carregado dos registros do sistema anterior, não decidido por uma movimentação.",
+          "corrected": "Corrigido",
+          "ahead": "Futuro",
+          "after": "Depois de {date}"
+        },
+        "as_of": {
+          "label": "Cadastro em",
+          "start": "Início do vínculo",
+          "none_on": "Nenhum vínculo estava vigente em {date}.",
+          "tab_today": "Esta aba mostra a situação de hoje, não a de {date}.",
+          "banner": {
+            "title": "Cadastro lido na data de {date}",
+            "description": "O cabeçalho e a aba Histórico mostram esse dia, apenas com o que você pode ver hoje. Os nomes são os atuais.",
+            "today": "Voltar para hoje"
+          }
+        }
+      }
+    }
+  }
+}

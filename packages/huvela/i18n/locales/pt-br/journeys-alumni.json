@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "alumni": {
+    "title": "Participações em alumni", "mine": "Minha participação em alumni", "permission": "Gerenciar minha participação em alumni",
+    "description": "Mantenha o contato após o fim do vínculo com seu consentimento.", "terms": "Termos de participação em alumni",
+    "interest": "Interesses", "all": "Todos os interesses", "email": "E-mail", "phone": "Telefone", "reason": "Motivo da exportação",
+    "export": "Exportar participações", "empty": "Nenhuma participação encontrada", "withdraw": "Retirar minha participação", "enrol": "Participar com {title}",
+    "instructions": "Solicite ao RH os termos de participação e aceite-os antes de participar.", "receipts": "Recibos de devolução", "receipt": "Recibo de devolução", "no_receipts": "Nenhum recibo de devolução disponível.",
+    "interests": { "news": "Notícias", "openings": "Vagas", "rehire_contact": "Contato para recontratação" },
+    "errors": { "former_only": "Esta página é para ex-trabalhadores com conta vinculada.", "former_expired": "O período de acesso para ex-trabalhadores terminou.", "contact_required": "Informe um e-mail ou telefone válido e selecione ao menos um interesse.", "terms_required": "Aceite os termos antes de participar.", "fresh_terms_required": "Solicite ao RH uma nova cópia dos termos para aceitar.", "membership_missing": "Não há participação para retirar." }
+  } } }
+}

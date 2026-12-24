@@ -1,0 +1,146 @@
+{
+  "huvela": {
+    "pay": {
+      "recurring": {
+        "group": "Elementos recurrentes",
+        "privacy": {
+          "recurring": "Elementos recurrentes de pago y descuentos de una relación laboral"
+        },
+        "kinds": {
+          "fixed_amount": "Importe fijo",
+          "rate_of_base": "Porcentaje del salario base",
+          "quantity_times_unit": "Cantidad × valor unitario",
+          "table_lookup": "Tabla del paquete del país"
+        },
+        "element_kinds": {
+          "earning": "Devengo",
+          "deduction": "Descuento",
+          "informative": "Informativo",
+          "employer_charge": "Cargo del empleador"
+        },
+        "origins": {
+          "movement": "Movimiento (contractual)",
+          "manual": "Registro manual",
+          "enrolment": "Adhesión a beneficio",
+          "collective_clause": "Cláusula colectiva",
+          "court_order": "Orden judicial",
+          "government_instruction": "Instrucción gubernamental"
+        },
+        "statuses": {
+          "active": "Vigente",
+          "scheduled": "Programado",
+          "ended": "Finalizado"
+        },
+        "terms": {
+          "rate_of_base": "{percent} % del salario base",
+          "quantity_times_unit": "{quantity} × {value}",
+          "table_lookup": "Tabla: {parameter}"
+        },
+        "fields": {
+          "person": "Persona",
+          "element": "Concepto",
+          "origin": "Origen",
+          "kind": "Forma de cálculo",
+          "amount": "Importe",
+          "amount_help": "En la moneda de la empresa, con punto o coma para los decimales.",
+          "percent": "Porcentaje",
+          "percent_help": "Sobre el salario base; 40 para 40 %.",
+          "quantity": "Cantidad",
+          "unit_value": "Valor unitario",
+          "parameter": "Parámetro de la tabla",
+          "parameter_help": "El código del parámetro que resuelve el paquete del país.",
+          "authorisation": "Autorización de descuento",
+          "decision_ref": "Decisión que ejecuta",
+          "decision_ref_help": "El número de expediente, la adhesión, la cláusula o el informe del gobierno.",
+          "from": "A partir de",
+          "ends_from": "Último día",
+          "reason": "Motivo"
+        },
+        "step": {
+          "intro": "El conjunto completo de elementos contractuales después de este movimiento. Un elemento quitado de la lista termina en la fecha del movimiento; uno nuevo empieza en ella.",
+          "none": "Ningún elemento contractual.",
+          "add_label": "Añadir concepto",
+          "add_placeholder": "Elija un concepto",
+          "add": "Añadir",
+          "remove": "Quitar",
+          "remove_named": "Quitar: {name}",
+          "unknown_element": "Concepto no disponible"
+        },
+        "list": {
+          "intro": "Los elementos recurrentes de cada relación laboral: los contractuales cambian con un movimiento; los demás con un registro con la decisión que ejecutan.",
+          "filter": "Mostrar",
+          "filter_active": "Vigentes y programados",
+          "filter_ended": "Finalizados",
+          "person": "Persona",
+          "element": "Concepto",
+          "terms": "Términos",
+          "terms_hidden": "Fuera del alcance de su acceso",
+          "origin": "Origen",
+          "period": "Periodo",
+          "period_open": "Desde {from}",
+          "period_closed": "{from} a {to}",
+          "status": "Estado",
+          "empty_title": "Ningún elemento recurrente",
+          "empty_description": "Los elementos aparecen aquí cuando una contratación o un movimiento los trae, o cuando usted inicia un registro."
+        },
+        "start": {
+          "open": "Iniciar elemento",
+          "title": "Iniciar elemento recurrente",
+          "intro": "Un registro que ejecuta una decisión: un descuento necesita una autorización de descuento activa de la misma persona, con base legal compatible.",
+          "element_help": "Solo conceptos que cambian por registro; los contractuales cambian con un movimiento.",
+          "authorisation_help": "Las autorizaciones activas de la persona elegida.",
+          "no_authorisation": "Ninguna",
+          "submit": "Iniciar"
+        },
+        "change": {
+          "open": "Cambiar",
+          "open_named": "Cambiar: {name}",
+          "title": "Cambiar elemento recurrente",
+          "intro": "{name} · {person}. Los días anteriores mantienen los términos actuales.",
+          "submit": "Guardar el cambio"
+        },
+        "end": {
+          "open": "Finalizar",
+          "open_named": "Finalizar: {name}",
+          "title": "Finalizar elemento recurrente",
+          "intro": "{name} · {person}. El elemento deja de pagarse o descontarse después del último día.",
+          "submit": "Finalizar"
+        },
+        "records": {
+          "empty_title": "Ningún registro de pago",
+          "empty_description": "Los elementos recurrentes, las autorizaciones de descuento y la cuenta de pago aparecen aquí."
+        },
+        "mine": {
+          "title": "Mis elementos recurrentes",
+          "description": "Lo que se paga o descuenta cada mes, de dónde viene y desde cuándo."
+        },
+        "errors": {
+          "authorisation_inactive": "La autorización de descuento no está activa en esa fecha.",
+          "authorisation_not_for_earning": "Un devengo no se apoya en una autorización de descuento.",
+          "authorisation_other": "La autorización es de otra relación laboral.",
+          "authorisation_required": "Un descuento necesita una autorización de descuento activa.",
+          "decision_required": "Indique la decisión que este registro ejecuta.",
+          "element_archived": "Este concepto está archivado.",
+          "movement_channel": "Este concepto es contractual: cambia con un movimiento.",
+          "command_channel": "Este concepto cambia por registro, no por movimiento.",
+          "nothing_changes": "Los términos indicados son iguales a los actuales.",
+          "not_in_force": "El elemento no está vigente en esa fecha.",
+          "not_recurring": "Este concepto es eventual, no recurrente.",
+          "origin": "Elija el origen del registro.",
+          "origin_basis_mismatch": "El origen no corresponde a la base legal de la autorización.",
+          "reason_required": "Indique el motivo.",
+          "elements": "Indique la lista de elementos.",
+          "element_twice": "Este concepto ya está en la lista.",
+          "element_unknown": "Concepto desconocido.",
+          "calculation_kind": "Elija la forma de cálculo.",
+          "calculation_not_allowed": "Este concepto no admite esa forma de cálculo.",
+          "amount": "Indique un importe mayor que cero.",
+          "rate": "Indique un porcentaje entre 0 y 100.",
+          "quantity": "Indique la cantidad.",
+          "unit_value": "Indique el valor unitario.",
+          "parameter": "Indique el código del parámetro."
+        }
+      }
+    }
+  }
+}

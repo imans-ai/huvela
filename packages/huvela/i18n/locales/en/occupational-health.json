@@ -1,0 +1,95 @@
+{
+  "huvela": {
+    "occupational_health": {
+      "analytics": {
+        "board": "Occupational exam compliance",
+        "fixed_scope": "Exam compliance is available only for whole establishments.",
+        "exam_compliance": "Occupational exam compliance (%)",
+        "exams_due": "People with recorded exams due",
+        "exams_compliant": "People who met all recorded exam requirements",
+        "rule": "Of the people with recorded exams due in the month, compliance counts those whose exams were all performed on time or had a documented exemption. Small groups are withheld together with any figures that would reveal them."
+      },
+      "permissions": {
+        "view": "View exam needs, exams and appointments",
+        "exams_manage": "Record exams and what their certificates say",
+        "determine": "Record fitness determinations",
+        "adaptation_manage": "Manage restrictions and Adaptation Plans",
+        "attestation_transcribe": "Transcribe accident attestations",
+        "quota_assess": "Make Quota Assessments",
+        "override": "Record an exception to an exam requirement",
+        "export": "Export occupational health records",
+        "configure": "Configure occupational health"
+      },
+      "nav": {
+        "group": "Occupational health",
+        "exams": "Occupational exams",
+        "exams_description": "Exam needs, exams, appointments, referrals and imports.",
+        "determinations": "Fitness determinations",
+        "determinations_description": "Exams to conclude and restrictions.",
+        "adaptation": "Adaptation",
+        "adaptation_description": "Adaptation Plans, requests and follow-up.",
+        "quota": "Quota Assessments",
+        "quota_description": "Quota Assessments to make or verify."
+      },
+      "adaptation": {
+        "empty_team": "No team members to show",
+        "team_member": "Team member",
+        "empty_member": "No current restrictions or assigned accommodations",
+        "from": "Effective from {date}", "until": "Ends on {date}", "due": "Due on {date}", "review_overdue": "Review overdue; restriction still applies",
+        "restrictions": { "lifting_limit": "Do not lift more than {value} kg", "no_work_at_height": "No work at height", "no_night_work": "No night work", "no_driving": "No driving", "posture": "Working posture: {value}", "reduced_hours": "Work at most {value} seconds per day", "other": "{value}" },
+        "postures": { "alternate": "alternate positions", "seated": "seated", "standing": "standing" },
+        "measure_types": { "task": "Adapted task", "equipment": "Adapted equipment", "schedule": "Adapted schedule", "place": "Adapted workplace", "temporary_reassignment": "Temporary reassignment" },
+        "measure_states": { "proposed": "Proposed", "agreed": "Agreed", "in_place": "In place", "ineffective": "Ineffective", "declined": "Declined", "ended": "Ended" }
+      },
+      "worklist": {
+        "download_referral": "Download referral",
+        "open_exam": "Open exam", "confirm_exam": "Open an exam record for {worker}? This does not book an appointment.",
+        "to_conclude": "Exams to conclude", "restrictions": "Work restrictions", "empty_determinations": "Performed exams awaiting a determination and recorded work restrictions appear here.",
+        "active": "In force", "future": "Not yet in force", "ended": "Ended", "review_overdue": "Review overdue; still in force",
+        "plans": "Plans", "requests": "Review requests", "follow_up": "Follow-up", "empty_adaptation": "Adaptation Plans, review requests and open follow-ups appear here.",
+        "fitness": "Fitness determination", "return": "Return to work", "accident": "Accident", "worker_request": "Accommodation request", "protected_condition": "Protected condition",
+        "open": "Open", "agreed": "Agreed", "monitoring": "Monitoring", "closed": "Closed", "answered": "Answered", "unanswered": "Awaiting answer", "review": "Review request",
+        "quota": "Quota Assessments", "empty_quota": "Pending declarations and unverified transcriptions appear here when you have access.",
+        "pending": "Assessment needed", "unverified": "Verification needed", "declaration": "Declaration", "transcribed": "External conclusion", "action": "Action",
+        "needs": "Exam needs", "exams": "Recorded exams", "appointments": "Appointments", "referrals": "Referrals", "imports": "Imported exams",
+        "view": "Exam worklist", "name": "Worker", "purpose": "Purpose", "state": "Status", "date": "Date", "detail": "Details",
+        "empty": "Nothing in this worklist", "empty_exams": "Exam needs and records within your access will appear here.",
+        "restricted": "Name restricted", "unknown": "Unknown", "cancelled": "Cancelled", "satisfied": "Satisfied", "attended": "Attended", "no_show": "Did not attend"
+      },
+      "results_sheet": { "title": "Import occupational exam results", "help": "In Imports, choose the occupational exam results sheet and reference issued certificates by document and version. Include only administrative conclusions, not diagnoses or clinical results.", "relationship": "Employment relationship ID", "purpose": "Exam purpose", "provider_reference": "Provider reference", "official": "Official conclusion", "function": "Function code", "physician": "Physician", "council": "Professional council", "registration": "Registration", "jurisdiction": "Jurisdiction", "certificate_document": "Certificate document ID", "certificate_version": "Certificate version ID", "performed_on": "Exam date", "determined_on": "Conclusion date", "procedures": "Procedure codes and dates (JSON)" },
+      "custody": { "title": "Medical record custody", "help": "Record who holds the medical records and their business contact. Do not enter chart identifiers or clinical information.", "empty": "No custody periods recorded", "edit": "Edit custody period", "add": "Add custody period", "custodian": "Custodian", "physician": "Coordinating physician", "clinic": "Occupational clinic", "contact": "Business contact", "from": "Starts on", "to": "Ends before", "successor": "Successor", "handover": "Hand-over document reference" },
+      "plan_action": { "details": "Open details", "choice": "Record update", "compatible": "Compatible work has been agreed", "agreed": "Agree plan", "monitoring": "Start monitoring", "completed": "Close as completed", "reassigned": "Close after reassignment", "cancelled": "Close as cancelled", "upheld": "Uphold the decision", "reconsider": "Reconsider the decision", "exam_requested": "Record that an exam was requested", "accommodations": "Accommodations", "no_accommodations": "No accommodations recorded", "edit_accommodation": "Edit accommodation", "measure_type": "Measure", "measure_state": "Status", "due_on": "Due date", "check_on": "Effectiveness check date" },
+      "exam_action": {
+        "title": "Update exam", "action": "Update to record", "schedule": "Record an appointment", "performed": "Record exam performed", "exempt": "Confirm termination exemption",
+        "date": "Date", "time": "Time (UTC)", "place": "Place", "outcome": "Appointment status", "scheduled": "Scheduled", "no_show": "Did not attend", "cancelled": "Cancelled",
+        "procedure": "Procedure code", "add_procedure": "Add procedure", "remove_procedure": "Remove procedure", "exemption_help": "The country rules check the dates of the prior exam before confirming the exemption."
+      },
+      "evidence": {
+        "verify": "Verify external conclusion", "verify_help": "Confirm that you reviewed the external evidence for {worker} and that it supports the recorded conclusion.",
+        "assess": "Record assessment", "conclude": "Transcribe conclusion", "quota_help": "Record the professional’s conclusion and attach the clinical report.", "fitness_help": "Transcribe the issued fitness certificate (ASO). Do not enter clinical reasons.",
+        "date": "Date of conclusion", "conclusion": "Conclusion", "conclusion_code": "Official conclusion code", "function_code": "Function code", "jurisdiction": "Registration jurisdiction", "name": "Professional’s name", "council": "Professional council", "registration": "Registration number",
+        "eligible": "Eligible", "not_eligible": "Not eligible", "qualification": "Qualification", "certified_disability": "Certified disability", "rehabilitated": "Social-security rehabilitation", "valid_until": "Valid until", "permanent_help": "Leave blank for a permanent qualification.",
+        "pdf": "Evidence (PDF)", "invalid_pdf": "Choose a PDF no larger than 5 MB.", "clinical": "The certificate contains clinical information and must be restricted"
+      },
+      "mine": {
+        "empty": "No occupational exams to show",
+        "exams": "Occupational exams",
+        "certificate": "Open certificate",
+        "download": "Download certificate",
+        "unavailable": "This certificate could not be opened. Check with your occupational health team.",
+        "purpose": { "admission": "Admission exam", "periodic": "Periodic exam", "return": "Return-to-work exam", "risk_change": "Change-of-risk exam", "termination": "Termination exam", "point_monitoring": "Targeted monitoring" },
+        "state": { "required": "Due", "scheduled": "Scheduled", "performed": "Awaiting determination", "concluded": "Concluded", "exempt": "Exempt", "overdue": "Overdue", "pending": "Pending" },
+        "fitness": { "fit": "Fit for work", "restricted": "Fit with restrictions", "unfit": "Unfit for work", "pending": "Fitness pending", "unknown": "No fitness determination on file" },
+        "restriction": { "no_night_work": "No night work", "no_lifting": "No lifting", "no_activity": "Activity restricted" }
+      },
+      "breadcrumbs": {
+        "exam": "Occupational exam",
+        "plan": "Adaptation Plan"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Occupational health records will appear here as soon as it is ready."
+      }
+    }
+  }
+}

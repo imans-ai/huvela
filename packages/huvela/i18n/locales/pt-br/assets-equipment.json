@@ -1,0 +1,369 @@
+{
+  "huvela": {
+    "assets": {
+      "equipment": {
+        "catalogs": {
+          "asset_type": "Tipo de bem"
+        },
+        "asset_types": {
+          "notebook": "Notebook",
+          "monitor": "Monitor",
+          "mobile_phone": "Celular",
+          "badge": "Crachá",
+          "uniform": "Uniforme",
+          "headset": "Headset"
+        },
+        "document_types": {
+          "assets_responsibility_term": "Termo de responsabilidade de equipamentos",
+          "assets_return_receipt": "Recibo de devolução de equipamentos",
+          "assets_evidence": "Evidência sobre equipamento"
+        },
+        "trackings": {
+          "individual": "Um a um, com etiqueta",
+          "quantity": "Por quantidade"
+        },
+        "asset_states": {
+          "available": "Disponível",
+          "reserved": "Reservado",
+          "in_custody": "Com alguém",
+          "in_repair": "Em reparo",
+          "missing": "Extraviado",
+          "retired": "Baixado"
+        },
+        "conditions": {
+          "good": "Bom",
+          "worn": "Desgastado",
+          "damaged": "Danificado",
+          "not_working": "Sem funcionar",
+          "incomplete": "Incompleto"
+        },
+        "occurrence_kinds": {
+          "loss": "Perda",
+          "theft": "Furto ou roubo",
+          "damage": "Dano",
+          "malfunction": "Defeito",
+          "not_returned": "Não devolvido",
+          "not_received": "A pessoa informa que não recebeu o item"
+        },
+        "outcomes": {
+          "repair": "Enviado para reparo",
+          "replace": "Substituído",
+          "write_off": "Baixado",
+          "recovered": "Recuperado",
+          "no_action": "Nenhuma ação"
+        },
+        "request_states": {
+          "pending": "Aguardando",
+          "approved": "Aprovado",
+          "rejected": "Não aprovado",
+          "withdrawn": "Retirado"
+        },
+        "return_reasons": {
+          "returned": "Devolvido",
+          "transferred": "Transferido para outro vínculo",
+          "replaced": "Substituído",
+          "written_off": "Baixado",
+          "recatalogued": "Reclassificado sem devolução física"
+        },
+        "arrangements": {
+          "on_site": "Presencial",
+          "hybrid": "Híbrido",
+          "remote": "Remoto"
+        },
+        "request_type": "Pedido de equipamento",
+        "stages": {
+          "manager": "Gestor direto"
+        },
+        "privacy": {
+          "custody": "Manter o registro dos equipamentos confiados a cada pessoa: entregas, termos, devoluções, pedidos e ocorrências."
+        },
+        "sheet": {
+          "label": "Bens",
+          "columns": {
+            "tag": "Etiqueta",
+            "asset_type": "Código do tipo de bem",
+            "serial_number": "Número de série",
+            "model": "Modelo",
+            "legal_entity_tax_id": "CNPJ da empresa proprietária",
+            "notes": "Observações"
+          }
+        },
+        "notifications": {
+          "queue_item": {
+            "label": "Fila de equipamentos",
+            "description": "Quando algo novo chega à fila de equipamentos que você acompanha.",
+            "title": "Novidade na sua fila de equipamentos",
+            "body": "Abra a fila para ver o que providenciar, recolher ou verificar."
+          },
+          "return_due": {
+            "label": "Equipamentos a devolver",
+            "description": "Quando um equipamento sob sua responsabilidade precisa ser devolvido, e até quando.",
+            "title": "Devolva seus equipamentos até {dueOn}",
+            "body": "Veja o que devolver, onde e como em Meus equipamentos."
+          },
+          "return_pending": {
+            "label": "Devoluções pendentes da equipe",
+            "description": "Quando alguém da sua equipe ainda tem equipamento a devolver.",
+            "title": "Alguém da sua equipe tem uma devolução pendente"
+          }
+        },
+        "errors": {
+          "name_required": "Informe um nome.",
+          "tracking_invalid": "Escolha como é controlado.",
+          "tracking_in_use": "Itens deste tipo já foram entregues; o controle não pode mudar.",
+          "asset_type_code_unknown": "Este código não está na lista de tipos de bem.",
+          "asset_type_code_taken": "Já existe um tipo com este código.",
+          "asset_type_by_quantity": "Este tipo é controlado por quantidade e não tem itens individuais.",
+          "asset_type_inactive": "Este tipo não é mais oferecido.",
+          "asset_type_unknown": "Escolha um tipo de bem.",
+          "tag_required": "Informe uma etiqueta.",
+          "tag_taken": "Outro item já tem esta etiqueta.",
+          "state_not_restorable": "Só um item em reparo ou extraviado pode voltar a ficar disponível.",
+          "reason_required": "Informe o motivo.",
+          "kit_lines_required": "Adicione ao menos uma linha.",
+          "kit_line_repeated": "O mesmo item aparece duas vezes.",
+          "quantity_invalid": "Verifique a quantidade.",
+          "provision_closed": "Esta linha já foi encerrada.",
+          "asset_wrong_type": "Este item não é do tipo pedido.",
+          "asset_not_available": "Este item não está disponível.",
+          "reservation_in_past": "A reserva deve terminar hoje ou depois.",
+          "delivery_lines_required": "Adicione ao menos um item.",
+          "delivered_in_future": "A entrega não pode estar no futuro.",
+          "condition_invalid": "Escolha o estado.",
+          "condition_required": "Escolha o estado em que voltou.",
+          "protective_type": "Registre equipamentos de proteção em Saúde e Segurança, não no catálogo de bens.",
+          "original_delivery_required": "Informe a data e a hora da entrega original.",
+          "disputed_receipt_no_charge": "Uma entrega contestada não pode ser encaminhada para cobrança.",
+          "provision_of_another_holder": "Esta linha é de outra pessoa.",
+          "asset_repeated": "O mesmo item aparece duas vezes.",
+          "asset_or_type_required": "Escolha um item ou um tipo.",
+          "asset_required_for_type": "Escolha qual item, pela etiqueta.",
+          "term_not_applicable": "Itens de um local não têm termo.",
+          "custody_closed": "Este item já foi devolvido.",
+          "received_in_future": "A devolução não pode estar no futuro.",
+          "carry_over_needs_relationship": "Só itens com uma pessoa podem ser transferidos.",
+          "carry_over_same_relationship": "Escolha outro vínculo.",
+          "carry_over_other_person": "O novo vínculo deve ser da mesma pessoa.",
+          "custodies_required": "Escolha ao menos um item.",
+          "return_due_closed": "Esta devolução já foi resolvida.",
+          "tracking_required": "Informe o código de rastreio.",
+          "justification_required": "Explique por que precisa.",
+          "custody_of_another_holder": "Esse item é de outra pessoa.",
+          "no_decider": "Ninguém pode decidir este pedido ainda; fale com o RH.",
+          "request_closed": "Este pedido já foi encerrado.",
+          "occurrence_kind_invalid": "Escolha o que aconteceu.",
+          "description_required": "Descreva o que aconteceu.",
+          "occurred_in_future": "A data não pode estar no futuro.",
+          "outcome_invalid": "Escolha o desfecho.",
+          "occurrence_resolved": "Esta ocorrência já foi resolvida.",
+          "charge_needs_relationship": "Só um item com uma pessoa pode ser encaminhado.",
+          "charge_already_referred": "Esta ocorrência já foi encaminhada.",
+          "grace_days_invalid": "Informe de 0 a 365 dias.",
+          "legal_entity_unknown": "Nenhuma empresa tem este CNPJ.",
+          "work_resource_unavailable": "Os kits poderão incluir recursos de trabalho quando o acesso de trabalho estiver disponível.",
+          "invalid": "Não foi possível salvar.",
+          "asset_retired": "Este item já foi baixado.",
+          "asset_held": "Este item está com alguém; registre a devolução antes."
+        },
+        "fields": {
+          "accessories": "Acessórios",
+          "active": "Em uso",
+          "arrangements": "Regimes de trabalho",
+          "asset": "Item",
+          "asset_type": "Tipo de bem",
+          "catalog_code": "Código",
+          "condition": "Estado",
+          "description": "O que aconteceu",
+          "expected_return": "Devolução prevista",
+          "grace_days": "Tolerância (dias)",
+          "holder": "Com quem está",
+          "inspection_on_return": "Inspecionado na devolução",
+          "item": "Item",
+          "justification": "Por que precisa",
+          "model": "Modelo",
+          "name": "Nome",
+          "notes": "Observações",
+          "occurred_on": "Quando",
+          "occurrence_kind": "O que aconteceu",
+          "outcome": "Desfecho",
+          "owner": "Empresa proprietária",
+          "place": "Local",
+          "quantity": "Quantidade",
+          "reason": "Motivo",
+          "relationship": "Vínculo",
+          "requires_approval": "Pedidos passam pelo gestor",
+          "returnable": "Devolvido ao final",
+          "serial_number": "Número de série",
+          "shipping_instructions": "Instruções de envio para devoluções remotas",
+          "state": "Situação",
+          "tag": "Etiqueta",
+          "term_required": "Exige termo de responsabilidade",
+          "tracking": "Controle",
+          "tracking_reference": "Código de rastreio",
+          "worker_account": "Relato da pessoa"
+        },
+        "form": {
+          "choose_asset": "Escolha um item",
+          "create": "Criar",
+          "save": "Salvar",
+          "expected_return_help": "Para um empréstimo; deixe vazio enquanto ficar com a pessoa.",
+          "optional": "Opcional",
+          "relationship_n": "Vínculo {n}",
+          "reserved_asset": "O item reservado",
+          "worker_account_help": "O que a pessoa diz que aconteceu. A folha decide; nada é descontado aqui."
+        },
+        "actions": {
+          "print_term": "Baixar termo para imprimir",
+          "signed_term_title": "Registrar termo assinado",
+          "signed_term_intro": "Envie o Termo de Responsabilidade assinado em papel. O aceite identificará você como responsável pelo registro.",
+          "signed_term_submit": "Registrar aceite",
+          "signed_term_file": "Cópia assinada e digitalizada",
+          "signed_term_date": "Data da assinatura",
+          "reserve_title": "Reservar um item",
+          "reserve_submit": "Reservar",
+          "reserve_intro": "Separe um item disponível para esta pessoa até a entrega.",
+          "deliver_title": "Entregar",
+          "deliver_submit": "Registrar entrega",
+          "deliver_intro": "Um termo de responsabilidade é gerado e pedido à pessoa.",
+          "waive_title": "Não necessário",
+          "waive_submit": "Encerrar a linha",
+          "waive_intro": "Encerre esta linha sem entregar.",
+          "return_title": "Registrar devolução",
+          "return_submit": "Registrar devolução",
+          "return_intro": "Registre o que voltou e o estado. Um recibo é gerado para a pessoa.",
+          "dispatch_title": "Já enviei",
+          "dispatch_submit": "Salvar",
+          "dispatch_intro": "Informe o código de rastreio do envio.",
+          "request_title": "Pedir um item",
+          "request_submit": "Enviar pedido",
+          "request_intro": "Alguns itens precisam antes da aprovação do gestor.",
+          "occurrence_title": "Relatar um problema",
+          "occurrence_submit": "Relatar",
+          "occurrence_intro": "Perda, furto, dano ou defeito. Anexe evidências em Meus documentos se pedido.",
+          "resolve_title": "Resolver",
+          "resolve_submit": "Salvar desfecho",
+          "resolve_intro": "Como esta ocorrência terminou.",
+          "charge_title": "Encaminhar cobrança",
+          "charge_submit": "Encaminhar à folha",
+          "charge_intro": "A folha decide se algo é cobrado. Nada é descontado aqui."
+        },
+        "holder": {
+          "unknown": "Alguém"
+        },
+        "custody": {
+          "delivered_on": "Entregue em {date}",
+          "held": "Em uso",
+          "overdue": "1 dia de atraso | {days} dias de atraso",
+          "returned": "Devolvido",
+          "term_pending": "Termo ainda não aceito"
+        },
+        "asset": {
+          "history": "Com quem esteve",
+          "now": "hoje",
+          "period": "De {from} a {to}"
+        },
+        "asset_form": {
+          "create_title": "Novo item",
+          "edit_title": "Editar item",
+          "intro": "Um item controlado um a um, com etiqueta única na organização.",
+          "restore": "Voltou do reparo ou foi encontrado: deixar disponível",
+          "tag_help": "A etiqueta colada no item."
+        },
+        "type_form": {
+          "create_title": "Novo tipo de bem",
+          "edit_title": "Editar tipo de bem",
+          "intro": "As regras que todo item deste tipo segue.",
+          "code_help": "Um código da lista de tipos de bem em Configurações › Catálogos.",
+          "ppe_note": "Equipamentos de proteção individual são registrados em saúde e segurança, não aqui.",
+          "classification": "O item é comum ou é um equipamento de proteção?",
+          "ordinary": "Item comum",
+          "protective": "Equipamento de proteção",
+          "open_safety": "Abrir equipamentos de proteção"
+        },
+        "kit_form": {
+          "create_title": "Novo kit",
+          "edit_title": "Editar kit",
+          "intro": "Todo kit que combina com a pessoa vale; um item repetido fica com a maior quantidade.",
+          "arrangements_help": "Vazio: todos os regimes.",
+          "add_line": "Adicionar item",
+          "remove_line": "Remover item"
+        },
+        "inventory": {
+          "add": "Adicionar item",
+          "all_states": "Todas as situações",
+          "all_types": "Todos os tipos",
+          "description": "Itens controlados um a um e com quem estão.",
+          "empty_title": "Nenhum item ainda",
+          "empty_description": "Adicione itens aqui ou importe de uma planilha.",
+          "held_by_place": "Compartilhado, de um local",
+          "holder_hidden": "Com alguém fora do seu acesso",
+          "search": "Etiqueta, série ou modelo"
+        },
+        "queue": {
+          "description": "O que providenciar, recolher e verificar, só com o necessário sobre cada pessoa.",
+          "empty_title": "Nada aguardando",
+          "empty_description": "Admissões, desligamentos, pedidos e ocorrências aparecem aqui.",
+          "mine": "Só linhas que assumi",
+          "claim": "Assumir",
+          "provide": "A providenciar | A providenciar (1) | A providenciar ({count})",
+          "returns": "Devoluções | Devoluções (1) | Devoluções ({count})",
+          "terms": "Termos pendentes | Termos pendentes (1) | Termos pendentes ({count})",
+          "requests": "Pedidos | Pedidos (1) | Pedidos ({count})",
+          "occurrences": "Ocorrências | Ocorrências (1) | Ocorrências ({count})",
+          "provide_line": "{item} × {quantity}",
+          "reserved": "Reservado: {tag} até {until}",
+          "due_on": "Até {date}",
+          "dispatched": "Enviado de volta, rastreio {tracking}",
+          "awaiting_approval": "Aguardando o gestor",
+          "not_returned_note": "Não devolvido após a tolerância. Isso não estabelece responsabilidade por si só.",
+          "stat_provide": "A fornecer",
+          "stat_returns": "Devoluções pendentes",
+          "stat_terms": "Termos pendentes",
+          "stat_occurrences": "Ocorrências"
+        },
+        "mine": {
+          "description": "O que está com você, o que devolver e como, e o que você pediu.",
+          "unlinked_title": "Seu usuário ainda não está ligado a uma pessoa",
+          "unlinked_description": "Peça ao RH para fazer a ligação e ver seus equipamentos aqui.",
+          "holding": "Com você",
+          "holding_empty": "Nenhum equipamento está com você.",
+          "term_to_accept": "Aceite o termo de responsabilidade na sua Caixa de entrada.",
+          "return_by": "Devolver até {date}",
+          "requests": "Seus pedidos",
+          "returned": "Devolvidos",
+          "receipt_in_documents": "Seu recibo está em Meus documentos.",
+          "occurrences": "O que você relatou",
+          "occurrence_open": "Em análise"
+        },
+        "tab": {
+          "label": "Equipamentos e acessos",
+          "equipment": "Equipamentos",
+          "empty_title": "Nenhum equipamento",
+          "empty_description": "Entregas a esta pessoa aparecem aqui."
+        },
+        "home": {
+          "title": "Minha fila",
+          "open": "Abrir a fila",
+          "provide": "Nada a providenciar | 1 item a providenciar | {count} itens a providenciar",
+          "returns": "Nenhuma devolução | 1 devolução | {count} devoluções",
+          "occurrences": "Nenhuma ocorrência | 1 ocorrência | {count} ocorrências"
+        },
+        "settings": {
+          "description": "Tipos de bem, kits e devoluções.",
+          "types": "Tipos de bem",
+          "kits": "Kits",
+          "returns": "Devoluções",
+          "edit": "Editar",
+          "inactive": "fora de uso",
+          "kit_lines": "Nenhum item | 1 item | {count} itens",
+          "kits_empty_title": "Nenhum kit ainda",
+          "kits_empty_description": "Um kit diz o que a pessoa recebe por cargo, local ou regime.",
+          "grace_help": "Dias após a devolução prevista antes de abrir uma ocorrência de \"não devolvido\"."
+        },
+        "profiles": {
+          "asset_custodian": "Custodiante de equipamentos"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "huvela": {
+    "people": {
+      "movements_engine": {
+        "types": {
+          "hire": "Contratación",
+          "job_change": "Cambio de puesto",
+          "transfer": "Traslado",
+          "pay_change": "Cambio salarial",
+          "reporting_change": "Cambio de responsable",
+          "contract_change": "Cambio de contrato",
+          "termination": "Baja",
+          "reinstatement": "Reincorporación"
+        },
+        "states": {
+          "draft": "Borrador",
+          "pending": "Pendiente de aprobación",
+          "authorized": "Autorizado, aún no aplicado",
+          "applied": "Aplicado",
+          "rejected": "Rechazado",
+          "withdrawn": "Retirado",
+          "cancelled": "Cancelado",
+          "stale": "Requiere revisión"
+        },
+        "acceptance_states": {
+          "pending": "Esperando la aceptación de la persona",
+          "accepted": "Aceptado",
+          "withdrawn": "Solicitud retirada",
+          "superseded": "Reemplazado por una versión más reciente"
+        },
+        "request_types": {
+          "hire": "Contratación",
+          "job_change": "Cambio de puesto",
+          "transfer": "Traslado",
+          "pay_change": "Cambio salarial",
+          "reporting_change": "Cambio de responsable",
+          "contract_change": "Cambio de contrato",
+          "correction": "Corrección de un movimiento"
+        },
+        "stages": {
+          "hr": "RR. HH.",
+          "manager": "Aprobación del responsable"
+        },
+        "steps": {
+          "contract_terms": "Condiciones del contrato"
+        },
+        "start": "Iniciar movimiento",
+        "correction_of": "Corrección: {type}",
+        "contract": {
+          "type": "Tipo de contrato",
+          "indefinite": "Indefinido",
+          "fixed_term": "Temporal",
+          "planned_end": "Último día del plazo",
+          "weekly_hours": "Horas semanales",
+          "full_time_equivalent": "Equivalente a jornada completa",
+          "full_time_equivalent_hint": "Entre 0 y 1"
+        },
+        "fields": {
+          "type": "Tipo de movimiento",
+          "effective_date": "Vigente desde",
+          "reason": "Motivo",
+          "correction_reason": "Qué se registró mal",
+          "action_reason": "Motivo",
+          "person": "Persona",
+          "legal_entity": "Entidad legal",
+          "state": "Estado",
+          "actions": "Acciones"
+        },
+        "form": {
+          "title_new": "Nuevo movimiento",
+          "title_revise": "Revisar movimiento",
+          "title_correct": "Corregir movimiento",
+          "intro_new": "El cambio queda como borrador. Nada cambia en el registro hasta que se apruebe; una fecha futura entra en vigor sola ese día.",
+          "intro_revise": "Cambia el borrador y guárdalo de nuevo. Un movimiento que requiere revisión se compara con el registro actual.",
+          "intro_correct": "Una corrección reemplaza lo que registró un movimiento aplicado, desde la misma fecha. El original sigue en el historial, igual que lo que se sabía antes.",
+          "effective_date_help": "Una fecha pasada es retroactiva y puede afectar periodos cerrados.",
+          "no_reason": "Sin motivo",
+          "also_change": "Cambiar también",
+          "no_step": "Esta información todavía no se puede editar aquí.",
+          "nothing_to_edit": "Nada de lo que cambia este tipo de movimiento se puede editar aquí todavía.",
+          "type_not_available": "Este tipo de movimiento no está disponible para esta persona.",
+          "save": "Guardar borrador",
+          "submit": "Enviar a aprobación",
+          "review": "Revisión antes de enviar",
+          "retroactive": "Este cambio es retroactivo: los periodos cerrados afectados se marcarán para revisión.",
+          "becomes": "pasa a ser",
+          "date": {
+            "on": "En esta fecha: {label}",
+            "before": "Último cambio antes: {label}, el {date}",
+            "after": "Próximo cambio después: {label}, el {date}",
+            "none_before": "No hay nada registrado antes de esta fecha.",
+            "none_after": "No hay nada registrado después de esta fecha."
+          }
+        },
+        "review": {
+          "acceptance": "La persona debe aceptar: {name}",
+          "document": "Documento requerido: {name}",
+          "deadline": "{name}: hasta el {date}",
+          "nothing": "Sin observaciones para este país.",
+          "records_only": "Las reglas de este país todavía no se comprueban: solo se guarda el registro.",
+          "area_unavailable": "La revisión de {area} no se pudo ejecutar; vuelva a revisar la propuesta más tarde.",
+          "acceptance_will_wait": "El país exige que la persona acepte un documento, y ninguna plantilla publicada lo genera. Una vez aprobado, el movimiento esperará hasta que RR. HH. guarde el documento en él y pida la aceptación.",
+          "acceptance_not_asked": "El país pide que la persona acepte un documento, y ninguna plantilla publicada lo genera. El movimiento se aplicará sin pedir esa aceptación."
+        },
+        "actions": {
+          "withdraw_title": "Retirar",
+          "withdraw_submit": "Retirar movimiento",
+          "withdraw_intro": "El movimiento no se aplicará y su solicitud de aprobación se cierra. Nada cambia en el registro.",
+          "cancel_title": "Cancelar",
+          "cancel_submit": "Cancelar movimiento",
+          "cancel_intro": "El movimiento aún no ha entrado en vigor. Cancelarlo elimina lo que cambiaría desde su fecha."
+        },
+        "list": {
+          "title": "Movimientos",
+          "description": "Cambios de puesto, traslados, cambios de contrato y correcciones, con su aprobación y estado.",
+          "all_states": "Todos los estados",
+          "all_types": "Todos los tipos",
+          "count": "{count} movimiento | {count} movimientos",
+          "empty_title": "Ningún movimiento",
+          "empty_description": "Inicia uno desde la pestaña Historial de una persona."
+        },
+        "requests": {
+          "title": "Mis solicitudes",
+          "description": "Los cambios que pediste para tu equipo y en qué punto están.",
+          "empty_title": "Aún no hay solicitudes",
+          "empty_description": "Inicia un cambio de puesto, traslado o cambio de responsable desde la página de alguien de tu equipo.",
+          "revise": "Revisar y enviar"
+        },
+        "page": {
+          "effective": "Desde el {date} · {entity}",
+          "revise": "Revisar",
+          "correct": "Corregir",
+          "stale": "El registro cambió después de proponer este movimiento, por eso no se aplicó. Revísalo y envíalo de nuevo.",
+          "findings": "Qué requiere atención",
+          "changes": "Qué cambia",
+          "no_changes": "Este movimiento todavía no tiene valores.",
+          "before": "Antes: {value}",
+          "after": "Después: {value}",
+          "documents": "Documentos y aceptaciones",
+          "no_documents": "No se generó ningún documento para este movimiento.",
+          "untitled_document": "Documento",
+          "accepted_on": "Aceptado el {date}",
+          "trail": "Trazabilidad",
+          "approval_case": "Abrir la solicitud de aprobación",
+          "corrected_movement": "Abrir el movimiento que corrige",
+          "correction_link": "Corrección ({state})",
+          "created": "Creado el {date}",
+          "approval_route": "Recorrido de aprobación",
+          "would_decide": "Quién lo decidiría",
+          "unasked_title": "Esperando una aceptación que no se pudo pedir",
+          "unasked_description": "Aprobado, pero no había documento que aceptar ({names}). Guarde el documento firmado en este movimiento y pida la aceptación, o retire el movimiento."
+        },
+        "merge_fields": {
+          "type": "Movimiento: tipo",
+          "effective_date": "Movimiento: fecha de vigencia",
+          "reason": "Movimiento: motivo",
+          "changes": "Movimiento: qué cambia"
+        },
+        "notifications": {
+          "movement_applied": {
+            "label": "Se registró un cambio en mi relación laboral",
+            "description": "Cuando se registra un cambio en tu relación laboral, como un nuevo puesto, salario u horario, o una corrección.",
+            "title": "Se registró un cambio en tu relación laboral",
+            "body": "Entra en vigor el {effectiveOn}. Consulta los detalles en tu registro."
+          },
+          "movement_stale": {
+            "label": "Una solicitud mía requiere revisión",
+            "description": "Cuando un cambio que pediste no se pudo aplicar porque el registro cambió antes.",
+            "title": "Tu solicitud requiere revisión",
+            "body": "El registro cambió antes de aplicar el cambio con vigencia el {effectiveOn}. Revísalo y envíalo de nuevo."
+          }
+        },
+        "errors": {
+          "unknown_type": "Este tipo de movimiento no existe.",
+          "type_not_available": "Este tipo de movimiento todavía no se puede proponer aquí.",
+          "pay_group_not_registered": "Los cambios salariales estarán disponibles cuando el salario se gestione en Huvela.",
+          "type_needs_hr": "Solo RR. HH. puede proponer este tipo de movimiento.",
+          "type_fixed": "El tipo de un movimiento no cambia; retíralo e inicia otro.",
+          "hire_through_draft": "Una contratación se crea junto con su relación laboral.",
+          "relationship_not_confirmed": "Esta relación no está confirmada, por eso todavía no puede tener movimientos.",
+          "unknown_reason": "Elige un motivo de la lista.",
+          "other_relationship": "Este movimiento pertenece a otra relación.",
+          "not_editable": "Este movimiento ya no se puede cambiar.",
+          "not_a_draft": "Solo un borrador se puede enviar a aprobación.",
+          "not_your_movement": "Solo quien inició este movimiento, o RR. HH., puede enviarlo.",
+          "movement_has_findings": "Corrige lo que requiere atención antes de enviar.",
+          "route_not_coverable": "Nadie puede aprobar este movimiento completo.",
+          "not_withdrawable": "Un movimiento aplicado, rechazado o retirado no se puede retirar.",
+          "decided_by_batch": "Este movimiento pertenece a un lote de movimientos: modifíquelo, envíelo o retírelo en el lote.",
+          "reason_required": "Indica un motivo.",
+          "not_applied": "Solo un movimiento aplicado se puede cancelar o corregir.",
+          "cancel_the_relationship": "Una contratación se cancela cancelando su relación.",
+          "already_effective": "Este movimiento ya está en vigor: corrígelo en lugar de cancelarlo.",
+          "correct_the_original": "Corrige el movimiento original, no su corrección.",
+          "cancel_instead": "Este movimiento aún no ha entrado en vigor: cancélalo en lugar de corregirlo.",
+          "group_not_registered": "Parte de este movimiento ya no se puede aplicar: {group}.",
+          "group_not_cancellable": "Parte de este movimiento no se puede cancelar: {group}.",
+          "group_not_correctable": "Esta información no se puede corregir: {group}.",
+          "group_not_in_corrected": "Una corrección solo puede cambiar lo que cambió el movimiento original.",
+          "nothing_changes": "Nada cambia respecto de lo vigente en esa fecha.",
+          "transfer_moves_nothing": "Un traslado debe cambiar la unidad o el lugar de trabajo.",
+          "hire_awaiting_approval": "Esta contratación espera su aprobación: se confirma cuando se decida la solicitud de aprobación.",
+          "origin_invalid": "El registro de origen de este movimiento no es válido.",
+          "origin_fixed": "El registro de origen de un movimiento no puede cambiar después de creado.",
+          "type_not_authorizable": "Este tipo de movimiento no puede ser autorizado por otro registro.",
+          "invariants_only_for_termination": "La modalidad y el régimen de preaviso valen solo para una desvinculación.",
+          "termination_invariants_required": "Una desvinculación se autoriza con su modalidad y su régimen de preaviso.",
+          "unknown_modality": "Elige una modalidad válida.",
+          "unknown_notice_regime": "Elige un régimen de preaviso válido.",
+          "authority_kind_unknown": "Este tipo de autoridad no está disponible.",
+          "authority_not_found": "No se encontró el registro que debería autorizar este movimiento.",
+          "authority_other_subject": "El registro que autoriza trata de otra relación laboral.",
+          "authority_type_not_covered": "El registro que autoriza no puede autorizar este tipo de movimiento.",
+          "authority_not_resolved": "El registro que autoriza aún no fue aprobado.",
+          "authority_used": "Esta autoridad ya se usó en otro movimiento.",
+          "authority_payload_differs": "El movimiento no es exactamente lo aprobado. Un cambio distinto necesita una nueva decisión.",
+          "authority_revision_changed": "El registro que autoriza cambió después de autorizar este movimiento.",
+          "authority_present": "Este movimiento ya tiene una autoridad.",
+          "not_authorized": "Este movimiento no fue autorizado por otro registro.",
+          "expiry_in_the_past": "El último día para usar la autoridad no puede estar en el pasado.",
+          "effective_date_covered": "La fecha aprobada no puede cambiar: la autoridad la cubre.",
+          "authority_requested": "La aprobación aún no se decidió.",
+          "authority_applied": "Este movimiento ya se aplicó.",
+          "authority_withdrawn": "Esta autorización fue retirada.",
+          "authority_expired": "Esta autorización venció sin usarse.",
+          "authority_stale": "El registro cambió después de esta autorización, que ya no se puede aplicar.",
+          "modality_required": "Indica cómo termina la relación: la autoridad lo cubre."
+        },
+        "consequence": {
+          "title": "Qué hace este cambio",
+          "updating": "Actualizando…",
+          "waiting": "Complete el cambio para ver qué hace.",
+          "blocking": "Nada impide el envío | 1 punto a corregir antes de enviar | {count} puntos a corregir antes de enviar",
+          "changes": "Antes y después",
+          "no_changes": "Nada cambia por ahora.",
+          "country": "Reglas del país",
+          "readiness": {
+            "supported": "Se revisaron las reglas de este país.",
+            "partial": "Se revisó parte de las reglas de este país; el resto queda solo registrado.",
+            "records_only": "Las reglas de este país aún no se revisan: solo se guarda el registro."
+          },
+          "periods": "Períodos cerrados",
+          "period": "Período cerrado del {from} al {to}",
+          "no_periods": "No se afecta ningún período cerrado.",
+          "approvers": "Quién decide",
+          "nobody": "Nadie puede decidir esta etapa todavía; quien gestiona las aprobaciones la asignará a alguien.",
+          "someone": "Alguien sin nombre registrado",
+          "fallback": "como responsable subsidiario",
+          "no_route": "Quién decide aparece cuando el cambio pueda enviarse.",
+          "as_of": "Al {date}; las personas pueden cambiar antes de que empiece cada etapa.",
+          "shortcut": "guarda el borrador",
+          "route": {
+            "fallback": "La decide el responsable subsidiario",
+            "sole_authority": "Solo usted, con una declaración",
+            "nobody": "Nadie puede decidirla todavía",
+            "you": "Usted",
+            "then": "{previous}, luego {next}",
+            "explain": {
+              "fallback": "Nadie de esta etapa puede decidir, así que decide el responsable subsidiario que indica el flujo.",
+              "sole_authority": "Usted es la única persona con autoridad aquí: decide por su cuenta y registra una declaración.",
+              "seats": "Esta etapa no consultaría a nadie | Esta etapa consultaría a 1 persona, según los datos de hoy. | Esta etapa consultaría a {count} personas, según los datos de hoy."
+            }
+          }
+        },
+        "privacy": {
+          "authorities": "Autoridades de movimientos: el registro que decidió un movimiento aplicado después y lo que cubrió"
+        },
+        "preview": {
+          "fields": {
+            "status": "Estado",
+            "worker_category": "Categoría del trabajador",
+            "contract_type": "Tipo de contrato",
+            "contract_subtype": "Modalidad del contrato",
+            "planned_end": "Último día previsto",
+            "weekly_hours": "Horas contratadas",
+            "full_time_equivalent": "Equivalente a tiempo completo",
+            "external_party": "Parte contratante",
+            "supervisor": "Supervisor en el centro de estudios",
+            "coordinator": "Coordinador del contrato",
+            "establishment": "Establecimiento",
+            "work_location": "Lugar de trabajo",
+            "arrangement": "Modalidad de trabajo",
+            "unit": "Unidad",
+            "job": "Puesto",
+            "function": "Función",
+            "shares": "Centros de coste",
+            "mode": "Depende de",
+            "manager": "Responsable",
+            "dotted_lines": "Responsables funcionales",
+            "amount": "Importe",
+            "pay_unit": "Unidad de pago",
+            "unit_description": "Qué se paga",
+            "control_mode": "Control de jornada",
+            "anchor_date": "Inicio de la rotación",
+            "time_zone": "Zona horaria",
+            "control_basis": "Fundamento del control de jornada"
+          }
+        }
+      }
+    }
+  }
+}

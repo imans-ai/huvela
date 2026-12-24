@@ -1,0 +1,211 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_chains": {
+        "title": "Fin y relaciones anteriores",
+        "description": "Cómo termina esta relación y con qué relaciones anteriores o siguientes se enlaza.",
+        "period": {
+          "between": "Del {from} al {to}",
+          "since": "Desde el {from}"
+        },
+        "chain": {
+          "after_external": "{kind}, después de: {name}",
+          "alone": "Esta relación no sucede a ninguna otra.",
+          "not_visible": "Nada que mostrar para esta relación.",
+          "empty_title": "Ninguna relación que mostrar",
+          "empty_description": "Aquí aparecerán los fines y encadenamientos de las relaciones de esta persona."
+        },
+        "succession": {
+          "rehire": "Recontratación",
+          "group_transfer": "Traslado dentro del grupo",
+          "succession": "Sucesión de empleador",
+          "conversion": "Conversión"
+        },
+        "succession_help": {
+          "rehire": "La persona vuelve después de haberse ido. La nueva relación recibe un nuevo número de registro.",
+          "conversion": "La relación cambia de tipo en la misma empresa, como unas prácticas que pasan a empleo.",
+          "succession": "Otra empresa asume al empleador y la relación continúa allí."
+        },
+        "ending": {
+          "ahead_title": "Último día: {date}",
+          "ahead_description": "El fin está aprobado. Hasta ese día la relación sigue activa y el fin todavía puede cancelarse.",
+          "ended_title": "Terminada después del {date}",
+          "ended_description": "Sigue en el registro, marcada como terminada. Una readmisión reabre la misma relación; una recontratación empieza una nueva.",
+          "termination_pending": "Fin pendiente de aprobación (último día {date})",
+          "termination_returned": "Fin devuelto para cambios (último día {date})",
+          "reinstatement_pending": "Readmisión pendiente de aprobación",
+          "reinstatement_returned": "Readmisión devuelta para cambios",
+          "transfer_pending": "Forma parte de un traslado a otra empresa del grupo: deciden RR. HH. de ambas empresas."
+        },
+        "fields": {
+          "recognised_service_from": "Antigüedad reconocida desde",
+          "recognised_service_help": "La antigüedad acordada con la persona. Déjelo vacío para usar el valor por defecto de la opción elegida.",
+          "last_day": "Último día trabajado",
+          "last_day_help": "Incluido. La relación termina a partir del día siguiente.",
+          "reason": "Motivo",
+          "reason_placeholder": "Elija un motivo",
+          "why": "Por qué",
+          "succession_kind": "Opción",
+          "destination": "Empresa de destino",
+          "transfer_start": "Primer día en el destino",
+          "transfer_start_help": "La relación actual termina el día anterior.",
+          "transfer_reason_help": "Por defecto: traslado dentro del grupo.",
+          "transfer_recognised_help": "Déjelo vacío para conservar la antigüedad de la relación actual."
+        },
+        "actions": {
+          "terminate": "Registrar el fin",
+          "transfer": "Trasladar a otra empresa",
+          "cancel": "Cancelar el fin",
+          "reinstate": "Readmitir",
+          "succeed": "Recontratar o convertir",
+          "resubmit": "Enviar de nuevo",
+          "withdraw": "Retirar solicitud",
+          "withdraw_transfer": "Retirar el traslado",
+          "correct": "Corregir antigüedad reconocida"
+        },
+        "forms": {
+          "terminate": {
+            "title": "Registrar el fin",
+            "intro": "Indique el último día trabajado y el motivo. La solicitud va a aprobación; una vez aprobada, la relación termina después de ese día. Los documentos y los importes vienen después.",
+            "submit": "Enviar a aprobación",
+            "handover_intro": "Indique el último día trabajado y el motivo. Esto abre un proceso de baja, donde el fin se planifica, se decide y se comunica.",
+            "handover_submit": "Abrir proceso de baja"
+          },
+          "reinstate": {
+            "title": "Readmitir",
+            "intro": "Quita el fin: la misma relación continúa, con el mismo número de registro. El fin queda en el historial.",
+            "submit": "Enviar a aprobación"
+          },
+          "cancel": {
+            "title": "Cancelar el fin",
+            "intro": "El último día todavía no ha pasado. Cancelar mantiene la relación como si no se hubiera decidido ningún fin; la decisión queda en el historial.",
+            "submit": "Cancelar el fin"
+          },
+          "withdraw": {
+            "title": "Retirar la solicitud",
+            "intro": "La solicitud deja de esperar una decisión. Nada cambia en la relación.",
+            "submit": "Retirar"
+          },
+          "withdraw_transfer": {
+            "title": "Retirar el traslado",
+            "intro": "El traslado deja de esperar una decisión: la relación actual continúa y el borrador en el destino se cancela.",
+            "submit": "Retirar"
+          },
+          "resubmit": {
+            "title": "Enviar de nuevo",
+            "intro": "Quien aprueba devolvió la solicitud. Envíela de nuevo tal como está, o retírela y registre una nueva.",
+            "submit": "Enviar de nuevo"
+          },
+          "successor": {
+            "title": "Recontratar o convertir",
+            "intro": "Empieza una nueva relación para la misma persona, enlazada con la que terminó. No se copia nada de la relación anterior; recibe su propio número de registro al confirmarse.",
+            "submit": "Guardar borrador"
+          },
+          "transfer": {
+            "title": "Trasladar a otra empresa del grupo",
+            "intro": "La relación actual termina y empieza una nueva en el destino, con su propio número de registro. RR. HH. de ambas empresas aprueban una sola vez; nada ocurre antes.",
+            "submit": "Enviar a aprobación",
+            "prefill_title": "Rellenado a partir de la relación actual",
+            "prefill_description": "Lo que no cambie se toma de los datos de hoy, como nuevos valores en el destino. Elija dónde trabajará la persona en el destino; el historial queda aquí."
+          },
+          "correct": {
+            "title": "Corregir antigüedad reconocida",
+            "intro": "Solo una corrección la cambia después del inicio. El valor anterior queda en el historial de auditoría.",
+            "submit": "Guardar corrección"
+          }
+        },
+        "form": {
+          "optional": "Opcional"
+        },
+        "list": {
+          "leaving": "Salidas próximas",
+          "succession_filter": "Sucede a otra relación",
+          "all_relationships": "Todas las relaciones",
+          "any_succession": "Cualquier tipo de sucesión"
+        },
+        "home": {
+          "title": "Salen de su equipo",
+          "description": "Nadie | Una persona tiene último día previsto | {count} personas tienen último día previsto",
+          "last_day": "Último día {date}"
+        },
+        "rehire": {
+          "title": "Esta persona ya trabajó aquí",
+          "description": "Su última relación terminó después del {date}. Recontrate a la misma persona en lugar de registrar a alguien nuevo.",
+          "action": "Recontratar"
+        },
+        "badges": {
+          "former_worker": "Excolaborador",
+          "leaving": "Último día {date}"
+        },
+        "request_types": {
+          "termination": "Fin de una relación",
+          "reinstatement": "Readmisión",
+          "entity_transfer": "Traslado entre empresas del grupo",
+          "stages": {
+            "hr": "RR. HH.",
+            "hr_both": "RR. HH. de ambas empresas"
+          }
+        },
+        "reasons": {
+          "resignation": "Dimisión",
+          "dismissal_without_cause": "Despido sin causa",
+          "dismissal_for_cause": "Despido con causa",
+          "mutual_agreement": "Mutuo acuerdo",
+          "end_of_term": "Fin del plazo",
+          "retirement": "Jubilación",
+          "death": "Fallecimiento",
+          "group_transfer": "Traslado dentro del grupo"
+        },
+        "chain_rules": {
+          "gap_after_predecessor": "No empieza el día siguiente al fin de la relación anterior.",
+          "conversion_same_kind": "Una conversión suele cambiar el tipo de relación.",
+          "rehire_without_gap": "Empieza justo después del fin en la misma empresa: quizá sea una readmisión o una conversión."
+        },
+        "errors": {
+          "reason_required": "Indique el motivo.",
+          "unknown_reason": "Elija un motivo de la lista.",
+          "not_confirmed": "Solo una relación confirmada puede terminar o readmitirse.",
+          "already_ended": "Esta relación ya tiene un fin.",
+          "last_day_before_start": "El último día no puede ser anterior al inicio ({start}).",
+          "ending_pending": "Ya hay un fin o una readmisión pendiente de decisión.",
+          "termination_has_findings": "El fin no puede registrarse así ({count} problemas).",
+          "not_an_applied_termination": "Solo un fin aprobado puede cancelarse.",
+          "termination_in_effect": "El último día ({lastDay}) ya pasó: haga una readmisión.",
+          "not_ended": "Esta relación no ha terminado.",
+          "termination_not_in_effect": "El último día todavía no ha pasado: cancele el fin.",
+          "reinstatement_has_findings": "La readmisión no puede registrarse así ({count} problemas).",
+          "not_open": "Esta solicitud ya no espera una decisión.",
+          "not_returned": "Solo una solicitud devuelta puede enviarse de nuevo.",
+          "no_route": "Nadie puede aprobar esta solicitud. Pida a un administrador que revise los circuitos de aprobación.",
+          "person_required": "Elija la persona.",
+          "predecessor_required": "Indique exactamente una relación anterior: una registrada aquí o una de fuera del sistema.",
+          "person_differs": "La relación anterior pertenece a otra persona.",
+          "predecessor_has_successor": "Otra relación ya sucede a esa.",
+          "unknown_succession_kind": "Elija una opción de la lista.",
+          "recognised_after_start": "La antigüedad reconocida no puede empezar después de la relación.",
+          "chain_blocked": "Las normas del país no permiten esta secuencia de relaciones.",
+          "predecessor_not_confirmed": "La relación anterior nunca se confirmó.",
+          "predecessor_not_ended": "La relación anterior no ha terminado. Registre su fin primero.",
+          "overlaps_predecessor": "Debe empezar después del último día de la relación anterior.",
+          "same_legal_entity": "Elija otra empresa del grupo.",
+          "conversion_other_entity": "Una conversión se queda en la misma empresa.",
+          "relationship_cancelled": "Esta relación se canceló.",
+          "succession_kind_required": "Indique cómo sucede a la relación anterior.",
+          "own_predecessor": "Una relación no puede sucederse a sí misma.",
+          "nothing_to_correct": "No ha cambiado nada.",
+          "legal_entity_inactive": "Esa empresa no está activa.",
+          "transfer_has_findings": "Algunos valores del destino deben cambiarse.",
+          "transfer_destination_missing": "No se encuentra el borrador del destino; retire el traslado y regístrelo de nuevo.",
+          "destination_required": "Elija la empresa de destino.",
+          "gap_after_predecessor": "No empieza el día siguiente al fin de la relación anterior.",
+          "conversion_same_kind": "Una conversión suele cambiar el tipo de relación.",
+          "rehire_without_gap": "Empieza justo después del fin en la misma empresa: quizá sea una readmisión o una conversión.",
+          "has_successor": "Otra relación sucede a esta, así que su fin se mantiene. Cancele primero la relación sucesora.",
+          "route_not_coverable": "Nadie puede aprobar esta solicitud. Pida a un administrador que revise el flujo de aprobación.",
+          "transfer_stale": "La relación cambió después de solicitar el traslado. Retire la solicitud y hágala de nuevo.",
+          "unknown_termination_fact": "Este valor no se acepta para el fin de una relación."
+        }
+      }
+    }
+  }
+}

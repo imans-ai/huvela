@@ -1,0 +1,179 @@
+{
+  "huvela": {
+    "people": {
+      "identity_dependants": {
+        "tab": "Dependentes",
+        "worklists": {
+          "evidence_due": "Comprovantes de dependentes pendentes",
+          "disposal": "Dependentes propostos para descarte"
+        },
+        "privacy": {
+          "dependants": "Manter os dependentes que a pessoa declara e as finalidades de cada um (imposto de renda, salário-família, plano de saúde), com seus comprovantes, pelo tempo que a finalidade exigir."
+        },
+        "purposes": {
+          "demo_school_support": "Auxílio escolar (demonstração)",
+          "unknown": "Finalidade não oferecida",
+          "fields": {
+            "school_year": "Ano escolar"
+          }
+        },
+        "relations": {
+          "other": "Outro"
+        },
+        "approvals": {
+          "stage_hr": "RH",
+          "dependant_proposal": "Dependente proposto pelo empregado",
+          "designation_proposal": "Finalidade de dependente proposta pelo empregado"
+        },
+        "warnings": {
+          "exclusive_purpose_claimed": "Salvo, mas este dependente já é declarado por outra pessoa para esta finalidade no mesmo período. | Salvo, mas este dependente já é declarado por outra pessoa para esta finalidade no mesmo período. | Salvo, mas este dependente já é declarado por outras {count} pessoas para esta finalidade no mesmo período."
+        },
+        "states": {
+          "proposed": "Aguardando o RH",
+          "returned": "Devolvido a você",
+          "active": "Em vigor",
+          "rejected": "Recusado",
+          "withdrawn": "Retirado",
+          "cancelled": "Cancelado"
+        },
+        "validity": {
+          "not_yet": "Não iniciado",
+          "in_force": "Em vigor",
+          "ended": "Encerrado"
+        },
+        "evidence": {
+          "held": "Comprovante entregue",
+          "held_renewal": "Comprovante entregue; renovação em {date}",
+          "due_soon": "Comprovante devido em {date}",
+          "overdue": "Comprovante atrasado desde {date}",
+          "none_owed": "Nenhum comprovante exigido"
+        },
+        "form": {
+          "add_title": "Adicionar dependente",
+          "edit_title": "Alterar dependente",
+          "propose_title": "Propor dependente",
+          "resend_title": "Reenviar dependente",
+          "propose_submit": "Enviar ao RH",
+          "save": "Salvar",
+          "propose_intro": "O RH confere o que você enviar antes de valer. Informe só o que for pedido.",
+          "add_intro": "Registrado na hora. Peça só o que a finalidade exige, principalmente sobre crianças.",
+          "scope_relationship": "{entity} · matrícula {number}",
+          "scope_relationship_unnumbered": "{entity} · vínculo em rascunho",
+          "scope_entity": "{entity} · a empresa toda"
+        },
+        "fields": {
+          "name": "Nome completo",
+          "birth_date": "Data de nascimento",
+          "relation": "Relação com a pessoa",
+          "identifier": "Identificador (opcional)",
+          "identifier_help": "Só quando a finalidade exigir, como o CPF para o imposto de renda.",
+          "issuing_country": "País emissor",
+          "scheme": "Tipo de identificador",
+          "identifier_value": "Número",
+          "purpose": "Finalidade",
+          "scope": "Vale para",
+          "scope_help": "O vínculo de emprego ou a empresa a que a finalidade se aplica.",
+          "valid_from": "Início",
+          "valid_to": "Fim (opcional)",
+          "last_day": "Último dia",
+          "reason": "Motivo"
+        },
+        "designations": {
+          "propose_title": "Propor finalidade",
+          "add_title": "Adicionar finalidade",
+          "intro": "Para que vale: {name}, desde quando e até quando.",
+          "evidence_note": "Esta finalidade exige comprovante. Envie-o em seus documentos; o RH o anexa aqui.",
+          "period": "{from} a {to}",
+          "since": "Desde {from}",
+          "propose": "Propor finalidade",
+          "add": "Adicionar finalidade",
+          "add_named": "Adicionar finalidade: {name}",
+          "list_named": "Finalidades: {name}",
+          "edit": "Alterar",
+          "edit_named": "Alterar: {purpose}",
+          "end": "Encerrar",
+          "end_named": "Encerrar: {purpose}",
+          "cancel": "Cancelar",
+          "cancel_named": "Cancelar: {purpose}",
+          "withdraw_named": "Retirar: {purpose}"
+        },
+        "list": {
+          "title": "Dependentes",
+          "description": "As pessoas registradas como dependentes e as finalidades de cada uma.",
+          "description_self": "As pessoas que você declarou e para que valem. O RH confere toda mudança que você propõe.",
+          "add": "Adicionar dependente",
+          "propose": "Propor dependente",
+          "edit": "Alterar",
+          "edit_named": "Alterar: {name}",
+          "resend": "Corrigir e reenviar",
+          "withdraw": "Retirar",
+          "withdraw_named": "Retirar a proposta: {name}",
+          "dispose": "Descartar",
+          "dispose_named": "Descartar o registro: {name}",
+          "minor": "Menor de idade",
+          "disposal_proposed": "Sem finalidade há 90 dias: proposto para descarte",
+          "no_birth_date": "Data de nascimento não informada",
+          "empty": {
+            "title": "Nenhum dependente registrado",
+            "description": "Adicione um dependente quando uma finalidade precisar, como o plano de saúde.",
+            "description_self": "Proponha um dependente quando precisar dele para um benefício ou uma dedução; o RH confere.",
+            "description_view": "Nada registrado para esta pessoa."
+          }
+        },
+        "actions": {
+          "end_title": "Encerrar a finalidade",
+          "end_submit": "Encerrar",
+          "end_intro": "A finalidade deixa de valer após o último dia. O histórico é mantido.",
+          "cancel_title": "Cancelar a finalidade",
+          "cancel_submit": "Cancelar a finalidade",
+          "cancel_intro": "Para uma finalidade registrada por engano. Fica na trilha com o motivo.",
+          "dispose_title": "Descartar o dependente",
+          "dispose_submit": "Descartar",
+          "dispose_intro": "O dependente está sem finalidade há 90 dias. Os dados são apagados; a trilha guarda o motivo.",
+          "withdraw_dependant_title": "Retirar a proposta",
+          "withdraw_dependant_submit": "Retirar",
+          "withdraw_dependant_intro": "O RH deixa de ver esta proposta.",
+          "withdraw_designation_title": "Retirar a proposta",
+          "withdraw_designation_submit": "Retirar",
+          "withdraw_designation_intro": "O RH deixa de ver esta proposta."
+        },
+        "errors": {
+          "name_required": "Informe o nome completo do dependente.",
+          "birth_date_future": "A data de nascimento não pode estar no futuro.",
+          "unknown_relation": "Escolha uma relação da lista.",
+          "issuing_country": "Escolha o país emissor.",
+          "unknown_scheme": "Escolha um tipo de identificador desse país.",
+          "identifier_check_digits": "Os dígitos verificadores não conferem.",
+          "identifier_format": "O número não está no formato esperado.",
+          "linked_to_self": "Uma pessoa não pode ser dependente de si mesma.",
+          "dependant_of_another_person": "Este dependente é de outra pessoa.",
+          "not_linked": "Seu usuário ainda não está vinculado a uma pessoa. Peça ao RH para vincular.",
+          "not_a_proposal": "Esta proposta não está mais aguardando.",
+          "reason_required": "Informe um motivo.",
+          "not_proposed_for_disposal": "Este dependente não está proposto para descarte.",
+          "unknown_purpose": "Escolha uma finalidade da lista.",
+          "relation_not_allowed": "Esta finalidade não aceita essa relação.",
+          "validity_order": "O fim vem antes do início.",
+          "unknown_relationship": "Escolha um dos vínculos de emprego da pessoa.",
+          "no_relationship_in_entity": "A pessoa não tem vínculo com essa empresa.",
+          "purpose_field_unknown": "Esta finalidade não pede esse campo.",
+          "purpose_field_required": "Esta finalidade exige este campo.",
+          "purpose_field_too_long": "Texto longo demais.",
+          "purpose_field_date": "Informe uma data.",
+          "purpose_field_code": "Escolha um valor da lista.",
+          "purpose_minor_only": "Esta finalidade é só para menores de idade.",
+          "purpose_fields": "Confira os campos da finalidade.",
+          "exclusive_purpose_claimed": "Outra pessoa já declara este dependente para esta finalidade.",
+          "evidence_not_found": "Esse documento não está entre os documentos da pessoa.",
+          "evidence_type": "Esta finalidade não aceita esse tipo de documento.",
+          "dependant_not_active": "Decida primeiro sobre o dependente.",
+          "designation_of_another_dependant": "Esta finalidade é de outro dependente.",
+          "designation_closed": "Esta finalidade foi encerrada e não pode mudar.",
+          "designation_not_readable": "A finalidade foi salva, mas não pode ser mostrada a você.",
+          "designation_not_active": "Esta finalidade não está em vigor.",
+          "evidence_already_attached": "Esse documento já está anexado."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "huvela": {
+    "recognition": {
+      "permissions": {
+        "use": "Give and receive recognition and see the wall",
+        "moderate": "Moderate recognitions and handle reports",
+        "configure": "Configure recognition and Celebrations"
+      },
+      "nav": {
+        "group": "Recognition",
+        "wall": "Recognition wall",
+        "wall_description": "Thanks between colleagues for the Company Values, and Celebrations.",
+        "mine": "My recognitions",
+        "mine_description": "What I gave and what I received.",
+        "moderation": "Recognition moderation",
+        "moderation_description": "Reported and hidden recognitions."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Recognition will appear here as soon as it is ready."
+      },
+      "wall": {
+        "description": "Thanks between colleagues for the Company Values. Only what every recipient allowed appears here. No points, no rankings.",
+        "give": "Recognise someone",
+        "settings": "Settings",
+        "list": "Recognitions",
+        "more": "Show more",
+        "filters": "Filter the wall",
+        "filter_value": "Company Value",
+        "filter_period": "Period",
+        "filter_unit": "Unit",
+        "filter_establishment": "Establishment",
+        "filter_involving_me": "Only those involving me",
+        "any": "Any",
+        "clear_filters": "Clear filters",
+        "empty": {
+          "title": "No recognitions on the wall yet",
+          "description": "When a colleague thanks someone and every recipient allows it, the recognition appears here."
+        },
+        "off": {
+          "title": "The wall is switched off",
+          "description": "Your Organization keeps recognitions between the person who gives them and the people who receive them. Find yours in My recognitions."
+        }
+      },
+      "card": {
+        "label": "{author} recognised {recipients}",
+        "thanked": "{author} recognised {recipients}",
+        "colleague": "a colleague",
+        "menu": "Actions on the recognition by {author}",
+        "message_removed": "The message is no longer available.",
+        "question": "This recognition can go on the wall only if you allow it. Until then, only the author and the recipients see it.",
+        "allow": "Show on the wall",
+        "keep_private": "Keep it between us",
+        "answered_public": "It can now go on the wall.",
+        "answered_private": "It stays between you and the author.",
+        "hide": "Hide it",
+        "hide_title": "Hide this recognition?",
+        "hide_description": "It will be removed everywhere, for everyone. {author} cannot see why.",
+        "hidden": "The recognition was hidden.",
+        "withdraw": "Withdraw",
+        "withdraw_title": "Withdraw this recognition?",
+        "withdraw_description": "It will be removed everywhere, including for {recipients}.",
+        "withdrawn": "The recognition was withdrawn.",
+        "report": "Report",
+        "failed": "That did not work. Try again.",
+        "status": {
+          "public": "On the wall",
+          "waiting": "Waiting for a recipient",
+          "private": "Only between you"
+        }
+      },
+      "give": {
+        "title": "Recognise someone",
+        "intro": "Thank one or more colleagues for something they did, for one of the Company Values. A recognition carries no points or rewards.",
+        "recipients": "Who",
+        "recipients_help": "Up to {max} colleagues, never yourself.",
+        "recipients_required": "Choose at least one colleague.",
+        "remove": "Remove {name}",
+        "value": "Company Value",
+        "message": "Message",
+        "message_help": "At least {min} characters: say what they did.",
+        "length": "{count}/{max}",
+        "on_wall": "Ask for the wall",
+        "on_wall_help": "It goes on the wall only if every recipient allows it. Switch off to keep it between you and the recipients.",
+        "submit": "Send",
+        "done": "Your recognition was sent."
+      },
+      "report": {
+        "title": "Report this recognition",
+        "intro": "The moderators look at it within 72 hours. They do not learn who reported it.",
+        "reason": "Why",
+        "note": "Anything else the moderators should know",
+        "submit": "Report",
+        "done": "Thank you. The moderators will look at it.",
+        "reasons": {
+          "offensive": "It is offensive or disrespectful",
+          "private_information": "It reveals something private about someone",
+          "not_a_recognition": "It is not a recognition",
+          "other": "Something else"
+        }
+      },
+      "mine": {
+        "description": "What you gave and what you received, and how the recognitions you receive are shown.",
+        "questions": "Waiting for your answer",
+        "received": "Received",
+        "given": "Given",
+        "none_received": "You have not received any recognition yet.",
+        "none_given": "You have not recognised anyone yet.",
+        "unlinked": {
+          "title": "You are not linked to a person",
+          "description": "Recognitions are given and received by people of the Organization. Ask your administrator to link your user to your person."
+        }
+      },
+      "preferences": {
+        "title": "My preferences",
+        "description": "Your choice applies to the recognitions you receive from now on. One already on the wall can be hidden from its menu.",
+        "wall_off": "The wall is switched off in your Organization; your choice applies when it is switched on.",
+        "show_label": "Recognitions I receive",
+        "default": "As my Organization decides ({choice})",
+        "anniversary_label": "My work anniversary",
+        "anniversary_help": "Colleagues see it in Celebrations. Your birthday appears only if you publish it in the Directory.",
+        "save": "Save preferences",
+        "saved": "Your preferences were saved.",
+        "show": {
+          "publicly": "Show them on the wall",
+          "ask_me_first": "Ask me first",
+          "only_to_me": "Only to me"
+        },
+        "anniversary": {
+          "shown": "Show it, with the years",
+          "hidden_number": "Show it, without the years",
+          "off": "Do not show it"
+        }
+      },
+      "celebrations": {
+        "title": "Celebrations this week",
+        "birthday": "Birthday: {name}",
+        "anniversary": "Work anniversary: {name}",
+        "anniversary_years": "{name}: {years} year at the company | {name}: {years} years at the company",
+        "empty": {
+          "title": "No Celebrations this week",
+          "description": "Birthdays that colleagues published in the Directory and work anniversaries appear here."
+        }
+      },
+      "home": {
+        "title": "Celebrations this week",
+        "open": "Open the wall",
+        "none": "No Celebrations this week."
+      },
+      "moderation": {
+        "description": "Reported recognitions, to be decided within 72 hours. Hiding one removes it everywhere and tells its author; the reason is kept.",
+        "reported": "Reported",
+        "none_reported": "No report is waiting.",
+        "due": "Decide by {at}",
+        "overdue": "Overdue since {at}",
+        "hide": "Hide",
+        "keep": "Keep",
+        "hide_title": "Hide this recognition",
+        "keep_title": "Keep this recognition",
+        "hide_intro": "The author is told that a moderator hid it. Write the reason; it is kept with the decision.",
+        "keep_intro": "The reports are closed and the recognition stays where it is. Write the reason; it is kept with the decision.",
+        "reason": "Reason",
+        "hidden": "The recognition was hidden.",
+        "kept": "The recognition was kept.",
+        "recently_hidden": "Hidden in the last 90 days",
+        "recently_hidden_help": "The message is disposed of 90 days after it was hidden; the reason stays.",
+        "none_hidden": "Nothing was hidden in the last 90 days.",
+        "empty": {
+          "title": "Nothing to moderate",
+          "description": "Reported recognitions appear here."
+        }
+      },
+      "settings": {
+        "title": "Recognition settings",
+        "wall_on": "Wall switched on",
+        "wall_on_help": "Off: every recognition stays between the person who gives it and the people who receive it.",
+        "default_preference": "Default for people who chose nothing",
+        "default_preference_help": "A person's own choice is never overridden.",
+        "allowance": "Recognitions a person may give each month",
+        "allowance_help": "From 1 to 50, private ones included. At most two to the same person a month.",
+        "celebration_scope": "Whose Celebrations a person sees",
+        "celebration_scope_help": "Never wider than what the Directory shows them.",
+        "save": "Save settings",
+        "saved": "The settings were saved.",
+        "totals_title": "Recognitions given, per month",
+        "totals_help": "For the whole Organization. There are no counts per person, unit or manager.",
+        "values_title": "By Company Value, last twelve months",
+        "values_none": "No recognition was given in the last twelve months.",
+        "no_value": "No Company Value",
+        "notes_title": "Legal basis of Celebrations",
+        "scopes": {
+          "unit": "Their unit",
+          "establishment": "Their Establishment",
+          "organization": "The whole Organization"
+        }
+      },
+      "inbox": {
+        "question": "A recognition waits for your answer before it can go on the wall"
+      },
+      "notifications": {
+        "received": {
+          "label": "A recognition received",
+          "title": "You received a recognition",
+          "body": "See it in My recognitions."
+        },
+        "hidden": {
+          "label": "A recognition hidden by a moderator",
+          "title": "A moderator hid one of your recognitions",
+          "body": "It is no longer shown anywhere. See the reason in My recognitions."
+        }
+      },
+      "privacy": {
+        "recognitions": "Recognitions between colleagues: who gave and received them, the message, the publication choices and reports.",
+        "preferences": "Each person's choices about the recognitions they receive and their work anniversary."
+      },
+      "ports": {
+        "celebration_notes": "Legal basis of Celebrations"
+      },
+      "pack_br": {
+        "birthday_consent": "Birthday: consent (LGPD, art. 7, I), given by publishing it in the Directory and withdrawn by unpublishing it.",
+        "anniversary_legitimate_interest": "Work anniversary: legitimate interest (LGPD, art. 7, IX), with an opt-out in My recognitions, after a balancing test the controller records.",
+        "awaiting_validation": "Both notes await validation by a data-protection specialist."
+      },
+      "errors": {
+        "message_length": "The message has from {min} to {max} characters.",
+        "recipient_count": "Choose from one to {max} colleagues.",
+        "self_recognition": "You cannot recognise yourself.",
+        "recipient_not_active": "Someone you chose does not work here today.",
+        "value_required": "Choose a Company Value.",
+        "unknown_audience": "Choose whether to ask for the wall.",
+        "allowance_reached": "You already gave {allowance} recognitions this month, the most your Organization allows.",
+        "same_person_cap": "You already recognised one of these colleagues twice this month.",
+        "nothing_to_answer": "This recognition no longer waits for your answer.",
+        "invalid_cursor": "That page is no longer available. Reload the wall.",
+        "invalid_period": "The period ends before it starts.",
+        "invalid_window": "Ask for at most {max} days.",
+        "unknown_reason": "Choose a reason.",
+        "note_too_long": "The note has at most {max} characters.",
+        "already_reported": "You already reported this recognition.",
+        "reason_required": "Write the reason, in at most {max} characters.",
+        "unknown_decision": "Choose to hide or keep it.",
+        "nothing_to_decide": "No report about this recognition is waiting.",
+        "already_removed": "This recognition was already removed.",
+        "own_recognition": "A moderator does not decide about their own recognition.",
+        "allowance_out_of_range": "The monthly allowance is from {min} to {max}.",
+        "unknown_preference": "Choose a preference.",
+        "unknown_scope": "Choose whose Celebrations a person sees.",
+        "unknown_anniversary": "Choose how your work anniversary is shown.",
+        "not_author": "Only its author can withdraw it.",
+        "not_recipient": "Only a recipient can do this.",
+        "not_linked": "Your user is not linked to a person of the Organization."
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "huvela": { "climate": { "errors": { "open_channel_fixed": "The Suggestion Box has a fixed design and its windows run automatically." }, "listening": {
+    "title": "Speak up",
+    "doors": {
+      "hr": { "title": "Ask HR", "description": "Ask a question or request help. HR will know who you are and can reply.", "fallback": "Contact your local HR team." },
+      "suggestion": { "title": "Suggest something anonymously", "description": "Suggest an improvement to how we work. Suggestions are reviewed together after the window closes." },
+      "ethics": { "title": "Report misconduct", "description": "Use the ethics channel to report harassment, discrimination or other misconduct.", "fallback": "Check your organization's published ethics channel address." }
+    },
+    "mood": { "name": "Mood check-in", "description": "One anonymous question about how work feels." },
+    "privacy": "Huvela records that you wrote in the box this window, but does not store your name with the suggestion.",
+    "warning": "This is not for reports of harassment, discrimination or misconduct, and suggestions cannot be answered individually. Avoid names and details that could identify anyone.",
+    "accepted": "Your suggestion was sent.",
+    "question": "What would you improve?",
+    "topic": "Topic (optional)",
+    "no_topic": "No topic",
+    "send": "Send suggestion",
+    "start": "Start the Suggestion Box",
+    "start_intro": "Open the first monthly window. Enter public contact details that workers can use when the other doors have no link.",
+    "hr_contact": "Public HR contact",
+    "ethics_address": "Public ethics channel address",
+    "topic_distribution": "Suggested topics",
+    "topics_hidden": "There were too few topic answers to show a breakdown.",
+    "topics": { "work_environment": "Work environment", "processes": "Processes", "benefits": "Benefits", "facilities": "Facilities", "other": "Other" },
+    "errors": {
+      "already_configured": "The Suggestion Box has already been started.",
+      "contact_too_long": "Use at most 300 characters per contact.",
+      "suggestion_length": "Write a suggestion of 1 to 1,000 characters.",
+      "suggestion_topic": "Choose a listed topic or leave it blank.",
+      "worker_required": "Sign in with a linked, active work relationship to send a suggestion.",
+      "box_not_configured": "The Suggestion Box is not open yet.",
+      "already_submitted": "You've already sent a suggestion in this window."
+    }
+  } } }
+}

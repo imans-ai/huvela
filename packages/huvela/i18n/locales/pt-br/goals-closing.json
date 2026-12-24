@@ -1,0 +1,36 @@
+{
+  "huvela": { "goals": {
+    "privacy": { "goal_results": "Avaliar e encerrar metas e preservar evidências para decisões humanas" },
+    "errors": {
+      "invalid_assessment": "Confira o desfecho e preencha os campos obrigatórios.",
+      "not_assessment_author": "Só a pessoa designada pode concluir esta etapa.",
+      "self_assessment_unavailable": "Esta meta não aceita mais autoavaliação.",
+      "review_unavailable": "É necessário enviar a autoavaliação antes de consolidar a apuração.",
+      "response_unavailable": "Você pode responder uma vez à revisão enviada antes de encerrar o ciclo.",
+      "reopen_grant_required": "Para reabrir a meta, você precisa de uma concessão de acesso que a abranja.",
+      "reopen_unavailable": "Só é possível reabrir uma meta com apuração consolidada.",
+      "cycle_outside_scope": "Sua concessão de acesso não abrange todo o ciclo.",
+      "invalid_result_period": "O fim do período não pode vir antes do início."
+    },
+    "closing": {
+      "title": "Encerramento da meta",
+      "saved": "Etapa da avaliação salva",
+      "sealed": "Apuração consolidada · versão {version}",
+      "provisional": "Apuração provisória · versão {version}",
+      "contested": "Com contestação",
+      "watched": "Um bloqueio de período acompanha esta apuração. A reabertura vai registrar um impacto no período.",
+      "worklist": "Antes do encerramento",
+      "close_cycle": "Encerrar ciclo",
+      "close_notice": "O encerramento consolida as apurações. Metas ativas sem avaliação concluída são encerradas sem desfecho. Planos e revisões pendentes não serão aplicados.",
+      "nothing_pending": "Não há pendências no seu escopo.",
+      "pending": { "self": "Autoavaliação pendente", "review": "Revisão pendente", "plan": "Decisão do plano pendente" },
+      "actions": { "self": "Registrar autoavaliação", "review": "Enviar revisão", "respond": "Responder à revisão", "reopen": "Reabrir meta" },
+      "outcomes": { "achieved": "Atingida", "partially_achieved": "Atingida parcialmente", "missed": "Não atingida", "none": "Sem desfecho" },
+      "fields": { "outcome": "Desfecho", "worked": "O que funcionou", "didNotWork": "O que não funcionou", "learned": "O que aprendemos", "factor": "Fator", "comment": "Comentário", "reason": "Motivo" },
+      "factors": { "within_control": "Sob controle da equipe", "external": "Externo", "mixed": "Misto" },
+      "add_factor": "Adicionar fator",
+      "remove_factor": "Remover fator",
+      "help": { "self": "Confira as últimas leituras e a cobertura antes de confirmar o desfecho.", "review": "Explique o desfecho. A pessoa responsável pela meta recebe a revisão após o envio.", "respond": "Sua resposta fica registrada na apuração sem alterar o desfecho.", "reopen": "Informe o motivo. A apuração anterior será preservada e a meta volta para avaliação." }
+    }
+  } }
+}

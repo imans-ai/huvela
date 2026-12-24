@@ -1,0 +1,31 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "collective": {
+            "capability": "Vacaciones colectivas (férias coletivas, CLT arts. 139 a 141): revisadas, pendientes de validación por un especialista.",
+            "issues": {
+              "too_many_periods": "{count} periodos colectivos en {year} en este ámbito: como máximo {max} al año.",
+              "period_too_short": "El periodo {period} tiene {days} días naturales: cada uno debe tener al menos {min}."
+            },
+            "exclusions": {
+              "on_leave": "Ya está de baja en estas fechas: programa sus vacaciones individualmente después.",
+              "not_covered": "Fuera del régimen de vacaciones de la CLT (receso de becario, directivo): programa su ausencia individualmente."
+            },
+            "warnings": {
+              "balance_unknown": "El saldo no se conoce (sin lote ni estado inicial): nada pasa a licencia retribuida hasta conocerlo.",
+              "paid_leave_loses_period": "Una licencia retribuida (licença remunerada) de más de 30 días hace perder el periodo adquisitivo (período aquisitivo; CLT art. 133, II).",
+              "new_acquisition_period": "Menos de doce meses de servicio: días proporcionales, y un nuevo periodo adquisitivo (período aquisitivo) empieza a la vuelta (CLT art. 140)."
+            }
+          },
+          "vacation": {
+            "basis": {
+              "collective_restart": "Cerrado por las vacaciones colectivas del {startsOn} con {avos}/{months} de los días; el periodo siguiente empieza el {returnOn} ({reference})."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "huvela": { "compensation": { "cost": {
+    "plan_view": "Ver planes de plantilla", "plan_manage": "Editar planes de plantilla", "cost_viewer": "Consulta de costes de personal", "employer_cost": "Coste empresarial",
+    "budget_approval": "Enviar presupuesto para aprobación", "snapshot_purpose": "Conservar los costes de personal conocidos al cierre del mes", "budget_purpose": "Planificar la plantilla y los costes de personal",
+    "invalid": "Compruebe el valor introducido.", "invalid_state": "Esta versión no se puede modificar ni enviar.", "empty": "No hay registros para esta selección",
+    "all": "Todas las entidades accesibles", "entity": "Entidad legal", "month": "Mes", "basis": "Base del coste", "group": "Grupo", "component": "Componente", "value": "Valor", "status": "Estado",
+    "contractual": "Estimación contractual", "actual": "Real de nómina", "unit": "Unidad", "cost_centre": "Centro de coste", "organization": "Total de la entidad legal", "unassigned": "Sin asignar",
+    "estimated": "Estimado", "needs_review": "Requiere revisión", "unavailable": "No disponible", "suppressed": "Oculto para proteger la remuneración individual", "not_budgeted": "No presupuestado",
+    "draft": "Borrador", "in_approval": "Pendiente de aprobación", "approved": "Aprobado", "superseded": "Sustituido", "existing": "Existente", "addition": "Aumento", "reduction": "Reducción",
+    "kind": "Tipo de línea", "planned_fte": "ETC planificado", "budget": "Presupuesto", "stock_hint": "ETC al cierre de mes, con las reducciones descontadas.", "missing_fte": "Se excluyen las líneas sin ETC planificado.", "edit": "Editar ETC", "save": "Guardar", "cancel": "Cancelar",
+    "components": { "base_pay": "Sueldo base", "employer_loading": "Cargas empresariales", "extra_payments": "Pagas extra", "fte": "ETC al cierre de mes", "thirteenth": "Decimotercer sueldo", "vacation_premium": "Complemento vacacional", "fgts": "FGTS", "cpp": "Cotización empresarial", "rat_fap": "Cotización por riesgo laboral", "third_parties": "Contribuciones a terceros", "actual": "Real de nómina", "payroll": "Real de nómina" }
+  } } }
+}

@@ -1,0 +1,242 @@
+{
+  "huvela": {
+    "tasks": {
+      "permissions": {
+        "use": "Ver y completar las tareas asignadas a usted y los checklists en los que participa",
+        "manage": "Ver las plantillas de checklist y reasignar tareas"
+      },
+      "nav": {
+        "templates": "Plantillas de checklist",
+        "templates_description": "Los checklists que inician las áreas, con el responsable, el plazo y la evidencia de cada tarea"
+      },
+      "privacy": {
+        "assigned_work": "Trabajo asignado en la relación laboral (incorporación, desvinculación, revisiones), con el registro de quién hizo qué"
+      },
+      "notifications": {
+        "task_assigned": {
+          "label": "Una tarea asignada a usted",
+          "description": "Cuando se te asigna una tarea a ti o a un rol que ejerces.",
+          "title": "Una tarea le espera",
+          "body": "Ábrala para ver qué se pide, el plazo y la evidencia necesaria."
+        },
+        "task_overdue": {
+          "label": "Una tarea suya está atrasada",
+          "description": "Cuando una tarea tuya pasa de su fecha prevista.",
+          "title": "Una tarea suya pasó su plazo",
+          "body": "Otras personas pueden estar esperándola: ábrala cuando pueda."
+        }
+      },
+      "builtin": {
+        "break_glass_review": {
+          "name": "Revisión de acceso de emergencia",
+          "review": "Revisar el acceso de emergencia"
+        }
+      },
+      "roles": {
+        "newcomer": "La persona recién contratada",
+        "reviewers": "Quienes revisan el acceso"
+      },
+      "owner_rules": {
+        "line_manager": "Responsable directo (nivel {level})",
+        "unit_head": "Responsable de la unidad",
+        "person": "Una persona indicada",
+        "profile_holders": "Quienes tienen el perfil: {profile}",
+        "participant": "Un participante del proceso"
+      },
+      "owners": {
+        "nobody": "Nadie todavía: un gestor de tareas debe asignarla",
+        "fallback": "Los responsables sustitutos de la plantilla"
+      },
+      "evidence": {
+        "none": "Nada: basta con marcarla como completada",
+        "confirmation": "Una confirmación de que se hizo",
+        "document": "Un documento del tipo: {type}",
+        "questionnaire": "Un cuestionario respondido",
+        "acceptance": "Una aceptación de un documento",
+        "record": "Un registro de otro módulo"
+      },
+      "due_rules": {
+        "none": "Sin plazo",
+        "calendar_rule": "Plazo por regla de calendario",
+        "on_anchor": "Plazo: en la fecha de referencia",
+        "calendar_days_before": "Plazo: {count} día antes de la fecha de referencia | Plazo: {count} días antes de la fecha de referencia",
+        "calendar_days_after": "Plazo: {count} día después de la fecha de referencia | Plazo: {count} días después de la fecha de referencia",
+        "business_days_before": "Plazo: {count} día hábil antes de la fecha de referencia | Plazo: {count} días hábiles antes de la fecha de referencia",
+        "business_days_after": "Plazo: {count} día hábil después de la fecha de referencia | Plazo: {count} días hábiles después de la fecha de referencia"
+      },
+      "list_states": {
+        "open": "En curso",
+        "done": "Completado",
+        "cancelled": "Cancelado"
+      },
+      "badges": {
+        "overdue": "Atrasada",
+        "waiting": "En espera",
+        "open": "Por hacer",
+        "done": "Completada",
+        "cancelled": "Cancelada",
+        "waived": "Dispensada"
+      },
+      "checklist": {
+        "crumb": "Checklist",
+        "about": "Sobre: {person}",
+        "anchor": "Fecha de referencia: {date}",
+        "progress_label": "Avance del checklist",
+        "progress": "Completadas: {done} de {total}",
+        "overdue": "{count} atrasada | {count} atrasadas",
+        "cancelled": "Cancelado: {reason}",
+        "tasks_label": "Tareas del checklist",
+        "waiting_on": "Espera: {tasks}",
+        "due": "Plazo: {date}",
+        "done_on": "Completada: {date}",
+        "not_found": {
+          "title": "Este checklist no está disponible",
+          "description": "No existe o no le concierne.",
+          "back": "Volver al inicio"
+        }
+      },
+      "panel": {
+        "crumb": "Tarea",
+        "not_found": {
+          "title": "Esta tarea no está disponible",
+          "description": "No existe o no le concierne.",
+          "back": "Volver al inicio"
+        },
+        "owners": "Quién la hace",
+        "due": "Plazo",
+        "no_due": "Sin plazo",
+        "checklist": "Checklist",
+        "requirement": "Evidencia exigida",
+        "complete": {
+          "title": "Completar la tarea",
+          "action": "Completar tarea"
+        },
+        "waiting": {
+          "title": "Todavía no",
+          "description": "Estas tareas deben completarse antes: {tasks}"
+        },
+        "not_yours": "Esta tarea está asignada a otra persona. Puede seguirla aquí.",
+        "optional": "Opcional",
+        "linked": {
+          "title": "Evidencia que esta tarea espera",
+          "ready": "Ya está disponible: puede completar la tarea.",
+          "open": "Abrir",
+          "missing": "El proceso de esta tarea todavía no indicó la evidencia. Complétela cuando esté indicada."
+        },
+        "confirmation": {
+          "label": "Confirmo que esto se hizo",
+          "note": "Observación"
+        },
+        "document": {
+          "label": "Documento",
+          "placeholder": "Elija el documento",
+          "none": "Todavía no hay un documento emitido de este tipo en el registro de la persona. Guárdelo entre sus documentos y vuelva aquí."
+        },
+        "completed": {
+          "title": "Completada",
+          "by": "Por {name}, {date}",
+          "evidence": {
+            "document": "Se presentó un documento como evidencia.",
+            "questionnaire": "El cuestionario fue respondido.",
+            "acceptance": "El documento fue aceptado."
+          }
+        },
+        "someone": "alguien",
+        "done": {
+          "task": "Tarea completada",
+          "checklist": "Tarea completada: el checklist terminó"
+        },
+        "reassign": {
+          "title": "Reasignar",
+          "person": "Nueva persona responsable",
+          "person_help": "Escriba dos letras del nombre.",
+          "reason": "Motivo",
+          "action": "Reasignar tarea",
+          "done": "Tarea reasignada"
+        },
+        "on_behalf": "Completada por {name} en nombre de {person}: {note}"
+      },
+      "templates": {
+        "empty": {
+          "title": "Todavía no hay plantillas de checklist",
+          "description": "Las plantillas aparecen aquí cuando un área publica una, como la incorporación."
+        },
+        "intro": "Las áreas publican estas plantillas e inician checklists a partir de ellas. Una versión publicada nunca cambia: un checklist ya iniciado conserva la versión con la que empezó.",
+        "version": "Versión {number}, publicada el {date}",
+        "code": "Código: {code}",
+        "versions": "{count} versión | {count} versiones",
+        "items_label": "Tareas de la plantilla",
+        "waits_for": "Espera: {tasks}",
+        "fallback": "Cuando nadie corresponde al responsable de una tarea: {owner}"
+      },
+      "errors": {
+        "template_key": "El código de la plantilla debe ser como modulo.nombre.",
+        "template_name_required": "Dé un nombre a la plantilla.",
+        "template": {
+          "items_required": "Una plantilla necesita al menos una tarea.",
+          "too_many_items": "Una plantilla tiene como máximo 100 tareas.",
+          "circular_dependency": "Las tareas no pueden esperarse unas a otras en círculo.",
+          "item": {
+            "key": "Cada tarea necesita un código en minúsculas.",
+            "duplicate_key": "Dos tareas tienen el mismo código.",
+            "title_required": "Cada tarea necesita un título.",
+            "depends_on_itself": "Una tarea no puede esperarse a sí misma.",
+            "unknown_dependency": "Una tarea espera una tarea que la plantilla no tiene.",
+            "unknown_anchor": "Una tarea cuenta su plazo desde una fecha de referencia que el checklist no tiene.",
+            "due_after_itself": "Una tarea no puede vencer después de sí misma.",
+            "unknown_due_item": "Una tarea vence después de una tarea que el checklist no tiene."
+          },
+          "owner": {
+            "level": "El nivel del responsable va de 1 a 5.",
+            "profile_required": "Elija el perfil de acceso.",
+            "role": "El rol del participante debe ser un código en minúsculas."
+          },
+          "evidence": {
+            "kind": "Este tipo de evidencia no existe.",
+            "document_type_required": "Elija el tipo de documento.",
+            "record_kind": "El tipo de registro debe ser como módulo.nombre."
+          }
+        },
+        "unknown_relationship": "No se encontró esta relación laboral.",
+        "subject_mismatch": "La persona o la entidad legal no corresponde a la relación laboral.",
+        "not_an_owner": "Solo quienes tienen esta tarea asignada pueden completarla.",
+        "task_not_open": "Esta tarea ya no está abierta.",
+        "list_not_open": "Este checklist ya no está abierto.",
+        "waiting_on": "Otras tareas deben completarse antes.",
+        "evidence_required": "Esta tarea necesita su evidencia para completarse.",
+        "evidence_kind": "Esta no es la evidencia que la tarea exige.",
+        "confirmation_required": "Confirme que la tarea se hizo.",
+        "evidence_reference_required": "Indique qué registro es la evidencia.",
+        "evidence_not_linked": "Este registro no fue indicado como evidencia de esta tarea.",
+        "evidence_not_found": "No se encontró la evidencia, o usted no puede verla.",
+        "evidence_not_ready": "La evidencia todavía no está lista: aún espera respuesta, aceptación, revisión o emisión.",
+        "evidence_wrong_type": "Este documento no es del tipo que la tarea exige.",
+        "evidence_other_person": "Esta evidencia es sobre otra persona.",
+        "reason_required": "Indique un motivo.",
+        "unknown_person": "No se encontró a esta persona.",
+        "evidence_unsupported": "Ningún módulo responde por este tipo de registro.",
+        "record_kind_unregistered": "Ningún módulo responde todavía por este tipo de registro.",
+        "list_hidden": "Este checklist aún no fue liberado.",
+        "list_not_hidden": "Este checklist ya fue liberado.",
+        "anchor_name": "Una fecha de referencia necesita un nombre en minúsculas.",
+        "anchor_value": "Una fecha de referencia debe ser un día o un instante.",
+        "anchors_required": "Indica al menos una fecha de referencia.",
+        "unknown_anchor": "Este checklist no tiene esa fecha de referencia.",
+        "origin": "Indica qué área y qué registro abrió el checklist.",
+        "items_required": "Indica al menos una tarea.",
+        "waiver_reason_class": "Elige por qué se dispensa la tarea.",
+        "note_required": "Escribe una nota.",
+        "on_behalf_of_self": "No puedes completar una tarea en tu propio nombre.",
+        "owner_has_login": "Esta persona puede iniciar sesión: completa sus propias tareas.",
+        "participant_role": "El rol debe ser un código en minúsculas.",
+        "own_checklist": "No puedes dispensar una tarea de tu propio checklist."
+      },
+      "waiver_reasons": {
+        "not_applicable": "No aplica",
+        "held_outside": "Hecha fuera del sistema",
+        "superseded": "Sustituida por otra tarea",
+        "exception": "Excepción concedida"
+      }
+    }
+  }
+}

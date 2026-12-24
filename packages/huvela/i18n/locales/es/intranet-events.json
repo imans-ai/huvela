@@ -1,0 +1,37 @@
+{
+  "huvela": { "intranet": { "events": {
+    "month": "Mes", "agenda": "Agenda", "previous": "Mes anterior", "next": "Mes siguiente",
+    "empty": "No hay eventos en esta vista", "more": "+{count} más", "company": "Espacio de la empresa",
+    "create": "Publicar evento", "edit": "Editar evento", "save": "Guardar", "space": "Espacio", "title": "Título", "description": "Descripción",
+    "all_day": "Todo el día", "zone": "Zona horaria del evento (IANA)", "start": "Inicio", "end": "Fin", "end_exclusive": "Primer día después del evento",
+    "place": "Lugar", "link": "Enlace del evento", "your_time": "Tu hora local", "download": "Descargar archivo de calendario",
+    "off_hours": "Opcional, fuera del horario laboral", "capacity": "Aforo", "photography": "Aviso de fotografías", "no_photo": "Prefiero no salir en las fotos",
+    "rsvp_label": "Respuestas", "repeat": "Repetir", "until": "Fecha final", "scope_label": "Aplicar a", "private_name": "Nombre no disponible",
+    "going_count": "{count} con asistencia confirmada", "waiting_count": "{count} en lista de espera",
+    "back": "Volver", "cancel": "Cancelar evento", "cancel_prompt": "Se avisará a quienes confirmaron y a quienes están en espera. El evento seguirá visible como cancelado.",
+    "postpone": "Aplazar evento", "hold": "Marcar como realizado",
+    "status": { "scheduled": "Programado", "cancelled": "Cancelado", "postponed": "Aplazado", "held": "Realizado" },
+    "response": { "invited": "Invitación recibida", "going": "Asistiré", "not_going": "No asistiré", "waitlisted": "En lista de espera", "cancelled": "Cancelado" },
+    "rsvp": { "none": "Sin respuestas", "open": "Respuestas abiertas", "invite": "Solo por invitación" },
+    "frequency": { "once": "Una vez", "daily": "A diario", "weekly": "Cada semana", "monthly": "Cada mes" },
+    "scope": { "one": "Esta ocurrencia", "following": "Esta y las siguientes ocurrencias", "future": "Todas las ocurrencias futuras" },
+    "layers": { "events": "Eventos de la empresa y de los Espacios", "holidays": "Festivos", "celebrations": "Celebraciones" },
+    "celebrations": { "birthday": "Cumpleaños: {name}", "work_anniversary": "Aniversario laboral: {name}" },
+    "notifications": {
+      "event_invited": { "title": "Invitación a un evento", "body": "Abre el evento para ver tu invitación." },
+      "event_reminder": { "title": "Recordatorio de evento", "body": "Abre el evento para comprobar cuándo empieza." },
+      "event_changed": { "title": "Evento actualizado", "body": "Abre el evento para consultar su estado actual." },
+      "waitlist_promoted": { "title": "Se liberó una plaza", "body": "Abre el evento para ver tu respuesta." }
+    },
+    "privacy": "Participación voluntaria en eventos. Los organizadores ven las respuestas individuales, que se conservan durante 90 días tras la ocurrencia.",
+    "errors": {
+      "invalid_timing": "Indica un inicio futuro y un fin posterior.", "series_limit": "Una serie admite como máximo 52 ocurrencias en 12 meses.",
+      "invalid_rsvp": "Elige un modo de respuesta válido.", "invalid_capacity": "Indica un aforo entero positivo para un evento con respuestas.",
+      "invalid_reminder": "Indica de cero a 30 días hábiles.", "location_required": "Indica un lugar o un enlace.", "invalid_link": "Indica un enlace HTTPS válido.",
+      "cannot_manage_event": "No puedes gestionar este evento.", "space_fixed": "Un evento no puede cambiar de Espacio.", "too_many_people": "Hay demasiadas personas en este evento.",
+      "event_closed": "Ya no se puede cambiar esta ocurrencia.", "fixed_participation": "La edición debe conservar las respuestas, los organizadores y las invitaciones existentes.",
+      "person_outside_space": "Las personas invitadas y organizadoras deben poder ver el evento.", "cannot_respond": "No puedes responder a este evento.",
+      "no_photography_notice": "Este evento no tiene aviso de fotografías.", "event_not_ended": "Marca el evento como realizado cuando termine.", "invalid_window": "Elige un intervalo de hasta 63 días."
+    }
+  } } }
+}

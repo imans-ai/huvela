@@ -1,0 +1,74 @@
+{
+  "huvela": {
+    "recruiting": {
+      "messages": {
+        "kinds": {
+          "receipt": "Confirmación de postulación",
+          "next_step": "Próxima etapa",
+          "interview_invitation": "Invitación a entrevista",
+          "rejection": "Respuesta negativa",
+          "offer": "Oferta",
+          "pool_invitation": "Invitación a la bolsa de talento",
+          "privacy_notice": "Aviso de privacidad",
+          "free": "Mensaje libre"
+        },
+        "channels": {
+          "email_external": "Correo propio",
+          "phone": "Teléfono",
+          "messaging_external": "Aplicación de mensajería",
+          "in_person": "En persona",
+          "letter": "Carta"
+        },
+        "fields": {
+          "template": "Plantilla",
+          "kind": "Tipo",
+          "subject": "Asunto",
+          "body": "Texto",
+          "channel": "Canal"
+        },
+        "composer": {
+          "title": "Mensaje al candidato",
+          "intro": "Huvela todavía no envía correos. Prepara el texto, envíalo desde tu correo o aplicación y registra aquí que lo enviaste.",
+          "prepared_intro": "Envía el texto de abajo por el canal elegido y después registra el envío. El registro dice que lo enviaste tú.",
+          "free": "Escribir sin plantilla",
+          "merge_help": "Puedes usar los campos person_name, opening_title, legal_entity y recruiter_name, cada uno entre llaves dobles.",
+          "prepare": "Preparar",
+          "record": "Registrar como enviado",
+          "open_mail": "Abrir en el correo",
+          "open_messaging": "Abrir en la aplicación de mensajería",
+          "copy": "Copiar el texto",
+          "copied": "Texto copiado",
+          "recorded": "Envío registrado"
+        },
+        "section": {
+          "title": "Mensajes",
+          "description": "Enviados fuera de Huvela y registrados por quien los envió.",
+          "recorded": "registrado: {at}",
+          "draft": "preparado, sin registrar",
+          "empty": "Ningún mensaje todavía."
+        },
+        "errors": {
+          "channel_required": "Elige el canal.",
+          "template_inactive": "Esta plantilla ya no se usa.",
+          "kind_required": "Elige el tipo de mensaje.",
+          "subject_required": "Escribe el asunto.",
+          "body_required": "Escribe el texto.",
+          "unknown_merge_field": "El campo {field} no existe.",
+          "subject_too_long": "El asunto es demasiado largo.",
+          "body_too_long": "El texto es demasiado largo.",
+          "message_already_recorded": "Este mensaje ya se registró.",
+          "sent_in_future": "El envío no puede estar en el futuro.",
+          "reason_required": "Di por qué no se pudo avisar.",
+          "reason_too_long": "El texto es demasiado largo.",
+          "candidacy_not_closed": "Solo una candidatura cerrada puede marcarse así.",
+          "already_marked": "La candidatura ya está marcada.",
+          "messages_recruiters_only": "Solo los reclutadores leen los mensajes.",
+          "locale_required": "Elige el idioma de la plantilla.",
+          "name_required": "Pon un nombre a la plantilla.",
+          "name_too_long": "El nombre es demasiado largo.",
+          "template_kind_fixed": "El tipo de una plantilla no cambia una vez creada."
+        }
+      }
+    }
+  }
+}

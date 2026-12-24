@@ -1,0 +1,34 @@
+{
+  "huvela": { "climate": { "errors": { "open_channel_fixed": "A caixa de sugestões tem um formato fixo e funciona em períodos automáticos." }, "listening": {
+    "title": "Fale com a gente",
+    "doors": {
+      "hr": { "title": "Pergunte ao RH", "description": "Tire uma dúvida ou peça ajuda. O RH saberá quem você é e poderá responder.", "fallback": "Entre em contato com o RH da sua unidade." },
+      "suggestion": { "title": "Envie uma sugestão anônima", "description": "Sugira uma melhoria na forma como trabalhamos. As sugestões são analisadas juntas após o fim do período." },
+      "ethics": { "title": "Denuncie uma irregularidade", "description": "Use o canal de ética para denunciar assédio, discriminação ou outras irregularidades.", "fallback": "Consulte o endereço do canal de ética divulgado pela sua organização." }
+    },
+    "mood": { "name": "Como você está?", "description": "Uma pergunta anônima sobre como você se sente no trabalho." },
+    "privacy": "O Huvela registra que você enviou uma sugestão neste período, mas não guarda seu nome junto com o texto.",
+    "warning": "Este espaço não é para denúncias de assédio, discriminação ou irregularidades. As sugestões não recebem resposta individual. Evite nomes e detalhes que possam identificar alguém.",
+    "accepted": "Sua sugestão foi enviada.",
+    "question": "O que você melhoraria?",
+    "topic": "Tema (opcional)",
+    "no_topic": "Sem tema",
+    "send": "Enviar sugestão",
+    "start": "Abrir a caixa de sugestões",
+    "start_intro": "Abra o primeiro período mensal. Informe os contatos públicos que as pessoas podem usar quando as outras opções não tiverem link.",
+    "hr_contact": "Contato público do RH",
+    "ethics_address": "Endereço público do canal de ética",
+    "topic_distribution": "Temas das sugestões",
+    "topics_hidden": "Não houve respostas suficientes para mostrar a distribuição por tema.",
+    "topics": { "work_environment": "Ambiente de trabalho", "processes": "Processos", "benefits": "Benefícios", "facilities": "Instalações", "other": "Outro" },
+    "errors": {
+      "already_configured": "A caixa de sugestões já foi aberta.",
+      "contact_too_long": "Use até 300 caracteres por contato.",
+      "suggestion_length": "Escreva uma sugestão de 1 a 1.000 caracteres.",
+      "suggestion_topic": "Escolha um tema da lista ou deixe em branco.",
+      "worker_required": "Entre com uma conta vinculada a um vínculo de trabalho ativo para enviar uma sugestão.",
+      "box_not_configured": "A caixa de sugestões ainda não está aberta.",
+      "already_submitted": "Você já enviou uma sugestão neste período."
+    }
+  } } }
+}

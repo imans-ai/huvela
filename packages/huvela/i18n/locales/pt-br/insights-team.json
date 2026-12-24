@@ -1,0 +1,55 @@
+{
+  "huvela": {
+    "insights": {
+      "team": {
+        "title": "Indicadores da minha equipe",
+        "home": "Minha equipe em resumo",
+        "open": "Abrir indicadores da equipe",
+        "scope": "Posição em {date}. Os resultados se limitam ao seu acesso.",
+        "window": "De {from} a {to}",
+        "empty_title": "Nenhuma pessoa na sua linha de gestão",
+        "empty_description": "Os indicadores aparecem aqui quando houver pessoas sob sua gestão que você possa consultar.",
+        "trend": "Quadro de pessoal ao longo do tempo",
+        "trend_excludes": "Inclui apenas quem está hoje na sua linha de gestão e também estava em cada data.",
+        "date": "Data",
+        "hours": "{value} h",
+        "days": "{value} dia | {value} dias",
+        "tiles": {
+          "headcount": "Quadro de pessoal",
+          "fte": "Equivalentes em tempo integral",
+          "incoming": "Próximas entradas",
+          "leaving": "Próximas saídas da equipe",
+          "exits": "Desligamentos",
+          "turnover": "Rotatividade",
+          "absence_rate": "Taxa de ausência",
+          "overtime": "Horas extras",
+          "hour_bank": "Saldo do banco de horas",
+          "vacation_risk": "Férias em risco",
+          "open_slots": "Vagas abertas",
+          "time_to_fill": "Tempo mediano para preencher uma vaga",
+          "engagement": "Engajamento (eNPS)"
+        },
+        "details": {
+          "headcount": "Vínculos que contam para o quadro de pessoal, por tipo.",
+          "fte": "Jornada contratada por tipo, em equivalentes em tempo integral.",
+          "incoming": "Entradas previstas na sua linha de gestão nos próximos 60 dias.",
+          "leaving": "Saídas previstas da sua linha de gestão nos próximos 60 dias.",
+          "absence_rate": "Tempo de ausência em relação ao tempo previsto de trabalho.",
+          "overtime": "Horas extras de resultados de jornada fechados.",
+          "hour_bank": "Saldo total lançado, sem projeções.",
+          "vacation_risk": "Períodos de férias com risco de programação ou de vencimento.",
+          "open_slots": "Vagas autorizadas e ainda não preenchidas nas suas requisições.",
+          "engagement": "Pontuação mais recente compartilhada com você para um único grupo da equipe."
+        },
+        "reasons": {
+          "below_exposure": "A taxa precisa de ao menos dez anos acumulados de vínculo no período.",
+          "not_registered": "Esta métrica ainda não está disponível.",
+          "not_available": "Não há dados disponíveis para esta visão.",
+          "no_observations": "Não há dados registrados suficientes para calcular um valor.",
+          "not_shared": "Nenhuma pontuação da equipe foi compartilhada para esta visão.",
+          "history_incomplete": "O histórico registrado não cobre este período."
+        }
+      }
+    }
+  }
+}

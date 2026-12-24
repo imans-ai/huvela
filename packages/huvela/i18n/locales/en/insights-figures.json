@@ -1,0 +1,15 @@
+{
+  "huvela": { "insights": { "figures": {
+    "intro": "Read figures from the area that owns each obligation. Freeze the calculation only when you need a record.",
+    "empty": "No Official Figures apply within your access",
+    "explain": "Calculation details",
+    "freeze": "Freeze a record",
+    "stored": "Stored Analytics Result",
+    "owner": "Open the owning worklist",
+    "breakdown": "Establishment breakdown",
+    "labels": { "obligations_disability_quota": "Disability quota", "obligations_apprentice_quota": "Apprentice quota", "compensation_equal_pay_cycle": "Equal-pay reporting cycle" },
+    "states": { "available": "Available", "unsupported": "Not supported", "not_applicable": "Not applicable", "needs_review": "Needs review" },
+    "facts": { "employeeBase": "Employee base", "apprentices": "Apprentices", "unassigned": "No Establishment", "required": "Required", "filled": "Filled", "source": "Source", "establishment": "Establishment", "period": "Cycle", "eligibility": "Eligibility", "publication": "Publication", "actionPlanDueOn": "Action Plan due date" },
+    "values": { "required": "Required", "not_required": "Not required", "needs_review": "Needs review", "published": "Published", "received": "Report received", "pending": "Pending" }
+  } } }
+}

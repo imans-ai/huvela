@@ -1,0 +1,29 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "org": {
+          "attributes": {
+            "cbo": "Código de ocupación (CBO (Classificação Brasileira de Ocupações))",
+            "demands_professional_training": "Exige formación profesional, cuenta para la cuota de aprendices",
+            "differentiated_category": "Categoría profesional diferenciada (Categoria profissional diferenciada)"
+          },
+          "errors": {
+            "invalid": "Este valor no es válido.",
+            "unknown": "El paquete de Brasil no tiene este atributo de puesto.",
+            "cbo_unknown": "Este código no está en la tabla de la CBO que tiene Huvela.",
+            "cbo_stale": "La tabla de la CBO de Huvela no cubre esta fecha: actualice Huvela.",
+            "cbo_not_in_force": "No hay tabla de la CBO vigente en esta fecha."
+          },
+          "datasets": {
+            "cbo": "Clasificación brasileña de ocupaciones (CBO — Classificação Brasileira de Ocupações)",
+            "cbo_incomplete": "Solo las ocupaciones confirmadas una a una en el sitio oficial; los demás códigos se rechazan hasta publicar la tabla completa."
+          },
+          "notes": {
+            "cbo_subset": "La tabla de la CBO está incompleta: solo se aceptan las ocupaciones confirmadas."
+          }
+        }
+      }
+    }
+  }
+}

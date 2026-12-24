@@ -1,0 +1,400 @@
+{
+  "huvela": {
+    "payroll": {
+      "board": {
+        "all_states": "Todos los estados",
+        "caption": "Nóminas",
+        "columns": {
+          "due": "Pago hasta",
+          "facts": "Recibos y pago",
+          "findings": "Hallazgos",
+          "legal_entity": "Empresa",
+          "next": "Siguiente paso",
+          "people": "Personas",
+          "period": "Período",
+          "state": "Estado"
+        },
+        "description": "Cada nómina por empresa y período: en qué etapa está, sus hallazgos, si los recibos están publicados y el pago acreditado, y el siguiente paso. Huvela prepara y gobierna la nómina; quien la procesa la calcula.",
+        "due_on": "Pago hasta {date}",
+        "empty_description": "Abra una nómina para una empresa y período; los insumos vienen de los datos de pago y de personas.",
+        "empty_title": "Aún no hay nóminas",
+        "findings_count": "{blocking} bloqueantes · {warnings} avisos",
+        "individual_only": "Solo nóminas individuales",
+        "next": {
+          "accept": "Revisar y aceptar el resultado",
+          "await_result": "Esperando al procesador",
+          "close": "Cerrar la nómina",
+          "decide": "Esperando aprobación",
+          "dispatch": "Enviar el paquete",
+          "match": "Revisar los archivos devueltos",
+          "payment": "Registrar comprobante de pago",
+          "publish": "Publicar recibos",
+          "refresh": "Actualizar insumos",
+          "submit": "Revisar insumos y enviar"
+        },
+        "open": "Abrir nómina",
+        "people_count": "ninguna persona | 1 persona | {count} personas",
+        "state_filter": "Estado",
+        "title": "Nóminas",
+        "overdue": "Vencida"
+      },
+      "engagements": {
+        "add": "Añadir procesador",
+        "code_for": "Código del procesador para {element}",
+        "codes": "Códigos del procesador",
+        "codes_count": "ningún código del procesador | 1 código del procesador | {count} códigos del procesador",
+        "codes_title": "El código del procesador para cada concepto",
+        "create_title": "Añadir un procesador",
+        "description": "Quién procesa la nómina de cada empresa y desde cuándo: un estudio contable o un sistema de nómina. La nómina registra el contrato vigente al abrirse.",
+        "edit": "Editar",
+        "edit_title": "Editar el procesador",
+        "empty_description": "Indique quién procesa la nómina de cada empresa.",
+        "empty_title": "Aún no hay procesador",
+        "intro": "Un procesador externo calcula la nómina; Huvela le entrega los insumos aprobados y recibe el resultado.",
+        "open_ended": "sin fecha de fin",
+        "processor": "Procesador",
+        "processor_help": "El estudio contable o sistema de nómina, como ustedes lo llaman.",
+        "save": "Guardar",
+        "save_codes": "Guardar códigos",
+        "title": "Procesadores",
+        "valid": "Desde {from} hasta {until}"
+      },
+      "entries": {
+        "add": "Añadir entrada",
+        "form": {
+          "intro": "Una línea solo de esta nómina. Huvela solo la valora a partir de un hecho contractual o un parámetro fijo; los impuestos y el neto son del procesador.",
+          "mode": "Cómo se informa la línea",
+          "submit": "Añadir entrada",
+          "title": "Añadir una entrada"
+        },
+        "modes": {
+          "amount": "Un importe",
+          "fixed_amount": "Importe fijo",
+          "quantity": "Solo cantidad",
+          "quantity_times_unit": "Cantidad por valor unitario",
+          "rate_of_base": "Porcentaje del salario base"
+        }
+      },
+      "errors": {
+        "amount": "Indique el importe como número.",
+        "answer_text": "Escriba una respuesta de hasta 4000 caracteres.",
+        "approval_not_coverable": "Nadie puede aprobar esta nómina. Otorgue el perfil de nómina a otra persona.",
+        "approver_prepared": "Usted preparó esta revisión y por eso no puede aprobarla.",
+        "base_pay_not_monthly": "Un porcentaje del salario base exige salario mensual el último día del período.",
+        "blocking_findings": "{count} hallazgos bloqueantes deben resolverse o dispensarse antes.",
+        "calculation_not_allowed": "Este concepto no permite ese cálculo.",
+        "element_recurring_only": "Este concepto es solo recurrente; no se ingresa por nómina.",
+        "engagement_legal_entity": "El contrato del procesador conserva su empresa.",
+        "engagement_overlap": "Otro procesador está contratado para esta empresa en esas fechas.",
+        "entry_empty": "Indique un importe o una cantidad.",
+        "entry_other_entity": "Esta persona no está empleada por la empresa de la nómina.",
+        "fact_type": "Tipo de hecho desconocido.",
+        "file_size": "Un archivo está vacío o supera 5 MB.",
+        "file_type": "Solo se aceptan archivos PDF.",
+        "files": "Suba entre 1 y 500 archivos.",
+        "finding_gone": "Este hallazgo ya no aplica. Actualice la página.",
+        "finding_not_waivable": "Este hallazgo nunca puede dispensarse.",
+        "individual_run_relationship": "Una nómina individual solo acepta entradas de su propia persona.",
+        "late_input_pending": "Algo cambió después de la aprobación. Resuelva antes los insumos tardíos.",
+        "match_decided": "Este archivo ya fue decidido.",
+        "matches_unconfirmed": "Algunos archivos aún deben confirmarse.",
+        "no_candidate": "No hay insumos enviados que aprobar.",
+        "nothing_to_confirm": "No hay propuesta que confirmar; asigne una persona.",
+        "nothing_to_publish": "No hay recibos listos para publicar.",
+        "operand": "Un valor del cálculo no es un número válido.",
+        "pack_engine_unavailable": "No hay motor de cálculo disponible.",
+        "package_rendering": "El paquete aún se está preparando.",
+        "payment_unconfirmed": "Registre el comprobante de pago o dispénselo con motivo.",
+        "period": "Ningún período contiene este día.",
+        "processor_code": "Un código del procesador tiene como máximo 30 caracteres.",
+        "processor_name": "Indique el procesador.",
+        "publication_incomplete": "Publique los recibos o dispense la publicación con motivo.",
+        "publication_waiver_permission": "Solo quien puede publicar recibos puede dispensar la publicación.",
+        "quantity": "Indique la cantidad como número.",
+        "quarantine_pending": "Aún hay archivos en cuarentena.",
+        "question_closed": "Esta consulta está cerrada.",
+        "question_text": "Escriba una consulta de hasta 2000 caracteres.",
+        "reason_required": "Indique el motivo.",
+        "recipient": "Indique el destinatario.",
+        "relationship_other_entity": "Esta persona no está empleada por la empresa de la nómina.",
+        "relationship_required": "Elija la persona.",
+        "result_not_accepted": "Acepte el resultado antes.",
+        "result_not_open": "Esta versión del resultado ya no puede cambiarse.",
+        "run_empty": "Nadie está en esta nómina. Revise el calendario de pago del salario base.",
+        "run_exists": "Ya existe una nómina de este tipo para este calendario y período.",
+        "run_kind": "Este tipo de nómina no está disponible para esta empresa.",
+        "run_not_open": "La nómina no está abierta a cambios.",
+        "run_state": "La nómina no permite esto en su estado actual ({state}).",
+        "schedule_other_entity": "Este calendario de pago pertenece a otra empresa.",
+        "statement_already_matched": "Esta persona ya tiene un recibo de este tipo en el resultado.",
+        "statement_file_cleared": "El archivo de este recibo ya no está disponible.",
+        "statement_not_ready": "Solo un recibo listo puede retenerse.",
+        "supersede_reason_required": "Indique por qué el nuevo recibo sustituye al publicado.",
+        "valid_until": "La fecha de fin debe ser posterior al inicio.",
+        "variances_open": "Algunas diferencias aún deben resolverse.",
+        "variances_sent_back": "Se devolvieron diferencias al procesador; espere un nuevo resultado.",
+        "waiver_by_preparer": "Usted preparó esta revisión y por eso no puede dispensar sus hallazgos.",
+        "package_not_covered": "Este paquete incluye personas fuera de su acceso: solo quien llega a todas puede descargarlo.",
+        "moved_since_approval": "Algo cambió desde la aprobación de la nómina ({sources}). Resuélvalo antes de enviar el paquete."
+      },
+      "fact_types": {
+        "pay_base_segment": "Tramo de salario base",
+        "people_employment": "Vínculo"
+      },
+      "fields": {
+        "amount": "Importe",
+        "element": "Concepto",
+        "legal_entity": "Empresa",
+        "note": "Observación",
+        "paid_on": "Pagado el",
+        "pay_schedule": "Calendario de pago",
+        "period_date": "Un día del período",
+        "period_date_help": "La nómina cubre el período que contiene este día.",
+        "person": "Persona",
+        "quantity": "Cantidad",
+        "rate": "Porcentaje del salario base",
+        "rate_help": "Una fracción: 0,30 es el 30 % del salario base mensual del último día del período.",
+        "reason": "Motivo",
+        "reason_short": "Escriba un poco más.",
+        "run_kind": "Tipo de nómina",
+        "unit_value": "Valor unitario",
+        "valid_from": "Desde",
+        "valid_until": "Hasta"
+      },
+      "findings": {
+        "blocking": "Bloqueante",
+        "checks": {
+          "after_cut_off": "Los insumos cerraron el {cutOff}: la entrega llega tarde para la fecha de pago.",
+          "base_pay_unknown": "Salario base no registrado en el período.",
+          "changed_since_submission": "Los insumos cambiaron después del envío ({sources}).",
+          "classification_not_approved": "El concepto {element} no tiene clasificación aprobada.",
+          "currency_mismatch": "Un importe no está en la moneda de la empresa.",
+          "duplicate_entries": "{count} entradas parecen iguales.",
+          "duplicate_source_fact": "Dos fuentes enviaron el mismo hecho ({factType}: {sources}).",
+          "missing_processor_code": "El procesador no tiene código para {element}.",
+          "no_input": "En la nómina sin ningún insumo.",
+          "segments_incomplete": "Los tramos de salario base no cubren los días trabajados del período.",
+          "source_not_ready": "Una fuente no está lista ({source}).",
+          "unmapped_fact": "Ningún concepto asignado para {factType}."
+        },
+        "counts": "{blocking} bloqueantes, {warnings} avisos.",
+        "description": "Verificaciones de los insumos antes de la entrega. Los hallazgos bloqueantes impiden el envío y la aprobación hasta resolverse o, cuando se permite, dispensarse con motivo por quien no preparó la revisión.",
+        "empty_description": "Actualice los insumos de la nómina; los hallazgos se calculan a partir de ellos.",
+        "empty_title": "Aún no hay insumos que verificar",
+        "frozen": "Tal como estaban en la aprobación.",
+        "live": "Calculados ahora a partir de los insumos más recientes.",
+        "never_waivable": "Este hallazgo nunca puede dispensarse.",
+        "none": "Nada que revisar.",
+        "restricted": "Alguien fuera de su acceso",
+        "severity": {
+          "block": "Bloqueante",
+          "warn": "Aviso"
+        },
+        "title": "Hallazgos",
+        "waive": "Dispensar",
+        "waive_intro": "La dispensa queda registrada con los hechos a los que se refiere y caduca si cambian. Quien dispensa no puede aprobar esta revisión.",
+        "waive_title": "Dispensar este hallazgo",
+        "waived": "Dispensado",
+        "waived_on": "Dispensado el {date}",
+        "restricted_review": "Se requiere revisión restringida de la nómina"
+      },
+      "handoff": {
+        "channel": "Canal",
+        "channels": {
+          "download": "descarga",
+          "outside": "fuera de Huvela",
+          "read_link": "enlace en Huvela"
+        },
+        "description": "La foto completa de los insumos aprobados, con lo que cambió desde el último paquete, para quien procesa la nómina. Registre cómo se envió; Huvela no envía correos.",
+        "dispatch_intro": "Descargar el paquete prueba la exportación, no el envío. Indique cómo y a quién se envió.",
+        "dispatch_title": "Registrar cómo se envió el paquete",
+        "dispatched": "Enviado por {channel} a {recipient} el {at}",
+        "empty_description": "El paquete se emite cuando se aprueba la nómina.",
+        "empty_title": "Aún no hay paquete",
+        "hash": "Contenido {hash}",
+        "open": "Abrir paquete",
+        "recipient": "Destinatario",
+        "record_dispatch": "Registrar envío",
+        "record_refusal": "Registrar rechazo",
+        "refusal_intro": "La nómina se reabre como siguiente revisión para corregir los insumos y aprobarlos de nuevo.",
+        "refusal_line": "Revisión {revision} rechazada el {at}",
+        "refusal_title": "Registrar el rechazo del procesador",
+        "refusals": "Rechazos",
+        "refused": "Rechazado por el procesador",
+        "states": {
+          "ready": "Listo",
+          "rendering": "En preparación"
+        },
+        "supersedes": "Sustituye al paquete {hash}",
+        "title": "Paquete y envío",
+        "download": "Descargar paquete"
+      },
+      "inputs": {
+        "amounts_hidden": "Importes ocultos: su acceso no cubre valores de nómina.",
+        "description": "Lo que cada fuente envió para el período, asignado a conceptos: tramos con fechas y días, el valor contractual de referencia y las entradas. Huvela no envía importes prorrateados ni netos.",
+        "empty_description": "Actualice los insumos para recogerlos de todas las fuentes.",
+        "empty_title": "Aún no hay insumos",
+        "entry": "Entrada",
+        "outside_access": "1 persona fuera de su acceso no se muestra. | {count} personas fuera de su acceso no se muestran.",
+        "rate": "referencia {amount} {unit}",
+        "readiness": {
+          "not_applicable": "no aplica",
+          "not_ready": "no lista",
+          "ready": "lista"
+        },
+        "refresh": "Actualizar insumos",
+        "segment": "del {from} al {to}",
+        "title": "Insumos"
+      },
+      "mapping": {
+        "choose": "Elija un concepto",
+        "description": "En qué concepto se convierte cada hecho que envía una fuente, por empresa. Un hecho sin asignar bloquea la nómina.",
+        "empty_description": "Las fuentes registran sus tipos de hecho; aparecen aquí.",
+        "empty_title": "Ningún hecho que asignar",
+        "origins": {
+          "default": "Predeterminado",
+          "none": "Sin asignar",
+          "organization": "Definido por su organización"
+        },
+        "title": "Asignación de insumos"
+      },
+      "person": {
+        "back": "Volver a la nómina",
+        "entries": "Entradas",
+        "facts": "Hechos enviados",
+        "lines": "Líneas de insumo",
+        "no_lines": "Ninguna línea de insumo.",
+        "no_previous": "Sin período anterior para comparar.",
+        "not_found": "Esta persona no está en la nómina o está fuera de su acceso.",
+        "previous": "Período anterior ({period})",
+        "record": "Abrir la ficha de la persona"
+      },
+      "ports": {
+        "calendar": "Tipos de nómina y plazos de pago"
+      },
+      "privacy": {
+        "finding_waivers": "Dispensas de hallazgos de nómina",
+        "handoff": "Compartir insumos de nómina con el procesador externo",
+        "inputs": "Insumos de nómina: entradas, hechos y líneas de cada nómina"
+      },
+      "run_kinds": {
+        "advance": "Anticipo",
+        "profit_sharing": "Participación en beneficios",
+        "regular": "Ordinaria",
+        "supplementary": "Complementaria",
+        "termination": "Rescisión",
+        "thirteenth_first": "13.º salario, 1.ª cuota",
+        "thirteenth_second": "13.º salario, 2.ª cuota",
+        "vacation": "Vacaciones"
+      },
+      "runs": {
+        "cancel": "Cancelar nómina",
+        "cancel_intro": "Una nómina cancelada conserva su historial. Indique el motivo.",
+        "cancel_title": "Cancelar esta nómina",
+        "changed_description": "Lo que cambió: {sources}. La nómina espera una nueva decisión sobre los insumos actualizados.",
+        "changed_title": "Los insumos cambiaron después del envío",
+        "dates": "Insumos hasta {cutOff} · pago previsto para {payment}",
+        "deadline": "plazo legal {date}",
+        "in_review_description": "Quien no preparó esta revisión la decide en su Bandeja. La aprobación congela los insumos y bloquea el período.",
+        "in_review_title": "Esperando aprobación",
+        "no_processor": "Ningún procesador contratado para esta empresa en esta fecha.",
+        "not_found": "Esta nómina no existe o no tiene acceso a ella.",
+        "open": {
+          "intro": "Elija la empresa, su calendario de pago, un día del período y el tipo de nómina. El procesador contratado en esa fecha queda registrado en la nómina.",
+          "submit": "Abrir nómina",
+          "title": "Abrir una nómina"
+        },
+        "payment": {
+          "confirmed": "Pago acreditado",
+          "label": "Pago: {state}",
+          "partial": "Pago acreditado en parte",
+          "unknown": "Sin comprobante de pago",
+          "waived": "Comprobante de pago dispensado"
+        },
+        "processor": "Procesada por {name}",
+        "publication": {
+          "complete": "Todos publicados",
+          "label": "Recibos: {state}",
+          "not_started": "No publicados",
+          "partial": "Publicados en parte",
+          "waived": "Publicación dispensada"
+        },
+        "request_type": "Aprobación de la nómina",
+        "revision": "revisión {revision}",
+        "sole_authority": "Aprobada por autoridad única registrada",
+        "stages": {
+          "approver": "Aprobador de la nómina"
+        },
+        "state_bar": {
+          "label": "Etapas de la nómina"
+        },
+        "states": {
+          "approved": "Aprobada",
+          "cancelled": "Cancelada",
+          "closed": "Cerrada",
+          "handed_off": "Entregada al procesador",
+          "in_review": "En aprobación",
+          "open": "Abierta",
+          "result_accepted": "Resultado aceptado",
+          "result_received": "Resultado recibido"
+        },
+        "submit": "Enviar a aprobación",
+        "tabs": {
+          "findings": "Hallazgos",
+          "inputs": "Insumos",
+          "package": "Paquete",
+          "result": "Resultado",
+          "statements": "Recibos"
+        },
+        "deadline_unconfirmed": "plazo legal no confirmado",
+        "profiles": {
+          "payroll_approver": "Aprobador de nómina"
+        },
+        "track": {
+          "title": "Etapas de la nómina",
+          "steps": {
+            "inputs": "Insumos",
+            "submit": "Enviada",
+            "approve": "Aprobada",
+            "lock": "Período cerrado",
+            "package": "Paquete",
+            "processor": "Con el procesador",
+            "result": "Resultado",
+            "accepted": "Resultado aceptado",
+            "publish": "Recibos publicados",
+            "pay": "Pago"
+          },
+          "facts": {
+            "prepared": "Preparada en Huvela",
+            "submitted": "Enviada para aprobación",
+            "approved": "Aprobada por quien no la preparó",
+            "sole_authority": "Aprobada con autoridad única",
+            "locked": "Insumos congelados y período cerrado",
+            "package_ready": "Paquete generado",
+            "handed_off": "Entregado al procesador",
+            "result_received": "Resultado recibido",
+            "result_accepted": "Resultado revisado y aceptado",
+            "not_yet": "Todavía no",
+            "not_recorded": "No registrado en Huvela"
+          }
+        }
+      },
+      "sources": {
+        "pay": "Pago",
+        "people": "Personas"
+      },
+      "sources_short": {
+        "entries": "Entradas",
+        "pay": "Pago",
+        "people": "Personas"
+      },
+      "units": {
+        "amount": "importe",
+        "days": "días",
+        "hours": "horas",
+        "rate": "porcentaje",
+        "units": "unidades"
+      }
+    }
+  }
+}

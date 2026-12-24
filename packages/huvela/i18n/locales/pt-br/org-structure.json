@@ -1,0 +1,518 @@
+{
+  "huvela": {
+    "org": {
+      "structure": {
+        "as_of": "Em",
+        "today": "Hoje",
+        "show_inactive": "Mostrar inativos",
+        "active": "Ativo",
+        "inactive": "Inativo",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "yes": "Sim",
+        "no": "Não",
+        "form": {
+          "create": "Criar",
+          "save": "Salvar"
+        },
+        "fields": {
+          "legal_entity_restriction": "Empresa",
+          "any_legal_entity": "Qualquer empresa",
+          "none": "Nenhum",
+          "optional": "Opcional",
+          "reason": "Motivo",
+          "status": "Situação"
+        },
+        "unit_types": {
+          "kind": "Tipos de unidade",
+          "company": "Empresa",
+          "division": "Diretoria",
+          "department": "Área",
+          "team": "Equipe"
+        },
+        "ports": {
+          "attributes": "Atributos de cargos e posições"
+        },
+        "privacy": {
+          "history": "Histórico da estrutura organizacional: quem registrou cada versão de uma unidade ou cargo"
+        },
+        "pickers": {
+          "unit_placeholder": "Escolha uma unidade",
+          "search_units": "Buscar unidades"
+        },
+        "versions": {
+          "title": "Histórico",
+          "description": "Todas as versões, da mais recente para a mais antiga. Uma versão futura já está registrada e vale a partir da data dela.",
+          "kind": "O que é isto?",
+          "change": "Uma alteração",
+          "change_help": "Algo muda a partir da data abaixo; as datas anteriores continuam como estavam.",
+          "correction": "Uma correção",
+          "correction_help": "O que foi registrado estava errado; a data abaixo inicia o período corrigido.",
+          "valid_from": "Vale a partir de",
+          "valid_from_help": "Uma data futura agenda a alteração.",
+          "from": "Desde {date}",
+          "between": "De {from} a {to}",
+          "in_force": "Em vigor",
+          "scheduled": "Agendada",
+          "reason": "Motivo: {reason}"
+        },
+        "units": {
+          "new": "Nova unidade",
+          "search": "Buscar unidades",
+          "tree_label": "Árvore de unidades",
+          "detail_label": "Unidade selecionada",
+          "path_label": "Onde esta unidade fica",
+          "expand": "Abrir {name}",
+          "collapse": "Fechar {name}",
+          "child_count": "nenhuma subunidade | uma subunidade | {count} subunidades",
+          "changes_on": "Muda em {date}",
+          "reading_on": "Mostrando a estrutura em {date}.",
+          "none_on_date": "Nenhuma unidade existe nesta data.",
+          "not_open": "Não aberta em {date}",
+          "children": "Subunidades",
+          "add_child": "Adicionar subunidade",
+          "edit": "Nova versão",
+          "close": "Encerrar",
+          "pick": {
+            "title": "Escolha uma unidade",
+            "description": "Os dados, as subunidades e o histórico dela aparecem aqui."
+          },
+          "not_found": {
+            "title": "Unidade não encontrada",
+            "description": "Ela pode pertencer a outra organização."
+          },
+          "empty": {
+            "title": "Nenhuma unidade ainda",
+            "description": "A estrutura organizacional aparece aqui quando quem a mantém criar a primeira unidade.",
+            "description_manage": "Comece pela unidade do topo, normalmente a empresa ou o grupo, e depois crie as diretorias, áreas e equipes abaixo dela.",
+            "action": "Criar a primeira unidade"
+          },
+          "upcoming": {
+            "title": "O que vem por aí",
+            "description": "Já registrado para depois de {date}.",
+            "opens": "Abre em {date}",
+            "changes": "Muda em {date}",
+            "closes": "Encerra em {date}"
+          },
+          "fields": {
+            "name": "Nome",
+            "type": "Tipo",
+            "type_help": "Apenas um rótulo; a lista fica em Configurações, Catálogos.",
+            "parent": "Fica abaixo de",
+            "parent_help": "A árvore na data acima. Uma unidade não pode ficar abaixo dela mesma nem das próprias subunidades.",
+            "no_parent": "Nenhuma (a unidade do topo)",
+            "default_cost_centre": "Centro de custo padrão",
+            "default_cost_centre_help": "Copiado para o rateio da pessoa quando uma movimentação para esta unidade não informa outro.",
+            "opened_on": "Abre em",
+            "opened_on_help": "O primeiro dia em que a unidade existe.",
+            "closed_on": "Encerrada em"
+          },
+          "form": {
+            "create_title": "Nova unidade",
+            "create_intro": "Uma unidade da estrutura gerencial. Ela pode abranger várias empresas, a menos que você a restrinja a uma.",
+            "edit_title": "Nova versão de {name}",
+            "edit_intro": "Registre o que muda e a partir de quando. O histórico guarda todas as versões anteriores."
+          },
+          "history": {
+            "created": "Criada",
+            "no_change": "Nenhum valor mudou",
+            "renamed": "Renomeada de {from} para {to}",
+            "moved": "Movida para baixo de {parent}",
+            "made_root": "Passou a ser a unidade do topo",
+            "retyped": "Tipo alterado para {type}",
+            "cost_centre": "Centro de custo padrão definido como {code}",
+            "cost_centre_removed": "Centro de custo padrão removido",
+            "restricted": "Restrita à empresa {name}",
+            "unrestricted": "Deixou de ser restrita a uma empresa"
+          },
+          "chart_label": "Organograma de unidades",
+          "move": "Mover para…",
+          "tick": "nenhuma unidade muda | uma unidade muda | {count} unidades mudam",
+          "people_hidden": "Responsáveis e quantidades de pessoas não são exibidos: lê-los exige acesso ao diretório.",
+          "refused": {
+            "itself": "Uma unidade não pode ser movida para dentro dela mesma.",
+            "inside": "Uma unidade não pode ser movida para baixo de uma de suas próprias subunidades.",
+            "same_parent": "{name} já está sob {parent}."
+          },
+          "card": {
+            "head": "Responsável",
+            "acting": "Substituto",
+            "away": "Responsável ausente",
+            "vacant": "Chefia vaga",
+            "unknown": "Responsável: não exibido",
+            "unknown_reason": "Quem chefia esta unidade não é exibido para você.",
+            "restricted": "Perfil restrito",
+            "people": "nenhuma pessoa | uma pessoa | {count} pessoas",
+            "open_positions": "nenhuma vaga aberta | uma vaga aberta | {count} vagas abertas",
+            "menu": "Ações de {name}",
+            "open": "Ver detalhes",
+            "move": "Mover para…"
+          },
+          "form_move": {
+            "title": "Mover {name}",
+            "intro": "Escolha a nova unidade superior e a data em que a mudança vale. Nada é salvo até você confirmar, e o histórico guarda o lugar anterior.",
+            "submit": "Mover"
+          }
+        },
+        "jobs": {
+          "new": "Novo cargo",
+          "search": "Buscar cargos",
+          "list_label": "Cargos",
+          "detail_label": "Cargo selecionado",
+          "edit": "Nova versão",
+          "deactivate": "Deixar de oferecer",
+          "function_badge": "Função",
+          "hidden_badge": "Oculto",
+          "visibility": {
+            "label": "Visibilidade para colaboradores",
+            "all": "Todos os cargos",
+            "visible": "Visíveis para colaboradores",
+            "hidden": "Ocultos dos colaboradores",
+            "empty_title": "Nenhum cargo encontrado",
+            "empty_description": "Nenhum cargo tem esta visibilidade na data mostrada."
+          },
+          "changes_on": "Muda em {date}",
+          "not_yet": "Oferecido a partir de {date}.",
+          "not_found": {
+            "title": "Cargo não encontrado",
+            "description": "Ele pode pertencer a outra organização."
+          },
+          "empty": {
+            "title": "Nenhum cargo ainda",
+            "description": "O catálogo de cargos aparece aqui quando quem mantém a estrutura criar um cargo.",
+            "description_manage": "Cadastre os tipos de trabalho para os quais a organização contrata pessoas. Um cargo também pode servir como função, como líder de turno. Cargos novos são visíveis para os colaboradores por padrão; você pode ocultar um no formulário dele.",
+            "action": "Criar o primeiro cargo"
+          },
+          "fields": {
+            "code": "Código",
+            "code_help": "Único na organização, como ANA-01.",
+            "title": "Título",
+            "description": "Descrição",
+            "usable_as_function": "Pode ser usado como função",
+            "usable_as_function_help": "A função é o papel realmente exercido, registrada ao lado do cargo (por exemplo, líder de turno ou cargo de confiança).",
+            "internally_visible": "Visível para colaboradores",
+            "internally_visible_help": "Os colaboradores veem os cargos visíveis no catálogo de carreira e nas suas possibilidades. Cargos novos são visíveis por padrão; oculte um cargo sensível, como o de diretor.",
+            "offered_from": "Oferecido a partir de",
+            "offered_from_help": "O primeiro dia em que o cargo pode ser usado.",
+            "deactivated_on": "Deixa de ser oferecido em",
+            "pack_attributes": "Atributos do país ({entities})"
+          },
+          "form": {
+            "create_title": "Novo cargo",
+            "create_intro": "Um tipo de trabalho do catálogo. Os códigos oficiais, como a CBO no Brasil, vêm do pacote do país.",
+            "edit_title": "Nova versão de {name}",
+            "edit_intro": "O código e a empresa mudam na hora; os outros valores mudam a partir da data escolhida."
+          },
+          "history": {
+            "created": "Criado",
+            "no_change": "Nenhum valor mudou",
+            "retitled": "Título alterado de {from} para {to}",
+            "described": "Descrição alterada",
+            "function_on": "Passou a poder ser usado como função",
+            "function_off": "Deixou de poder ser usado como função",
+            "shown": "Passou a ser visível para colaboradores",
+            "hidden": "Passou a ser oculto dos colaboradores",
+            "attributes": "Atributos do país alterados",
+            "architecture": "Família ou nível alterado",
+            "job_description": "Descrição do cargo alterada"
+          }
+        },
+        "cost_centres": {
+          "new": "Novo centro de custo",
+          "search": "Buscar centros de custo",
+          "period_from": "Desde {from}",
+          "period_until": "De {from} a {until}",
+          "empty": {
+            "title": "Nenhum centro de custo ainda",
+            "description": "Os centros de custo aparecem aqui quando quem mantém a estrutura criar um.",
+            "description_manage": "Cadastre os centros para onde os custos de pessoal são lançados. Uma unidade pode indicar um deles como padrão.",
+            "action": "Criar o primeiro centro de custo"
+          },
+          "fields": {
+            "code": "Código",
+            "code_help": "Único na organização, como CC-100.",
+            "name": "Nome",
+            "parent": "Centro superior",
+            "period": "Ativo",
+            "active_from": "Ativo a partir de",
+            "active_until": "Inativo a partir de",
+            "active_until_help": "Deixe em branco enquanto estiver em uso."
+          },
+          "form": {
+            "create_title": "Novo centro de custo",
+            "edit_title": "Editar {name}",
+            "intro": "Um centro para onde os custos de pessoal são lançados. Restrinja a uma empresa quando só ela puder usá-lo."
+          }
+        },
+        "allocation": {
+          "centre": "Centro de custo {position}",
+          "share": "Parcela",
+          "add": "Adicionar centro de custo",
+          "remove": "Remover o centro de custo {position}",
+          "complete": "As parcelas somam 100%.",
+          "under": "Falta ratear {remaining}.",
+          "over": "Passou de 100% em {excess}.",
+          "duplicate": "Um centro de custo aparece duas vezes.",
+          "empty": "Nenhum centro de custo ainda.",
+          "invalid": "Escolha um centro de custo e escreva cada parcela como decimal, como 0.6."
+        },
+        "actions": {
+          "close_unit": {
+            "title": "Encerrar {name}",
+            "intro": "A unidade continua no histórico; a partir desta data ela sai da árvore.",
+            "on": "Encerrada a partir de",
+            "on_help": "O primeiro dia em que a unidade deixa de existir.",
+            "confirm": "Encerrar unidade"
+          },
+          "deactivate_job": {
+            "title": "Deixar de oferecer {name}",
+            "intro": "O cargo continua no histórico; a partir desta data ele não pode mais ser escolhido.",
+            "on": "Não oferecido a partir de",
+            "on_help": "O primeiro dia em que o cargo não pode mais ser usado.",
+            "confirm": "Deixar de oferecer"
+          }
+        },
+        "errors": {
+          "required": "Campo obrigatório.",
+          "code_format": "Use letras, números, pontos, hífens ou sublinhados (até 32).",
+          "nothing_changed": "Nada foi alterado.",
+          "reason_required": "Uma correção precisa de motivo.",
+          "operations_already_effective": "Essas mudanças de unidades já estão em vigor e não podem mais ser canceladas.",
+          "reporting_mode": "Escolha como o gestor é definido.",
+          "legal_entity_unknown": "Esta empresa não existe.",
+          "unit_type_unknown": "Escolha um dos tipos de unidade.",
+          "cost_centre_unknown": "Este centro de custo não existe.",
+          "cost_centre_inactive": "Este centro de custo não está ativo nessa data.",
+          "cost_centre_of_another_legal_entity": "Este centro de custo pertence a outra empresa.",
+          "second_root": "Já existe uma unidade no topo. Escolha onde esta unidade fica.",
+          "parent_not_open": "Aquela unidade não existe em todas as datas em que esta ficaria abaixo dela (a partir de {on}).",
+          "unit_cycle": "Uma unidade não pode ficar abaixo dela mesma nem de uma subunidade sua (em {on}).",
+          "legal_entity_of_parent": "A unidade acima é restrita a uma empresa; esta precisa ser restrita à mesma.",
+          "legal_entity_of_children": "Uma subunidade é restrita a outra empresa.",
+          "outside_unit_life": "Escolha uma data em que a unidade esteja aberta.",
+          "unit_already_closed": "A unidade já está encerrada.",
+          "close_before_opening": "Uma unidade encerra depois do dia em que abriu.",
+          "unit_has_children": "Mova ou encerre as subunidades antes.",
+          "unit_has_later_changes": "Uma versão desta unidade começa nessa data ou depois.",
+          "unit_in_use": "{count} registro ainda aponta para esta unidade a partir de {on}. | {count} registros ainda apontam para esta unidade a partir de {on}.",
+          "job_in_use": "{count} registro ainda aponta para este cargo a partir de {on}. | {count} registros ainda apontam para este cargo a partir de {on}.",
+          "cost_centre_in_use": "{count} registro ainda usa este centro de custo a partir de {on}. | {count} registros ainda usam este centro de custo a partir de {on}.",
+          "position_in_use": "{count} registro ainda aponta para esta posição a partir de {on}. | {count} registros ainda apontam para esta posição a partir de {on}.",
+          "unit_not_open": "A unidade não está aberta em {on}.",
+          "unit_unknown": "Esta unidade não existe.",
+          "unit_of_another_legal_entity": "Esta unidade pertence a outra empresa.",
+          "job_unknown": "Este cargo não existe.",
+          "job_not_offered": "O cargo não é oferecido em {on}.",
+          "job_of_another_legal_entity": "Este cargo pertence a outra empresa.",
+          "job_not_usable_as_function": "Este cargo não pode ser usado como função.",
+          "duplicate_job_code": "Outro cargo já usa o código {code}.",
+          "duplicate_cost_centre_code": "Outro centro de custo já usa o código {code}.",
+          "job_deactivated": "O cargo não é mais oferecido nessa data.",
+          "job_already_deactivated": "O cargo já deixou de ser oferecido.",
+          "before_job_start": "Escolha uma data a partir do primeiro dia em que o cargo foi oferecido.",
+          "cost_centre_cycle": "Um centro de custo não pode ficar abaixo dele mesmo nem de um centro abaixo dele.",
+          "parent_centre_legal_entity": "O centro superior é restrito a outra empresa.",
+          "child_centres_legal_entity": "Um centro abaixo deste é restrito a outra empresa.",
+          "cost_centre_has_active_children": "Um centro abaixo deste continua ativo depois dessa data.",
+          "cost_centre_default_of_unit": "Uma unidade ainda usa este centro de custo como padrão depois dessa data.",
+          "active_dates": "A data final vem depois da inicial.",
+          "attribute_unknown": "Este país não guarda esse atributo de cargo.",
+          "attribute_invalid": "Este atributo não é válido.",
+          "attribute_pack_not_used": "Nenhuma empresa deste cargo usa esse pacote de país.",
+          "no_operations": "Informe ao menos uma operação.",
+          "unknown_parent_ref": "Esta operação se refere a uma unidade que não foi criada antes na lista.",
+          "allocation_empty": "Informe ao menos um centro de custo.",
+          "allocation_share_format": "Escreva a parcela como decimal com até quatro casas.",
+          "allocation_share_range": "Uma parcela é maior que 0 e no máximo 1.",
+          "allocation_duplicate_centre": "Um centro de custo aparece duas vezes.",
+          "allocation_sum_not_one": "As parcelas precisam somar exatamente 100%.",
+          "job_family_unknown": "Esta família de cargos não existe.",
+          "job_family_inactive": "Esta família de cargos não está ativa em {on}.",
+          "job_level_unknown": "Este nível de cargo não existe.",
+          "job_level_inactive": "Este nível de cargo não está ativo em {on}.",
+          "job_family_cycle": "Uma família não pode pertencer a si mesma.",
+          "job_family_two_tiers": "As famílias têm no máximo dois níveis: um grupo não pode pertencer a outro grupo, e uma família com famílias não pode entrar em um.",
+          "duplicate_job_family_code": "Outra família já usa o código {code}.",
+          "job_family_in_use": "{count} cargo ainda usa esta família nesse dia. | {count} cargos ainda usam esta família nesse dia.",
+          "job_family_group_in_use": "{count} família ativa ainda pertence a este grupo. | {count} famílias ativas ainda pertencem a este grupo.",
+          "duplicate_job_level_code": "Outro nível já usa o código {code}.",
+          "duplicate_job_level_rank": "Outro nível desta trilha já tem a posição {rank}.",
+          "job_level_rank_locked": "Um cargo usa este nível, então a trilha e a posição não podem mudar.",
+          "job_level_in_use": "{count} cargo ainda usa este nível nesse dia. | {count} cargos ainda usam este nível nesse dia.",
+          "rank_format": "A posição é um número inteiro de 1 a 99.",
+          "track_unknown": "Escolha uma trilha de carreira.",
+          "ladder_empty": "Escolha pelo menos um nível.",
+          "too_many_lines": "Linhas demais.",
+          "requirement_strength": "Escolha exigido ou desejável.",
+          "experience_months": "A experiência é um número de meses de 0 a 600.",
+          "job_level_change_needs_reason": "{count} pessoa ocupa este cargo. Mudar o nível não é uma promoção: informe um motivo. | {count} pessoas ocupam este cargo. Mudar o nível não é uma promoção para elas: informe um motivo.",
+          "ladder_duplicate_level": "Este nível já está na escada.",
+          "education_level_unknown": "Este nível de escolaridade não está na lista.",
+          "unknown_company_value": "{code} não é um dos valores da empresa.",
+          "company_value_retired": "Este valor da empresa foi desativado em {date} e não pode mais ser citado.",
+          "company_value_not_started": "Este valor da empresa só começa em {date}."
+        },
+        "education_levels": {
+          "kind": "Níveis de escolaridade",
+          "primary": "Ensino fundamental",
+          "secondary": "Ensino médio",
+          "technical": "Ensino técnico",
+          "bachelor": "Ensino superior",
+          "postgraduate": "Pós-graduação (especialização)",
+          "master": "Mestrado",
+          "doctorate": "Doutorado"
+        },
+        "architecture": {
+          "title": "Família, nível e descrição",
+          "family": "Família de cargos",
+          "level": "Nível do cargo",
+          "level_help": "O nível pertence ao cargo. Mudá-lo em um cargo com ocupantes é uma edição do catálogo, nunca uma promoção, e exige um motivo.",
+          "group": "Grupo de famílias",
+          "group_help": "Opcional. Um grupo reúne famílias; no máximo dois níveis.",
+          "no_family": "Sem família",
+          "no_level": "Sem nível",
+          "no_group": "Sem grupo",
+          "no_education": "Não exigida",
+          "description_section": "Descrição do cargo",
+          "summary": "Resumo",
+          "responsibilities": "Responsabilidades",
+          "responsibilities_help": "Uma por linha.",
+          "education": "Escolaridade",
+          "strength": "Exigido ou desejável",
+          "experience_months": "Experiência (meses)",
+          "certifications": "Certificações",
+          "licences": "Habilitações",
+          "languages": "Idiomas",
+          "working_conditions": "Condições de trabalho",
+          "requirement_name": "Nome",
+          "requirement_level": "Nível",
+          "add_line": "Adicionar linha",
+          "remove_line": "Remover a linha",
+          "strengths": {
+            "required": "Exigido",
+            "preferred": "Desejável"
+          },
+          "tracks": {
+            "individual_contributor": "Contribuidor individual",
+            "management": "Gestão",
+            "executive": "Executivo"
+          },
+          "typical_next": "Próximos cargos típicos (uma comparação possível, não uma trilha prometida)",
+          "code": "Código",
+          "name": "Nome",
+          "description": "Descrição",
+          "active_from": "Ativo desde",
+          "active_until": "Deixa de estar ativo em",
+          "active_until_help": "Desativa o registro. Recusado enquanto um cargo ainda o usar nesse dia.",
+          "track": "Trilha de carreira",
+          "rank": "Posição na trilha",
+          "rank_help": "1 é o primeiro nível da trilha; única na trilha.",
+          "comparable_rank": "Posição comparável",
+          "comparable_rank_help": "Só coloca as trilhas lado a lado na tela; nunca significa trabalho igual nem salário igual.",
+          "scope_text": "Escopo e autonomia",
+          "jobs": "Cargos",
+          "code_line": "Código: {code}",
+          "rank_line": "Posição {rank}",
+          "job_count": "Nenhum cargo | 1 cargo | {count} cargos",
+          "families": {
+            "new": "Nova família",
+            "create_title": "Nova família de cargos",
+            "edit_title": "Editar {name}",
+            "intro": "As famílias agrupam cargos pelo tipo de trabalho. São opcionais.",
+            "empty": {
+              "title": "Nenhuma família de cargos ainda",
+              "description": "Famílias agrupam cargos pelo tipo de trabalho, como Produção ou Finanças. Os cargos funcionam sem elas."
+            }
+          },
+          "levels": {
+            "new": "Novo nível",
+            "create_title": "Novo nível de cargo",
+            "edit_title": "Editar {name}",
+            "intro": "O nível diz quão sênior é um cargo na sua trilha de carreira. Os níveis são opcionais.",
+            "locked": "Um cargo usa este nível: a trilha e a posição não podem mais mudar. Desative-o e crie outro.",
+            "empty": {
+              "title": "Nenhum nível de cargo ainda",
+              "description": "Níveis como Analista I e II, Coordenação ou Gerência tornam a senioridade comparável. Os cargos funcionam sem eles."
+            }
+          },
+          "ladder": {
+            "open": "Gerar cargos",
+            "title": "Gerar cargos de {name}",
+            "intro": "Cria um cargo para cada nível escolhido, com o título que você escrever para cada um.",
+            "submit": "Criar os cargos",
+            "base_title": "Título base",
+            "code_prefix": "Prefixo do código",
+            "code_prefix_help": "Cada cargo recebe o código \"prefixo-código do nível\".",
+            "levels": "Níveis",
+            "levels_help": "Escolha os níveis e confira cada título."
+          },
+          "matrix": {
+            "title": "Matriz de cargos",
+            "intro": "Famílias por níveis, com cada trilha de carreira como uma faixa. Escolha um cargo para vê-lo ou crie um onde ele se encaixa.",
+            "view_label": "Visualização",
+            "view_matrix": "Matriz",
+            "view_list": "Lista por nível",
+            "keys_move": "navegam entre as células",
+            "keys_open": "abre",
+            "caption": "Cargos por família e nível",
+            "family_column": "Família",
+            "display_only": "só para exibição",
+            "rank_value": "≈ {rank}",
+            "rank_note": "A posição comparável só coloca as trilhas lado a lado na tela. Nunca significa trabalho igual nem salário igual, e nada é calculado a partir de onde um cargo fica nesta grade.",
+            "empty_cell": "{family}, {level}: nenhum cargo",
+            "add_here": "Criar um cargo aqui",
+            "add_here_named": "Criar um cargo aqui: {family}, {level}",
+            "family_picker": "Família",
+            "previous_family": "Família anterior",
+            "next_family": "Próxima família",
+            "unplaced": "Nenhum cargo sem família ou nível | 1 cargo sem família ou nível: | {count} cargos sem família ou nível:",
+            "detail_description": "O cargo como está hoje, com o histórico.",
+            "list_title": "Famílias e grupos",
+            "empty": {
+              "title": "A matriz precisa de famílias e níveis",
+              "description": "Crie uma família abaixo e um nível na página Níveis de cargos para ver os cargos lado a lado."
+            }
+          }
+        },
+        "import": {
+          "sheets": {
+            "job_families": "Famílias de cargos",
+            "job_levels": "Níveis de cargos",
+            "job_architecture": "Família, nível e descrição dos cargos"
+          },
+          "columns": {
+            "code": "Código",
+            "name": "Nome",
+            "description": "Descrição",
+            "group_code": "Código do grupo de famílias",
+            "active_from": "Ativo desde",
+            "active_until": "Deixa de estar ativo em",
+            "track": "Trilha de carreira",
+            "rank": "Posição na trilha",
+            "comparable_rank": "Posição comparável",
+            "scope_text": "Escopo e autonomia",
+            "job_code": "Código do cargo",
+            "family_code": "Código da família",
+            "level_code": "Código do nível",
+            "summary": "Resumo",
+            "responsibilities": "Responsabilidades",
+            "education_code": "Código da escolaridade",
+            "education_strength": "Escolaridade exigida ou desejável",
+            "experience_months": "Experiência (meses)",
+            "experience_strength": "Experiência exigida ou desejável",
+            "working_conditions": "Condições de trabalho",
+            "reason": "Motivo"
+          },
+          "issues": {
+            "group_later": "O grupo de famílias é criado mais abaixo no arquivo: coloque-o antes das suas famílias.",
+            "job_unknown": "Nenhum cargo com o código {code} é oferecido na data de corte."
+          }
+        },
+        "company_values": {
+          "kind": "Valores da empresa",
+          "description": "Os princípios que a sua organização declara. Competências do grupo de valores e reconhecimentos os citam. Um valor desativado não pode mais ser citado, e os registros que já o citam mantêm o nome que mostravam."
+        }
+      }
+    }
+  }
+}

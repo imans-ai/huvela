@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "demo": {
+      "installation": "Demonstration installation: fictional data",
+      "acting_as": "acting as {name}, {role}",
+      "switch_persona": "Switch persona",
+      "roles": {
+        "administrator": "Administrator",
+        "hr_generalist": "HR generalist",
+        "payroll_analyst": "Payroll analyst",
+        "payroll_approver": "Payroll approver",
+        "manager": "Manager",
+        "employee": "Employee",
+        "processor": "External payroll processor"
+      }
+    }
+  }
+}

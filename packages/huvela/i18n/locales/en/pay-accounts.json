@@ -1,0 +1,150 @@
+{
+  "huvela": {
+    "pay": {
+      "permissions": {
+        "request_account": "Ask for a new payment account of my own"
+      },
+      "accounts": {
+        "request_type": "Payment account change",
+        "stages": {
+          "payroll_approver": "Payroll approval"
+        },
+        "privacy": {
+          "accounts": "Payment accounts, pay destinations and change requests"
+        },
+        "ports": {
+          "payment_schemes": "The country's payment schemes"
+        },
+        "schemes": {
+          "iban": "IBAN",
+          "free_reference": "Free reference"
+        },
+        "notifications": {
+          "request": {
+            "label": "Payment account change requests",
+            "title": "Your account change request",
+            "body": "Your payment account change request has a new status. See My pay."
+          }
+        },
+        "states": {
+          "pending": "Waiting for a decision",
+          "approved": "Approved",
+          "refused": "Refused",
+          "withdrawn": "Withdrawn"
+        },
+        "fields": {
+          "bankCode": "Bank code",
+          "branch": "Branch",
+          "account": "Account",
+          "checkDigit": "Check digit",
+          "accountType": "Account type",
+          "keyKind": "Key type",
+          "key": "Pix key",
+          "iban": "IBAN",
+          "bic": "BIC (optional)",
+          "reference": "Reference"
+        },
+        "options": {
+          "accountType": {
+            "checking": "Checking account",
+            "savings": "Savings account",
+            "salary": "Salary account"
+          },
+          "keyKind": {
+            "cpf": "CPF",
+            "cnpj": "CNPJ",
+            "email": "Email",
+            "phone": "Mobile number",
+            "random": "Random key"
+          }
+        },
+        "form": {
+          "title": "Ask for a new payment account",
+          "intro_own": "Pay goes to the new account only after someone else checks and approves the request.",
+          "intro_hr": "On the worker's behalf, with a note of how they asked. Someone else checks and approves it.",
+          "relationship": "Legal entity",
+          "scheme": "Payment scheme",
+          "effective_from": "From",
+          "effective_from_help": "Empty: as soon as it is approved.",
+          "note": "How the worker asked",
+          "note_help": "For example: in person at HR, with an ID.",
+          "holder_own": "I confirm I hold this account.",
+          "holder_hr": "I confirm the worker holds this account.",
+          "four_eyes": "To prevent pay diversion, whoever asks never decides: someone in payroll checks the account with the worker before approving.",
+          "submit": "Send the request"
+        },
+        "panel": {
+          "title": "Payment account",
+          "description_own": "Where your pay goes at each legal entity.",
+          "description_hr": "Where pay goes at each legal entity, always masked.",
+          "request": "Ask for a new account",
+          "none": "No employment relationship in force.",
+          "no_destination": "No account recorded.",
+          "since": "since {date}",
+          "asked_on": "asked on {date}",
+          "pending": "A request is waiting for a decision: nothing changes until someone in payroll checks and approves it."
+        },
+        "list": {
+          "intro": "Payment account change requests. Neither the requester nor the worker ever decides.",
+          "filter": "Show",
+          "filter_pending": "Waiting for a decision",
+          "filter_decided": "Decided",
+          "person": "Person",
+          "account": "New account",
+          "effective_from": "From",
+          "asked": "Asked",
+          "by_worker": "By the worker",
+          "on_behalf": "By HR on the worker's behalf",
+          "note": "Note",
+          "state": "State",
+          "waiting_for_you": "Waiting for you",
+          "empty_pending_title": "No requests waiting",
+          "empty_pending_description": "When someone asks for a new account, the request appears here.",
+          "empty_decided_title": "No decided requests",
+          "empty_decided_description": "Approved, refused or withdrawn requests appear here."
+        },
+        "decide": {
+          "open": "Decide",
+          "open_named": "Decide the request of {name}",
+          "title": "Decide an account change",
+          "outcome": "Decision",
+          "outcomes": {
+            "approved": "Approve",
+            "rejected": "Refuse"
+          },
+          "verification": "How the account was verified",
+          "verification_help": "For example: a call to the number on file and a proof of holding the account.",
+          "comment": "Why it is refused",
+          "comment_help": "The worker reads this reason.",
+          "approve": "Approve",
+          "refuse": "Refuse"
+        },
+        "errors": {
+          "comment_required": "Enter why it is refused.",
+          "holder_not_confirmed": "Confirm that the worker holds the account.",
+          "not_a_decider": "This decision is not yours to take.",
+          "not_coverable": "Nobody can decide this request: the legal entity has no payroll approver.",
+          "note_required": "Enter how the worker asked.",
+          "not_pending": "This request was already decided.",
+          "not_the_requester": "Only the requester can withdraw the request.",
+          "past_date": "The date cannot be before today.",
+          "request_pending": "A request is already waiting for a decision.",
+          "scheme": "Choose an accepted payment scheme.",
+          "verification_required": "Enter how the account was verified.",
+          "own_account": "You cannot decide on your own account.",
+          "own_request": "The requester cannot decide their own request.",
+          "iban": "Invalid IBAN.",
+          "bic": "Invalid BIC.",
+          "reference": "Enter at least 4 characters.",
+          "bank_code": "The bank code has 3 digits.",
+          "branch": "The branch has up to 5 digits.",
+          "account": "The account has up to 13 digits.",
+          "check_digit": "The check digit has 1 or 2 characters (digits or X).",
+          "account_type": "Choose the account type.",
+          "pix_kind": "Choose the Pix key type.",
+          "pix_key": "Invalid Pix key for the type chosen."
+        }
+      }
+    }
+  }
+}

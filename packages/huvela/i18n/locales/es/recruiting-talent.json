@@ -1,0 +1,142 @@
+{
+  "huvela": {
+    "recruiting": {
+      "talent": {
+        "periods": "Plazos de la bolsa de talento",
+        "pool_consent": "Consentimiento para la bolsa de talento",
+        "pool": {
+          "search": "Buscar por nombre, título profesional o habilidad",
+          "empty": "No se encontraron participaciones activas",
+          "review": "Revisión de participaciones y prospectos",
+          "review_empty": "No hay participaciones ni prospectos que revisar",
+          "identity_hidden": "Identidad no disponible",
+          "active": "Consentimiento registrado por el equipo",
+          "invited": "Pendiente de consentimiento",
+          "renewal": "Consentimiento pendiente de renovación",
+          "expiry": "El consentimiento vence el {date}",
+          "version": "Versión del texto del consentimiento: {version}",
+          "notice_due": "Aviso pendiente hasta el {date}",
+          "silence_due": "Pendiente de respuesta hasta el {date}",
+          "prospect": "Añadir prospecto",
+          "prospect_help": "Registra un contacto obtenido por búsqueda o recomendación. El aviso de privacidad debe enviarse antes de la incorporación.",
+          "invite": "Registrar invitación",
+          "invite_help": "Registra una invitación enviada fuera de Huvela. La persona solo aparecerá en la búsqueda cuando registres su consentimiento.",
+          "notice": "Registrar aviso enviado",
+          "notice_help": "Indica la versión emitida de la política de privacidad enviada fuera de Huvela. El plazo de respuesta empieza hoy.",
+          "consent": "Registrar consentimiento",
+          "consent_help": "Usa el documento emitido que acredita el consentimiento y la versión exacta de la política aceptada. La renovación requiere nueva evidencia.",
+          "withdraw": "Retirar de la bolsa de talento",
+          "withdraw_help": "La participación desaparece de la búsqueda y comienza el plazo de conservación.",
+          "suppress": "Bloquear contacto",
+          "suppress_help": "El contacto no se volverá a proponer en la organización.",
+          "save": "Guardar registro",
+          "sourced": "Búsqueda",
+          "referred": "Recomendación",
+          "objection": "Oposición",
+          "erasure": "Solicitud de supresión",
+          "fields": {
+            "legalEntityId": "ID de la entidad legal",
+            "personId": "ID de la persona",
+            "prospectId": "ID del prospecto",
+            "origin": "Origen",
+            "name": "Nombre",
+            "email": "Correo electrónico",
+            "phone": "Teléfono",
+            "documentId": "ID del documento de aviso",
+            "versionId": "ID de la versión del aviso",
+            "textDocumentId": "ID del documento de consentimiento",
+            "textVersionId": "ID de la versión del texto de consentimiento",
+            "evidenceDocumentId": "ID del documento de evidencia",
+            "expiresOn": "Vencimiento del consentimiento",
+            "reason": "Motivo"
+          }
+        },
+        "privacy": {
+          "pool": "Perfil profesional del candidato: experiencia, formación, idiomas, competencias y el currículum actual."
+        },
+        "catalogs": {
+          "tag": "Competencias de candidatos"
+        },
+        "document_types": {
+          "cv": "Currículum"
+        },
+        "tags": {
+          "forklift": "Montacargas",
+          "quality_control": "Control de calidad",
+          "spreadsheets": "Hojas de cálculo",
+          "customer_service": "Atención al cliente",
+          "english": "Inglés",
+          "spanish": "Español",
+          "leadership": "Liderazgo",
+          "maintenance": "Mantenimiento"
+        },
+        "levels": {
+          "basic": "Básico",
+          "intermediate": "Intermedio",
+          "advanced": "Avanzado",
+          "fluent": "Fluido",
+          "native": "Nativo"
+        },
+        "fields": {
+          "headline": "Título profesional",
+          "summary": "Resumen",
+          "experience": "Experiencia",
+          "experience_title": "Cargo",
+          "organization": "Empresa",
+          "from": "Desde",
+          "to": "Hasta",
+          "languages": "Idiomas",
+          "language": "Idioma",
+          "level": "Nivel",
+          "tags": "Competencias",
+          "cv": "Nuevo currículum"
+        },
+        "form": {
+          "title": "Perfil profesional",
+          "submit": "Guardar",
+          "intro": "Lo que la persona contó de su trayectoria. No registres edad, estado civil, familia, religión, foto, salud ni antecedentes.",
+          "remove": "Quitar",
+          "add_experience": "Añadir experiencia",
+          "add_language": "Añadir idioma",
+          "cv_help": "PDF o imagen, hasta 5 MB. Pasa a ser el currículum actual.",
+          "cv_drop": "Suelta el archivo aquí",
+          "file_too_large": "El archivo supera los 5 MB."
+        },
+        "section": {
+          "title": "Perfil profesional",
+          "edit": "Editar el perfil",
+          "current": "actual",
+          "empty": "Ningún dato profesional todavía.",
+          "open_cv": "Abrir el currículum {file}",
+          "cv_hidden": "El currículum aparece cuando la identidad se revele a tu rol."
+        },
+        "errors": {
+          "contact_required": "Introduce un correo electrónico o teléfono.",
+          "invalid_contact": "Introduce un contacto válido.",
+          "contact_suppressed": "Este contacto está bloqueado.",
+          "prospect_name_too_long": "Introduce un nombre de hasta 160 caracteres.",
+          "invalid_policy_version": "Utiliza una versión emitida de la política de esta entidad legal.",
+          "notice_unavailable": "El aviso ya se registró o su plazo venció.",
+          "prospect_not_eligible": "El contacto no coincide, el aviso no se envió o el plazo de respuesta venció.",
+          "own_pool_membership": "No puedes gestionar tu propia participación.",
+          "minor_pool_unavailable": "Este proceso no permite incluir a una persona que se declaró menor de edad.",
+          "already_in_pool": "Ya hay una participación vigente en esta entidad legal.",
+          "pool_not_available": "Esta participación ya terminó.",
+          "invalid_pool_evidence": "Usa un documento de evidencia emitido para esta persona en esta entidad legal.",
+          "invalid_pool_expiry": "Elige una fecha futura dentro del período de consentimiento.",
+          "renewal_not_due": "El plazo de renovación aún no ha comenzado.",
+          "new_pool_evidence_required": "Registra una nueva evidencia para la renovación.",
+          "too_many_entries": "Hay demasiados elementos en esta lista.",
+          "text_too_long": "El texto es demasiado largo.",
+          "entry_title_required": "Completa el nombre del elemento.",
+          "month_invalid": "Usa un mes y año válidos.",
+          "months_reversed": "El fin es anterior al inicio.",
+          "link_invalid": "Usa una dirección https.",
+          "notice_invalid": "Usa un número de días entre 0 y 365.",
+          "too_many_tags": "Usa como máximo 30 competencias.",
+          "unknown_tag": "Esta competencia no está en la lista de la organización."
+        }
+      }
+    }
+  }
+}

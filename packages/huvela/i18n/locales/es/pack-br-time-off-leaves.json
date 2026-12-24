@@ -1,0 +1,94 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "leaves": {
+            "issues": {
+              "dataset_unavailable": "Las reglas de bajas para el {on} no están disponibles en esta versión.",
+              "benefit_granted_later": "La prestación se concedió desde el {grantedFrom}, después del día 16 ({from}): hay que revisar quién paga los días intermedios.",
+              "return_case_needed": "La prestación cesó el {ceasedOn} antes del fin de la ausencia: abra un caso de regreso.",
+              "benefit_appeal": "Hay un recurso pendiente: los días después de los pagados por la empresa siguen provisionales.",
+              "denial_outcome_required": "Elija cómo quedan los días después de la denegación.",
+              "benefit_pending": "Desde el {from} la prestación está pendiente: nadie es el pagador hasta la decisión.",
+              "paternity_conditional": "Los {days} días dependen de la meta fiscal prevista en la ley: confírmelo antes de usarlos.",
+              "paternity_pay_unverified": "Quién paga el salario de paternidad desde 2027 debe confirmarlo un especialista.",
+              "birth_around_law_change": "El parto y su fecha prevista quedan a ambos lados del cambio de ley: un especialista decide qué regla vale.",
+              "miscarriage_payer_unverified": "Hay que confirmar quién paga las dos semanas tras una pérdida gestacional.",
+              "joint_adoption_2026": "Adopción antes de 2027: verifique con un especialista si es una adopción conjunta.",
+              "maternity_start_window": "La licencia debería empezar entre el {earliest} y el parto ({birth}).",
+              "birth_date_unknown": "Indique la fecha prevista o la fecha del parto.",
+              "hospitalisation_open": "La hospitalización aún no tiene alta: el fin de la licencia es una estimación.",
+              "hospitalisation_threshold_unverified": "La licencia cuenta desde el alta porque la hospitalización superó {days} días; hay que confirmar el umbral.",
+              "employer_not_enrolled": "La entidad no está inscrita en Empresa Cidadã en esa fecha.",
+              "employer_enrolment_unknown": "La adhesión de la empresa a Empresa Cidadã no está registrada en Huvela: compruébela antes de conceder la prórroga."
+            },
+            "treatment": {
+              "sickness_employer_paid": "Enfermedad, días pagados por la empresa",
+              "accident_employer_paid": "Accidente de trabajo, días pagados por la empresa",
+              "benefit_pending": "Prestación pendiente de decisión",
+              "benefit_granted": "Prestación concedida por la seguridad social",
+              "after_cessation": "Tras el cese de la prestación, por decidir",
+              "employer_paid_after_denial": "Pagado por la empresa tras una denegación",
+              "unpaid_after_denial": "Licencia no remunerada tras una denegación",
+              "unjustified_after_denial": "Falta injustificada tras una denegación",
+              "hospitalisation": "Hospitalización tras el parto",
+              "maternity": "Licencia de maternidad (licença-maternidade)",
+              "adoption": "Licencia por adopción",
+              "miscarriage_rest": "Reposo tras una pérdida gestacional",
+              "paternity": "Licencia de paternidad (licença-paternidade)",
+              "maternity_extension": "Prórroga de Empresa Cidadã",
+              "paternity_extension": "Prórroga de Empresa Cidadã",
+              "agreement_extension": "Prórroga por convenio o política"
+            },
+            "datasets": {
+              "parental_durations": "Duraciones de las licencias parentales",
+              "leave_rules": "Reglas de bajas y faltas justificadas",
+              "leave_motives": "Códigos de motivo de baja (eSocial Tabela 18)",
+              "leave_motives_incomplete": "Solo están aquí los motivos de la Tabla 18 de los tramos con motivo propio (prórrogas, adopción, aborto no criminal); las variantes de la licencia de paternidad de 2027 aún no.",
+              "parental_durations_incomplete": "El umbral de hospitalización y el tercio adicional para un hijo con discapacidad no están confirmados; esos puntos quedan para revisión."
+            },
+            "notes": {
+              "needs_review_points": "Algunos puntos responden por revisar: la transición de la Lei 15.371/2026, el umbral de hospitalización, la adopción conjunta en 2026, el pagador mientras la prestación está pendiente.",
+              "no_zika_automation": "La prórroga por Zika (Lei 15.156/2025) no se aplica automáticamente."
+            }
+          },
+          "formalities": {
+            "sources": {
+              "certificate": "Resolução CFM 2.381/2024; política de la empresa",
+              "accident_report": "Lei 8.213/1991, art. 22",
+              "benefit": "Lei 8.213/1991, arts. 59 y 60",
+              "parental": "CLT, art. 392",
+              "vacation_notice": "CLT, art. 135",
+              "vacation_payment": "CLT, art. 145",
+              "suspension": "CLT, art. 474",
+              "return_exam": "NR-7",
+              "leave_filing": "eSocial S-2230",
+              "collective": "CLT, art. 139"
+            },
+            "notes": {
+              "filing_deadlines_unverified": "Los plazos del S-2230 por motivo no están confirmados, así que la declaración no tiene plazo."
+            }
+          },
+          "reporting": {
+            "deadline_unverified": "Plazo por motivo por confirmar",
+            "notes": {
+              "motives_subset": "Solo se incluyen algunos códigos de motivo.",
+              "deadlines_unverified": "No se indican los plazos de declaración."
+            }
+          },
+          "protection": {
+            "rules": {
+              "pregnancy": "Hasta cinco meses después del parto",
+              "work_accident": "Doce meses después del fin de la prestación por accidente",
+              "paternity": "Desde el inicio de la licencia hasta un mes después de su fin"
+            },
+            "issues": {
+              "accident_without_benefit": "La prestación por accidente duró 15 días o menos: hay que revisar si se aplica la protección."
+            }
+          }
+        }
+      }
+    }
+  }
+}

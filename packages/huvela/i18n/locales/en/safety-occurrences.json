@@ -1,0 +1,25 @@
+{
+  "huvela": { "safety": { "occurrence_referral": { "title": "An update about your report", "body": "Open the report page to see what you can do next." } }, "safetyOccurrences": {
+    "choice": "What happened?", "site": "Work site", "account": "Describe what happened in your own words",
+    "unattributed": "Your name is not stored with this report", "ethics": "For harassment, contact the ethics channel.",
+    "send": "Send report", "receipt": "Report received. Keep your reference: {id}", "mine": "My reports",
+    "consent": "Send my account and identity to the ethics channel", "handedOver": "Your account was sent to the ethics channel.",
+    "classification": "Classification", "severity": "Potential severity", "classify": "Save classification",
+    "onBehalf": "Report on behalf of a direct report", "worker": "Team member", "onBehalfDefault": "Uses the worker named in the report unless you select someone else.",
+    "injuredWorker": "Injured worker", "addInjuredWorker": "Add injured worker", "consequence": "Actual consequence",
+    "consequences": { "none": "None", "first_aid": "First aid", "medical_treatment": "Medical treatment", "restricted_work": "Restricted work", "lost_time": "Time away from work", "permanent": "Permanent injury", "fatal": "Fatal" },
+    "codes": { "accidentType": "Accident type code", "generatingSituation": "Generating situation code", "causingAgent": "Causing agent code", "placeType": "Place type code", "bodyPart": "Body part code", "side": "Side code", "nature": "Nature of injury code" },
+    "investigation": "Investigation", "investigate": { "open": "Open investigation", "conclude": "Conclude investigation", "waive": "Waive investigation" },
+    "investigationNeeds": { "required": "Investigation required", "recommended": "Investigation recommended", "optional": "Investigation optional" },
+    "investigator": "Investigator", "addInvestigator": "Add investigator", "method": "Method (optional)", "waiverReason": "Reason for waiver", "factDate": "Date of fact", "fact": "Observed fact", "addFact": "Add fact",
+    "causeLevel": "Cause level", "levels": { "immediate": "Immediate", "underlying": "Underlying", "organisational": "Organizational" },
+    "barrier": "Failed barrier (control level)", "factor": "Cause factor", "causeText": "Describe the cause", "addCause": "Add cause", "noBlame": "Describe failed barriers and conditions. Do not name people as causes.",
+    "factors": { "equipment_design": "Equipment design", "maintenance": "Maintenance", "work_organization": "Work organization", "environment": "Environment", "procedure": "Procedure", "training": "Training", "communication": "Communication" },
+    "conclusion": "Conclusion", "measures": "Prevention measures", "remove": "Remove", "save": "Save", "close": "Close occurrence", "duplicateOf": "Original occurrence reference", "markDuplicate": "Mark as duplicate",
+    "dismissReason": "Reason for dismissal", "dismiss": "Dismiss report", "refer": "Seal and refer to the ethics channel",
+    "severities": { "low": "Low", "medium": "Medium", "high": "High" },
+    "choices": { "hurt": "Someone was hurt", "near_miss": "It almost happened", "hazard": "I see a hazard", "damage": "Something was damaged", "commuting": "On the way to or from work", "work_refusal": "I stopped the work" },
+    "kinds": { "accident": "Accident", "commuting_accident": "Commuting accident", "near_miss": "Near miss", "unsafe_condition": "Unsafe condition", "property_damage": "Property damage", "work_refusal": "Work refusal", "occupational_disease": "Occupational disease" },
+    "states": { "reported": "Reported", "triaged": "Triaged", "closed": "Closed", "dismissed": "Dismissed", "duplicate": "Duplicate", "referred": "Referred" }
+  } }
+}

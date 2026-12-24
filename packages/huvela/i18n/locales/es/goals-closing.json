@@ -1,0 +1,36 @@
+{
+  "huvela": { "goals": {
+    "privacy": { "goal_results": "Evaluar y cerrar objetivos y conservar pruebas para decisiones humanas" },
+    "errors": {
+      "invalid_assessment": "Revisa el desenlace y completa los campos obligatorios.",
+      "not_assessment_author": "Solo la persona asignada puede completar este paso.",
+      "self_assessment_unavailable": "Este objetivo ya no admite una autoevaluación.",
+      "review_unavailable": "Se requiere una autoevaluación enviada y un resultado sin consolidar.",
+      "response_unavailable": "Puedes responder una vez a la revisión enviada antes de cerrar el ciclo.",
+      "reopen_grant_required": "Para reabrir el objetivo se requiere una concesión de acceso que lo cubra.",
+      "reopen_unavailable": "Solo se puede reabrir un objetivo con resultado consolidado.",
+      "cycle_outside_scope": "Tu concesión de acceso no abarca todo el ciclo.",
+      "invalid_result_period": "El fin del periodo no puede ser anterior al inicio."
+    },
+    "closing": {
+      "title": "Cierre del objetivo",
+      "saved": "Paso de evaluación guardado",
+      "sealed": "Resultado consolidado · versión {version}",
+      "provisional": "Resultado provisional · versión {version}",
+      "contested": "Impugnado",
+      "watched": "Un bloqueo de periodo supervisa este resultado. La reapertura registrará un impacto en el periodo.",
+      "worklist": "Antes del cierre",
+      "close_cycle": "Cerrar ciclo",
+      "close_notice": "El cierre consolida los resultados. Los objetivos activos sin evaluación completa se cierran sin desenlace. No se aplicarán los planes ni las revisiones pendientes.",
+      "nothing_pending": "No hay elementos pendientes en tu ámbito.",
+      "pending": { "self": "Autoevaluación pendiente", "review": "Revisión pendiente", "plan": "Decisión del plan pendiente" },
+      "actions": { "self": "Registrar autoevaluación", "review": "Enviar revisión", "respond": "Responder a la revisión", "reopen": "Reabrir objetivo" },
+      "outcomes": { "achieved": "Alcanzado", "partially_achieved": "Alcanzado parcialmente", "missed": "No alcanzado", "none": "Sin desenlace" },
+      "fields": { "outcome": "Desenlace", "worked": "Qué funcionó", "didNotWork": "Qué no funcionó", "learned": "Qué aprendimos", "factor": "Factor", "comment": "Comentario", "reason": "Motivo" },
+      "factors": { "within_control": "Bajo el control del equipo", "external": "Externo", "mixed": "Mixto" },
+      "add_factor": "Añadir factor",
+      "remove_factor": "Eliminar factor",
+      "help": { "self": "Comprueba las últimas lecturas y la cobertura antes de confirmar el desenlace.", "review": "Explica el desenlace. La persona responsable del objetivo recibe la revisión al enviarla.", "respond": "Tu respuesta se guarda con el resultado sin cambiar el desenlace.", "reopen": "Indica el motivo. Se conserva el resultado anterior y se vuelve a evaluar el objetivo." }
+    }
+  } }
+}

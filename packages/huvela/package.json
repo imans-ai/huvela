@@ -1,0 +1,53 @@
+{
+  "name": "@imans/huvela",
+  "version": "0.1.0",
+  "description": "Huvela — open-source HR and payroll administration by Imans. A Nuxt layer written against @imans/app-kit; runs standalone or inside Imans.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./nuxt.config.ts",
+  "files": [
+    "nuxt.config.ts",
+    "drizzle.config.ts",
+    "huvela.app.ts",
+    "manifest",
+    "icons",
+    "app",
+    "i18n",
+    "server",
+    "drizzle",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "echo 'typechecked via apps/standalone'",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@dagrejs/dagre": "^3.1.3",
+    "@iconify-json/lucide": "catalog:",
+    "@imans/app-kit": "0.0.1",
+    "@internationalized/date": "catalog:",
+    "@nuxt/ui": "catalog:",
+    "@nuxtjs/i18n": "catalog:",
+    "@tanstack/charts": "^1.5.0",
+    "@vue-flow/core": "^1.48.2",
+    "@vueuse/core": "^13.9.0",
+    "@vueuse/nuxt": "^13.9.0",
+    "drizzle-orm": "catalog:",
+    "h3": "^1.15.4",
+    "vue-draggable-plus": "^0.6.1",
+    "zod": "catalog:"
+  },
+  "peerDependencies": {
+    "nuxt": "catalog:",
+    "vue": "catalog:"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "catalog:",
+    "drizzle-kit": "catalog:",
+    "pg": "catalog:",
+    "vitest": "catalog:",
+    "vue": "catalog:"
+  }
+}

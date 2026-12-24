@@ -1,0 +1,377 @@
+{
+  "huvela": {
+    "people": {
+      "identity_personal_data": {
+        "ports": {
+          "personal_data": "Dados pessoais: políticas de alteração e grupos legais"
+        },
+        "purposes": {
+          "contact_address": "Contatar a pessoa e saber onde ela mora e pode trabalhar: e-mail e telefones pessoais, endereços e autorizações de residência ou trabalho, que o vínculo de emprego e suas obrigações exigem.",
+          "profile": "Mostrar aos colegas o perfil que a pessoa escolheu publicar no Diretório: nome preferido, pronomes, apresentação, idiomas e links.",
+          "emergency_contacts": "Chamar alguém indicado pela pessoa quando algo acontecer com ela no trabalho.",
+          "change_requests": "Guardar cada alteração de dados pessoais e cada pedido de alteração, com quem decidiu e por quê."
+        },
+        "tab": "Contato e perfil",
+        "worklists": {
+          "immigration_expiring": "Autorizações vencendo"
+        },
+        "request_type": "Alteração de dados pessoais",
+        "stages": {
+          "personal_identity": "RH (dados pessoais)",
+          "directory": "RH (perfil)"
+        },
+        "notifications": {
+          "changed": {
+            "label": "Seus dados pessoais mudaram",
+            "description": "Quando alguém altera seus dados pessoais, para você conferir.",
+            "title": "Seus dados pessoais foram alterados",
+            "body": "Abra sua ficha para ver o que mudou e quem alterou."
+          },
+          "decided": {
+            "label": "Seu pedido de alteração foi decidido",
+            "description": "Quando uma alteração que você pediu nos seus dados pessoais é decidida.",
+            "title": "Seu pedido de alteração tem uma resposta",
+            "body": "Abra sua ficha para ver a decisão."
+          }
+        },
+        "settings": {
+          "policies": "Políticas de alteração dos dados pessoais",
+          "title": "Alteração de dados pessoais",
+          "description": "Para cada grupo de dados pessoais, se a própria pessoa altera, se pede ao RH ou se só o RH altera. Opções que um Pacote de País não permite não aparecem.",
+          "default_label": "{policy} (padrão)",
+          "evidence_required": "exige documento comprobatório",
+          "policy_of": "{group}: como é alterado"
+        },
+        "policies": {
+          "direct": "A pessoa altera",
+          "request": "A pessoa pede ao RH",
+          "hr_only": "Só o RH altera"
+        },
+        "policy_help": {
+          "direct": "Você mesmo altera",
+          "request": "Você pede, o RH confere",
+          "hr_only": "Só o RH altera"
+        },
+        "classes": {
+          "directory": "Dados de perfil",
+          "personal_identity": "Dados pessoais"
+        },
+        "sections": {
+          "identity": "Quem você é",
+          "contact": "Contato e endereço",
+          "emergency": "Contatos de emergência",
+          "immigration": "Autorização de residência e trabalho",
+          "profile": "Perfil"
+        },
+        "groups": {
+          "profile": {
+            "title": "Sobre mim"
+          },
+          "preferred_name": {
+            "title": "Nome preferido"
+          },
+          "pronouns": {
+            "title": "Pronomes"
+          },
+          "personal_phone": {
+            "title": "Telefone pessoal"
+          },
+          "emergency_contacts": {
+            "title": "Contatos de emergência"
+          },
+          "address": {
+            "title": "Endereço"
+          },
+          "names": {
+            "title": "Nomes"
+          },
+          "marital_status": {
+            "title": "Estado civil"
+          },
+          "education": {
+            "title": "Escolaridade"
+          },
+          "nationality": {
+            "title": "Nacionalidade"
+          },
+          "personal_email": {
+            "title": "E-mail pessoal"
+          },
+          "immigration": {
+            "title": "Autorização de residência ou trabalho"
+          },
+          "sex": {
+            "title": "Sexo conforme documentos"
+          },
+          "birth": {
+            "title": "Nascimento"
+          }
+        },
+        "fields": {
+          "personal_phone": "Telefone pessoal",
+          "other_phone": "Outro telefone",
+          "personal_email": "E-mail pessoal",
+          "address_type": "Tipo de endereço",
+          "line1": "Logradouro e número",
+          "line2": "Complemento",
+          "district": "Bairro",
+          "city": "Cidade",
+          "region": "Estado ou região",
+          "postal_code": "CEP ou código postal",
+          "country": "País",
+          "immigration_status": "Situação",
+          "permit_country": "País da autorização",
+          "permit_number": "Número da autorização",
+          "valid_from": "Válida desde",
+          "valid_to": "Válida até",
+          "social_name": "Nome social",
+          "social_name_help": "O nome que você usa, mostrado em todo lugar no lugar do nome dos documentos civis.",
+          "legal_name": "Nome nos documentos civis",
+          "legal_name_help": "Como no seu documento de identidade. Usado só onde a lei exige.",
+          "sex_help": "Como nos seus documentos civis. Identidade de gênero não é registrada aqui.",
+          "birth_date": "Data de nascimento",
+          "birth_place": "Local de nascimento",
+          "preferred_name": "Nome preferido",
+          "preferred_name_help": "Como os colegas chamam você no dia a dia.",
+          "pronouns": "Pronomes",
+          "pronouns_help": "Mostrados só se você publicar em Minha privacidade.",
+          "about": "Apresentação",
+          "languages": "Idiomas",
+          "language_code": "Idioma (ex.: pt, en)",
+          "language_level": "Nível",
+          "links": "Links",
+          "link_label": "Nome do link",
+          "link_url": "Endereço do link",
+          "contact_number": "Contato {number}",
+          "contact_name": "Nome",
+          "contact_relation": "Relação com você",
+          "contact_phone": "Telefone"
+        },
+        "relations": {
+          "spouse": "Cônjuge",
+          "partner": "Companheiro ou companheira",
+          "parent": "Pai ou mãe",
+          "child": "Filho ou filha",
+          "sibling": "Irmão ou irmã",
+          "relative": "Outro parente",
+          "friend": "Amigo ou amiga",
+          "other": "Outro"
+        },
+        "immigration_statuses": {
+          "permanent_residence": "Residência permanente",
+          "temporary_residence": "Residência temporária",
+          "work_visa": "Visto de trabalho",
+          "refugee": "Refúgio",
+          "other": "Outra"
+        },
+        "language_levels": {
+          "basic": "Básico",
+          "intermediate": "Intermediário",
+          "advanced": "Avançado",
+          "native": "Nativo"
+        },
+        "address_types": {
+          "residential": "Endereço residencial",
+          "correspondence": "Endereço para correspondência"
+        },
+        "relationship_kinds": {
+          "employee": "Empregado",
+          "intern": "Estagiário",
+          "officer": "Diretor estatutário",
+          "contractor": "Prestador de serviços",
+          "external_worker": "Terceirizado"
+        },
+        "kinds": {
+          "change": "Alteração",
+          "change_help": "O fato mudou a partir de uma data (você se mudou, se casou).",
+          "correction": "Correção",
+          "correction_help": "O que foi registrado estava errado desde o início."
+        },
+        "form": {
+          "intro_direct": "Sua alteração vale assim que você salvar. Você recebe um aviso de toda alteração nos seus dados.",
+          "intro_request": "O RH confere esta alteração antes que ela valha. Junte a foto de um documento que a comprove e, se ajudar, uma mensagem.",
+          "intro_staff": "Sua edição vale na hora e a pessoa é avisada. Diga por que você a fez.",
+          "submit_request": "Enviar ao RH",
+          "save": "Salvar",
+          "returned_with": "O RH devolveu este pedido:",
+          "values": "Novos valores",
+          "optional": "Opcional",
+          "remove": "Remover",
+          "add_language": "Adicionar idioma",
+          "add_link": "Adicionar link",
+          "add_contact": "Adicionar contato",
+          "when": "Quando",
+          "kind": "O que aconteceu",
+          "from_change": "A partir de",
+          "from_correction": "Errado desde",
+          "support": "Informações de apoio",
+          "evidence": "Foto ou digitalização de um documento",
+          "evidence_required": "Obrigatório: foto ou digitalização de um documento que comprove a alteração.",
+          "evidence_help": "A foto de um documento que comprove a alteração ajuda o RH a decidir.",
+          "evidence_drop": "Tire uma foto ou escolha um arquivo",
+          "evidence_drop_help": "Imagens ou PDF, até 5 MB cada",
+          "reason": "Motivo",
+          "note": "Mensagem ao RH"
+        },
+        "address_next": "A partir de {date}: {city}",
+        "permit_until": "Válida de {from} a {to}",
+        "permit_since": "Válida desde {from}",
+        "not_recorded": "Não registrado",
+        "hidden": "Você não tem acesso a estes dados.",
+        "actions": {
+          "edit": "Editar",
+          "change": "Alterar",
+          "request": "Pedir alteração",
+          "resubmit": "Alterar e enviar de novo",
+          "withdraw": "Retirar o pedido"
+        },
+        "states": {
+          "draft": "Rascunho",
+          "submitted": "Aguardando o RH",
+          "returned": "Devolvido a você",
+          "applied": "Aplicado",
+          "rejected": "Recusado",
+          "withdrawn": "Retirado"
+        },
+        "pending": {
+          "sent": "Enviado em {date}",
+          "waiting": "O RH vai conferir. Você recebe um aviso com a resposta.",
+          "returned_comment": "O RH disse:"
+        },
+        "missing_pack_fields": "Nenhum campo faltando | Falta um campo que o Pacote de País exige | Faltam {count} campos que o Pacote de País exige",
+        "history": {
+          "title": "Alterações e pedidos",
+          "description": "Toda alteração nos dados desta pessoa e todo pedido, com o resultado.",
+          "description_mine": "Toda alteração nos seus dados, feita por quem for, e todo pedido que você enviou.",
+          "empty": "Nenhuma alteração ainda.",
+          "by_you": "Por você",
+          "by_person": "Pela pessoa",
+          "by_hr": "Pelo RH",
+          "decider_said": "Decisão:"
+        },
+        "queue": {
+          "effective": "A partir de {date}",
+          "current": "Hoje",
+          "proposed": "Pedido",
+          "note": "Mensagem da pessoa:",
+          "evidence": "Sem comprovantes | Comprovante | Comprovantes ({count} documentos)",
+          "evidence_item": "Documento {number}",
+          "decide": "Sua decisão",
+          "record_as": "Registrar como",
+          "comment": "Comentário",
+          "comment_help": "Obrigatório para devolver ou recusar: a pessoa vai ler.",
+          "approve": "Aprovar e aplicar",
+          "return": "Devolver à pessoa",
+          "reject": "Recusar",
+          "not_yours": "Este pedido aguarda a decisão de outra pessoa. Um pedido nunca é decidido pela própria pessoa, por quem pediu nem pela chefia imediata.",
+          "see_personal_tab": "Veja a aba Pessoal da ficha",
+          "filters": {
+            "open": "Em aberto",
+            "applied": "Aplicados",
+            "rejected": "Recusados",
+            "withdrawn": "Retirados"
+          },
+          "columns": {
+            "person": "Pessoa",
+            "group": "Dado",
+            "state": "Situação",
+            "sent": "Enviado"
+          },
+          "open": "Abrir",
+          "open_named": "Abrir o pedido de {name}",
+          "detail": "Pedido de alteração",
+          "empty": {
+            "title": "Nenhum pedido aguardando",
+            "description": "Quando alguém pedir para alterar endereço, nome ou outro dado pessoal, o pedido aparece aqui para decisão."
+          },
+          "waiting_for_you": "Aguardando sua decisão",
+          "search": "Buscar por nome",
+          "filters_title": "Filtrar pedidos",
+          "clear_filters": "Limpar filtros",
+          "menu": "Ações do pedido de {name}",
+          "open_record": "Abrir a ficha da pessoa"
+        },
+        "mine": {
+          "intro": "Estes são os dados pessoais que a empresa guarda sobre você. Cada item diz se você mesmo altera, se pede ao RH ou se só o RH altera.",
+          "returned": "Nenhum pedido devolvido | O RH devolveu um pedido seu | O RH devolveu {count} pedidos seus",
+          "returned_help": "Leia o comentário do RH no item, altere e envie de novo, ou retire o pedido.",
+          "relationships": "Seu trabalho",
+          "relationships_help": "Seus vínculos de emprego com as empresas do grupo.",
+          "no_relationships": "Nenhum vínculo registrado ainda.",
+          "registration": "Matrícula {number}",
+          "period": "{from} a {to}",
+          "since": "Desde {from}",
+          "documents": "Meus documentos",
+          "documents_help": "Seus contratos, certificados e os documentos que você enviou.",
+          "privacy": "Minha privacidade",
+          "privacy_help": "Escolha o que os colegas veem sobre você no Diretório."
+        },
+        "withdraw": {
+          "title": "Retirar este pedido?",
+          "description": "O RH não vai decidi-lo. Você pode enviar outro depois.",
+          "confirm": "Retirar",
+          "done": "Pedido retirado."
+        },
+        "saved": {
+          "applied": "Salvo. Seus dados estão atualizados.",
+          "requested": "Enviado ao RH. Você recebe um aviso com a resposta."
+        },
+        "privacy": {
+          "saved": "Salvo.",
+          "always_title": "Sempre mostrado aos colegas",
+          "always_description": "O Diretório sempre mostra estes dados, para que os colegas encontrem e contatem você no trabalho.",
+          "always": {
+            "name": "Seu nome (seu nome social, se você tiver)",
+            "photo": "Sua foto, se você adicionou uma (você pode removê-la)",
+            "job": "Seu cargo e sua área",
+            "manager": "Sua chefia",
+            "work_contact": "Seu e-mail, telefone e cidade de trabalho"
+          },
+          "optional_title": "Mostrado só se você escolher",
+          "optional_description": "Cada chave publica um item no Diretório. Você pode desligar quando quiser.",
+          "fields": {
+            "pronouns": "Pronomes",
+            "birthday": "Aniversário (só dia e mês)",
+            "personalPhone": "Telefone pessoal",
+            "about": "Sobre mim",
+            "languages": "Idiomas",
+            "links": "Links",
+            "photo": "Foto de perfil"
+          },
+          "photo_on_file": "Você tem uma foto de perfil",
+          "nothing_yet": "Nada registrado ainda",
+          "edit_values": "Para alterar estes valores, vá para",
+          "to_record": "Minha ficha",
+          "never_title": "Nunca mostrado aos colegas",
+          "never_description": "O nome dos documentos civis quando você tem nome social, o ano de nascimento, endereço, documentos, família, contatos de emergência e qualquer dado de saúde ou característica protegida."
+        },
+        "errors": {
+          "unknown_group": "Este grupo de dados pessoais não existe.",
+          "field_not_in_group": "Este campo não pertence a este grupo de dados pessoais.",
+          "invalid_value": "Confira este valor.",
+          "pack_data_not_declared": "O Pacote de País não pede este campo.",
+          "pack_data_invalid": "Este valor não é válido para o Pacote de País.",
+          "valid_to_before_from": "A data final é anterior à inicial.",
+          "civil_identity_unknown": "A identidade civil ainda não foi registrada. O RH registra antes.",
+          "hr_only": "Só o RH altera estes dados.",
+          "reason_required": "Diga por que você fez esta alteração.",
+          "note_too_long": "A mensagem está longa demais.",
+          "stale_revision": "Estes dados mudaram desde que você abriu o formulário. Feche, confira os valores e tente de novo.",
+          "evidence_required": "Junte a foto ou digitalização de um documento que comprove a alteração.",
+          "no_decider": "Ninguém pode decidir este pedido ainda. Fale com o RH.",
+          "not_linked": "Seu usuário ainda não está ligado a uma ficha de pessoa. Peça ao RH para fazer a ligação.",
+          "no_record": "Ainda não há uma ficha de pessoa para você.",
+          "outside_population": "Você não tem acesso a esta pessoa.",
+          "not_the_requester": "Só quem enviou o pedido pode fazer isto.",
+          "not_submitted": "Este pedido não está aguardando decisão.",
+          "comment_required": "Escreva um comentário: a pessoa vai ler.",
+          "unknown_kind": "Escolha Alteração ou Correção.",
+          "not_a_decider": "Não cabe a você decidir este pedido.",
+          "not_open": "Este pedido já está encerrado.",
+          "not_returned": "Só um pedido devolvido pode ser enviado de novo.",
+          "outside_pack_bounds": "Um Pacote de País das suas empresas não permite esta opção."
+        }
+      }
+    }
+  }
+}

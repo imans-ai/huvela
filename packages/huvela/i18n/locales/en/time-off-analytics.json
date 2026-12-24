@@ -1,0 +1,18 @@
+{
+  "huvela": { "time_off": { "analytics": {
+    "initial": "Initial definition",
+    "category": "Absence category",
+    "dayPart": "Part of day",
+    "startsAt": "Local start time",
+    "endsAt": "Local end time",
+    "status": "Segment status",
+    "phase": "Vacation phase",
+    "currentSegments": "Uses current absence segments by category only. Cancelled and evidence-only records are excluded.",
+    "wholeVacationDays": "Includes only settled, full-day vacation segments.",
+    "statutoryLots": "Includes only statutory vacation lots where the country rules can calculate them.",
+    "vacation_balances": { "label": "Available vacation lots", "formula": "Number of vested vacation lots with days available on the reference date." },
+    "vacation_at_risk": { "label": "Vacation lots at risk", "formula": "Number of lots with notice due, approaching expiration or overdue on the reference date." },
+    "vacation_days_taken": { "label": "Vacation days taken", "formula": "Full calendar days of settled vacation before today, within the selected period." },
+    "vacation_days_scheduled": { "label": "Vacation days scheduled", "formula": "Full calendar days of settled vacation from today, within the selected period." }
+  } } }
+}

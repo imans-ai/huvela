@@ -1,0 +1,114 @@
+{
+  "huvela": {
+    "benefits": {
+      "settings": {
+        "unrestrictedEligibility": "Permitir todos os vínculos da Pessoa Jurídica do plano",
+        "incompleteCriterion": "Selecione um valor para cada critério ou remova-o antes de publicar.",
+        "plans": "Planos de benefícios", "create": "Criar plano", "publish": "Publicar versão", "revise": "Publicar versão sucessora", "confirmReplacement": "Encerrar a versão selecionada e aplicar as novas condições a partir de {date}?", "confirmPublication": "Aplicar estas condições a partir de {date}?",
+        "kind": "Tipo de benefício", "delivery": "Entrega", "regulatoryProfile": "Código do perfil regulatório", "entity": "Pessoa Jurídica", "from": "Vigente a partir de", "until": "Data final (exclusiva)", "invalidUntil": "A data final deve ser posterior à inicial.", "source": "Origem do direito", "mode": "Modo de adesão", "counting": "Regra de contagem", "currency": "Código da moeda", "contract": "Referência do contrato", "waitingDays": "Carência (dias)",
+        "transport": "Transporte", "meal": "Refeição", "food": "Alimentação", "health": "Saúde", "dental": "Odontológico", "life_insurance": "Seguro de vida", "private_pension": "Previdência privada", "childcare": "Auxílio-creche", "wellbeing": "Bem-estar", "education": "Educação", "other": "Outro", "card": "Cartão", "reimbursement": "Reembolso", "in_kind": "Em espécie",
+        "law": "Lei", "collective_clause": "Cláusula coletiva", "policy": "Política", "self_service": "Autoatendimento", "hr_only": "Somente RH", "automatic": "Automática", "offer_required": "Oferta obrigatória", "planned_working_days": "Dias úteis previstos", "planned_presential_days": "Dias presenciais previstos", "calendar_days": "Dias corridos", "fixed_monthly": "Fixo mensal", "manual": "Manual",
+        "code": "Código", "employer": "Custo da empresa", "employeeCost": "Contribuição do trabalhador", "parameter": "Parâmetro de Regra", "meal_daily_value": "Valor diário de refeição", "food_monthly_value": "Valor mensal de alimentação", "childcare_cap": "Limite de auxílio-creche", "remove": "Remover", "addOption": "Adicionar opção", "addGroup": "Adicionar grupo de Pessoas Jurídicas", "removeGroup": "Remover grupo", "eligibilityHelp": "Todos os critérios de pelo menos um grupo devem ser atendidos. Sem grupos, não há restrição de público.",
+        "predicate_legal_entity": "Pessoa Jurídica", "predicate_establishment": "Estabelecimento", "predicate_work_location": "Local de Trabalho", "predicate_unit": "Unidade Organizacional", "predicate_job": "Cargo", "predicate_relationship_kind": "Tipo de vínculo", "predicate_worker_category": "Categoria do Trabalhador", "predicate_work_arrangement": "Modalidade de trabalho", "predicate_tenure": "Tempo de serviço", "predicate_manages_people": "Gerencia pessoas",
+        "empty": "Nenhum plano de benefícios", "emptyDescription": "Os planos configurados e suas versões aparecem aqui.",
+        "rename": "Renomear plano", "name": "Nome do plano", "noVersions": "Nenhuma versão publicada.",
+        "effective": "Vigente a partir de {date}", "ends": "Termina antes de {date}", "options": "Opções",
+        "eligibility": "Elegibilidade", "waiting": "Carência: {count} dias", "groups": "Grupos de regras: {count}",
+        "provider": "Fornecedor", "unknownProvider": "Cadastro do fornecedor indisponível", "noProvider": "Nenhum fornecedor associado"
+      },
+      "invoice_sheet": { "title": "Fatura do fornecedor (somente agregados)", "provider_id": "Referência do fornecedor", "legal_entity_id": "Referência da entidade legal", "reference": "Referência da fatura", "period_from": "Primeiro dia do mês faturado", "row_number": "Número da linha", "beneficiary_reference": "Referência da adesão", "option": "Código da opção", "amount": "Valor cobrado", "currency": "Moeda", "designation_reference": "Referência da designação do dependente", "copayment": "Total da coparticipação" },
+      "designations": { "health": "Cobertura do plano de saúde", "childcare": "Auxílio-creche" },
+      "parameters": { "meal_daily_value": "Valor diário da refeição", "food_monthly_value": "Valor mensal da alimentação", "childcare_cap": "Limite mensal do auxílio-creche", "childcare_max_age": "Idade máxima em meses para o auxílio-creche" },
+      "invoice": { "upload": "Enviar fatura do fornecedor", "reconcile": "Conciliar fatura", "empty": "Nenhuma divergência de fatura para exibir", "aggregate_only": "Envie um CSV mensal de cobranças agregadas. Não inclua diagnósticos, procedimentos nem registros de atendimentos individuais.", "providerId": "Referência do fornecedor", "legalEntityId": "Referência da entidade legal", "reference": "Referência da fatura", "from": "Primeiro dia do mês da fatura", "file": "CSV da fatura", "variance": { "billed_not_enrolled": "Cobrança sem adesão", "enrolled_not_billed": "Adesão sem cobrança", "ended_still_billed": "Cobrança após encerramento", "amount_mismatch": "Valor divergente", "option_mismatch": "Opção divergente", "dependant_mismatch": "Cobrança de dependentes divergente" } },
+      "payroll": {
+        "source": "Benefícios",
+        "credit_order": "Pedido de crédito de benefício aprovado",
+        "employee_contribution": "Contribuição de benefício autorizada"
+      },
+      "permissions": {
+        "view": "Ver planos de benefícios, adesões e fornecedores",
+        "manage": "Gerir adesões, declarações de vale-transporte e arquivos de fornecedores",
+        "configure": "Configurar planos de benefícios, regras de elegibilidade e fornecedores",
+        "self": "Gerir meus benefícios"
+      },
+      "privacy": {
+        "eligibility_exceptions": "Decidir exceções de elegibilidade a planos de benefícios com vigência definida",
+        "enrolments": "Administrar a participação em planos de benefícios",
+        "transport_declarations": "Manter declarações e renúncias de vale-transporte assinadas",
+        "provider_instructions": "Conciliar instruções de adesão com o fornecedor de benefícios",
+        "continuation_offers": "Revisar e registrar ofertas de continuidade do plano de saúde após o término do vínculo"
+      },
+      "approval": "Decidir adesão a plano de benefícios",
+      "regulation": "Regulamentação de planos de benefícios",
+      "analyst_profile": "Analista de benefícios",
+      "continuation": { "title": "Continuidade do plano de saúde", "reply_by": "Responda até {date}.", "accept": "Continuar no plano", "decline": "Recusar continuidade", "empty": "Nenhuma oferta de continuidade aguardando revisão", "endedOn": "Fim do vínculo: {date}", "review": "Revisar continuidade", "outcome": "Decisão", "offered": "Oferecer continuidade", "not_applicable": "Não se aplica", "modality": "Modalidade de desligamento", "dismissed_without_cause": "Dispensa sem justa causa", "retirement": "Aposentadoria", "other": "Outra", "unknown": "Não confirmado", "contribution": "Tipo de contribuição", "premium": "Mensalidade", "employer_paid": "Custeio pelo empregador", "copayment_only": "Somente coparticipação", "months": "Meses de contribuição revisados", "history": "Meses verificados pela folha: {verifiedMonths}. Meses com apenas instrução de desconto: {unverifiedMonths}. Confira o histórico da operadora e o anterior ao Huvela.", "templateId": "Referência do modelo publicado", "generate": "Gerar carta", "letterId": "Referência da carta emitida", "deliveredOn": "Data de entrega", "deliveryReference": "Referência do comprovante de entrega", "reason": "Motivo" },
+      "lapse": { "finding": "Um valor de benefício de cláusula coletiva vencida precisa de revisão", "empty": "Nenhuma cláusula de benefício vencida para revisar" },
+      "operations": {
+        "add_external": "Adicionar comprovante de mensalidade paga fora da folha do Huvela",
+        "external_month": "Mês da mensalidade (selecione o primeiro dia)",
+        "external_document": "ID do comprovante de pagamento emitido",
+        "external_count": "Meses verificados com comprovantes externos: {count}",
+        "enrol": "Solicitar adesão", "change": "Alterar adesão", "decide": "Decidir solicitação", "childcare": "Aprovar recibo de auxílio-creche", "exception": "Registrar exceção de elegibilidade",
+        "prepare": "Preparar arquivo da operadora", "approve": "Aprovar arquivo", "export": "Exportar arquivo", "dispatch": "Registrar envio", "respond": "Registrar resposta da operadora", "retry": "Reenviar instrução",
+        "required_field": "Campo obrigatório: {field}.", "invalid_field": "Confira o valor de {field}.",
+        "relationshipId": "ID do vínculo", "planId": "ID do plano de benefício", "option": "Código da opção", "date": "Data de vigência", "enrolmentId": "ID da adesão", "version": "Versão do registro", "kind": "Tipo de alteração",
+        "reason": "Motivo", "designationId": "ID da designação do dependente", "caseVersion": "Versão da aprovação", "outcome": "Resultado", "comment": "Comentário (opcional)", "receiptId": "ID do recibo emitido", "expenseOn": "Data da despesa", "amount": "Valor do recibo",
+        "from": "Data inicial", "until": "Data final (opcional)", "to": "Fim do período de crédito (opcional)", "decision": "Decisão", "evidenceId": "ID do comprovante (opcional)", "providerId": "ID da operadora", "cutoff": "Data de corte", "enrolmentIds": "IDs de adesão separados por vírgulas",
+        "continuationOfferId": "ID da oferta de continuidade aceita (opcional)", "fileId": "ID do arquivo", "reference": "Referência da operadora", "instructionId": "ID da instrução", "confirmedOn": "Data confirmada", "saved": "Concluído. Referência: {id}. Versão: {version}.",
+        "values": { "option_change": "Alterar opção", "dependant_add": "Incluir dependente", "dependant_remove": "Retirar dependente", "suspend": "Suspender", "resume": "Retomar", "end": "Encerrar", "include": "Incluir", "exclude": "Excluir", "approved": "Aprovar", "rejected": "Recusar", "acknowledged": "Confirmado" }
+      },
+      "mine": {
+        "enrol": "Solicitar adesão",
+        "option": "Opção do plano",
+        "empty": "Nenhum benefício para mostrar",
+        "empty_description": "Os planos e as declarações de vale-transporte assinadas no seu vínculo atual aparecerão aqui.",
+        "eligible": "Elegível",
+        "ineligible": "Não elegível",
+        "pending": "Aguardando aprovação",
+        "active": "Ativa",
+        "scheduled": "Agendada",
+        "suspended": "Suspensa",
+        "ended": "Encerrada",
+        "uses": "Declaração de vale-transporte registrada",
+        "waives": "Vale-transporte recusado",
+        "renew_transport": "Renove sua declaração de vale-transporte",
+        "declare_transport": "Declarar ou renovar vale-transporte",
+        "submit_declaration": "Continuar com a declaração",
+        "effective_date": "Data de vigência",
+        "address_required": "Cadastre seu endereço residencial em Meus dados para declarar o uso de vale-transporte.",
+        "onsite_days": "Dias presenciais (segunda-feira = 1)",
+        "operator": "Operadora ou linha de transporte",
+        "fare": "Tarifa por viagem",
+        "trips": "Viagens por dia presencial",
+        "add_line": "Adicionar linha",
+        "remove_line": "Remover linha",
+        "signature_pending": "Confira e assine o documento na sua Caixa de entrada. Depois volte e envie o formulário novamente para aplicá-lo.",
+        "sign_inbox": "Abrir Caixa de entrada"
+      },
+      "nav": {
+        "my_benefits": "Meus benefícios",
+        "my_benefits_description": "Adesões e opções, dependentes cobertos, a contribuição deste mês, ofertas a responder e a declaração de vale-transporte.",
+        "group": "Benefícios",
+        "overview": "Visão geral dos benefícios",
+        "overview_description": "Planos de benefícios e o que pede atenção.",
+        "enrolments": "Adesões",
+        "enrolments_description": "Adesões, solicitações e alterações.",
+        "eligibility": "Elegibilidade",
+        "eligibility_description": "Quem é elegível a cada plano, e as exceções.",
+        "providers": "Fornecedores",
+        "providers_description": "Instruções, arquivos e faturas dos fornecedores de benefícios.",
+        "continuations": "Ofertas de continuidade",
+        "continuations_description": "Ofertas para manter um plano depois do fim do vínculo.",
+        "settings": "Benefícios",
+        "settings_description": "Planos e versões, regras de elegibilidade e fornecedores."
+      },
+      "breadcrumbs": {
+        "plan": "Plano de benefício"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Os benefícios aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

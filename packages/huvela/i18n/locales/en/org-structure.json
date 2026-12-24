@@ -1,0 +1,518 @@
+{
+  "huvela": {
+    "org": {
+      "structure": {
+        "as_of": "As of",
+        "today": "Today",
+        "show_inactive": "Show inactive",
+        "active": "Active",
+        "inactive": "Inactive",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "yes": "Yes",
+        "no": "No",
+        "form": {
+          "create": "Create",
+          "save": "Save"
+        },
+        "fields": {
+          "legal_entity_restriction": "Legal entity",
+          "any_legal_entity": "Any legal entity",
+          "none": "None",
+          "optional": "Optional",
+          "reason": "Reason",
+          "status": "Status"
+        },
+        "unit_types": {
+          "kind": "Unit types",
+          "company": "Company",
+          "division": "Division",
+          "department": "Department",
+          "team": "Team"
+        },
+        "ports": {
+          "attributes": "Job and position attributes"
+        },
+        "privacy": {
+          "history": "History of the organisation structure: who recorded each version of a unit or job"
+        },
+        "pickers": {
+          "unit_placeholder": "Choose a unit",
+          "search_units": "Search units"
+        },
+        "versions": {
+          "title": "History",
+          "description": "Every version, newest first. A future version is already recorded and takes effect on its date.",
+          "kind": "What is this?",
+          "change": "A change",
+          "change_help": "Something changes from the date below; earlier dates keep what they had.",
+          "correction": "A correction",
+          "correction_help": "What was recorded was wrong; the date below starts the period being corrected.",
+          "valid_from": "Takes effect on",
+          "valid_from_help": "A future date schedules the change.",
+          "from": "From {date}",
+          "between": "{from} to {to}",
+          "in_force": "In force",
+          "scheduled": "Scheduled",
+          "reason": "Reason: {reason}"
+        },
+        "units": {
+          "new": "New unit",
+          "search": "Search units",
+          "tree_label": "Unit tree",
+          "detail_label": "Selected unit",
+          "path_label": "Where this unit sits",
+          "expand": "Open {name}",
+          "collapse": "Close {name}",
+          "child_count": "no sub-units | one sub-unit | {count} sub-units",
+          "changes_on": "Changes on {date}",
+          "reading_on": "Showing the structure as of {date}.",
+          "none_on_date": "No unit exists on this date.",
+          "not_open": "Not open on {date}",
+          "children": "Sub-units",
+          "add_child": "Add sub-unit",
+          "edit": "New version",
+          "close": "Close",
+          "pick": {
+            "title": "Choose a unit",
+            "description": "Its details, sub-units and history show here."
+          },
+          "not_found": {
+            "title": "Unit not found",
+            "description": "It may belong to another organisation."
+          },
+          "empty": {
+            "title": "No units yet",
+            "description": "The organisation structure will show here once someone who manages it adds the first unit.",
+            "description_manage": "Start with the top unit, usually the company or the group, then add its divisions, departments and teams under it.",
+            "action": "Create the first unit"
+          },
+          "upcoming": {
+            "title": "Coming up",
+            "description": "Already recorded for after {date}.",
+            "opens": "Opens on {date}",
+            "changes": "Changes on {date}",
+            "closes": "Closes on {date}"
+          },
+          "fields": {
+            "name": "Name",
+            "type": "Type",
+            "type_help": "Only a label; the list is in Settings, Catalogs.",
+            "parent": "Sits under",
+            "parent_help": "The tree as of the date above. A unit cannot sit under itself or its own sub-units.",
+            "no_parent": "None (the top unit)",
+            "default_cost_centre": "Default cost centre",
+            "default_cost_centre_help": "Copied to a person's cost allocation when a movement into this unit does not give one.",
+            "opened_on": "Opens on",
+            "opened_on_help": "The first day the unit exists.",
+            "closed_on": "Closed on"
+          },
+          "form": {
+            "create_title": "New unit",
+            "create_intro": "A unit of the management structure. It may span legal entities unless you restrict it to one.",
+            "edit_title": "New version of {name}",
+            "edit_intro": "Record what changes and from when. The history keeps every earlier version."
+          },
+          "history": {
+            "created": "Created",
+            "no_change": "No change to the values",
+            "renamed": "Renamed from {from} to {to}",
+            "moved": "Moved under {parent}",
+            "made_root": "Became the top unit",
+            "retyped": "Type changed to {type}",
+            "cost_centre": "Default cost centre set to {code}",
+            "cost_centre_removed": "Default cost centre removed",
+            "restricted": "Restricted to {name}",
+            "unrestricted": "No longer restricted to a legal entity"
+          },
+          "chart_label": "Unit chart",
+          "move": "Move to…",
+          "tick": "no units change | one unit changes | {count} units change",
+          "people_hidden": "Heads and headcounts are not shown: reading them needs access to the directory.",
+          "refused": {
+            "itself": "A unit cannot be moved onto itself.",
+            "inside": "A unit cannot be moved under one of its own sub-units.",
+            "same_parent": "{name} is already under {parent}."
+          },
+          "card": {
+            "head": "Head",
+            "acting": "Acting",
+            "away": "Head away",
+            "vacant": "Head position vacant",
+            "unknown": "Head: not shown",
+            "unknown_reason": "Who heads this unit is not shown to you.",
+            "restricted": "Restricted profile",
+            "people": "no people | one person | {count} people",
+            "open_positions": "no open positions | one open position | {count} open positions",
+            "menu": "Actions for {name}",
+            "open": "Show details",
+            "move": "Move to…"
+          },
+          "form_move": {
+            "title": "Move {name}",
+            "intro": "Choose the new parent and the date the move takes effect. Nothing is saved until you confirm, and the history keeps the earlier place.",
+            "submit": "Move"
+          }
+        },
+        "jobs": {
+          "new": "New job",
+          "search": "Search jobs",
+          "list_label": "Jobs",
+          "detail_label": "Selected job",
+          "edit": "New version",
+          "deactivate": "Stop offering",
+          "function_badge": "Function",
+          "hidden_badge": "Hidden",
+          "visibility": {
+            "label": "Visibility to employees",
+            "all": "All jobs",
+            "visible": "Visible to employees",
+            "hidden": "Hidden from employees",
+            "empty_title": "No jobs match",
+            "empty_description": "No job has this visibility on the date shown."
+          },
+          "changes_on": "Changes on {date}",
+          "not_yet": "Offered from {date}.",
+          "not_found": {
+            "title": "Job not found",
+            "description": "It may belong to another organisation."
+          },
+          "empty": {
+            "title": "No jobs yet",
+            "description": "The job catalogue will show here once someone who manages the structure adds a job.",
+            "description_manage": "Add the kinds of work your organisation employs people to do. A job can also be used as a function, such as a shift leader. New jobs are visible to employees by default; you can hide one in its form.",
+            "action": "Create the first job"
+          },
+          "fields": {
+            "code": "Code",
+            "code_help": "Unique in the organisation, such as ANA-01.",
+            "title": "Title",
+            "description": "Description",
+            "usable_as_function": "Usable as a function",
+            "usable_as_function_help": "A function is the role actually exercised, recorded beside the job (for example a shift leader or a position of trust).",
+            "internally_visible": "Visible to employees",
+            "internally_visible_help": "Employees see visible jobs in the career catalogue and their possibilities. New jobs are visible by default; hide a sensitive job, such as a director's.",
+            "offered_from": "Offered from",
+            "offered_from_help": "The first day the job can be used.",
+            "deactivated_on": "No longer offered from",
+            "pack_attributes": "Country attributes ({entities})"
+          },
+          "form": {
+            "create_title": "New job",
+            "create_intro": "A kind of work in the catalogue. Official codes, such as the CBO in Brazil, come from the country pack.",
+            "edit_title": "New version of {name}",
+            "edit_intro": "The code and legal entity change at once; the other values change from the date you choose."
+          },
+          "history": {
+            "created": "Created",
+            "no_change": "No change to the values",
+            "retitled": "Retitled from {from} to {to}",
+            "described": "Description changed",
+            "function_on": "Now usable as a function",
+            "function_off": "No longer usable as a function",
+            "shown": "Now visible to employees",
+            "hidden": "Now hidden from employees",
+            "attributes": "Country attributes changed",
+            "architecture": "Family or level changed",
+            "job_description": "Job description changed"
+          }
+        },
+        "cost_centres": {
+          "new": "New cost centre",
+          "search": "Search cost centres",
+          "period_from": "Since {from}",
+          "period_until": "{from} to {until}",
+          "empty": {
+            "title": "No cost centres yet",
+            "description": "Cost centres will show here once someone who manages the structure adds one.",
+            "description_manage": "Add the accounting buckets people costs are charged to. A unit can name one as its default.",
+            "action": "Create the first cost centre"
+          },
+          "fields": {
+            "code": "Code",
+            "code_help": "Unique in the organisation, such as CC-100.",
+            "name": "Name",
+            "parent": "Parent",
+            "period": "Active",
+            "active_from": "Active from",
+            "active_until": "No longer active from",
+            "active_until_help": "Leave empty while it is in use."
+          },
+          "form": {
+            "create_title": "New cost centre",
+            "edit_title": "Edit {name}",
+            "intro": "An accounting bucket that people costs are charged to. Restrict it to a legal entity when only that entity may use it."
+          }
+        },
+        "allocation": {
+          "centre": "Cost centre {position}",
+          "share": "Share",
+          "add": "Add cost centre",
+          "remove": "Remove cost centre {position}",
+          "complete": "The shares add up to 100%.",
+          "under": "{remaining} still to allocate.",
+          "over": "{excess} over 100%.",
+          "duplicate": "A cost centre appears twice.",
+          "empty": "No cost centre yet.",
+          "invalid": "Choose a cost centre and write each share as a decimal, such as 0.6."
+        },
+        "actions": {
+          "close_unit": {
+            "title": "Close {name}",
+            "intro": "The unit stays in the history; from this date it is no longer in the tree.",
+            "on": "Closed from",
+            "on_help": "The first day the unit no longer exists.",
+            "confirm": "Close unit"
+          },
+          "deactivate_job": {
+            "title": "Stop offering {name}",
+            "intro": "The job stays in the history; from this date it can no longer be chosen.",
+            "on": "Not offered from",
+            "on_help": "The first day the job can no longer be used.",
+            "confirm": "Stop offering"
+          }
+        },
+        "errors": {
+          "required": "This is required.",
+          "code_format": "Use letters, digits, dots, hyphens or underscores (at most 32).",
+          "nothing_changed": "Nothing was changed.",
+          "reason_required": "A correction needs a reason.",
+          "operations_already_effective": "These unit changes are already in effect and can no longer be cancelled.",
+          "reporting_mode": "Choose how managers are found.",
+          "legal_entity_unknown": "This legal entity does not exist.",
+          "unit_type_unknown": "Choose one of the unit types.",
+          "cost_centre_unknown": "This cost centre does not exist.",
+          "cost_centre_inactive": "This cost centre is not active on that date.",
+          "cost_centre_of_another_legal_entity": "This cost centre belongs to another legal entity.",
+          "second_root": "There is already a top unit. Choose where this unit sits.",
+          "parent_not_open": "That unit does not exist on every date this one would sit under it (from {on}).",
+          "unit_cycle": "A unit cannot sit under itself or one of its sub-units (on {on}).",
+          "legal_entity_of_parent": "The unit above is restricted to a legal entity; this one must be restricted to the same one.",
+          "legal_entity_of_children": "A sub-unit is restricted to another legal entity.",
+          "outside_unit_life": "Choose a date while the unit is open.",
+          "unit_already_closed": "The unit is already closed.",
+          "close_before_opening": "A unit closes after the day it opened.",
+          "unit_has_children": "Move or close its sub-units first.",
+          "unit_has_later_changes": "A version of this unit starts on or after that date.",
+          "unit_in_use": "{count} record still points at this unit from {on}. | {count} records still point at this unit from {on}.",
+          "job_in_use": "{count} record still points at this job from {on}. | {count} records still point at this job from {on}.",
+          "cost_centre_in_use": "{count} record still uses this cost centre from {on}. | {count} records still use this cost centre from {on}.",
+          "position_in_use": "{count} record still points at this position from {on}. | {count} records still point at this position from {on}.",
+          "unit_not_open": "The unit is not open on {on}.",
+          "unit_unknown": "This unit does not exist.",
+          "unit_of_another_legal_entity": "This unit belongs to another legal entity.",
+          "job_unknown": "This job does not exist.",
+          "job_not_offered": "The job is not offered on {on}.",
+          "job_of_another_legal_entity": "This job belongs to another legal entity.",
+          "job_not_usable_as_function": "This job cannot be used as a function.",
+          "duplicate_job_code": "Another job already has the code {code}.",
+          "duplicate_cost_centre_code": "Another cost centre already has the code {code}.",
+          "job_deactivated": "The job is no longer offered on that date.",
+          "job_already_deactivated": "The job is already no longer offered.",
+          "before_job_start": "Choose a date on or after the job was first offered.",
+          "cost_centre_cycle": "A cost centre cannot sit under itself or one of its own.",
+          "parent_centre_legal_entity": "The parent cost centre is restricted to another legal entity.",
+          "child_centres_legal_entity": "A cost centre under this one is restricted to another legal entity.",
+          "cost_centre_has_active_children": "A cost centre under this one is still active after that date.",
+          "cost_centre_default_of_unit": "A unit still takes this cost centre as its default after that date.",
+          "active_dates": "The end date comes after the start date.",
+          "attribute_unknown": "This country keeps no such job attribute.",
+          "attribute_invalid": "This attribute is not valid.",
+          "attribute_pack_not_used": "No legal entity of this job uses that country pack.",
+          "no_operations": "Give at least one operation.",
+          "unknown_parent_ref": "This operation refers to a unit not created earlier in the list.",
+          "allocation_empty": "Give at least one cost centre.",
+          "allocation_share_format": "Write the share as a decimal with at most four places.",
+          "allocation_share_range": "A share is more than 0 and at most 1.",
+          "allocation_duplicate_centre": "A cost centre appears twice.",
+          "allocation_sum_not_one": "The shares must add up to exactly 100%.",
+          "job_family_unknown": "This job family does not exist.",
+          "job_family_inactive": "This job family is not active on {on}.",
+          "job_level_unknown": "This job level does not exist.",
+          "job_level_inactive": "This job level is not active on {on}.",
+          "job_family_cycle": "A family cannot belong to itself.",
+          "job_family_two_tiers": "Families have two tiers at most: a group cannot belong to another group, and a family with families cannot join one.",
+          "duplicate_job_family_code": "Another family already uses the code {code}.",
+          "job_family_in_use": "{count} job still uses this family on that day. | {count} jobs still use this family on that day.",
+          "job_family_group_in_use": "{count} active family still belongs to this group. | {count} active families still belong to this group.",
+          "duplicate_job_level_code": "Another level already uses the code {code}.",
+          "duplicate_job_level_rank": "Another level of this track already has rank {rank}.",
+          "job_level_rank_locked": "A Job uses this level, so its track and rank cannot change.",
+          "job_level_in_use": "{count} job still uses this level on that day. | {count} jobs still use this level on that day.",
+          "rank_format": "A rank is a whole number from 1 to 99.",
+          "track_unknown": "Choose a career track.",
+          "ladder_empty": "Choose at least one level.",
+          "too_many_lines": "Too many lines.",
+          "requirement_strength": "Choose required or preferred.",
+          "experience_months": "Experience is a number of months from 0 to 600.",
+          "job_level_change_needs_reason": "{count} person holds this job. Changing its level is not a promotion: give a reason. | {count} people hold this job. Changing its level is not a promotion for them: give a reason.",
+          "ladder_duplicate_level": "This level is already in the ladder.",
+          "education_level_unknown": "This education level is not in the list.",
+          "unknown_company_value": "{code} is not one of your company values.",
+          "company_value_retired": "This company value was deactivated on {date} and can no longer be cited.",
+          "company_value_not_started": "This company value only starts on {date}."
+        },
+        "education_levels": {
+          "kind": "Education levels",
+          "primary": "Primary education",
+          "secondary": "Secondary education",
+          "technical": "Technical education",
+          "bachelor": "Bachelor's degree",
+          "postgraduate": "Postgraduate specialisation",
+          "master": "Master's degree",
+          "doctorate": "Doctorate"
+        },
+        "architecture": {
+          "title": "Family, level and description",
+          "family": "Job family",
+          "level": "Job level",
+          "level_help": "The level belongs to the Job. Changing it for a Job with holders is a catalogue edit, never a promotion, and needs a reason.",
+          "group": "Family group",
+          "group_help": "Optional. A family group holds families; two tiers at most.",
+          "no_family": "No family",
+          "no_level": "No level",
+          "no_group": "No group",
+          "no_education": "Not required",
+          "description_section": "Job description",
+          "summary": "Summary",
+          "responsibilities": "Responsibilities",
+          "responsibilities_help": "One per line.",
+          "education": "Education",
+          "strength": "Required or preferred",
+          "experience_months": "Experience (months)",
+          "certifications": "Certifications",
+          "licences": "Licences",
+          "languages": "Languages",
+          "working_conditions": "Working conditions",
+          "requirement_name": "Name",
+          "requirement_level": "Level",
+          "add_line": "Add a line",
+          "remove_line": "Remove the line",
+          "strengths": {
+            "required": "Required",
+            "preferred": "Preferred"
+          },
+          "tracks": {
+            "individual_contributor": "Individual contributor",
+            "management": "Management",
+            "executive": "Executive"
+          },
+          "typical_next": "Typical next jobs (a possible comparison, not a promised route)",
+          "code": "Code",
+          "name": "Name",
+          "description": "Description",
+          "active_from": "Active from",
+          "active_until": "No longer active from",
+          "active_until_help": "Retires it. Refused while a Job still uses it on that day.",
+          "track": "Career track",
+          "rank": "Rank in the track",
+          "rank_help": "1 is the first level of the track; unique in the track.",
+          "comparable_rank": "Comparable rank",
+          "comparable_rank_help": "Only puts tracks side by side on a screen; it never means equal work or equal pay.",
+          "scope_text": "Scope and autonomy",
+          "jobs": "Jobs",
+          "code_line": "Code: {code}",
+          "rank_line": "Rank {rank}",
+          "job_count": "No jobs | 1 job | {count} jobs",
+          "families": {
+            "new": "New family",
+            "create_title": "New job family",
+            "edit_title": "Edit {name}",
+            "intro": "Families group Jobs by kind of work. They are optional.",
+            "empty": {
+              "title": "No job families yet",
+              "description": "Families group Jobs by kind of work, such as Production or Finance. Jobs work without them."
+            }
+          },
+          "levels": {
+            "new": "New level",
+            "create_title": "New job level",
+            "edit_title": "Edit {name}",
+            "intro": "A level says how senior a Job is on its career track. Levels are optional.",
+            "locked": "A Job uses this level: its track and rank can no longer change. Retire it and create another.",
+            "empty": {
+              "title": "No job levels yet",
+              "description": "Levels such as Analyst I and II, Coordinator or Manager make seniority comparable. Jobs work without them."
+            }
+          },
+          "ladder": {
+            "open": "Generate jobs",
+            "title": "Generate jobs for {name}",
+            "intro": "Creates one Job per level you choose, with the title you write for each.",
+            "submit": "Create the jobs",
+            "base_title": "Base title",
+            "code_prefix": "Code prefix",
+            "code_prefix_help": "Each Job gets the code \"prefix-level code\".",
+            "levels": "Levels",
+            "levels_help": "Choose the levels and check each title."
+          },
+          "matrix": {
+            "title": "Job matrix",
+            "intro": "Families by levels, with each career track as a band. Choose a job to see it, or add one where it belongs.",
+            "view_label": "View",
+            "view_matrix": "Matrix",
+            "view_list": "List by level",
+            "keys_move": "move between cells",
+            "keys_open": "opens",
+            "caption": "Jobs by family and level",
+            "family_column": "Family",
+            "display_only": "display only",
+            "rank_value": "≈ {rank}",
+            "rank_note": "The comparable rank only puts tracks side by side on the screen. It never means equal work or equal pay, and nothing is worked out from where a job sits in this grid.",
+            "empty_cell": "{family}, {level}: no job",
+            "add_here": "Add a job here",
+            "add_here_named": "Add a job here: {family}, {level}",
+            "family_picker": "Family",
+            "previous_family": "Previous family",
+            "next_family": "Next family",
+            "unplaced": "No jobs without a family or level | 1 job without a family or level: | {count} jobs without a family or level:",
+            "detail_description": "The job as of today, with its history.",
+            "list_title": "Families and groups",
+            "empty": {
+              "title": "The matrix needs families and levels",
+              "description": "Create a family below and a level on the Job levels page to see jobs side by side."
+            }
+          }
+        },
+        "import": {
+          "sheets": {
+            "job_families": "Job families",
+            "job_levels": "Job levels",
+            "job_architecture": "Family, level and description of jobs"
+          },
+          "columns": {
+            "code": "Code",
+            "name": "Name",
+            "description": "Description",
+            "group_code": "Family group code",
+            "active_from": "Active from",
+            "active_until": "No longer active from",
+            "track": "Career track",
+            "rank": "Rank in the track",
+            "comparable_rank": "Comparable rank",
+            "scope_text": "Scope and autonomy",
+            "job_code": "Job code",
+            "family_code": "Family code",
+            "level_code": "Level code",
+            "summary": "Summary",
+            "responsibilities": "Responsibilities",
+            "education_code": "Education level code",
+            "education_strength": "Education required or preferred",
+            "experience_months": "Experience (months)",
+            "experience_strength": "Experience required or preferred",
+            "working_conditions": "Working conditions",
+            "reason": "Reason"
+          },
+          "issues": {
+            "group_later": "The family group is created further down the file: list it before its families.",
+            "job_unknown": "No job with the code {code} is offered on the cutover date."
+          }
+        },
+        "company_values": {
+          "kind": "Company values",
+          "description": "The principles your organization declares. Competencies of the values group and recognitions cite them. A deactivated value can no longer be cited, and records that already cite it keep the name they showed."
+        }
+      }
+    }
+  }
+}

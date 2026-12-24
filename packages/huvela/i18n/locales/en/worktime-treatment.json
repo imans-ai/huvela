@@ -1,0 +1,264 @@
+{
+  "huvela": {
+    "worktime": {
+      "treatment": {
+        "catalogs": {
+          "justification_reason": "Justification reason"
+        },
+        "reasons": {
+          "forgot_to_punch": "Forgot to punch",
+          "device_unavailable": "Device unavailable",
+          "system_outage": "System outage",
+          "business_travel": "Business travel",
+          "external_work": "External work",
+          "training": "Off-site training",
+          "mandatory_meeting": "Mandatory meeting",
+          "transport_delay": "Transport delay",
+          "personal_matter": "Personal matter",
+          "manager_request": "Manager's request",
+          "duplicate_mark": "Duplicate mark",
+          "wrong_relationship": "Marked on the wrong contract",
+          "other": "Other"
+        },
+        "request_types": {
+          "treatment": "Time adjustment",
+          "declared_time": "Declared time"
+        },
+        "stages": {
+          "line_manager": "Line manager",
+          "time_specialist": "Time specialist"
+        },
+        "purposes": {
+          "treatment": "Treating time records: adjustments, justifications, declared time and contests"
+        },
+        "notifications": {
+          "by_other": {
+            "label": "Someone treated my time",
+            "title": "Your time on {dayOn} was treated",
+            "body": "See what changed, who changed it and why. You can contest it."
+          },
+          "decided": {
+            "label": "My time request decided",
+            "title": "Your request for {dayOn} was decided",
+            "body": "Open your requests to see the outcome."
+          },
+          "contest_answered": {
+            "label": "My contest answered",
+            "title": "Your contest was answered",
+            "body": "Open your requests to read the answer."
+          }
+        },
+        "states": {
+          "draft": "Draft",
+          "requested": "Waiting for a decision",
+          "approved": "Approved",
+          "applied": "Applied",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn",
+          "needs_revision": "Needs revision",
+          "superseded": "Replaced"
+        },
+        "declared_states": {
+          "requested": "Waiting for a decision",
+          "applied": "Applied",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn"
+        },
+        "contest_states": {
+          "open": "Open",
+          "upheld": "Upheld",
+          "partly_upheld": "Partly upheld",
+          "dismissed": "Dismissed",
+          "withdrawn": "Withdrawn"
+        },
+        "contest_targets": {
+          "treatment": "Contest of a treatment",
+          "day": "Contest of a day",
+          "statement": "Contest of a statement"
+        },
+        "operations": {
+          "include": "Missing mark included",
+          "disregard": "Mark disregarded",
+          "pair": "Pairing hint"
+        },
+        "deviations": {
+          "late": "Late arrival",
+          "early_leave": "Early leave",
+          "missing_hours": "Missing hours",
+          "unplanned_work": "Unplanned work",
+          "short_break": "Short break"
+        },
+        "dispositions": {
+          "excused_paid": "Excused, paid",
+          "excused_unpaid": "Excused, unpaid",
+          "compensate_from_bank": "Compensate from the hour bank",
+          "none": "Just a reason"
+        },
+        "form": {
+          "title": "Request an adjustment",
+          "intro": "Your punches are never edited: what you ask is recorded beside them and goes to your manager.",
+          "submit": "Send request",
+          "day": "Day",
+          "action": "What happened?",
+          "actions": {
+            "include": "I forgot to punch",
+            "disregard": "A mark should not count",
+            "justify": "I want to justify a deviation",
+            "declare": "I worked without punching (travel, external work)"
+          },
+          "time": "The real time",
+          "time_help": "In the time zone {zone}.",
+          "direction": "Entry or exit",
+          "directions": {
+            "in": "Entry",
+            "out": "Exit"
+          },
+          "mark": "Which mark",
+          "mark_help": "The mark is kept and shown as disregarded.",
+          "no_marks": "There are no marks around this day.",
+          "deviation": "Deviation",
+          "disposition": "How it should count",
+          "disposition_help": "Compensating from the hour bank is checked at closing.",
+          "from": "From",
+          "to": "To",
+          "reason": "Reason",
+          "note": "Details",
+          "optional": "Optional"
+        },
+        "list": {
+          "requests": "Adjustment requests",
+          "declared": "Declared time",
+          "contests": "Contests",
+          "withdraw": "Withdraw",
+          "approve": "Approve",
+          "reject": "Reject",
+          "return": "Return for changes",
+          "comment": "Comment for the worker (required)",
+          "answer": "Answer",
+          "answer_was": "Answer: {answer}",
+          "decision_comment": "Decision: {comment}",
+          "saved": "Done",
+          "failed": "It could not be done",
+          "reject_or_return": "Reject or return…",
+          "answer_label": "Written answer for the worker",
+          "contest": "Contest",
+          "include_at": "Missing mark at {time}",
+          "interval": "{from} to {to}",
+          "reason_was": "Reason: {reason}",
+          "made_by": {
+            "manager": "Asked by the manager {name}",
+            "hr": "Made by HR: {name}"
+          },
+          "someone": "someone",
+          "second_holder": "A disregard by HR: a second holder decides.",
+          "needs_revision": "The day changed after the request: review it and send it again.",
+          "no_day": "Statement",
+          "hidden": "{count} item is hidden: your access does not include time records | {count} items are hidden: your access does not include time records"
+        },
+        "mine": {
+          "request": "Request an adjustment",
+          "sent": "Request sent",
+          "empty": {
+            "title": "No requests yet",
+            "description": "When a mark is missing or a day needs a justification, ask here. Your manager decides."
+          },
+          "unlinked": {
+            "title": "Your user is not linked to a person",
+            "description": "Ask HR to link your user so that you can see and fix your time."
+          },
+          "contested": "Contest sent",
+          "days": {
+            "title": "Days that need you",
+            "description": "Ask for a correction or justify the day. Your punches are never edited.",
+            "correct": "Request a correction",
+            "contest": "Contest"
+          }
+        },
+        "queue": {
+          "empty": {
+            "title": "Nothing waiting",
+            "description": "Requests from your team that need your decision appear here."
+          }
+        },
+        "all": {
+          "filters": {
+            "label": "Show",
+            "open": "Open",
+            "closed": "Closed",
+            "all": "All"
+          },
+          "empty": {
+            "title": "No requests",
+            "description": "Adjustment requests, declared time and contests in your population appear here."
+          }
+        },
+        "errors": {
+          "empty_request": "Ask for at least one thing.",
+          "too_many_operations": "Too many marks in one request.",
+          "too_many_justifications": "Too many justifications in one request.",
+          "reason_required": "Give a reason.",
+          "instant_required": "Give the real time.",
+          "zone_required": "The time zone is missing.",
+          "reason_code_required": "Choose a reason.",
+          "include_names_no_punch": "An inclusion does not name a punch.",
+          "include_outside_day": "That time is too far from the day.",
+          "punch_required": "Choose the mark.",
+          "unknown_punch": "That mark is not one of this day's.",
+          "punch_named_twice": "The same mark appears twice.",
+          "no_new_instant": "A mark that exists keeps its time.",
+          "disregard_reason_required": "Say why the mark should not count.",
+          "pair_hint_required": "Say whether it is an entry or an exit, or its day.",
+          "pair_day_far": "That day is too far from the mark.",
+          "seconds_out_of_range": "The duration is not valid.",
+          "too_much_evidence": "Too many documents.",
+          "answer_required": "Write the answer.",
+          "author_cannot_answer": "Someone other than the author of what is contested must answer.",
+          "bulk_size": "Choose between 1 and 500 items.",
+          "choose_relationship": "Choose the contract.",
+          "comment_required": "A comment is required to reject or return.",
+          "contest_not_found": "Contest not found.",
+          "contest_not_open": "The contest is no longer open.",
+          "contest_text_required": "Say what you contest.",
+          "day_outside_relationship": "The day is outside the contract's dates.",
+          "day_required": "Choose the day.",
+          "declared_not_found": "Declared time not found.",
+          "interval_reversed": "The end must come after the start.",
+          "interval_too_long": "The interval is too long.",
+          "not_linked": "Your user is not linked to a person.",
+          "not_your_request": "Only who made the request can change it.",
+          "only_the_worker_contests": "Only the worker contests their own time.",
+          "request_not_editable": "This request can no longer be edited.",
+          "request_not_found": "Request not found.",
+          "request_not_open": "The request is no longer open.",
+          "request_not_pending": "The request is not waiting for a decision.",
+          "request_of_another_day": "That request is about another day.",
+          "route_not_coverable": "Nobody can decide this request; check the approval routes.",
+          "target_required": "Choose what you contest.",
+          "unknown_reason": "That reason is not in the list.",
+          "text_too_long": "The text is too long.",
+          "demo_only": "Only in a demonstration organization.",
+          "relationship_not_found": "Contract not found.",
+          "only_applied_contested": "Only an applied treatment can be contested."
+        },
+        "permissions": {
+          "time_request": "Ask for time corrections for myself and my team"
+        },
+        "nav": {
+          "my_requests": "Time requests",
+          "my_requests_description": "Fix a missing mark, justify a day, declare time worked away, contest a treatment.",
+          "team_requests": "Time requests",
+          "team_requests_description": "Corrections and declared time your team asked for, waiting on you.",
+          "requests": "Time requests",
+          "requests_description": "Every adjustment, declared time and contest, with the decisions and answers recorded."
+        },
+        "contest_form": {
+          "title": "Contest",
+          "intro": "Say what is wrong. HR answers in writing, never the person who made the change. To fix the time itself, request a correction too.",
+          "submit": "Send contest",
+          "text": "What do you contest?",
+          "text_help": "Be specific: the time you believe is right and why."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Nuxt / Nitro
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+
+# Env — never commit real values; use .env.example
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test / coverage
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+
+# Local database (PGlite) and stored files
+.data/
+
+# Agent scratch space (skills are committed; local state is not)
+.claude/worktrees/
+.claude/settings.local.json
+dev-files/

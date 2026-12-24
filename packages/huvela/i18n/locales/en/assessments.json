@@ -1,0 +1,389 @@
+{
+  "huvela": {
+    "assessments": {
+      "permissions": {
+        "use": "Take self-knowledge assessments and share my results",
+        "manage": "Manage assessment instruments and campaigns",
+        "apply": "Run applications and feedback sessions as a professional"
+      },
+      "nav": {
+        "my_assessments": "Self-knowledge",
+        "my_assessments_description": "Assessments I can take, my results and what I shared.",
+        "group": "Self-knowledge assessments",
+        "instruments": "Instruments",
+        "instruments_description": "Instruments with their rights, translation and classification.",
+        "campaigns": "Campaigns",
+        "campaigns_description": "Offers of an instrument to a group, with totals only.",
+        "professional": "Professional worklist",
+        "professional_description": "Applications to run, feedback sessions and classifications.",
+        "shared": "Shared with me"
+      },
+      "breadcrumbs": {
+        "result": "Result",
+        "shared": "Shared with me"
+      },
+      "profiles": {
+        "professional": "Assessment professional"
+      },
+      "privacy": {
+        "results": "Self-knowledge assessments a person chose to take: their applications, results, shares and reflections, kept until they delete them.",
+        "professionals": "The council registration of assessment professionals and the feedback sessions they recorded, without their content.",
+        "catalogue_history": "Who saved each instrument version, recorded each translation review and classification, and offered each campaign."
+      },
+      "pack": {
+        "application_rules": "Assessment application rules",
+        "br_notes": "Brazil: an instrument needs a classification recorded by a registered professional; a psychological test needs a named psychologist (CRP), an authorised mode and a feedback session. Awaiting specialist validation."
+      },
+      "statements": {
+        "label": "What this result is",
+        "that_day": "This is how you described yourself on the day you answered.",
+        "that_day_not_a_test": "This is how you described yourself on the day you answered. It is not a psychological test or a diagnosis.",
+        "people_change": "People change: another day, another answer.",
+        "not_for_decisions": "It says nothing about how well you do your job and must not be used to decide hiring, promotion, pay or dismissal.",
+        "only_you": "Only you see it, unless you share it, and you can delete it.",
+        "only_you_and_professional": "Only you and the professional who applied it see it, unless you share it, and you can delete it."
+      },
+      "locales": {
+        "pt-br": "Portuguese (Brazil)",
+        "en": "English",
+        "es": "Spanish"
+      },
+      "origins": {
+        "shipped": "Shipped with Huvela",
+        "organization": "Your organization's",
+        "external_result": "Results taken elsewhere"
+      },
+      "instrument_states": {
+        "draft": "Draft",
+        "available": "Available",
+        "suspended": "Suspended",
+        "retired": "Retired"
+      },
+      "application_states": {
+        "offered": "Offered",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "expired": "Expired",
+        "in_progress": "In progress",
+        "completed": "Completed",
+        "deleted": "Deleted"
+      },
+      "result_states": {
+        "awaiting_feedback": "Waiting for the feedback session",
+        "available": "Available",
+        "deleted": "Deleted"
+      },
+      "share_states": {
+        "active": "Active",
+        "expired": "Expired",
+        "revoked": "Revoked",
+        "result_deleted": "Ended: result deleted",
+        "manager_changed": "Ended: manager changed"
+      },
+      "classifications": {
+        "psychological_test": "Psychological test",
+        "not_psychological_test": "Not a psychological test",
+        "unclassified": "Unclassified"
+      },
+      "uses": {
+        "development": "development"
+      },
+      "modes": {
+        "in_person": "In person",
+        "remote": "Remote"
+      },
+      "administration": {
+        "self_administered": "Self-administered",
+        "supervised": "Supervised"
+      },
+      "completion": {
+        "under_25": "under 25% completed",
+        "25_to_50": "25% to 50% completed",
+        "50_to_75": "50% to 75% completed",
+        "75_or_more": "75% or more completed"
+      },
+      "refusals": {
+        "unclassified": "Not available to you yet: it has not been classified in your country.",
+        "reference_required": "Not available to you yet: its classification has no reference.",
+        "professional_required": "Only through a professional who applies it.",
+        "mode_not_authorised": "Not available in this mode.",
+        "feedback_required": "Not available: it needs a feedback session.",
+        "rights_missing": "Not available: its rights to apply are not recorded.",
+        "licence_expired": "Not available: its licence has ended.",
+        "locale_not_offered": "Not available in your language yet.",
+        "rules_unsupported": "Not available in your country.",
+        "supervised": "Applied by a professional: you will receive an offer.",
+        "application_open": "You already have one open.",
+        "retake_too_soon": "You can take it again from {date}."
+      },
+      "mine": {
+        "offers": "Offers",
+        "offers_help": "Taking one is voluntary. Declining changes nothing, and nobody is told.",
+        "open_until": "Open until {date}",
+        "accept": "Read and accept",
+        "decline": "Decline",
+        "decline_title": "Decline {name}?",
+        "decline_description": "Nobody is told, and nothing changes for you.",
+        "under_way": "Under way",
+        "continue": "Continue",
+        "results": "My results",
+        "results_help": "Only you see them unless you share them.",
+        "no_results": "You have no results yet.",
+        "catalogue": "What you can take",
+        "catalogue_help": "Self-descriptions for your own development.",
+        "minutes": "About {count} minutes | About one minute | About {count} minutes",
+        "start": "Start",
+        "empty_title": "Nothing to take yet",
+        "empty_description": "Instruments appear here once your organization offers them in your language."
+      },
+      "notice": {
+        "title": "Before you start",
+        "intro": "Read what this is and who can see the result.",
+        "locale": "Language",
+        "confirm": "I have read this and want to take it",
+        "confirm_first": "Read the text and tick the box to go on.",
+        "start": "Start",
+        "accept": "Accept and start",
+        "load_failed": "The text could not be loaded. Try again."
+      },
+      "answer": {
+        "progress": "{answered} of {total} answered",
+        "statement": "{number}. {text}",
+        "save": "Save and finish later",
+        "saved": "Your answers are saved",
+        "send": "Send my answers",
+        "answer_all": "Answer every statement first: none left | Answer every statement first: one left | Answer every statement first: {count} left"
+      },
+      "application": {
+        "not_found_title": "This assessment was not found",
+        "not_found_description": "It may have been removed, or it is not yours.",
+        "closed_description": "There is nothing to answer here."
+      },
+      "result": {
+        "completed_on": "Answered on {date}",
+        "old": "Old result",
+        "deleted": "You deleted this result. Only the date you took it is kept.",
+        "awaiting_feedback": "Your result will be available after your feedback session with the professional.",
+        "line_label": "{factor}: {score} of 5, between {low} and {high}",
+        "summary": "Summary",
+        "report_kept": "The report is kept with this result.",
+        "my_answers": "My answers | My answer | My {count} answers",
+        "sessions": "Feedback sessions",
+        "session_line": "{date}, {mode}",
+        "shares": "Shared with",
+        "shares_help": "A share lets one person read this result until the day it ends. You see every time they open it.",
+        "share": "Share",
+        "no_shares": "You have not shared it.",
+        "share_manager": "{name} (my manager)",
+        "share_until": "Until {date}",
+        "not_viewed": "Not opened yet",
+        "viewed": "Not opened yet | Opened once, on {last} | Opened {count} times, last on {last}",
+        "revoke": "Revoke",
+        "revoke_title": "Stop sharing with {name}?",
+        "revoke_description": "They can no longer open your result.",
+        "shares_end": "A share also ends if you delete the result or, for your manager, when your manager changes.",
+        "reflection": "My reflection",
+        "reflection_help": "A note for yourself about what you want to develop. Only you read it.",
+        "save_reflection": "Save reflection",
+        "reflection_saved": "Your reflection is saved",
+        "delete": "Delete result",
+        "delete_title": "Delete your result of {name}?",
+        "delete_description": "Your answers and scores are deleted and every share ends. This cannot be undone.",
+        "delete_help": "You can delete your result at any time. Only the date you took it is kept, for the re-take interval."
+      },
+      "share": {
+        "title": "Share my result",
+        "intro": "Choose one person. They see the lines and the statements, never your answers.",
+        "with": "Share with",
+        "to_manager": "My manager",
+        "to_person": "A colleague",
+        "person": "Colleague",
+        "days": "Days",
+        "days_help": "90 days by default, 365 at most, never beyond the result's validity.",
+        "submit": "Share"
+      },
+      "shared": {
+        "empty_title": "Nothing shared with you",
+        "empty_description": "When a colleague shares a result with you, it appears here until their share ends.",
+        "row": "{name}: {instrument}",
+        "until": "Open until {date}",
+        "by": "Shared by {name}. Answered on {date}, open until {until}.",
+        "view_recorded": "{name} sees that you opened it.",
+        "back": "All shared results",
+        "ended_title": "This share has ended",
+        "ended_description": "It was revoked, it expired or the result was deleted."
+      },
+      "instruments": {
+        "empty_title": "No instruments",
+        "empty_description": "The shipped instrument appears here once the reference defaults are applied.",
+        "line": "{origin} · version {number} · {items} statements",
+        "uses": "Allowed use: {uses}",
+        "gates": "Gates",
+        "record_review": "Record a translation review",
+        "make_available": "Make available",
+        "suspend": "Suspend",
+        "suspend_title": "Suspend {name}?",
+        "suspend_description": "Nobody can start or be offered it until you make it available again. Applications already accepted can finish.",
+        "suspend_reason": "Suspended by an administrator"
+      },
+      "gates": {
+        "rights_recorded": "Rights to apply recorded",
+        "rights_missing": "Rights to apply not recorded",
+        "rights_licence_expired": "Licence ended",
+        "offered_in": "Offered in: {locales}",
+        "offered_nowhere": "Offered in no language: record a translation review first",
+        "review": "{locale}: reviewed on {date}",
+        "review_demo": "{locale}: fictional review of the demo, on {date}",
+        "classification": "{country}: {status}",
+        "demo": "(fictional, demo)"
+      },
+      "review": {
+        "title": "Record a translation review",
+        "intro": "A language is offered only after its translation was reviewed by two people, forward and back.",
+        "locale": "Language",
+        "first": "First reviewer",
+        "second": "Second reviewer",
+        "reviewed_on": "Reviewed on",
+        "submit": "Record review"
+      },
+      "professionals": {
+        "heading": "Professionals",
+        "help": "Only a registered professional classifies an instrument, applies a supervised one and holds feedback sessions.",
+        "add": "Register a professional",
+        "title": "Register a professional",
+        "intro": "Record the council registration you verified. They also need a Grant of the assessment professional profile.",
+        "person": "Colleague",
+        "council": "Council",
+        "region": "Region",
+        "number": "Registration number",
+        "verified_on": "Verified on",
+        "submit": "Register",
+        "line": "{council} {region}/{number}, verified on {date}",
+        "empty_title": "No professionals",
+        "empty_description": "Register the psychologists or other professionals who apply instruments."
+      },
+      "campaigns": {
+        "new": "New campaign",
+        "offered_on": "Offered on {date}",
+        "totals": "{invited} invited, {completion}",
+        "too_small": "Totals appear from {minimum} invited.",
+        "empty_title": "No campaigns",
+        "empty_description": "Offer an available instrument to a group. You will see totals only."
+      },
+      "offer": {
+        "title": "New campaign",
+        "intro": "Each person decides for themself. You will see totals only, never who answered or declined.",
+        "instrument": "Instrument",
+        "professional": "Professional who applies it",
+        "people": "People",
+        "people_help": "Add people one at a time.",
+        "remove": "Remove {name}",
+        "count": "Nobody added | One person added | {count} people added",
+        "incomplete": "Choose an instrument and at least one person.",
+        "submit": "Offer"
+      },
+      "professional": {
+        "classify": "Classify an instrument",
+        "empty_title": "No applications",
+        "empty_description": "Applications you apply as a professional appear here.",
+        "sessions": "no feedback sessions | one feedback session | {count} feedback sessions",
+        "record_session": "Record a feedback session",
+        "release": "Release the result",
+        "released": "The result was released to {name}"
+      },
+      "session": {
+        "title": "Feedback session with {name}",
+        "intro": "Record that it happened. What was said is never recorded.",
+        "held_on": "Held on",
+        "mode": "How",
+        "submit": "Record"
+      },
+      "classify": {
+        "title": "Classify an instrument",
+        "intro": "Record its classification in a country. Until then it is refused for anyone employed there.",
+        "instrument": "Instrument",
+        "country": "Country",
+        "country_help": "Two letters, such as BR.",
+        "status": "Classification",
+        "reference": "Reference",
+        "reference_help": "The SATEPSI opinion for a psychological test, or your organization's own reference.",
+        "modes": "Authorised modes",
+        "submit": "Record"
+      },
+      "errors": {
+        "already_available": "This version is already available.",
+        "already_registered": "This person is already registered.",
+        "already_shared": "You already share this result with this person.",
+        "application_open": "You already have an assessment of this instrument open.",
+        "campaign_size": "A campaign offers to between 1 and {limit} people.",
+        "classification_not_asked": "This country asks for no classification.",
+        "classification_status": "Choose a classification this country recognises.",
+        "code_format": "A code has lowercase letters, digits and underscores.",
+        "code_taken": "Another instrument uses this code.",
+        "confirmation_required": "Tick the box to confirm you read the text.",
+        "council_format": "A council is written in capital letters, such as CRP.",
+        "country_format": "A country is two letters, such as BR.",
+        "date_in_future": "The date cannot be in the future.",
+        "demo_only": "Only the demo records fictional entries.",
+        "disclaimer_required": "Write the fixed disclaimer.",
+        "external_has_no_items": "An instrument for external results has no statements.",
+        "external_not_applied": "Results of this instrument are recorded, not answered here.",
+        "factor_items_required": "Each factor needs its statements.",
+        "factor_item_unknown": "A factor names a statement that does not exist or another factor uses.",
+        "factors_required": "Name the factors scored from the statements.",
+        "feedback_required": "A psychological test needs a feedback session.",
+        "feedback_session_first": "Record the feedback session first.",
+        "five_point_scale": "The scale has five points.",
+        "identity_fixed": "The code and the kind of an instrument cannot change.",
+        "instrument_not_available": "This instrument is not available.",
+        "instrument_retired": "This instrument is retired.",
+        "items_required": "Add the statements.",
+        "item_twice": "Two statements share an id.",
+        "licence_expired": "The licence has ended.",
+        "locale_not_offered": "This instrument is not offered in this language.",
+        "locale_twice": "A language is listed twice.",
+        "locale_unknown": "This instrument has no text in this language.",
+        "locales_required": "List at least one language.",
+        "manager_cannot_record": "A manager never records a result of their report.",
+        "minimum_age": "The minimum age is 18 or more.",
+        "mode": "Choose in person or remote.",
+        "mode_not_authorised": "The classification does not authorise this mode.",
+        "no_locale_offered": "No language is offered yet: record a translation review first.",
+        "no_manager": "You have no manager today.",
+        "nobody_to_offer": "Everyone already has this assessment open.",
+        "not_answerable": "There is nothing to answer here.",
+        "not_awaiting_feedback": "This result is not waiting for a feedback session.",
+        "not_completed": "The application is not completed.",
+        "not_external": "This instrument is answered here, not recorded.",
+        "not_linked": "Your user is not linked to a person.",
+        "not_offered": "This offer is no longer open.",
+        "notice_changed": "The text changed. Read it again.",
+        "origin_shipped": "Only Huvela ships instruments.",
+        "person_unknown": "This person was not found.",
+        "professional_only": "Only a registered professional can do this.",
+        "professional_required": "A psychological test needs a named professional with a recorded registration.",
+        "professional_unknown": "This professional is not registered or not active.",
+        "reason_required": "Give a reason.",
+        "recipient_refused": "A result is shared only with one named person or your manager.",
+        "recipient_required": "Choose the colleague.",
+        "reference_required": "This classification needs a reference.",
+        "required": "Fill this in.",
+        "result_awaiting_feedback": "This result waits for its feedback session.",
+        "result_deleted": "This result was deleted.",
+        "result_old": "This result is past its validity.",
+        "retake_too_soon": "You can take it again from {opensOn}.",
+        "rights_missing": "The rights to apply this instrument are not recorded.",
+        "rules_unsupported": "Your country's rules for assessments are not available.",
+        "share_days": "A share lasts between 1 and 365 days.",
+        "share_not_active": "This share has already ended.",
+        "share_with_self": "You cannot share with yourself.",
+        "shipped_read_only": "The shipped instrument cannot be edited.",
+        "source_needs_no_review": "The source language needs no review.",
+        "supervised": "This instrument is applied by a professional.",
+        "text_length": "Write between 1 and {max} characters.",
+        "two_reviewers": "Name two different reviewers.",
+        "unclassified": "This instrument has not been classified in your country."
+      }
+    }
+  }
+}

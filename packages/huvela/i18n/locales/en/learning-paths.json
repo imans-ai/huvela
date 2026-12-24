@@ -1,0 +1,9 @@
+{
+  "huvela": { "learningPaths": {
+    "title": "Learning Paths", "name": "Name", "code": "Code", "newPath": "New path", "edit": "Edit draft", "save": "Save draft", "publish": "Publish version", "draft": "Draft", "version": "Version {number}",
+    "order": "Step order", "ordered": "In order", "free": "Any order", "steps": "Steps", "required": "Required", "optional": "Optional", "unavailable": "Training not shown", "select": "Choose training", "add": "Add step", "up": "Move up", "down": "Move down", "remove": "Remove", "empty": "No Learning Paths yet",
+    "item": "Learning Item", "path": "Learning Path", "course": "Learning Item or Path", "certification": "Certification", "suggestions": "Learning suggestions", "noSuggestions": "No suggestions yet", "suggestionsDescription": "Suggestions are based on your job, development needs and career interests. They don’t assign training.",
+    "reason": { "gap": "Your job expects {name} and that level is not yet met.", "job": "Relevant to your current job.", "level": "Relevant to your current job level.", "interest": "Relevant to a career interest." },
+    "state": { "satisfied": "Satisfied", "available": "Available", "blocked": "Waiting for an earlier step", "optional": "Optional", "enrolled": "Enrolled", "in_progress": "In progress", "completed": "Completed", "withdrawn": "Withdrawn" }
+  } }
+}

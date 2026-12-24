@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "worktime": {
+      "closing": {
+        "permissions": { "review": "Review reports’ time sheets" },
+        "document_types": {
+          "time_statement": "Time statement (espelho de ponto)"
+        },
+        "purposes": {
+          "closing": "Closing time sheets and keeping what each closed version used"
+        },
+        "notifications": {
+          "statement_available": {
+            "label": "My time statement is available",
+            "title": "Your statement from {fromOn} to {toOn} is available",
+            "body": "Open it to acknowledge that you have seen it, or to contest it."
+          },
+          "sheet_reopened": {
+            "label": "My time sheet was reopened",
+            "title": "Your time from {fromOn} to {toOn} was reopened",
+            "body": "A new version of the statement will be issued when it closes again."
+          }
+        },
+        "states": {
+          "open": "Open",
+          "ready": "Ready",
+          "blocked": "Blocked",
+          "reviewed": "Reviewed",
+          "closed": "Closed",
+          "accepted": "Accepted by payroll",
+          "superseded": "Replaced by a new version",
+          "discarded": "Discarded"
+        },
+        "period_states": {
+          "open": "Open",
+          "in_review": "In review",
+          "closed": "Closed"
+        },
+        "responses": {
+          "pending": "Waiting for acknowledgement",
+          "acknowledged": "Acknowledged",
+          "contested": "Contested",
+          "not_acknowledged": "Not acknowledged"
+        },
+        "gates": {
+          "period_ended": "Period ended",
+          "manager_review": "Manager's review",
+          "acquisition": "All marks arrived",
+          "blocking_findings": "Inconsistencies that block closing",
+          "pending_treatment": "Requests waiting for a decision",
+          "open_contest": "Open contests"
+        },
+        "sheets": {
+          "person": "Person",
+          "dates": "Dates",
+          "state": "State",
+          "gates": "What blocks it",
+          "response": "Worker's response",
+          "caption": "Time sheets",
+          "select": "Select this sheet",
+          "unnamed": "Without a name",
+          "period": "Period",
+          "all_states": "Every state",
+          "mark_reviewed": "Mark reviewed",
+          "close": "Close selected",
+          "closed": "{closed} closed, {refused} still blocked",
+          "failed": "It could not be done",
+          "empty": {
+            "title": "No time sheets",
+            "description": "Sheets open when a Time Period Calendar is set and people have a working-time arrangement."
+          }
+        },
+        "team": {
+          "mark_reviewed": "Mark reviewed",
+          "reviewed": "No sheet reviewed | One sheet reviewed | {count} sheets reviewed",
+          "failed": "It could not be done",
+          "empty": {
+            "title": "No sheets to review",
+            "description": "Your reports' open sheets appear here from the end of the period."
+          }
+        },
+        "detail": {
+          "heading": "{name} · {from} – {to} · version {version}",
+          "gates": "Gates of closing",
+          "passed": "Passed",
+          "waived": "Waived",
+          "blocked": "Blocked ({count})",
+          "reason": "Reason (required)",
+          "waive_review": "Waive the manager's review",
+          "waive_acquisition": "Waive the missing marks",
+          "reopen": "Reopen as a new version",
+          "versions": "Versions",
+          "version_line": "Version {version}: {state}",
+          "carried": "Differences carried from closed periods",
+          "statement": "Provisional statement",
+          "failed": "It could not be done"
+        },
+        "progress": {
+          "no_establishment": "No establishment",
+          "acquisition_gaps": "Sheets with missing marks",
+          "links": "Time tracking pages",
+          "go": {
+            "sheets": "Time sheets",
+            "exceptions": "Exceptions",
+            "requests": "Requests",
+            "closing": "Closing",
+            "hour_bank": "Hour bank",
+            "handoffs": "Payroll hand-offs"
+          },
+          "period": "{from} – {to} · competence {competence}",
+          "impacts": "Impacts",
+          "deadlines": "Review by {review}, close by {closing}",
+          "empty": {
+            "title": "No periods yet",
+            "description": "Set a Time Period Calendar on the Closing page to open the first period."
+          }
+        },
+        "page": {
+          "impacts": "Late changes to closed sheets",
+          "impacts_empty": {
+            "title": "Nothing changed after closing",
+            "description": "A late punch, treatment or bank entry on a closed sheet appears here to be resolved."
+          },
+          "impact_line": "{cause} from {from}",
+          "note": "Note",
+          "reopen": "Reopen the sheet",
+          "carry": "Carry the difference",
+          "no_effect": "No effect",
+          "resolved": "Resolved",
+          "periods": "Periods",
+          "periods_empty": {
+            "title": "No periods",
+            "description": "Periods are cut from the calendar below."
+          },
+          "calendars": "Time Period Calendars",
+          "calendar_line": "From day {day}, since {from}; review {review} and close {closing} days after the end",
+          "competence": {
+            "end_month": "Month the period ends in",
+            "start_month": "Month the period starts in"
+          },
+          "fields": {
+            "legal_entity": "Legal entity",
+            "start_day": "First day of each period",
+            "competence": "Payroll competence",
+            "review_days": "Days to review",
+            "closing_days": "Days to close",
+            "effective_from": "In force from",
+            "review_gate": "The manager's review is required to close"
+          },
+          "save_calendar": "Save the calendar",
+          "saved": "Calendar saved",
+          "failed": "It could not be done"
+        },
+        "my_statement": {
+          "day_hours": "Expected {expected} h · Worked {worked} h · Difference {difference} h",
+          "findings": "Findings to check",
+          "timeline_unavailable": "No inline timeline is available for this day. See the statement below for recorded details.",
+          "contest_for_date": "Contest {date}",
+          "heading": "{from} – {to} · version {version}",
+          "provisional": "Provisional",
+          "seeing_title": "Seeing is not agreeing",
+          "acknowledge": "I have seen it",
+          "acknowledged": "Acknowledged",
+          "contest": "Contest",
+          "contest_day": "Day (leave empty for the whole statement)",
+          "contest_text": "What is wrong",
+          "send_contest": "Send contest",
+          "contested": "Contest sent",
+          "optional": "Optional",
+          "frame": "Time statement",
+          "others": "My statements",
+          "others_empty": {
+            "title": "No statements yet",
+            "description": "A statement is issued each time your period closes."
+          },
+          "failed": "It could not be done"
+        },
+        "errors": {
+          "own_review": "You cannot review your own time sheet.",
+          "review_not_started": "The time sheet is not yet in review.",
+          "bulk_size": "Choose between 1 and 500 sheets.",
+          "calendar_not_found": "Calendar not found.",
+          "choose_relationship": "Choose the contract.",
+          "close_required": "You may not close time sheets.",
+          "configure_required": "You may not configure time tracking.",
+          "day_outside_sheet": "The day is outside the sheet.",
+          "gate_not_waivable": "That gate cannot be waived.",
+          "impact_not_found": "Impact not found or already resolved.",
+          "month_required": "Choose a month.",
+          "no_open_sheet": "There is no open sheet to carry the difference to.",
+          "nothing_to_carry": "Nothing changed in the quantities.",
+          "not_linked": "Your user is not linked to a person.",
+          "not_your_statement": "This statement is not yours.",
+          "own_sheet": "Nobody reviews their own sheet.",
+          "period_not_found": "Period not found.",
+          "reason_required": "Give a reason.",
+          "reopen_required": "You may not reopen time sheets.",
+          "sheet_not_closed": "The sheet is not closed.",
+          "sheet_not_found": "Time sheet not found.",
+          "sheet_not_open": "The sheet is not open.",
+          "statement_not_issued": "The statement has not been issued yet.",
+          "start_day_out_of_range": "The first day is between 1 and 28.",
+          "review_days_out_of_range": "Between 0 and 31 days to review.",
+          "closing_days_out_of_range": "Close no earlier than the review, within 45 days.",
+          "text_too_long": "The text is too long."
+        }
+      }
+    }
+  }
+}

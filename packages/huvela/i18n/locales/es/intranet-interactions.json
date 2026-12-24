@@ -1,0 +1,146 @@
+{
+  "huvela": {
+    "intranet": {
+      "interactions": {
+        "composer": {
+          "title": "Escribir una publicación",
+          "mural": "Mural",
+          "space": "Dónde publicar",
+          "placeholder": "Comparte algo con tus colegas…",
+          "submit": "Publicar",
+          "images_notice": "Habla de colegas y publica fotos suyas solo con su acuerdo. Nada de niños, ni de la salud o la vida privada de nadie.",
+          "held": "Tu publicación espera a la moderación antes de aparecer.",
+          "restricted": "No puedes publicar ni comentar hasta el {date}."
+        },
+        "card": {
+          "comments": "Sin comentarios | 1 comentario | {count} comentarios",
+          "reactions": "Sin reacciones | 1 reacción | {count} reacciones"
+        },
+        "post": {
+          "edit": "Editar",
+          "edit_label": "Tu publicación",
+          "save": "Guardar",
+          "cancel": "Cancelar",
+          "deleted": "Eliminaste esta publicación. Solo tú la ves, y puedes restaurarla hasta el {date}.",
+          "removed": "La moderación retiró esta publicación: {reason}",
+          "flagged": "Solo tú y la moderación ven esta publicación mientras espera una decisión.",
+          "flagged_badge": "En espera de moderación"
+        },
+        "own": {
+          "delete": "Eliminar",
+          "restore": "Restaurar"
+        },
+        "thread": {
+          "title": "Comentarios",
+          "none": "Todavía no hay comentarios.",
+          "closed": "Los comentarios están cerrados.",
+          "nobody": "Antiguo autor",
+          "edited": "editado",
+          "deleted": "Eliminado por el autor.",
+          "deleted_mine": "Eliminaste este comentario. Solo tú lo ves, y puedes restaurarlo durante 30 días.",
+          "erased": "Retirado a petición del autor.",
+          "removed": "Retirado por la moderación.",
+          "removed_with_reason": "Retirado por la moderación: {reason}",
+          "hidden": "Oculto mientras la moderación lo revisa.",
+          "held": "En espera de la moderación antes de aparecer.",
+          "reply": "Responder",
+          "reply_label": "Tu respuesta",
+          "send_reply": "Enviar respuesta",
+          "comment_label": "Tu comentario",
+          "placeholder": "Escribe un comentario…",
+          "send": "Comentar"
+        },
+        "reactions": {
+          "label": "Reacciones",
+          "button": "{reaction} ({count})",
+          "codes": {
+            "like": "Me gusta",
+            "celebrate": "Celebrar",
+            "support": "Apoyar",
+            "thanks": "Gracias"
+          }
+        },
+        "mentions": {
+          "search": "Mencionar a alguien: escribe un nombre",
+          "results": "Personas que puedes mencionar",
+          "chosen": "Personas mencionadas",
+          "remove": "No mencionar a {name}"
+        },
+        "guidelines": {
+          "title": "Normas de convivencia",
+          "intro": "Antes de tu primera publicación, comentario o reacción, lee cómo conversamos aquí y qué puede ver la empresa.",
+          "confirm": "Acepto participar en estos términos",
+          "rules_title": "Cómo conversamos",
+          "rules": {
+            "respect": "Sé respetuoso. Discrepa de las ideas, nunca ataques a las personas.",
+            "harassment": "Nada de acoso, discriminación, amenazas ni lenguaje ofensivo.",
+            "images": "Publica fotos de colegas y habla de ellos solo con su acuerdo.",
+            "children": "No publiques imágenes de niños identificables.",
+            "private": "No compartas la salud, la vida privada ni los datos personales de nadie.",
+            "confidential": "No compartas información confidencial de la empresa.",
+            "polls": "Nada de encuestas sobre temas protegidos, como religión, política o salud.",
+            "screenshots": "Lo que publicas puede copiarse o fotografiarse: la intranet no garantiza que quede solo aquí dentro."
+          },
+          "notice_title": "Qué puede ver la empresa",
+          "notice": {
+            "who_reads": "Las publicaciones y los comentarios los lee todo el espacio donde se publican.",
+            "moderation": "La moderación lee lo señalado, con quién lo señaló, para decidir. El autor nunca sabe quién lo señaló.",
+            "attachment_reads": "La apertura o descarga de archivos adjuntos queda registrada.",
+            "screenshots": "No se pueden impedir las capturas ni las fotos de la pantalla. El contenido puede copiarse fuera de la intranet.",
+            "confirmations": "En los comunicados que piden confirmar la lectura, tu responsable y el equipo que publicó ven si lo abriste y lo confirmaste, sin fecha ni hora.",
+            "not_ethics": "Señalar contenido no es el canal de ética. Para comunicar acoso o mala conducta, usa el canal de ética, que acepta comunicaciones anónimas.",
+            "retention": "Las publicaciones y los comentarios se guardan 24 meses; los registros de moderación, de 1 a 5 años, según la decisión.",
+            "nothing_else": "Nada de esto se usa en evaluaciones de desempeño, retribución ni medidas disciplinarias."
+          }
+        },
+        "notifications": {
+          "mention": {
+            "label": "Menciones a mí",
+            "title": "{author} te mencionó",
+            "body": "{excerpt}"
+          },
+          "reply": {
+            "label": "Respuestas a mis comentarios",
+            "title": "{author} respondió a tu comentario",
+            "body": "{excerpt}"
+          },
+          "comments_on_my_post": {
+            "label": "Comentarios en mis publicaciones",
+            "title": "Nuevos comentarios en tu publicación",
+            "body": "{excerpt}"
+          }
+        },
+        "privacy": {
+          "social_participation": "Participación en la intranet: publicaciones, comentarios, reacciones, menciones y confirmaciones de las normas de convivencia"
+        },
+        "errors": {
+          "guidelines_required": "Confirma antes las normas de convivencia.",
+          "guidelines_version_not_current": "Las normas cambiaron. Lee la versión actual (versión {version}).",
+          "not_author": "Solo el autor puede hacerlo.",
+          "cannot_post_here": "No puedes publicar en este espacio.",
+          "no_person": "Tu usuario no está vinculado a una persona de esta empresa.",
+          "body_required": "Escribe algo antes.",
+          "body_too_long": "El texto es demasiado largo (como máximo {max} caracteres).",
+          "too_many_mentions": "Menciona como máximo a {max} personas.",
+          "unknown_person": "No se encontró a esta persona.",
+          "unknown_locale": "Elige uno de los idiomas ofrecidos.",
+          "unknown_reaction": "Elige una de las cuatro reacciones.",
+          "space_fixed": "La publicación se queda en el espacio donde se publicó.",
+          "post_deleted": "Esta publicación se eliminó.",
+          "post_under_moderation": "Esta publicación está en moderación y no se puede editar.",
+          "already_deleted": "Esto ya se eliminó.",
+          "not_deleted": "Esto no se eliminó.",
+          "restore_window_passed": "Pasaron más de 30 días: ya no se puede restaurar.",
+          "comments_closed": "Los comentarios están cerrados aquí.",
+          "parent_elsewhere": "Ese comentario es de otra publicación.",
+          "one_level_of_replies": "Responde al primer comentario de la conversación.",
+          "comment_deleted": "Este comentario se eliminó.",
+          "comment_under_moderation": "Este comentario está en moderación y no se puede editar.",
+          "publishing_restricted": "No puedes publicar ni comentar aquí hasta que termine la restricción.",
+          "rate_limited": "Publicaste mucho en poco tiempo. Vuelve a intentarlo dentro de un rato.",
+          "attachments_not_in_communities": "Por ahora, las comunidades aceptan solo texto."
+        }
+      }
+    }
+  }
+}

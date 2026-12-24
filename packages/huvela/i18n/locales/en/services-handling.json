@@ -1,0 +1,9 @@
+{
+  "huvela": { "services": { "handling": {
+    "duplicate": "A duplicate request was closed. This request is still being handled.",
+    "opinion": "Opinion request",
+    "opinion_completed": "The person completed the opinion request without a note.",
+    "referred": "We referred this request to the Ethics channel.",
+    "waiting": "Request {protocol} is waiting for you"
+  } } }
+}

@@ -1,0 +1,67 @@
+{
+  "huvela": {
+    "people": {
+      "permissions": {
+        "directory_view": "View the Directory and the org chart",
+        "movements_request": "Request Movements for one's reports",
+        "people_view": "View Person Records",
+        "people_manage": "Manage Person Records",
+        "people_export": "Export people data",
+        "movements_manage": "Manage Movements",
+        "protected_read": "Read protected records (statutory declarations, quota eligibility)",
+        "protected_manage": "Record protected records (statutory declarations, quota eligibility)",
+        "people_configure": "Configure the people area",
+        "people_merge": "Merge duplicate Persons",
+        "registration_number_correct": "Correct a Registration Number",
+        "visibility_restrict": "Restrict a person's visibility",
+        "classification_review_manage": "Manage Classification Reviews",
+        "people_retained_read": "Read retained records of former workers"
+      },
+      "nav": {
+        "directory": "Directory",
+        "my_record": "My record",
+        "my_record_description": "Your personal data, contracts, history, dependants and documents.",
+        "my_privacy": "My privacy",
+        "my_privacy_description": "What colleagues see about you in the Directory.",
+        "my_requests": "My requests",
+        "my_requests_description": "The changes you asked for your team, and where they stand.",
+        "people": "People",
+        "movements": "Movements",
+        "batches": "Batches",
+        "reorganizations": "Reorganizations",
+        "change_requests": "Change requests",
+        "external_parties": "External parties",
+        "settings": "People settings",
+        "settings_description": "Policies, registration numbers, directory and reporting defaults."
+      },
+      "breadcrumbs": {
+        "person": "Person",
+        "new_person": "New person",
+        "movement": "Movement",
+        "report": "Team member",
+        "colleague": "Colleague",
+        "org_chart": "Org chart"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show its information here as soon as it is ready."
+      },
+      "contributions": {
+        "team_summary": {
+          "title": "Team summary",
+          "description": "What is waiting in other areas for the people you manage today. Counts only."
+        },
+        "merge_fields": {
+          "registration_number": "Employment: registration number",
+          "kind": "Employment: kind of relationship",
+          "start_date": "Employment: start date",
+          "end_date": "Employment: end date",
+          "job_title": "Employment: job title",
+          "unit": "Employment: unit",
+          "establishment": "Employment: establishment",
+          "weekly_hours": "Employment: weekly hours"
+        }
+      }
+    }
+  }
+}

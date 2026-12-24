@@ -1,0 +1,84 @@
+{
+  "huvela": {
+    "country": {
+      "permissions": {
+        "view": "Ver pacotes de país"
+      },
+      "nav": {
+        "packs": "Pacotes de país",
+        "packs_description": "Qual pacote atende cada país, o que ele suporta e até quando suas tabelas legais cobrem."
+      },
+      "packs": {
+        "generic": "Genérico (países sem pacote)"
+      },
+      "ports": {
+        "identifiers": "Identificadores fiscais e de inscrição"
+      },
+      "identifiers": {
+        "tax_id": "Identificador fiscal",
+        "invalid": {
+          "unknown_kind": "Este tipo de identificador não existe neste país.",
+          "format": "Este identificador não tem o formato esperado.",
+          "check_digits": "Os dígitos verificadores deste identificador estão errados. Confira o número."
+        }
+      },
+      "notes": {
+        "generic_identifiers": "Aceita qualquer texto: os identificadores não são conferidos pelas regras do país."
+      },
+      "errors": {
+        "unsupported_port": "O pacote deste país não suporta isto nessa data ({port})."
+      },
+      "levels": {
+        "supported": "Suportado",
+        "partial": "Parcial",
+        "unsupported": "Não suportado"
+      },
+      "page": {
+        "intro": "Um pacote de país traz as regras e as tabelas legais de um país. O Huvela as distribui em cada versão: um pacote é atualizado atualizando o Huvela, nunca editando uma tabela.",
+        "empty": {
+          "title": "Nenhum pacote de país instalado",
+          "description": "Toda versão do Huvela inclui o pacote genérico. Se esta lista está vazia, a instalação está incompleta."
+        },
+        "on": "Situação em {date}",
+        "release": "Versão {release}",
+        "serves": "Atende",
+        "serves_other": "todo país sem pacote próprio",
+        "in_use": "Suas empresas em",
+        "none_in_use": "Nenhuma das suas empresas está em um país atendido por este pacote.",
+        "capabilities": {
+          "title": "O que ele suporta",
+          "port": "Área",
+          "level": "Suporte",
+          "period": "Período",
+          "notes": "Observações",
+          "statutory": "Cálculo legal",
+          "always": "Qualquer data",
+          "from": "A partir de {from}",
+          "until": "Até {until}",
+          "between": "De {from} a {until}",
+          "empty": "Nenhuma área declara nada para os pacotes de país ainda."
+        },
+        "datasets": {
+          "title": "Tabelas legais",
+          "empty": "Este pacote ainda não traz tabelas legais.",
+          "dataset": "Tabela",
+          "version": "Versão",
+          "valid": "Vigência",
+          "published": "Publicada em",
+          "coverage": "Cobre até",
+          "incomplete": "Incompleta",
+          "status": {
+            "current": "Atualizada",
+            "stale": "Desatualizada: atualize o Huvela",
+            "not_in_force": "Nenhuma versão vigente"
+          }
+        }
+      },
+      "records_only": {
+        "title": "Apenas registros",
+        "description": "O Huvela guarda os registros deste país, mas suas regras legais não são suportadas aqui: nada é calculado a partir delas.",
+        "partial_title": "Suporte parcial"
+      }
+    }
+  }
+}

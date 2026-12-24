@@ -1,0 +1,255 @@
+{
+  "huvela": {
+    "people": {
+      "movements_reorganizations": {
+        "request_type": "Reorganización",
+        "stages": {
+          "hr": "RR. HH.",
+          "approver": "Aprobador de reorganizaciones"
+        },
+        "privacy": {
+          "plans": "Planes de reorganización: las personas que mueven y los responsables que nombran"
+        },
+        "states": {
+          "draft": "Borrador",
+          "pending": "Pendiente de aprobación",
+          "applied": "Aplicado",
+          "rejected": "Rechazado",
+          "withdrawn": "Retirado",
+          "cancelled": "Cancelado"
+        },
+        "operations": {
+          "create": "Crear unidad",
+          "rename": "Cambiar nombre de unidad",
+          "move": "Mover unidad",
+          "close": "Cerrar unidad"
+        },
+        "changes": {
+          "created": "Nueva",
+          "renamed": "Renombrada",
+          "moved": "Movida",
+          "closed": "Cerrada"
+        },
+        "issues": {
+          "duplicate_ref": "Dos unidades nuevas tienen la misma referencia.",
+          "unknown_parent_ref": "Una unidad se coloca bajo una unidad nueva que el plan no crea.",
+          "parent_not_open": "Una unidad se coloca bajo otra que no está abierta en la fecha.",
+          "name_required": "Una unidad no tiene nombre.",
+          "unit_not_open": "Una operación indica una unidad que no está abierta en la fecha.",
+          "unit_already_closing": "Una unidad se modifica después de que el plan la cierra.",
+          "unit_moved_twice": "Una unidad se mueve dos veces.",
+          "cycle": "Una unidad quedaría bajo sí misma.",
+          "closing_unit_has_children": "Una unidad que cierra todavía tiene {child} debajo.",
+          "one_root": "La estructura quedaría con más de una unidad en la cima.",
+          "move_into_closing_unit": "Alguien se mueve a una unidad que cierra.",
+          "move_into_unknown_unit": "Alguien se mueve a una unidad que no está abierta en la fecha.",
+          "moved_twice": "Alguien se mueve dos veces.",
+          "head_of_closing_unit": "Se nombra un responsable para una unidad que cierra.",
+          "head_of_unknown_unit": "Se nombra un responsable para una unidad que no está abierta en la fecha.",
+          "two_heads": "Una unidad recibe dos responsables.",
+          "people_left_in_closing_unit": "Nadie queda en una unidad que cierra | Una persona quedaría en una unidad que cierra | {count} personas quedarían en una unidad que cierra",
+          "move_keeps_unit": "Alguien se mueve sin cambiar de unidad; un plan mueve personas a otra unidad.",
+          "date_not_future": "La fecha ya llegó; elija una posterior.",
+          "unit_in_other_plan": "Unidades de este plan están en «{plan}», pendiente de aprobación.",
+          "plan_empty": "El plan todavía no cambia nada."
+        },
+        "fields": {
+          "name": "Nombre del plan",
+          "effective_date": "Fecha de efecto",
+          "note": "Nota",
+          "operation": "Paso {number}",
+          "unit": "Unidad",
+          "new_unit_name": "Nombre de la nueva unidad",
+          "new_name": "Nuevo nombre",
+          "parent": "Debajo de",
+          "move_people_to": "Mover a las personas a",
+          "head": "Responsable",
+          "withdraw_reason": "¿Por qué retirar este plan?",
+          "cancel_reason": "¿Por qué cancelar este plan?"
+        },
+        "form": {
+          "title": "Nuevo plan de reorganización",
+          "edit_title": "Cambiar el plan",
+          "intro": "Todo el plan rige desde una fecha futura. Queda en borrador hasta enviarlo; nada cambia antes de la aprobación y de la fecha.",
+          "edit_intro": "Cambie el nombre, la fecha, la nota y las jefaturas del plan. Sus pasos quedan como están; cámbielos en el organigrama.",
+          "submit": "Guardar borrador",
+          "date_help": "Una fecha futura.",
+          "operations": "Cambios en las unidades, en orden",
+          "add_operation": "Añadir paso",
+          "remove_operation": "Quitar este paso",
+          "move_people_help": "Todas las personas asignadas a la unidad que cierra pasan allí en la fecha, conservando su puesto.",
+          "heads": "Responsables nombrados",
+          "add_head": "Nombrar responsable",
+          "remove_head": "Quitar este responsable",
+          "incomplete_operation": "Complete o quite los pasos incompletos.",
+          "optional": "Opcional"
+        },
+        "list": {
+          "new": "Nuevo plan",
+          "state_filter": "Estado",
+          "all_states": "Todos los estados",
+          "no_results": "Ningún plan en este estado.",
+          "operations": "ningún cambio de unidad | un cambio de unidad | {count} cambios de unidad",
+          "people": "nadie movido | una persona movida | {count} personas movidas",
+          "empty": {
+            "title": "Aún no hay planes de reorganización",
+            "description": "Planifique cambios en la estructura y en las personas para una fecha futura, vea el organigrama antes y después y cada consecuencia, y aplíquelo todo a la vez."
+          },
+          "choose": {
+            "title": "Elija un plan",
+            "description": "La vista previa muestra el organigrama antes y después, las personas movidas, los cambios de responsable y quién gana o pierde acceso."
+          }
+        },
+        "preview": {
+          "summary": "Rige desde el {date}",
+          "edit": "Editar",
+          "submit": "Enviar a aprobación",
+          "submitted": "Enviado a aprobación.",
+          "withdraw": "Retirar",
+          "withdraw_confirm": "Retirar el plan",
+          "cancel": "Cancelar antes de la fecha",
+          "cancel_confirm": "Cancelar el plan",
+          "keep": "Mantener",
+          "open_case": "Abrir la aprobación",
+          "open_batch": "Abrir el lote de personas",
+          "returned": "El plan volvió a borrador",
+          "issues": "Nada bloquea el plan | Una cosa bloquea el plan | {count} cosas bloquean el plan",
+          "before": "Antes",
+          "after": "Después",
+          "closed": "Cierran: {units}",
+          "moves": "Nadie se mueve | Una persona se mueve | {count} personas se mueven",
+          "move": "{name}: {from} → {to}",
+          "people_left": "Nadie queda atrás | Queda en una unidad que cierra: {names} | {count} personas quedan en una unidad que cierra: {names}",
+          "managers": "Cambios de responsable",
+          "managers_none": "No cambia el responsable de nadie.",
+          "managers_unavailable": "Los cambios de responsable aparecen cuando los responsables estén configurados.",
+          "manager_change": "{name}: {before} → {after}",
+          "nobody": "nadie",
+          "reresolved": "Ninguna aprobación se ve afectada | Las aprobaciones que esperan al responsable de una persona pasan al nuevo responsable en la fecha | Las aprobaciones que esperan a los responsables de {count} personas pasan a los nuevos responsables en la fecha",
+          "access": "Quién gana o pierde acceso",
+          "access_hidden": "Solo quien ve las concesiones de acceso ve esta parte.",
+          "access_none": "Nadie gana ni pierde acceso.",
+          "access_change": "{user} · pasan a ser visibles: {gained} · dejan de ser visibles: {lost}",
+          "access_closing": "{user} tiene acceso por {units}, que cierra; propuesta: apuntarlo a {proposal} en Acceso",
+          "someone": "Alguien",
+          "conflicts": "Otros planes pendientes de aprobación en las mismas unidades",
+          "conflict": "«{name}»: {units}",
+          "approver_named": "Lo aprueba {name}, según la configuración de Personas.",
+          "approver_hr": "Lo aprueba RR. HH.: no se indicó un aprobador de reorganizaciones en la configuración de Personas.",
+          "unit_unknown": "Una unidad"
+        },
+        "settings": {
+          "title": "Reorganizaciones",
+          "description": "Quién aprueba un plan de reorganización.",
+          "approver": "Aprobador de reorganizaciones",
+          "approver_help": "Los planes enviados a partir de ahora van a esta persona; sin nadie indicado, los aprueba RR. HH.",
+          "hr": "RR. HH. (nadie indicado)",
+          "search": "Escriba un nombre",
+          "save": "Guardar aprobador",
+          "someone": "La persona indicada"
+        },
+        "errors": {
+          "name_required": "Dé un nombre al plan.",
+          "date_not_future": "Elija una fecha futura.",
+          "outside_population": "Algunas de estas personas están fuera de su acceso.",
+          "relationship_not_confirmed": "Solo pueden moverse relaciones confirmadas.",
+          "plan_not_editable": "Solo un plan en borrador puede cambiarse.",
+          "plan_not_draft": "Solo un plan en borrador puede enviarse.",
+          "plan_has_issues": "Resuelva lo que bloquea el plan antes de enviarlo.",
+          "plan_not_coverable": "Nadie puede aprobar este plan.",
+          "plan_concerns_nobody": "Este plan no cambia la unidad, la jefatura ni el equipo de nadie; haga los cambios solo de estructura en las pantallas de estructura.",
+          "plan_not_withdrawable": "Este plan ya no puede retirarse.",
+          "plan_not_applied": "Solo un plan aplicado puede cancelarse.",
+          "plan_already_effective": "El plan rige desde el {date}; modifique la estructura y las personas directamente.",
+          "moves_have_errors": "Algunas personas no pueden moverse según lo previsto; revise el plan.",
+          "reason_required": "Indique el motivo."
+        },
+        "planner": {
+          "back": "Todos los planes",
+          "edit_details": "Editar datos y jefaturas",
+          "locked": "Solo un borrador puede cambiarse; este plan está como «{state}».",
+          "conflicts_title": "Unidades que ya están en otro plan pendiente de aprobación",
+          "conflict": "«{plan}»: {units}. Una unidad solo puede estar en un plan enviado a la vez, así que este plan no puede enviarse mientras el otro las mantenga.",
+          "chart": "El organigrama del plan",
+          "show_chart": "Mostrar organigrama",
+          "hide_chart": "Ocultar organigrama",
+          "mode_label": "Cómo mostrar el organigrama",
+          "mode_proposed": "Propuesta",
+          "mode_compare": "Comparar",
+          "canvas": "La estructura propuesta el {date}",
+          "canvas_before": "La estructura antes del {date}",
+          "canvas_after": "La estructura el {date}, como la deja el plan",
+          "legend": "La estructura actual se ve tenue bajo la propuesta: una unidad eliminada queda en su lugar anterior con borde discontinuo, y una línea discontinua une una unidad movida con su superior anterior. Arrastre una unidad sobre otra, abra su menú o pulse Intro para añadir un paso.",
+          "no_verbs": "El plan elimina {name}; deshaga o quite ese paso para cambiarla.",
+          "refused": {
+            "itself": "{name} no puede quedar bajo sí misma.",
+            "not_movable": "El plan crea o elimina {name}; cambie ese paso.",
+            "target_removed": "El plan cierra {parent}.",
+            "inside": "{parent} está bajo {name}; una unidad no puede quedar bajo una subunidad suya.",
+            "same_parent": "{name} ya está bajo {parent}.",
+            "already_moved": "El plan ya mueve {name}; deshaga o quite ese paso antes."
+          },
+          "changes": {
+            "added": "Añadida",
+            "removed": "Eliminada",
+            "moved": "Movida",
+            "renamed": "Renombrada"
+          },
+          "was_named": "Antes: «{name}»",
+          "was_under": "Antes bajo: {name}",
+          "menu": "Pasos para {name}",
+          "verbs": {
+            "create": "Añadir unidad debajo",
+            "rename": "Renombrar",
+            "move": "Mover a…",
+            "close": "Cerrar"
+          },
+          "tree_label": "Unidades del plan",
+          "steps": {
+            "title": "Pasos del plan",
+            "description": "En el orden en que se aplican en la fecha. Cada paso se guarda en el borrador; nada cambia antes de que el plan se apruebe y llegue su fecha.",
+            "empty": "Aún no hay pasos. Elija una unidad en el organigrama y pulse Intro, o abra su menú.",
+            "none": "Este plan no cambia unidades.",
+            "undo": "Deshacer",
+            "redo": "Rehacer",
+            "show": "Mostrar en el organigrama: {step}",
+            "remove": "Quitar el paso: {step}",
+            "create": "Crear {name} bajo {parent}",
+            "rename": "Renombrar {unit} como {name}",
+            "move": "Mover {unit} bajo {parent}",
+            "close": "Cerrar {unit}",
+            "close_to": "Cerrar {unit}; su gente pasa a {target}"
+          },
+          "sheet": {
+            "choose": "Cambiar: {name}",
+            "create": "Añadir unidad debajo: {name}",
+            "rename": "Renombrar: {name}",
+            "move": "Mover: {name}",
+            "close": "Cerrar: {name}",
+            "intro": "El paso se añade al borrador del plan. Nada cambia antes de que el plan se apruebe y llegue su fecha.",
+            "verb": "Qué hacer",
+            "submit": "Añadir al plan",
+            "type": "Tipo de unidad",
+            "move_later": "Decidir más tarde",
+            "name_required": "Dé un nombre a la unidad.",
+            "parent_required": "Elija adónde va la unidad."
+          },
+          "consequences": {
+            "title": "Consecuencias",
+            "people": "Personas",
+            "access": "Accesos",
+            "approvals": "Aprobaciones",
+            "left": "Nadie quedaría en una unidad que cierra | Una persona quedaría en una unidad que cierra | {count} personas quedarían en una unidad que cierra",
+            "left_item": "{name}, en {unit}",
+            "left_none": "Nadie quedaría en una unidad que cierra.",
+            "gained": "Pasan a ser visibles: {names}",
+            "lost": "Dejan de ser visibles: {names}",
+            "people_count": "nadie | una persona | {count} personas",
+            "and_more": "y nadie más | y una más | y {count} más",
+            "approvals_none": "Ninguna aprobación abierta cambia de aprobador."
+          }
+        }
+      }
+    }
+  }
+}

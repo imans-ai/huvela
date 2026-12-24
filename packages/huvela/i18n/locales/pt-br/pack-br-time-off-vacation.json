@@ -1,0 +1,99 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "vacation": {
+            "datasets": {
+              "clt_vacation": "Férias CLT: períodos, faixas, fracionamento, aviso e abono",
+              "intern_recess": "Recesso de estágio"
+            },
+            "regimes": {
+              "clt_vacation": {
+                "label": "Férias CLT",
+                "split_rule": "Você pode dividir em até três partes; uma com pelo menos 14 dias e as demais com pelo menos 5."
+              },
+              "intern_recess": {
+                "label": "Recesso de estágio",
+                "split_rule": "Tire o recesso durante o estágio, de preferência nas férias escolares."
+              }
+            },
+            "capability": {
+              "domestic_intermittent": "Domésticos e intermitentes têm regimes próprios que o Huvela não calcula."
+            },
+            "details": {
+              "acquisition": "Período aquisitivo",
+              "concession": "Período concessivo"
+            },
+            "reasons": {
+              "loss_paid_leave": "Perdidas: licença remunerada de mais de 30 dias no período (CLT art. 133, II).",
+              "loss_paid_stoppage": "Perdidas: paralisação remunerada de mais de 30 dias (CLT art. 133, III).",
+              "loss_benefit": "Perdidas: benefício por acidente ou incapacidade por mais de seis meses (CLT art. 133, IV).",
+              "loss_provisional": "A perda depende de um benefício ainda não decidido: o RH revisa.",
+              "band_exhausted": "Mais de 32 faltas injustificadas: sem férias no período (CLT art. 130).",
+              "stale_dataset": "As tabelas legais ainda não cobrem estas datas.",
+              "no_dataset": "Nenhuma tabela legal cobre estas datas.",
+              "unknown_regime": "Regime de férias desconhecido.",
+              "category_unsupported": "Esta categoria tem um regime de férias que o Huvela não calcula."
+            },
+            "basis": {
+              "period": "Período de {from} a {to}.",
+              "band": "{unjustified} faltas injustificadas: {days} dias ({reference}).",
+              "extra": "{days} dias além da faixa, por acordo ou política.",
+              "so_far": "{avos} de {months} avos contados até agora ({reference}).",
+              "recess": "Recesso de {days} dias pelo ano de {from} a {to} ({reference}).",
+              "recess_so_far": "{avos} de {months} meses contados até agora ({reference}).",
+              "loss_paid_leave": "Perdidas em {on} ({reference}).",
+              "loss_paid_stoppage": "Perdidas em {on} ({reference}).",
+              "loss_benefit": "Perdidas em {on} ({reference})."
+            },
+            "settlement": {
+              "unknown": "Desconhecido: falta a situação inicial ou o período aguarda revisão.",
+              "forfeited": "Nenhum dia devido ({state}).",
+              "vested": "{entitled} dias, {taken} gozados, {sold} vendidos ({reference}).",
+              "overdue": "Após o período concessivo: todos os dias restantes estão em atraso ({reference}).",
+              "for_cause": "Justa causa: sem férias proporcionais ({reference}).",
+              "proportional": "{avos}/{months} avos, faixa de {band} dias, {unjustified} faltas injustificadas ({reference}).",
+              "recess": "Recesso não gozado ({reference}).",
+              "recess_proportional": "{avos} de {months} meses de recesso ({reference})."
+            },
+            "opening": {
+              "sequence": "O número do período deve ser 1 ou mais.",
+              "before_start": "O período começa antes do vínculo.",
+              "after_cutover": "O período começa depois da data de corte.",
+              "days_taken": "Dias gozados e vendidos não podem passar de {max}.",
+              "days_sold": "No máximo {max} dias podem ser vendidos.",
+              "unjustified": "As faltas injustificadas não podem ser negativas."
+            },
+            "checks": {
+              "lot_unknown": "O período aquisitivo é desconhecido: falta a situação inicial.",
+              "lot_needs_review": "O período aquisitivo aguarda revisão do RH.",
+              "lot_not_usable": "O período {sequence} não dá férias a gozar.",
+              "period_dates": "O período termina antes de começar.",
+              "lot_not_vested": "As férias só podem começar a partir de {availableFrom}, quando o período estiver completo.",
+              "periods_overlap": "Este período se sobrepõe a outro.",
+              "inside_worked_notice": "As férias caem no aviso prévio trabalhado ({from} a {to}).",
+              "exceeds_balance": "{requested} dias pedidos, {free} disponíveis.",
+              "too_many_periods": "No máximo {max} períodos ({count} marcados).",
+              "split_not_possible": "{days} dias não podem ser fracionados: não cabem uma parte de {minLongest} e as demais de {minOthers}. Tire em um único período.",
+              "period_too_short": "Cada período deve ter pelo menos {min} dias.",
+              "no_long_period": "Um dos períodos deve ter pelo menos {min} dias.",
+              "remainder_too_short": "Os {remaining} dias restantes ficariam abaixo de {min} dias.",
+              "remainder_unplaceable": "Sobrariam {remaining} dias sem período para marcar (no máximo {max}).",
+              "cash_out_over_limit": "No máximo {max} dias podem ser vendidos ({requested} pedidos).",
+              "cash_out_late": "O abono foi pedido em {askedOn}, depois do prazo de {requestBy}.",
+              "start_before_holiday": "As férias não podem começar nos dois dias que antecedem o feriado de {date}.",
+              "start_before_rest_day": "As férias não podem começar nos dois dias que antecedem o repouso semanal ({date}).",
+              "start_rest_day_unknown": "O repouso semanal é apenas presumido: confirme que o início não está nos dois dias anteriores.",
+              "student_school_calendar": "Registre as férias escolares: o estudante menor de 18 anos tira férias nelas.",
+              "student_outside_school_holidays": "O estudante menor de 18 anos deve tirar férias nas férias escolares.",
+              "short_notice": "Aviso com {given} dia, {required} exigidos: exige exceção e a concordância do colaborador. | Aviso com {given} dias, {required} exigidos: exige exceção e a concordância do colaborador.",
+              "after_concession_deadline": "{lateDays} dias após o prazo de {useBy}: a folha decide a dobra.",
+              "cash_out_not_allowed": "O recesso não pode ser vendido."
+            }
+          }
+        }
+      }
+    }
+  }
+}

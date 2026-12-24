@@ -1,0 +1,124 @@
+{
+  "huvela": {
+    "services": {
+      "offer": {
+        "permissions": {
+          "for_me": "Use the service catalogue and see my requests"
+        },
+        "search": {
+          "catalog": "Services"
+        },
+        "ask_hr": "Questions? Ask HR",
+        "categories": {
+          "my_data": "My data",
+          "time_off": "Time off",
+          "pay": "Pay",
+          "documents": "Documents",
+          "equipment": "Equipment",
+          "learning": "Learning",
+          "health_safety": "Health and safety",
+          "team": "My team",
+          "other": "Other services"
+        },
+        "catalog": {
+          "featured": "Most used",
+          "empty": {
+            "title": "No services for you right now",
+            "description": "The services that apply to you appear here as soon as HR or the other areas offer them."
+          },
+          "unlinked": {
+            "title": "Your sign-in is not linked to a person",
+            "description": "The catalogue shows what each person can ask for. Ask HR to link your sign-in to your record."
+          }
+        },
+        "service": {
+          "opening": "Opening the service…",
+          "not_found": {
+            "title": "Service not available",
+            "description": "This service does not exist or does not apply to you. See what you can ask for in the catalogue."
+          }
+        },
+        "states": {
+          "waiting_for_you": "Waiting for you",
+          "in_progress": "In progress",
+          "done": "Done",
+          "cancelled": "Cancelled"
+        },
+        "my_requests": {
+          "confidential": "Confidential request",
+          "confidential_reference": "Confidential request · {reference}",
+          "reference": "Protocol {reference}",
+          "updated": "updated on {date}",
+          "scopes": {
+            "open": "Open",
+            "closed": "Closed"
+          },
+          "empty": {
+            "open": {
+              "title": "No open requests",
+              "description": "Whatever you ask for in any area, such as time off, a change of your data or equipment, appears here until it is done."
+            },
+            "closed": {
+              "title": "No closed requests",
+              "description": "Your requests that are done or cancelled appear here."
+            }
+          },
+          "unlinked": {
+            "title": "Your sign-in is not linked to a person",
+            "description": "Your requests appear here once HR links your sign-in to your record."
+          },
+          "unavailable": "Could not be read right now: {sources}. The list may be incomplete.",
+          "none_here": "Nothing to show on this page.",
+          "newest": "Back to the newest",
+          "older": "Older requests"
+        },
+        "errors": {
+          "unknown_category": "Choose one of the catalogue’s categories.",
+          "order_out_of_range": "The position goes from 0 to {max}.",
+          "unknown_locale": "This language is not accepted for the service name.",
+          "label_too_long": "The service name has at most 120 characters.",
+          "label_not_text": "The service name must be text.",
+          "unknown_scope": "Choose open or closed requests.",
+          "bad_cursor": "This page of the list no longer exists. Go back to the newest."
+        },
+        "linked": {
+          "personal_data_change": {
+            "label": "Update my personal data",
+            "summary": "Address, phone, marital status and other data; some change at once, others go through HR."
+          },
+          "directory_privacy": {
+            "label": "Choose what colleagues see",
+            "summary": "What the people directory shows about you."
+          },
+          "time_off_request": {
+            "label": "Request time off",
+            "summary": "See your balance and ask for time away."
+          },
+          "learning_requests": { "label": "Request training", "summary": "Open My learning to see available training and your requests." },
+          "benefit_enrolment": { "label": "Manage my benefits", "summary": "See your benefits and request enrolment where available." },
+          "my_journey": { "label": "My journey", "summary": "Open your current employment journey and see what needs your attention." },
+          "my_pay": {
+            "label": "See my pay",
+            "summary": "Your current pay, what is scheduled and earlier values."
+          },
+          "my_documents": {
+            "label": "My documents",
+            "summary": "Your documents, the ones the company asks for, and sending one of your own."
+          },
+          "policies": {
+            "label": "Policies and agreements to accept",
+            "summary": "Read and accept what the company asks, and see what you accepted."
+          },
+          "equipment_request": {
+            "label": "Request equipment",
+            "summary": "Ask for work equipment and follow what you hold."
+          },
+          "movement_request": {
+            "label": "Request a change for my team",
+            "summary": "A promotion, transfer or job change for someone who reports to you."
+          }
+        }
+      }
+    }
+  }
+}

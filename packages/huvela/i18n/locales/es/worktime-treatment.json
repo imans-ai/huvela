@@ -1,0 +1,264 @@
+{
+  "huvela": {
+    "worktime": {
+      "treatment": {
+        "catalogs": {
+          "justification_reason": "Motivo de justificación"
+        },
+        "reasons": {
+          "forgot_to_punch": "Olvidó marcar",
+          "device_unavailable": "Dispositivo no disponible",
+          "system_outage": "Caída del sistema",
+          "business_travel": "Viaje de trabajo",
+          "external_work": "Trabajo externo",
+          "training": "Formación externa",
+          "mandatory_meeting": "Reunión obligatoria",
+          "transport_delay": "Retraso del transporte",
+          "personal_matter": "Asunto personal",
+          "manager_request": "Pedido del responsable",
+          "duplicate_mark": "Marcación duplicada",
+          "wrong_relationship": "Marcación en el contrato equivocado",
+          "other": "Otro"
+        },
+        "request_types": {
+          "treatment": "Ajuste de jornada",
+          "declared_time": "Tiempo declarado"
+        },
+        "stages": {
+          "line_manager": "Responsable directo",
+          "time_specialist": "Especialista de jornada"
+        },
+        "purposes": {
+          "treatment": "Tratamiento de la jornada: ajustes, justificaciones, tiempo declarado e impugnaciones"
+        },
+        "notifications": {
+          "by_other": {
+            "label": "Alguien trató mi jornada",
+            "title": "Su jornada del {dayOn} fue tratada",
+            "body": "Vea qué cambió, quién y por qué. Puede impugnarlo."
+          },
+          "decided": {
+            "label": "Decisión sobre mi pedido de jornada",
+            "title": "Su pedido del {dayOn} fue decidido",
+            "body": "Abra sus pedidos para ver el resultado."
+          },
+          "contest_answered": {
+            "label": "Mi impugnación respondida",
+            "title": "Su impugnación fue respondida",
+            "body": "Abra sus pedidos para leer la respuesta."
+          }
+        },
+        "states": {
+          "draft": "Borrador",
+          "requested": "Esperando decisión",
+          "approved": "Aprobado",
+          "applied": "Aplicado",
+          "rejected": "Rechazado",
+          "withdrawn": "Retirado",
+          "needs_revision": "Necesita revisión",
+          "superseded": "Reemplazado"
+        },
+        "declared_states": {
+          "requested": "Esperando decisión",
+          "applied": "Aplicado",
+          "rejected": "Rechazado",
+          "withdrawn": "Retirado"
+        },
+        "contest_states": {
+          "open": "Abierta",
+          "upheld": "Procedente",
+          "partly_upheld": "Parcialmente procedente",
+          "dismissed": "Improcedente",
+          "withdrawn": "Retirada"
+        },
+        "contest_targets": {
+          "treatment": "Impugnación de un tratamiento",
+          "day": "Impugnación de un día",
+          "statement": "Impugnación de un registro"
+        },
+        "operations": {
+          "include": "Marcación incluida",
+          "disregard": "Marcación descartada",
+          "pair": "Indicación de par"
+        },
+        "deviations": {
+          "late": "Llegada tarde",
+          "early_leave": "Salida anticipada",
+          "missing_hours": "Horas faltantes",
+          "unplanned_work": "Trabajo no previsto",
+          "short_break": "Pausa corta"
+        },
+        "dispositions": {
+          "excused_paid": "Justificado, remunerado",
+          "excused_unpaid": "Justificado, sin remuneración",
+          "compensate_from_bank": "Compensar con el banco de horas",
+          "none": "Solo justificar"
+        },
+        "form": {
+          "title": "Solicitar un ajuste",
+          "intro": "Sus marcaciones nunca se modifican: el pedido queda registrado junto a ellas y va a su responsable.",
+          "submit": "Enviar pedido",
+          "day": "Día",
+          "action": "¿Qué pasó?",
+          "actions": {
+            "include": "Olvidé marcar",
+            "disregard": "Una marcación no debe contar",
+            "justify": "Quiero justificar una desviación",
+            "declare": "Trabajé sin marcar (viaje, trabajo externo)"
+          },
+          "time": "La hora real",
+          "time_help": "En la zona horaria {zone}.",
+          "direction": "Entrada o salida",
+          "directions": {
+            "in": "Entrada",
+            "out": "Salida"
+          },
+          "mark": "Qué marcación",
+          "mark_help": "La marcación se conserva y aparece como descartada.",
+          "no_marks": "No hay marcaciones cerca de este día.",
+          "deviation": "Desviación",
+          "disposition": "Cómo debe contar",
+          "disposition_help": "La compensación con el banco de horas se verifica en el cierre.",
+          "from": "Desde",
+          "to": "Hasta",
+          "reason": "Motivo",
+          "note": "Detalles",
+          "optional": "Opcional"
+        },
+        "list": {
+          "requests": "Pedidos de ajuste",
+          "declared": "Tiempo declarado",
+          "contests": "Impugnaciones",
+          "withdraw": "Retirar",
+          "approve": "Aprobar",
+          "reject": "Rechazar",
+          "return": "Devolver para cambios",
+          "comment": "Comentario para el trabajador (obligatorio)",
+          "answer": "Responder",
+          "answer_was": "Respuesta: {answer}",
+          "decision_comment": "Decisión: {comment}",
+          "saved": "Hecho",
+          "failed": "No se pudo completar",
+          "reject_or_return": "Rechazar o devolver…",
+          "answer_label": "Respuesta por escrito al trabajador",
+          "contest": "Impugnar",
+          "include_at": "Marcación incluida a las {time}",
+          "interval": "De {from} a {to}",
+          "reason_was": "Motivo: {reason}",
+          "made_by": {
+            "manager": "Pedido por la jefatura: {name}",
+            "hr": "Hecho por RR. HH.: {name}"
+          },
+          "someone": "alguien",
+          "second_holder": "Una desconsideración hecha por RR. HH.: decide un segundo responsable.",
+          "needs_revision": "El día cambió después del pedido: revíselo y envíelo de nuevo.",
+          "no_day": "Espejo",
+          "hidden": "{count} elemento está oculto: su acceso no incluye registros de jornada | {count} elementos están ocultos: su acceso no incluye registros de jornada"
+        },
+        "mine": {
+          "request": "Solicitar un ajuste",
+          "sent": "Pedido enviado",
+          "empty": {
+            "title": "Aún no hay pedidos",
+            "description": "Cuando falte una marcación o un día necesite justificación, pídalo aquí. Su responsable decide."
+          },
+          "unlinked": {
+            "title": "Su usuario no está vinculado a una persona",
+            "description": "Pida a RR. HH. que vincule su usuario para ver y ajustar su jornada."
+          },
+          "contested": "Impugnación enviada",
+          "days": {
+            "title": "Días que lo necesitan",
+            "description": "Pida una corrección o justifique el día. Sus marcaciones nunca se modifican.",
+            "correct": "Pedir corrección",
+            "contest": "Impugnar"
+          }
+        },
+        "queue": {
+          "empty": {
+            "title": "Nada pendiente",
+            "description": "Aquí aparecen los pedidos de su equipo que necesitan su decisión."
+          }
+        },
+        "all": {
+          "filters": {
+            "label": "Mostrar",
+            "open": "Abiertos",
+            "closed": "Cerrados",
+            "all": "Todos"
+          },
+          "empty": {
+            "title": "Sin pedidos",
+            "description": "Aquí aparecen los pedidos de ajuste, el tiempo declarado y las impugnaciones de su población."
+          }
+        },
+        "errors": {
+          "empty_request": "Pida al menos una cosa.",
+          "too_many_operations": "Demasiadas marcaciones en un pedido.",
+          "too_many_justifications": "Demasiadas justificaciones en un pedido.",
+          "reason_required": "Indique un motivo.",
+          "instant_required": "Indique la hora real.",
+          "zone_required": "Falta la zona horaria.",
+          "reason_code_required": "Elija un motivo.",
+          "include_names_no_punch": "Una inclusión no indica una marcación existente.",
+          "include_outside_day": "Esa hora está demasiado lejos del día.",
+          "punch_required": "Elija la marcación.",
+          "unknown_punch": "Esa marcación no es de este día.",
+          "punch_named_twice": "La misma marcación aparece dos veces.",
+          "no_new_instant": "Una marcación existente conserva su hora.",
+          "disregard_reason_required": "Diga por qué la marcación no debe contar.",
+          "pair_hint_required": "Diga si es entrada o salida, o su día.",
+          "pair_day_far": "Ese día está demasiado lejos de la marcación.",
+          "seconds_out_of_range": "La duración no es válida.",
+          "too_much_evidence": "Demasiados documentos.",
+          "answer_required": "Escriba la respuesta.",
+          "author_cannot_answer": "Quien responde no puede ser el autor de lo impugnado.",
+          "bulk_size": "Elija entre 1 y 500 elementos.",
+          "choose_relationship": "Elija el contrato.",
+          "comment_required": "Se requiere un comentario para rechazar o devolver.",
+          "contest_not_found": "Impugnación no encontrada.",
+          "contest_not_open": "La impugnación ya no está abierta.",
+          "contest_text_required": "Diga qué impugna.",
+          "day_outside_relationship": "El día está fuera de las fechas del contrato.",
+          "day_required": "Elija el día.",
+          "declared_not_found": "Tiempo declarado no encontrado.",
+          "interval_reversed": "El fin debe ser posterior al inicio.",
+          "interval_too_long": "El intervalo es demasiado largo.",
+          "not_linked": "Su usuario no está vinculado a una persona.",
+          "not_your_request": "Solo quien hizo el pedido puede cambiarlo.",
+          "only_the_worker_contests": "Solo el propio trabajador impugna su jornada.",
+          "request_not_editable": "Este pedido ya no se puede editar.",
+          "request_not_found": "Pedido no encontrado.",
+          "request_not_open": "El pedido ya no está abierto.",
+          "request_not_pending": "El pedido no espera una decisión.",
+          "request_of_another_day": "Ese pedido es de otro día.",
+          "route_not_coverable": "Nadie puede decidir este pedido; revise los flujos de aprobación.",
+          "target_required": "Elija qué impugna.",
+          "unknown_reason": "Ese motivo no está en la lista.",
+          "text_too_long": "El texto es demasiado largo.",
+          "demo_only": "Solo en una organización de demostración.",
+          "relationship_not_found": "Contrato no encontrado.",
+          "only_applied_contested": "Solo se puede impugnar un ajuste ya aplicado."
+        },
+        "permissions": {
+          "time_request": "Pedir correcciones de marcación para mí y mi equipo"
+        },
+        "nav": {
+          "my_requests": "Pedidos de marcación",
+          "my_requests_description": "Incluya una marcación olvidada, justifique un día, declare trabajo externo o impugne un ajuste.",
+          "team_requests": "Pedidos de marcación",
+          "team_requests_description": "Correcciones y tiempo declarado que su equipo pidió y que esperan su decisión.",
+          "requests": "Pedidos de marcación",
+          "requests_description": "Todos los ajustes, tiempos declarados e impugnaciones, con las decisiones y respuestas registradas."
+        },
+        "contest_form": {
+          "title": "Impugnación",
+          "intro": "Indique qué está mal. RR. HH. responde por escrito, nunca quien hizo el cambio. Para corregir la hora, pida también una corrección.",
+          "submit": "Enviar impugnación",
+          "text": "¿Qué impugna?",
+          "text_help": "Sea concreto: la hora que considera correcta y por qué."
+        }
+      }
+    }
+  }
+}

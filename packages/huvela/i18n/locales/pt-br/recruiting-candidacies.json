@@ -1,0 +1,267 @@
+{
+  "huvela": {
+    "recruiting": {
+      "candidacies": {
+        "privacy": {
+          "selection": "Registro de seleção: cada candidatura com suas etapas, motivos, notas e mensagens, mantida para conduzir a seleção e, depois de encerrada, pelo prazo de guarda."
+        },
+        "hidden_name": "Candidato(a) {number}",
+        "origins": {
+          "applied": "Candidatura",
+          "sourced": "Prospecção",
+          "referred": "Indicação",
+          "internal": "Interna",
+          "agency": "Agência",
+          "transferred": "Vinda de outra vaga",
+          "imported": "Importada"
+        },
+        "states": {
+          "active": "Em andamento"
+        },
+        "flags": {
+          "not_informed": "Sem retorno",
+          "on_hold": "Em pausa",
+          "on_hold_until": "Em pausa · revisar em {date}",
+          "waiting": "Aguardando retorno da pessoa candidata"
+        },
+        "clock": {
+          "no_target": "{count} dia útil na etapa · sem meta | {count} dias úteis na etapa · sem meta",
+          "running": "{elapsed} / {expected} dias úteis",
+          "paused": "Em pausa · {elapsed} / {expected} dias úteis",
+          "overdue": "Em atraso · {elapsed} / {expected} dias úteis",
+          "unknown": "Contagem de dias úteis indisponível"
+        },
+        "hold": {
+          "title": "Pausar candidatura",
+          "intro": "A candidatura permanece na etapa atual, com o prazo em pausa.",
+          "submit": "Pausar",
+          "reason": "Motivo da pausa",
+          "review_on": "Data de revisão",
+          "review_on_help": "Opcional. A pausa continua até você encerrá-la.",
+          "why": "Motivo da pausa: {reason}"
+        },
+        "bulk": {
+          "title": "Ação para {count} candidatura | Ação para {count} candidaturas",
+          "intro": "Confira o que vai mudar antes de aplicar a ação. Cada candidatura é verificada separadamente.",
+          "action": "Ação",
+          "check": "Verificar seleção",
+          "apply": "Aplicar ação",
+          "more": "Mais ações",
+          "tag": "Etiqueta de habilidade",
+          "message_help": "Esta ação prepara rascunhos. Nenhuma mensagem é enviada.",
+          "consequence": "Podem prosseguir: {applied}. Impedidas: {refused}.",
+          "consequence_help": "As regras e versões são verificadas novamente ao aplicar a ação.",
+          "refused_list": "Candidaturas que não podem prosseguir",
+          "done": "Ação aplicada: {applied}. Impedidas: {refused}.",
+          "actions": {
+            "move": "Mover",
+            "close": "Encerrar",
+            "hold": "Pausar",
+            "release": "Encerrar pausa",
+            "wait": "Marcar como aguardando retorno",
+            "stop_waiting": "Remover marca de espera",
+            "message": "Preparar mensagens",
+            "add_tag": "Adicionar etiqueta",
+            "remove_tag": "Remover etiqueta"
+          },
+          "explain": {
+            "release": "O prazo volta a contar se a candidatura não estiver aguardando retorno.",
+            "wait": "A candidatura permanece na etapa atual, com o prazo em pausa.",
+            "stop_waiting": "O prazo volta a contar se a candidatura não estiver em pausa."
+          },
+          "codes": {
+            "version_conflict": "A candidatura mudou. Recarregue antes de tentar novamente.",
+            "not_found": "Esta candidatura não está mais disponível para você.",
+            "no_permission": "Você não pode fazer esta alteração.",
+            "other": "Não foi possível aplicar esta ação."
+          }
+        },
+        "notifications": {
+          "category": "Recrutamento",
+          "daily_digest": {
+            "label": "Resumo diário de recrutamento",
+            "title": "Candidaturas em atraso na etapa",
+            "body": "{digestOn}: candidaturas em atraso: {overdue}; vagas sob sua liderança com atraso: {openings}. Confira as etapas para ver os detalhes.",
+            "description": "Lembrete diário de candidaturas que passaram do prazo previsto para a etapa."
+          }
+        },
+        "fields": {
+          "legal_name": "Nome",
+          "email": "E-mail",
+          "phone": "Telefone",
+          "origin": "Origem",
+          "source": "Fonte",
+          "candidate": "Candidato(a)",
+          "stage": "Etapa",
+          "days_in_stage": "Na etapa",
+          "clock": "Prazo da etapa",
+          "state": "Situação",
+          "close_reason": "Motivo do encerramento",
+          "close_note": "Observação interna",
+          "opening": "Vaga",
+          "contacts": "Contatos"
+        },
+        "add": {
+          "open": "Adicionar candidato(a)",
+          "title": "Adicionar candidato(a)",
+          "intro": "Informe o nome como a pessoa o deu e pelo menos um contato. Antes de criar, mostramos pessoas parecidas que você já alcança; nada é vinculado sozinho.",
+          "submit": "Continuar",
+          "submit_reviewed": "Adicionar",
+          "legal_name_help": "O nome civil é conferido depois, na admissão, pelos documentos.",
+          "source_help": "Por exemplo, o canal ou o site de vagas por onde a pessoa chegou.",
+          "match_score": "Semelhança de {score}%",
+          "new_person": "É outra pessoa",
+          "new_person_help": "Cria uma pessoa nova com estes dados.",
+          "duplicates_title": "Encontramos pessoas parecidas",
+          "duplicates_description": "Escolha a pessoa, se for alguém que já está no Huvela, ou confirme que é outra pessoa.",
+          "unreachable_match": "Um dos contatos coincide com um cadastro que você não pode abrir. Quem alcança esse cadastro pode resolver a duplicidade.",
+          "choice_legend": "Quem é esta pessoa?"
+        },
+        "move": {
+          "title": "Mover {candidate}",
+          "intro": "Escolha a etapa para onde a candidatura vai, ou encerre-a com um motivo. Voltar ou pular etapas é possível e fica registrado.",
+          "submit": "Mover",
+          "submit_close": "Encerrar",
+          "target": "Para",
+          "close_target": "Encerrar a candidatura",
+          "reason": "Justificativa",
+          "reason_help": "Opcional. Fica no histórico da candidatura.",
+          "note_help": "Só a equipe de recrutamento lê; o texto vai para a cópia dos dados que a pessoa pedir. Nunca vai na mensagem ao candidato.",
+          "warnings": {
+            "backward": "A candidatura volta para uma etapa anterior.",
+            "skip": "A candidatura pula uma ou mais etapas."
+          }
+        },
+        "pipeline": {
+          "title": "Candidaturas",
+          "closed": "{count} encerradas, {uninformed} sem retorno",
+          "board": "Quadro",
+          "list": "Lista",
+          "states": {
+            "active": "Em andamento",
+            "closed": "Encerradas",
+            "all": "Todas"
+          },
+          "not_informed": "{count} pessoa recusada ainda sem retorno | {count} pessoas recusadas ainda sem retorno",
+          "not_informed_help": "Registre a mensagem de retorno de cada uma, ou indique por que não foi possível avisar.",
+          "drop_here": "Soltar aqui abre a mudança de etapa",
+          "move_to": "Mover {candidate} para…",
+          "days_in_stage": "{count} dia na etapa | {count} dias na etapa",
+          "select": "Selecionar candidaturas",
+          "stop_selecting": "Sair da seleção",
+          "select_column": "Seleção",
+          "select_stage": "Selecionar candidaturas da etapa {stage}",
+          "select_card": "Selecionar: {candidate}",
+          "overdue_only": "Somente em atraso",
+          "stage_empty": "Ninguém nesta etapa.",
+          "search": "Buscar pelo nome",
+          "empty_title": "Nenhuma candidatura aqui",
+          "empty_description": "As candidaturas desta vaga aparecem aqui assim que alguém for adicionado."
+        },
+        "history": {
+          "tab": "Histórico de seleção",
+          "title": "Outras candidaturas",
+          "empty_title": "Nenhuma candidatura",
+          "empty_description": "As candidaturas desta pessoa que você alcança aparecem aqui.",
+          "furthest": "Chegou a: {stage}"
+        },
+        "withdrawal": {
+          "title": "Registrar desistência",
+          "intro": "A pessoa avisou que desiste. Registre como ela avisou; a candidatura é encerrada por iniciativa dela.",
+          "submit": "Registrar",
+          "means": "Como a pessoa avisou",
+          "no_reason": "A pessoa não deu motivo"
+        },
+        "detail": {
+          "not_found_title": "Candidatura não encontrada",
+          "not_found_description": "Ela não existe ou você não participa desta seleção.",
+          "my_role": "Você: {role}",
+          "not_for_role": "Não mostrado para o seu papel",
+          "cannot_inform": "Não foi possível avisar: {reason}",
+          "reopen_intro": "A candidatura volta para a etapa em que estava. Diga por que ela é reaberta.",
+          "cannot_inform_intro": "Use quando nenhum contato funcionou. A candidatura deixa de contar como sem retorno."
+        },
+        "actions": {
+          "move": "Mover",
+          "message": "Preparar mensagem",
+          "close": "Encerrar",
+          "withdraw": "Registrar desistência",
+          "reopen": "Reabrir",
+          "cannot_inform": "Não foi possível avisar",
+          "hold": "Pausar",
+          "release": "Encerrar pausa",
+          "wait": "Marcar como aguardando retorno",
+          "stop_waiting": "Remover marca de espera"
+        },
+        "timeline": {
+          "title": "Histórico",
+          "events": {
+            "created": "Entrada · {stage}",
+            "moved": "Mudança de etapa · {stage}",
+            "closed": "Encerrada",
+            "reopened": "Reaberta · {stage}",
+            "past_hire": "Contratação registrada"
+          }
+        },
+        "notes": {
+          "title": "Notas",
+          "description": "As notas não são apagadas: quem escreveu pode retirá-las do fio.",
+          "retracted": "Nota retirada pelo autor",
+          "visibilities": {
+            "team": "Equipe da vaga",
+            "recruiters": "Só recrutadores"
+          },
+          "retract": "Retirar nota",
+          "retract_intro": "A nota sai do fio e continua guardada, marcada como retirada.",
+          "empty": "Nenhuma nota ainda.",
+          "new": "Nova nota",
+          "visibility": "Quem lê",
+          "add": "Adicionar nota"
+        },
+        "errors": {
+          "person_required": "Informe o nome da pessoa.",
+          "duplicates_to_review": "Há pessoas parecidas: confira antes de adicionar.",
+          "already_a_candidate": "Esta pessoa já tem uma candidatura nesta vaga.",
+          "opening_not_open": "A vaga não está aberta para novas candidaturas.",
+          "opening_filled": "A vaga já está preenchida.",
+          "origin_invalid": "Escolha uma origem da lista.",
+          "stage_not_of_opening": "A etapa não é desta vaga.",
+          "offer_needs_decision": "Para entrar na etapa de proposta é preciso uma decisão de avançar.",
+          "no_application_stage": "A vaga não tem etapa de inscrição.",
+          "own_candidacy": "Você não pode atuar na sua própria candidatura.",
+          "candidacy_closed": "A candidatura está encerrada: reabra-a antes.",
+          "same_stage": "A candidatura já está nesta etapa.",
+          "stage_retired": "Esta etapa foi retirada da vaga.",
+          "opening_not_live": "A vaga está preenchida, encerrada ou cancelada: as candidaturas só podem ser encerradas.",
+          "reason_unknown": "Escolha um motivo da lista.",
+          "reason_outcome_mismatch": "Este motivo não serve para este desfecho.",
+          "reason_required": "Informe o motivo.",
+          "reason_inactive": "Este motivo não está mais em uso.",
+          "hired_needs_offer": "A contratação só é registrada por uma proposta aceita.",
+          "note_required": "Este motivo pede uma observação.",
+          "means_invalid": "Escolha como a pessoa avisou.",
+          "candidacy_active": "A candidatura já está em andamento.",
+          "hired_cannot_reopen": "Uma candidatura contratada não é reaberta.",
+          "relationship_unknown": "Vínculo não encontrado.",
+          "relationship_of_another_person": "O vínculo é de outra pessoa.",
+          "relationship_of_another_entity": "O vínculo é de outra empresa.",
+          "no_hired_reason": "Não há motivo de contratação ativo.",
+          "visibility_invalid": "Escolha quem lê a nota.",
+          "recruiters_only_note": "Só recrutadores escrevem notas visíveis só para recrutadores.",
+          "body_required": "Escreva a nota.",
+          "not_your_note": "Só quem escreveu a nota pode retirá-la.",
+          "note_already_retracted": "A nota já foi retirada.",
+          "text_too_long": "O texto é longo demais.",
+          "outside_your_grants": "Esta vaga está fora dos seus acessos.",
+          "hold_reason_required": "Informe o motivo da pausa.",
+          "hold_reason_too_long": "O motivo pode ter até 500 caracteres.",
+          "review_date_past": "Escolha uma data de revisão a partir de hoje.",
+          "already_on_hold": "Esta candidatura já está em pausa.",
+          "not_on_hold": "Esta candidatura não está em pausa.",
+          "already_waiting": "Esta candidatura já está marcada como aguardando retorno.",
+          "not_waiting": "Esta candidatura não está marcada como aguardando retorno."
+        }
+      }
+    }
+  }
+}

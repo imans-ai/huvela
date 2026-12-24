@@ -1,0 +1,16 @@
+{
+  "huvela": { "payroll": {
+    "ports": { "quantities": "Cantidades legales de nómina" },
+    "run_windows": { "thirteenth": "La primera cuota se abre de febrero a noviembre; la segunda se abre en diciembre." },
+    "privacy": { "individual_runs": "Datos de nóminas individuales", "late_inputs": "Decisiones sobre datos tardíos de nómina" },
+    "individual": { "vacation": "Cantidades de vacaciones", "termination": "Cantidades de liquidación", "thirteenth": "Doceavas partes propuestas del décimo tercer salario", "base_reference": "Referencia de salario contractual" },
+    "errors": { "individual_trigger_required": "Abra la nómina desde la concesión de vacaciones aprobada o el registro de cese.", "individual_fact_missing": "El registro de origen aprobado no está disponible.", "individual_schedule_missing": "No se encontró un calendario de nómina para este vínculo.", "late_disposition": "Esta decisión no está disponible en la etapa actual de la nómina.", "late_already_decided": "Este cambio ya tiene una decisión.", "late_target": "Elija una nómina ordinaria abierta de un período posterior en el mismo calendario." },
+    "late": {
+      "title": "Datos tardíos", "description": "Revise los cambios que llegaron después de la aprobación. Registre el motivo y cómo se tratará cada cambio.",
+      "select_run": "Seleccione una nómina aprobada", "empty": "No hay cambios para revisar en esta nómina", "person": "Vínculo laboral",
+      "pending": "Pendiente de decisión", "target_run": "Nómina correctiva", "decide": "Decidir qué hacer", "save": "Registrar decisión",
+      "disposition": "Decisión", "reason": "Motivo", "processor_notice": "Corrección para el procesador",
+      "dispositions": { "no_effect": "Sin efecto", "difference_on": "Trasladar a una nómina posterior", "supplementary_run": "Abrir una nómina complementaria", "revised_package": "Preparar un paquete revisado", "new_result_requested": "Solicitar un nuevo resultado", "reopened": "Nómina reabierta" }
+    }
+  } }
+}

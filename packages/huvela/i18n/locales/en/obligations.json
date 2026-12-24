@@ -1,0 +1,32 @@
+{
+  "huvela": {
+    "obligations": {
+      "ports": { "filings": "Statutory filings" },
+      "filing_flow": {
+        "notice_only": "Fact Notice for the filer. Huvela does not transmit it.", "revision": "Revision {number}",
+        "draft": "Draft", "blocked": "Preparation blocked", "ready": "Ready", "approved": "Package approved",
+        "pending": "Not handed off", "dispatched": "Hand-off recorded", "unknown": "No authority response",
+        "processing": "Processing", "acknowledged": "Acknowledged without receipt", "accepted": "Accepted with receipt",
+        "rejected": "Rejected", "excluded": "Excluded"
+      },
+      "permissions": {
+        "view": "View obligations and filings",
+        "manage": "Manage obligations",
+        "filings_approve": "Approve filing packages",
+        "configure": "Configure obligations"
+      },
+      "nav": {
+        "obligations": "Obligations",
+        "obligations_description": "Legal and contractual obligations by due date, responsible and state.",
+        "filings": "Filings",
+        "filing": "Filing",
+        "settings": "Obligations settings",
+        "settings_description": "Who files each family and the obligations your organization defines."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. It will show obligations here as soon as it is ready."
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "huvela": {
+    "insights": {
+      "team": {
+        "title": "My team insights",
+        "home": "My team at a glance",
+        "open": "Open team insights",
+        "scope": "As of {date}. Results are limited to your access.",
+        "window": "{from} to {to}",
+        "empty_title": "No current reports",
+        "empty_description": "Team insights appear here when you have reports you can see.",
+        "trend": "Headcount over time",
+        "trend_excludes": "Only current reports who were in your reporting line on each date are included.",
+        "date": "Date",
+        "hours": "{value} h",
+        "days": "{value} day | {value} days",
+        "tiles": {
+          "headcount": "Headcount",
+          "fte": "Full-time equivalents",
+          "incoming": "Incoming people",
+          "leaving": "Leaving people",
+          "exits": "Exits",
+          "turnover": "Turnover",
+          "absence_rate": "Absence rate",
+          "overtime": "Overtime",
+          "hour_bank": "Hour-bank balance",
+          "vacation_risk": "Vacation at risk",
+          "open_slots": "Open hiring slots",
+          "time_to_fill": "Median time to fill",
+          "engagement": "Engagement (eNPS)"
+        },
+        "details": {
+          "headcount": "Employment relationships counted in headcount, by kind.",
+          "fte": "Contracted workload by kind, in full-time equivalents.",
+          "incoming": "Scheduled to join your reporting line in the next 60 days.",
+          "leaving": "Scheduled to leave your reporting line in the next 60 days.",
+          "absence_rate": "Absence time as a share of scheduled time.",
+          "overtime": "Hours of overtime from closed time results.",
+          "hour_bank": "Total posted balance, excluding projections.",
+          "vacation_risk": "Vacation periods flagged for scheduling or deadline risk.",
+          "open_slots": "Authorised and unfilled slots in your requisitions.",
+          "engagement": "The latest score shared with you for a single team group."
+        },
+        "reasons": {
+          "below_exposure": "The rate needs at least ten relationship-years in this period.",
+          "not_registered": "This metric is not available yet.",
+          "not_available": "No data available for this view.",
+          "no_observations": "Not enough recorded data for a value.",
+          "not_shared": "No team score has been shared for this view.",
+          "history_incomplete": "The recorded history does not cover this period."
+        }
+      }
+    }
+  }
+}

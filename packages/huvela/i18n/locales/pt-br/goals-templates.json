@@ -1,0 +1,40 @@
+{
+  "huvela": {
+    "goals": {
+      "errors": {
+        "batch_owners": "Selecione de 1 a 100 titulares diferentes.",
+        "import_code_taken": "Este código de meta já está em uso.",
+        "import_goal_unavailable": "Esta meta não pode ser alterada por importação.",
+        "import_plan_locked": "Não é possível importar definições após o bloqueio do plano.",
+        "invalid_template_ids": "Selecione até dez modelos de metas.",
+        "unknown_template": "Um dos modelos de metas selecionados não foi encontrado."
+      }
+    },
+    "goals_templates": {
+      "import": {
+        "goals": "Metas",
+        "key_results": "Resultados-chave de metas",
+        "columns": {
+          "code": "Código da meta", "cycle_code": "Código do ciclo", "owner_kind": "Tipo de titular", "owner_key": "Identificador do titular",
+          "accountable": "Vínculo responsável", "title": "Título", "description": "Descrição", "ambition": "Ambição",
+          "starts_on": "Data de início", "due_on": "Prazo", "weight": "Peso", "visibility": "Visibilidade",
+          "primary_goal_code": "Código da meta de contribuição principal", "goal_code": "Código da meta", "line_code": "Código do resultado-chave",
+          "kind": "Tipo de medição", "direction": "Direção", "unit": "Unidade", "currency": "Moeda",
+          "start_value": "Valor inicial", "target": "Alvo", "bound": "Tipo de limite", "lower": "Limite inferior", "upper": "Limite superior",
+          "observation_cadence": "Frequência de observação", "source": "Fonte", "indicator_code": "Código do indicador", "binding_mode": "Modo de vínculo",
+          "source_goal_code": "Código da meta fonte de medição", "reporter": "Vínculo de quem informa", "milestones": "Marcos (separados por |)"
+        },
+        "issues": {
+          "cycle_unknown": "Nenhum ciclo corresponde a este código.",
+          "owner_unknown": "O titular não foi encontrado ou não está elegível.",
+          "accountable_invalid": "Informe um vínculo responsável ativo somente para uma meta coletiva.",
+          "confidential_unavailable": "Ainda não é possível importar metas confidenciais.",
+          "target_unknown": "O registro de referência não foi encontrado ou não está disponível.",
+          "owner_immutable": "Esta importação não pode alterar o titular, o ciclo, o responsável ou a visibilidade da meta.",
+          "goal_unknown": "Nenhuma meta corresponde a este código.",
+          "goal_unavailable": "Não é possível alterar os resultados-chave desta meta."
+        }
+      }
+    }
+  }
+}

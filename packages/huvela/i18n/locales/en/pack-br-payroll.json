@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "payroll": {
+          "datasets": {
+            "payment_deadlines": "Legal payment deadlines of payroll runs (salary, 13th salary, vacation, termination)",
+            "payment_deadlines_incomplete": "Whether the 13th salary, vacation and termination deadlines move when they fall on a non-business day is not confirmed: those deadlines are shown as unconfirmed and no date is computed for them."
+          },
+          "run_kinds": {
+            "advance": "Salary advance",
+            "profit_sharing": "Profit sharing (PLR)",
+            "regular": "Monthly (competência)",
+            "supplementary": "Supplementary",
+            "termination": "Termination",
+            "thirteenth_first": "13th salary, first instalment",
+            "thirteenth_second": "13th salary, second instalment",
+            "vacation": "Vacation"
+          }
+        }
+      }
+    }
+  }
+}

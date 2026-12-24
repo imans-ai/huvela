@@ -1,0 +1,189 @@
+{
+  "huvela": {
+    "goals": {
+      "updates": {
+        "title": "Updates",
+        "post": "Post an update",
+        "posted": "Update posted",
+        "corrected": "Update corrected",
+        "correct": "Correct",
+        "none": "No update yet. Progress and the status appear with the first one.",
+        "owed": "An update is expected for the period from {from} to {to}.",
+        "stale_title": "No recent update",
+        "stale_description": "No status was declared for the last expected period, and its grace days have passed.",
+        "stale_badge": "No recent update",
+        "history": {
+          "label": "Updates, newest first",
+          "recorded_by": "Recorded by {author}",
+          "recorded_for": "Recorded by {author} for {owner}",
+          "corrected": "Corrected later",
+          "correction": "Correction",
+          "reason": "Reason for the correction: {reason}",
+          "milestones_done": "{count} of {total} milestones done"
+        },
+        "handover": {
+          "title": "Hand-over notes",
+          "description": "Left by a previous manager after the change of manager.",
+          "by": "From {author}",
+          "saved": "Hand-over note saved",
+          "write": "Write a hand-over note",
+          "form_title": "Hand-over note",
+          "submit": "Save the note",
+          "intro": "You managed {owner} until recently. Leave one note on the goal \"{title}\" for them and their new manager, about the work: what was agreed and what is under way. You can write it until {until}.",
+          "text": "Note"
+        },
+        "form": {
+          "title": "Post an update",
+          "correct_title": "Correct an update",
+          "submit": "Post",
+          "correct_submit": "Save the correction",
+          "intro": "Say how \"{title}\" is going: the status, the values you read and, if you like, a note. Updates are not approved by anyone.",
+          "intro_on_behalf": "You are recording an update of \"{title}\" for its owner, who will be told. It will be shown as recorded by you.",
+          "reason": "Why are you correcting it?",
+          "as_of": "Date of the update",
+          "as_of_help": "The day the values were read. It cannot be in the future.",
+          "status": "Status",
+          "status_help": "Your own reading of the goal, whatever the numbers say.",
+          "no_status": "Do not declare a status now",
+          "no_change": "No change: {status}",
+          "readings": "Values",
+          "readings_help": "Fill only what you read. A field left empty records nothing.",
+          "last_value": "Last value: {value}",
+          "no_value_yet": "No value yet.",
+          "preview_progress": "With this value, progress on this line would be {percent} %.",
+          "preview_complies": "This value is within the limit.",
+          "preview_not_complies": "This value is outside the limit.",
+          "series_saved": "Values recorded",
+          "series_preview": "New value (not saved)",
+          "series_empty": "No value recorded yet",
+          "sparkline": "Values of {title}",
+          "info": {
+            "measures": "The values recorded in updates, one per day; a corrected update counts with its correction.",
+            "period": "From the first update of the goal to the date of this update.",
+            "excludes": "Updates that were corrected later, and days with no value."
+          },
+          "milestones_help": "Tick the milestones that are done.",
+          "binary_unanswered": "Do not answer now",
+          "binary_done": "Done",
+          "binary_not_done": "Not done yet",
+          "note": "Note",
+          "note_help": "Write about the work. Do not write about health, family or other personal matters.",
+          "progress": "Progress",
+          "obstacles": "Obstacles in the work",
+          "next_steps": "Next steps",
+          "link": "Evidence link",
+          "link_help": "A link to a report or a document. Huvela stores the address and never opens it.",
+          "link_label": "Link name"
+        },
+        "quick": {
+          "title": "Updates due",
+          "description": "Goals waiting for an update in this period. Choose a status and post it, or open the goal for the full form.",
+          "stale": "No recent update",
+          "due": "Due in this period",
+          "status_of": "Status of {title}",
+          "post": "Post",
+          "more": "Full update",
+          "post_readings": "Post your values"
+        },
+        "attention": {
+          "title": "To do",
+          "description": "What needs your attention in goals, worked out from today's teams and units.",
+          "until": "Until {date}",
+          "open": "Open the goal",
+          "kinds": {
+            "update_due": "An update is due",
+            "stale": "No recent update",
+            "handover_note": "Leave a hand-over note",
+            "review_after_change": "Review this goal after the change of manager",
+            "accountable_vacant": "Choose a new Accountable person",
+            "unit_closed": "The owning unit has closed: reassign, close or cancel the goal",
+            "reporter_gone": "A Key Result has lost its Reporter"
+          }
+        },
+        "team": {
+          "nothing": {
+            "title": "No reports today",
+            "description": "Team goals lists the goals of the people who report to you today, and the unit goals you are Accountable for."
+          },
+          "reports": "My reports",
+          "reports_help": "What needs action comes first. The list is never ordered by progress.",
+          "last_update": "Last update: {date}",
+          "no_update": "No update yet",
+          "counts": "Active: {active} · Drafts: {drafts}",
+          "flags": {
+            "manager_changed": "New manager: review the goals",
+            "stale": "No recent update",
+            "at_risk": "At risk or off track",
+            "no_plan": "No goals yet",
+            "not_reported": "No status declared yet"
+          },
+          "no_goals": "No goal in an open cycle.",
+          "accountable": "Goals I am Accountable for",
+          "accountable_help": "Goals of the Organization and of units that you answer for."
+        },
+        "home": {
+          "mine_title": "My goals",
+          "mine_open": "Open my goals",
+          "updates_due": "{count} update due | {count} updates due",
+          "stale": "{count} goal with no recent update | {count} goals with no recent update",
+          "team_title": "Team goals",
+          "team_open": "Open team goals",
+          "to_review": "{count} report with a new manager: review their goals | {count} reports with a new manager: review their goals",
+          "team_stale": "{count} goal with no recent update | {count} goals with no recent update",
+          "at_risk": "{count} goal at risk or off track | {count} goals at risk or off track"
+        },
+        "notifications": {
+          "updates_due": {
+            "label": "Goal updates due",
+            "title": "Goal updates due",
+            "body": "Some of your goals are waiting for an update in this period.",
+            "description": "Once per period, while one of your goals waits for an update."
+          },
+          "update_recorded_for_you": {
+            "label": "An update was recorded for you",
+            "title": "An update was recorded on one of your goals",
+            "body": "Your manager or a Goals Steward recorded an update dated {dateOn} for you.",
+            "description": "When someone else records an update of one of your goals."
+          }
+        },
+        "inbox": {
+          "handover_note": "A previous manager left a hand-over note on a goal"
+        }
+      },
+      "privacy": {
+        "goal_updates": "Goal updates, their values and notes, and hand-over notes"
+      },
+      "errors": {
+        "as_of_in_future": "The date of an update cannot be in the future.",
+        "as_of_outside_cycle": "The date must fall inside the cycle.",
+        "empty_update": "Declare a status, give a value or write a note.",
+        "unknown_status": "Choose a status.",
+        "status_not_yours": "You cannot declare the status of this goal.",
+        "note_too_long": "The note is too long.",
+        "note_not_yours": "As Reporter you post values only.",
+        "duplicate_reading": "Give one value per Key Result.",
+        "key_result_not_open": "This Key Result does not take values in updates.",
+        "not_your_key_result": "You report other Key Results of this goal.",
+        "reading_done_required": "Say whether it is done.",
+        "reading_milestones_required": "Tick the milestones that are done.",
+        "unknown_milestone": "This milestone does not belong to the Key Result.",
+        "reading_value": "Give a number, with a point for decimals.",
+        "too_many_links": "Give at most five links.",
+        "evidence_not_yours": "As Reporter you post values only.",
+        "evidence_link": "Give a web address starting with http:// or https://.",
+        "evidence_label": "The link name is too long.",
+        "goal_not_active": "Only an active goal takes updates.",
+        "not_your_update": "Only its author can correct an update.",
+        "update_superseded": "This update was already corrected.",
+        "not_previous_manager": "Only the previous manager can leave a hand-over note, within 30 days of the change.",
+        "handover_text": "Write the note.",
+        "handover_note_exists": "You already left a hand-over note on this goal."
+      }
+    },
+    "notifications": {
+      "categories": {
+        "goals": "Goals"
+      }
+    }
+  }
+}

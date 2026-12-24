@@ -1,0 +1,181 @@
+{
+  "huvela": {
+    "services": {
+      "desk": {
+        "service": {
+          "label": "HR service",
+          "summary": "Ask the HR desk."
+        },
+        "errors": {
+          "desk_key": "A desk key is lowercase letters, digits and underscores.",
+          "name_required": "Give the desk a name.",
+          "name_too_long": "A name has at most {max} characters.",
+          "profile_list": "Choose access profiles by their key.",
+          "profile_required": "Name at least one access profile whose holders answer here.",
+          "too_many": "At most {max}.",
+          "profile_never_agent": "The administrator profile never makes anyone a desk agent.",
+          "person_list": "Choose people from the directory.",
+          "lead_not_member": "A lead of a desk with a member list is one of its members.",
+          "fallback_flag": "Say whether this is the fallback desk.",
+          "unknown_person": "This person is not in the directory.",
+          "fallback_taken": "Another desk is already the fallback desk ({desk}).",
+          "service_key": "A service key is services. followed by lowercase letters, digits and underscores.",
+          "service_retired": "This service was retired.",
+          "order_out_of_range": "The order is a whole number up to {max}.",
+          "unknown_desk": "Choose one of the desks.",
+          "restricted_needs_member_list": "A confidential service goes to a desk with a member list.",
+          "nothing_to_publish": "There is no draft to publish.",
+          "label_required": "Give the service a name.",
+          "desk_required": "Choose the desk that answers it.",
+          "manager_status_not_allowed": "The manager may see the status only of a non-confidential service of class employment.",
+          "restricted_manager_on_behalf": "A manager cannot open a confidential service for someone.",
+          "not_retirable": "This service is always offered.",
+          "reason_required": "Give a reason.",
+          "terms_required": "Describe the service's form and rules.",
+          "form_required": "Add at least one question.",
+          "form_item": "Each question has a type and a text.",
+          "item_id": "A question's code is lowercase letters, digits and underscores.",
+          "item_id_taken": "Two questions have the same code.",
+          "item_type": "Choose text, one choice or several choices.",
+          "text_required": "Write the text.",
+          "unknown_locale": "Write texts in Portuguese, English or Spanish.",
+          "text_too_long": "At most {max} characters.",
+          "item_flag": "Say yes or no.",
+          "options_on_text": "A text question has no options.",
+          "max_length": "The longest answer is at most {max} characters.",
+          "options_required": "A choice offers at least two options.",
+          "option_id": "Each option has its own code.",
+          "data_class": "Choose a data class a service may use.",
+          "flag": "Say yes or no.",
+          "openers": "Choose who may open it.",
+          "manager_sees": "Choose what the manager sees.",
+          "approval": "Choose whether it needs approval.",
+          "stages": "Choose who it is open to.",
+          "keywords": "At most 20 search words of 40 characters each.",
+          "unknown_category": "Choose a category.",
+          "label_too_long": "A name has at most 120 characters.",
+          "label_not_text": "Write the name as text."
+        },
+        "settings": {
+          "title": "Services",
+          "description": "The desks that answer HR requests and the services people ask them for.",
+          "tabs": {
+            "desks": "Desks",
+            "services": "Desk services"
+          },
+          "desks": {
+            "add": "New desk",
+            "edit": "Edit desk {name}",
+            "empty": {
+              "title": "No desks yet",
+              "description": "A desk answers the requests of the services routed to it."
+            },
+            "columns": {
+              "name": "Desk",
+              "profiles": "Agents",
+              "members": "Member list",
+              "leads": "Leads"
+            },
+            "every_holder": "Every holder of the profiles",
+            "members_count": "{count} named person | {count} named people",
+            "nobody_named": "Nobody named yet: requests here wait for someone to be named.",
+            "fallback": "Fallback desk",
+            "key": "Code",
+            "key_hint": "Lowercase letters, digits and underscores; it cannot change later.",
+            "name": "Name",
+            "profiles": "Access profiles of its agents",
+            "profiles_hint": "Profile codes, one per line. Holders of these profiles answer here; the administrator profile never does.",
+            "narrow": "Only named people",
+            "narrow_hint": "Needed for confidential services.",
+            "members": "Members",
+            "leads": "Leads",
+            "remove": "Remove {name}",
+            "save": "Save desk",
+            "saved": "Desk saved"
+          },
+          "services": {
+            "add": "New service",
+            "edit": "Edit {name}",
+            "empty": {
+              "title": "No desk services yet",
+              "description": "A desk service is a form people fill in to ask a desk for something no area handles."
+            },
+            "columns": {
+              "name": "Service",
+              "desk": "Desk",
+              "state": "State",
+              "version": "Version"
+            },
+            "states": {
+              "draft": "Draft",
+              "published": "Published",
+              "retired": "Retired"
+            },
+            "pending_draft": "Unpublished changes",
+            "never": "Not published",
+            "version": "Version {number}",
+            "code": "Code",
+            "code_hint": "Lowercase letters, digits and underscores; it cannot change later.",
+            "sections": {
+              "settings": "How it is shown",
+              "terms": "Rules of the next version",
+              "form": "Questions"
+            },
+            "label": "Name ({locale})",
+            "summary": "One line ({locale})",
+            "category": "Category",
+            "desk": "Desk that answers",
+            "data_class": "Data class of what people write",
+            "restricted": "Confidential: only the desk's named members read it",
+            "openers": "Who may open it",
+            "opener": {
+              "self": "The person, for themself",
+              "agent_on_behalf": "A desk agent, for a person",
+              "manager_on_behalf": "A manager, for a team member",
+              "manager_about": "A manager, about a team member",
+              "agent_only": "Only desk agents"
+            },
+            "subject_sees": "The team member sees a request about them",
+            "manager_sees": "The line manager sees its status",
+            "approval": "Needs the manager's approval before work starts",
+            "former": "Also open to former workers",
+            "classes": {
+              "employment": "Employment",
+              "personal_identity": "Personal identity",
+              "compensation": "Pay and compensation",
+              "payroll_financial": "Payroll and bank data",
+              "time": "Time and absences",
+              "health_occupational": "Occupational health",
+              "disciplinary": "Disciplinary"
+            },
+            "question": "Question {number}",
+            "question_text": "Question ({locale})",
+            "question_type": "Answer",
+            "types": {
+              "text": "Free text",
+              "single_choice": "One choice",
+              "multi_choice": "Several choices"
+            },
+            "options": "Options, one per line",
+            "required": "Required",
+            "other_party": "Names someone else (the person does not see it back)",
+            "add_question": "Add question",
+            "remove_question": "Remove question {number}",
+            "save": "Save",
+            "saved": "Service saved",
+            "publish": "Publish",
+            "publish_title": "Publish {name}?",
+            "publish_description": "New requests use the new version. Requests already open keep theirs.",
+            "published": "Service published",
+            "retire": "Retire",
+            "retire_title": "Retire {name}?",
+            "retire_description": "It leaves the catalogue. Open requests go on.",
+            "retire_reason": "Retired from the settings page",
+            "retired": "Service retired",
+            "actions": "Actions for {name}"
+          }
+        }
+      }
+    }
+  }
+}

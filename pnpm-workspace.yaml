@@ -1,0 +1,51 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+onlyBuiltDependencies:
+  - esbuild
+  - '@tailwindcss/oxide'
+  - '@parcel/watcher'
+  - unrs-resolver
+
+# Versions are pinned to what the vendored Host and App Shell were built
+# against, so the layer never drifts from the Host that
+# mounts it. Bump there first, re-vendor, then here.
+catalog:
+  # Framework
+  nuxt: ^4.4.2
+  vue: ^3.5.22
+  # 4.12 adds `UChart` (TanStack Charts), which Huvela's `ChartFrame` wraps (ADR 1000).
+  '@nuxt/ui': ^4.12.0
+  '@nuxtjs/i18n': ^10.6.0
+  '@nuxt/eslint-config': ~1.9.0
+  # One copy shared with @nuxt/ui, or `instanceof CalendarDate` fails inside
+  # reka-ui. The root `pnpm.overrides` entry makes that hold transitively.
+  '@internationalized/date': ^3.12.4
+
+  # Icons
+  '@iconify-json/lucide': ^1.2.71
+
+  # Validation. `@imans/shell` registers `z.locales.ptBR`, which needs >= 4.6.
+  zod: ^4.6.2
+
+  # Data. The Host picks the driver at boot; Huvela never imports one (ADR 0001).
+  # PGlite is here for the test harness only.
+  drizzle-orm: ^0.45.2
+  drizzle-kit: ^0.31.7
+  '@electric-sql/pglite': ^0.5.8
+  # The PostgreSQL job of CI only (test/db/postgres.test.ts); the version the Host resolves.
+  pg: ^8.23.1
+  # Types only. The vendored Host imports `pg` and declares `@types/pg` as a
+  # devDependency, which a tarball install drops; vue-tsc typechecks the Host's
+  # source, so the types have to be installed by this workspace.
+  '@types/pg': ^8.23.1
+
+  # Utilities
+  date-fns: ^4.1.0
+
+  # Dev tools
+  eslint: ^9.38.0
+  typescript: ^5.9.3
+  vue-tsc: ^3.1.2
+  vitest: ^4.1.8

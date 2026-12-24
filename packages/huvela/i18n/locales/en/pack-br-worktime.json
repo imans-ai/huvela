@@ -1,0 +1,19 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "worktime": {
+          "datasets": {
+            "limits": "Brazilian working-time limits (CLT, Lei 605, TST)"
+          },
+          "reasons": {
+            "fixed_by_law": "The law fixes this value; another value needs a person to decide."
+          },
+          "notes": {
+            "classification": "Brazilian working-time classification: tolerance, the reduced night hour, breaks, overtime and rest (CLT, TST). Not legal advice."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "huvela": {
+    "learning": {
+      "worklists": { "clear": "Nenhuma tarefa de treinamento pendente", "description": "Turmas a finalizar, certificados a assinar e listas de espera aparecem aqui quando precisam de atenção.", "toSeal": "Turmas a finalizar", "signatures": "Assinaturas pendentes", "waiting": "Listas de espera", "none": "Nenhuma pendência", "pendingSignatures": "{count} assinatura pendente | {count} assinaturas pendentes", "waitingLearners": "{count} participante em espera | {count} participantes em espera" },
+      "analytics": {
+        "initial": "Definição inicial.",
+        "recordCoverage": "Registros de treinamento vigentes e selados, atribuídos à data registrada de conclusão.",
+        "recordExclusions": "Exclui registros discretos, restritos ou substituídos por correções.",
+        "complianceCoverage": "Requisitos exigíveis até o último dia do período selecionado.",
+        "complianceExclusions": "Exclui requisitos dispensados e requisitos com situação desconhecida ou pendente de revisão.",
+        "costCoverage": "Solicitações atualmente aprovadas, agrupadas pela data de envio (UTC). O gasto efetivo com treinamento não está disponível.",
+        "costExclusions": "Exclui valores fora de solicitações aprovadas e registros restritos. Não combina moedas.",
+        "currency": "Moeda",
+        "training_hours": { "label": "Horas de treinamento", "formula": "Soma das horas presenciais e a distância dos registros de treinamento vigentes." },
+        "training_completion": { "label": "Treinamentos concluídos", "formula": "Contagem de registros de treinamento vigentes com resultado concluído ou aprovado." },
+        "mandatory_training_compliance": { "label": "Conformidade dos treinamentos obrigatórios", "formula": "Requisitos exigíveis atendidos ou a vencer divididos por todos os requisitos exigíveis com situação conhecida, vezes 100." },
+        "approved_training_request_cost": { "label": "Valores de solicitações de treinamento aprovadas", "formula": "Soma dos valores solicitados nos pedidos de treinamento aprovados, em uma única moeda." }
+      },
+      "compliance_view": {
+        "certification_names": { "integracao_fabrica": "Integração à fábrica" },
+        "unnamed_certification": "Certificação (código: {code})",
+        "as_of": "Na data de", "who_due": "Pessoas com treinamento pendente", "unplaced": "Sem unidade", "start": "O treinamento obrigatório está pendente", "reminder": "Prazo de treinamento",
+        "statutory": "Certificações normativas", "needs_review": "Requer revisão especializada", "unknown": "Sem informação", "met": "Atendido", "expiring": "A vencer",
+        "due": "Pendente", "overdue": "Em atraso", "expired": "Vencido", "eventual_due": "Reciclagem pendente", "suspended": "Suspenso", "voided": "Anulado",
+        "prerequisite_missing": "Falta pré-requisito", "exempt": "Dispensado", "pending": "Pendente", "accepted": "Aceito", "needs_complement": "Requer treinamento complementar", "rejected": "Rejeitado", "active": "Ativo"
+      },
+      "delivery": {
+        "relationship_since": "Vínculo de trabalho desde {date}", "provider": "Fornecedor do treinamento", "from": "Início do curso", "to": "Fim do curso", "minutes": "Duração em minutos", "amount": "Custo", "currency": "Código da moeda", "working_hours": "Durante a jornada de trabalho",
+        "assignments": "Atribuições de treinamento", "assign": "Atribuir treinamento", "worker": "Pessoa trabalhadora", "course": "Curso", "date": "Prazo", "reason": "Motivo",
+        "restricted": "Atividade de treinamento", "request": "Solicitação de treinamento", "add_rule": "Adicionar regra de treinamento", "name": "Nome da regra", "effective": "Data de vigência", "sync": "Manter sincronizada",
+        "states": { "open": "Aberta", "fulfilled": "Cumprida", "withdrawn": "Retirada", "lapsed": "Sem efeito", "overdue": "Em atraso", "draft": "Rascunho", "pending": "Aguardando aprovação", "approved": "Aprovada", "rejected": "Recusada", "cancelled": "Cancelada" }
+      },
+      "permissions": {
+        "team": "Ver e gerenciar o treinamento da equipe",
+        "teach": "Registrar treinamento nas turmas que ministro",
+        "my_records": "Ver meus registros de treinamento",
+        "request": "Solicitar treinamentos",
+        "view": "Ver o catálogo, as turmas e os registros de treinamento",
+        "manage": "Gerir o catálogo, as turmas, as trilhas e as atribuições",
+        "record": "Registrar presença e registros de treinamento",
+        "compliance": "Ver a conformidade de treinamentos e as certificações",
+        "recognise": "Reconhecer treinamentos feitos em outro lugar",
+        "exempt": "Dispensar uma pessoa de um requisito de treinamento",
+        "correct": "Corrigir um registro de treinamento selado",
+        "configure": "Configurar regras, lembretes e modelos de certificado de aprendizagem"
+      },
+      "nav": {
+        "my_learning": "Aprendizagem",
+        "my_learning_description": "Treinamentos a fazer, minhas certificações e certificados, o catálogo e minhas solicitações.",
+        "my_teaching": "Turmas que ministro",
+        "my_teaching_description": "A chamada e o fechamento das turmas que ministro.",
+        "team_learning": "Aprendizagem da equipe",
+        "team_learning_description": "Conformidade por liderado, atribuições, solicitações e liberações a decidir.",
+        "group": "Aprendizagem",
+        "overview": "Visão geral da aprendizagem",
+        "overview_description": "Turmas a fechar, assinaturas pendentes e listas de espera.",
+        "catalogue": "Catálogo",
+        "catalogue_description": "Os itens de aprendizagem oferecidos.",
+        "sessions": "Turmas",
+        "sessions_description": "Turmas, inscritos e presença.",
+        "paths": "Trilhas de aprendizagem",
+        "paths_description": "Sequências de itens de aprendizagem.",
+        "requests": "Solicitações de treinamento",
+        "requests_description": "Solicitações de treinamento e suas decisões.",
+        "records": "Registros de treinamento",
+        "records_description": "Registros, a importação do histórico e a impressão de certificados em lote.",
+        "effectiveness": "Eficácia",
+        "effectiveness_description": "Pesquisas de reação e acompanhamentos.",
+        "mentoring": "Mentoria",
+        "mentoring_description": "Programas e pares de mentoria.",
+        "compliance": "Conformidade de treinamentos",
+        "compliance_description": "A matriz de conformidade e seus gatilhos.",
+        "certifications": "Certificações",
+        "certifications_description": "Certificações e quem as possui.",
+        "recognitions": "Reconhecimentos de treinamento",
+        "recognitions_description": "Treinamentos feitos em outro lugar, a decidir.",
+        "settings": "Aprendizagem",
+        "settings_description": "Regras e limites, lembretes, modelos de certificado e catálogos."
+      },
+      "breadcrumbs": {
+        "enrolment": "Inscrição",
+        "session": "Turma",
+        "item": "Item de aprendizagem"
+      },
+      "profiles": { "administrator": "Administrador de treinamento" },
+      "privacy": { "instructors": "Administração de instrutores e equipes de turma", "training_records": "Presença, resultados e certificados de treinamento" },
+      "history": { "label": "Histórico de treinamento", "legal_entity_tax_id": "Identificador fiscal da pessoa jurídica", "registration_number": "Matrícula", "reference": "Referência de origem", "title": "Título do treinamento", "completed_on": "Data de conclusão", "entity_unknown": "Pessoa jurídica não encontrada", "relationship_unknown": "Vínculo não encontrado", "reference_conflict": "Esta referência pertence a outro registro" },
+      "certificate": { "learner": "Participante", "item": "Treinamento", "programme": "Conteúdo programático", "completed_on": "Data de conclusão", "duration": "Carga horária", "place": "Local", "instructors": "Instrutores", "technical_responsible": "Responsável técnico", "issuer": "Emissor", "verification_code": "Código de verificação", "worker": "Trabalhador" },
+      "state": { "draft": "Rascunho", "published": "Publicado", "retired": "Descontinuado", "planned": "Planejada", "open": "Aberta", "closed": "Fechada", "held": "Realizada", "sealed": "Finalizada", "cancelled": "Cancelada", "present": "Presente", "absent": "Ausente", "excused": "Falta justificada", "partial": "Presença parcial", "completed": "Concluído", "passed": "Aprovado", "failed": "Reprovado", "unknown": "Desconhecido", "pending": "Pendente", "signed": "Assinado", "refused": "Recusado", "unable": "Impossibilitado de assinar", "superseded": "Substituído", "withdrawn": "Retirado" },
+      "screen": { "empty": "Nenhum registro para exibir", "discreet": "Detalhes reservados", "meeting": "Encontro", "present_count": "{present} de {total} presentes", "save_roll_call": "Salvar chamada", "seal": "Finalizar turma e gerar registros", "certificate": "Certificado", "issue": "Emitir certificado", "signers_complete": "Todas as assinaturas obrigatórias foram registradas", "signers_pending": "Há assinaturas obrigatórias pendentes", "recorded_by": "Registrado por {name}", "incomplete_evidence": "Evidência incompleta para fiscalização", "publish": "Publicar versão", "version": "Versão {number}" },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. A aprendizagem aparecerá aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

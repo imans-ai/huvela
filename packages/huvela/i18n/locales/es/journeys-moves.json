@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "moves": {
+    "title": "Cambios de equipo propuestos",
+    "description": "Revise los cambios propuestos. Esta vista no entrega ni devuelve equipos.",
+    "line": "{name} × {quantity}",
+    "held": "En custodia",
+    "unchanged": "No se propusieron cambios de equipo.",
+    "unavailable": "La propuesta de equipos no está disponible.",
+    "actions": { "keep": "Conservar", "return": "Devolver", "add": "Añadir", "carry_over": "Transferir" }
+  } } }
+}

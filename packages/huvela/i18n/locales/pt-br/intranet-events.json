@@ -1,0 +1,37 @@
+{
+  "huvela": { "intranet": { "events": {
+    "month": "Mês", "agenda": "Agenda", "previous": "Mês anterior", "next": "Próximo mês",
+    "empty": "Nenhum evento nesta visualização", "more": "+{count} a mais", "company": "Espaço da empresa",
+    "create": "Publicar evento", "edit": "Editar evento", "save": "Salvar", "space": "Espaço", "title": "Título", "description": "Descrição",
+    "all_day": "Dia inteiro", "zone": "Fuso horário do evento (IANA)", "start": "Início", "end": "Fim", "end_exclusive": "Primeiro dia após o evento",
+    "place": "Local", "link": "Link do evento", "your_time": "Seu horário local", "download": "Baixar arquivo de calendário",
+    "off_hours": "Opcional, fora do horário de trabalho", "capacity": "Capacidade", "photography": "Aviso sobre fotografias", "no_photo": "Prefiro não aparecer nas fotos",
+    "rsvp_label": "Respostas", "repeat": "Repetir", "until": "Data final", "scope_label": "Aplicar a", "private_name": "Nome indisponível",
+    "going_count": "{count} com presença confirmada", "waiting_count": "{count} na lista de espera",
+    "back": "Voltar", "cancel": "Cancelar evento", "cancel_prompt": "Quem confirmou presença ou está na lista de espera receberá um aviso. O evento continuará visível como cancelado.",
+    "postpone": "Adiar evento", "hold": "Marcar como realizado",
+    "status": { "scheduled": "Agendado", "cancelled": "Cancelado", "postponed": "Adiado", "held": "Realizado" },
+    "response": { "invited": "Convite recebido", "going": "Vou participar", "not_going": "Não vou participar", "waitlisted": "Na lista de espera", "cancelled": "Cancelado" },
+    "rsvp": { "none": "Sem respostas", "open": "Respostas abertas", "invite": "Somente por convite" },
+    "frequency": { "once": "Uma vez", "daily": "Diariamente", "weekly": "Semanalmente", "monthly": "Mensalmente" },
+    "scope": { "one": "Esta ocorrência", "following": "Esta e as próximas ocorrências", "future": "Todas as ocorrências futuras" },
+    "layers": { "events": "Eventos da empresa e dos Espaços", "holidays": "Feriados", "celebrations": "Celebrações" },
+    "celebrations": { "birthday": "Aniversário: {name}", "work_anniversary": "Aniversário de empresa: {name}" },
+    "notifications": {
+      "event_invited": { "title": "Convite para evento", "body": "Abra o evento para ver seu convite." },
+      "event_reminder": { "title": "Lembrete de evento", "body": "Abra o evento para conferir quando começa." },
+      "event_changed": { "title": "Evento atualizado", "body": "Abra o evento para conferir a situação atual." },
+      "waitlist_promoted": { "title": "Surgiu uma vaga", "body": "Abra o evento para ver sua resposta." }
+    },
+    "privacy": "Participação voluntária em eventos. Organizadores veem respostas individuais, mantidas por 90 dias após a ocorrência.",
+    "errors": {
+      "invalid_timing": "Informe um início futuro e um fim posterior.", "series_limit": "Uma série pode ter até 52 ocorrências em 12 meses.",
+      "invalid_rsvp": "Escolha um modo de resposta válido.", "invalid_capacity": "Informe uma capacidade inteira e positiva para um evento com respostas.",
+      "invalid_reminder": "Informe de zero a 30 dias úteis.", "location_required": "Informe um local ou um link.", "invalid_link": "Informe um link HTTPS válido.",
+      "cannot_manage_event": "Você não pode gerenciar este evento.", "space_fixed": "Um evento não pode mudar de Espaço.", "too_many_people": "Há pessoas demais neste evento.",
+      "event_closed": "Esta ocorrência não pode mais ser alterada.", "fixed_participation": "A edição deve preservar as respostas, os organizadores e os convites existentes.",
+      "person_outside_space": "Convidados e organizadores precisam ter acesso ao evento.", "cannot_respond": "Você não pode responder a este evento.",
+      "no_photography_notice": "Este evento não tem aviso sobre fotografias.", "event_not_ended": "Marque o evento como realizado após o fim.", "invalid_window": "Escolha um período de até 63 dias."
+    }
+  } } }
+}

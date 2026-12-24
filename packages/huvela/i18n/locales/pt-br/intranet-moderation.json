@@ -1,0 +1,240 @@
+{
+  "huvela": {
+    "intranet": {
+      "moderation": {
+        "profiles": {
+          "community_moderator": "Moderação da comunidade"
+        },
+        "privacy": {
+          "moderation": "Moderação da intranet: sinalizações de conteúdo, casos e decisões, recursos, encaminhamentos ao canal de ética e restrições de publicação"
+        },
+        "reasons": {
+          "offensive": "Ofensivo ou desrespeitoso",
+          "harassment": "Assédio ou discriminação",
+          "my_image": "Minha imagem ou meus dados pessoais",
+          "private_matter": "Saúde ou vida privada de outra pessoa",
+          "confidential": "Informação confidencial",
+          "spam": "Spam ou fora do assunto",
+          "other": "Outro motivo"
+        },
+        "reason_help": {
+          "offensive": "Insultos, deboche ou linguagem que ofende.",
+          "harassment": "Assédio ou discriminação contra alguém.",
+          "my_image": "Uma foto minha ou dados meus, postados sem o meu acordo. É ocultado na hora.",
+          "private_matter": "Saúde, família ou vida privada de alguém. É ocultado na hora.",
+          "confidential": "Informação que a empresa mantém em sigilo.",
+          "spam": "Propaganda, correntes ou conteúdo que não cabe aqui.",
+          "other": "Outra coisa que a moderação deva ver."
+        },
+        "report": {
+          "open": "Sinalizar",
+          "title": "Sinalizar conteúdo",
+          "intro": "A moderação analisa o que você sinaliza. O autor nunca sabe quem sinalizou.",
+          "reason": "Por que você está sinalizando?",
+          "reason_required": "Escolha um motivo.",
+          "note": "Algo que a moderação deva saber",
+          "note_help": "Opcional. A moderação lê; o autor não.",
+          "submit": "Enviar sinalização",
+          "sent": "Sinalização enviada",
+          "hidden": "O conteúdo fica oculto enquanto a moderação analisa.",
+          "queued": "A moderação vai analisar.",
+          "ethics_title": "Isto não é o canal de ética",
+          "ethics_notice": "A sinalização vai para a moderação da intranet. Para relatar assédio ou discriminação, use o canal de ética: ele aceita relatos anônimos e segue um procedimento próprio.",
+          "ethics_address": "Canal de ética: {address}. Aceita relatos anônimos.",
+          "ethics_no_address": "Pergunte à equipe de pessoas como chegar ao canal de ética. Ele aceita relatos anônimos.",
+          "share": "Se a moderação encaminhar isto ao canal de ética, pode dizer que fui eu",
+          "share_help": "Sem isso, seu nome nunca chega ao canal de ética."
+        },
+        "appeal": {
+          "open": "Recorrer",
+          "title": "Recorrer da remoção",
+          "intro": "Você pode recorrer uma vez. Decide alguém que não removeu nem sinalizou.",
+          "removed_for": "Foi removido por: {reason}",
+          "text": "Por que deve voltar",
+          "submit": "Enviar recurso",
+          "pending": "Seu recurso aguarda decisão."
+        },
+        "queue": {
+          "description": "Postagens e comentários sinalizados ou retidos, recursos e restrições de publicação.",
+          "pending": "Para decidir",
+          "decided": "Decididos",
+          "cases": "Casos",
+          "no_cases": "Nada aguarda decisão.",
+          "empty_title": "Nada para moderar",
+          "empty_description": "O conteúdo sinalizado ou retido aparece aqui.",
+          "urgent": "Decidir primeiro",
+          "reports": "Nenhuma sinalização | 1 sinalização | {count} sinalizações"
+        },
+        "held_by": {
+          "threshold": "Oculto por sinalizações",
+          "immediate": "Oculto na hora",
+          "word_list": "Retido pela lista de palavras"
+        },
+        "states": {
+          "open": "Aberto",
+          "decided": "Decidido",
+          "appealed": "Em recurso",
+          "closed": "Encerrado"
+        },
+        "stages": {
+          "first": "Decisão",
+          "appeal": "Decisão do recurso"
+        },
+        "attachments": {
+          "report": "Sinalizar anexo",
+          "report_named": "Sinalizar anexo: {name}",
+          "removed": "A moderação removeu um anexo.",
+          "appeal": "Recorrer da remoção do anexo",
+          "open": "Abrir anexo sinalizado"
+        },
+        "targets": {
+          "attachment": "Anexo",
+          "post": "Postagem",
+          "announcement": "Comunicado",
+          "event": "Evento",
+          "comment": "Comentário"
+        },
+        "outcomes": {
+          "dismiss": "Manter",
+          "hide": "Ocultar durante a análise",
+          "remove": "Remover",
+          "lock_comments": "Fechar comentários",
+          "uphold": "Manter removido",
+          "reverse": "Restabelecer"
+        },
+        "outcome_help": {
+          "dismiss": "Nada contraria as regras. Volta a aparecer se estava oculto.",
+          "hide": "Oculte enquanto analisa. O caso continua aberto.",
+          "remove": "Remova. O motivo aparece no lugar e para o autor, que pode recorrer uma vez.",
+          "lock_comments": "Mantenha, e feche os comentários.",
+          "uphold": "A remoção fica valendo.",
+          "reverse": "A remoção é desfeita e o conteúdo volta a aparecer."
+        },
+        "decision": {
+          "title": "Decidir",
+          "appeal_title": "Decidir o recurso",
+          "intro": "Sua decisão e o motivo ficam registrados. O autor vê o motivo de uma remoção; quem sinalizou fica sabendo que o caso foi decidido.",
+          "outcome": "Decisão",
+          "outcome_required": "Escolha uma decisão.",
+          "reason": "Motivo",
+          "reason_help": "Necessário para remover, para ocultar e no recurso. Escreva para o autor ler.",
+          "submit": "Registrar decisão"
+        },
+        "case": {
+          "not_found_title": "Caso não encontrado",
+          "not_found_description": "Este caso de moderação não existe ou não é mais guardado.",
+          "open_target": "Abrir onde foi postado",
+          "reports": "Sinalizações",
+          "reporters_notice": "Quem sinalizou aparece para a moderação que decide, nunca para o autor.",
+          "no_reports": "Ninguém sinalizou: foi retido pela lista de palavras.",
+          "shares_with_ethics": "aceita ser identificado ao canal de ética",
+          "history": "Decisões",
+          "appeal": "Recurso do autor",
+          "actions": "O que você pode fazer",
+          "ethics_title": "Esta sinalização descreve assédio ou discriminação",
+          "ethics_address": "Você pode encaminhar o caso ao canal de ética ({address}). Quem sinalizou só é identificado se concordou.",
+          "ethics_no_intake": "O canal de ética não recebe encaminhamentos agora. Diga a quem sinalizou como chegar a ele.",
+          "hand_over": "Encaminhar ao canal de ética",
+          "handed_over": "Encaminhado ao canal de ética",
+          "handed_with_reporter": "Encaminhado ao canal de ética em {date}, com o nome de quem sinalizou, como ele concordou.",
+          "handed_without_reporter": "Encaminhado ao canal de ética em {date}, sem o nome de quem sinalizou."
+        },
+        "restriction_reasons": {
+          "repeated_offence": "Descumprimento repetido das regras",
+          "harassment": "Assédio ou discriminação",
+          "spam": "Spam",
+          "other": "Outro descumprimento das regras"
+        },
+        "restriction": {
+          "open": "Restringir publicação",
+          "title": "Restringir publicação",
+          "intro": "{name} não poderá postar nem comentar pelos dias que você escolher. A leitura e as confirmações não mudam, e isto não é um registro disciplinar.",
+          "scope": "Onde",
+          "this_space": "Em {space}",
+          "all_spaces": "Em todos os espaços",
+          "all_spaces_help": "Passa a valer quando uma segunda pessoa da moderação confirmar.",
+          "days": "Por quantos dias",
+          "days_help": "De 1 a 30 dias.",
+          "reason": "Motivo, mostrado à pessoa",
+          "reason_required": "Escolha um motivo.",
+          "note": "Nota para a moderação",
+          "submit": "Restringir",
+          "list": "Restrições de publicação",
+          "none": "Nenhuma restrição de publicação.",
+          "until": "até {date}",
+          "confirm": "Confirmar como segunda pessoa",
+          "confirmed": "Restrição confirmada",
+          "end": "Encerrar agora",
+          "ended": "Restrição encerrada",
+          "states": {
+            "proposed": "Aguardando segunda confirmação",
+            "active": "Em vigor",
+            "ended": "Encerrada"
+          }
+        },
+        "word_list": {
+          "title": "Lista de palavras",
+          "help": "Palavras ou frases curtas, uma por linha, que retêm uma postagem ou comentário para a moderação antes de aparecer. Maiúsculas e acentos não importam. Nada é recusado nem reescrito.",
+          "save": "Salvar a lista de palavras",
+          "saved": "Lista de palavras salva"
+        },
+        "notifications": {
+          "queue": {
+            "label": "Fila de moderação",
+            "title": "Algo aguarda a moderação",
+            "body": "Uma postagem ou comentário foi ocultado ou retido, ou um autor recorreu."
+          },
+          "report_decided": {
+            "label": "Decisões sobre minhas sinalizações",
+            "title": "Sua sinalização foi decidida",
+            "body": "A moderação analisou o que você sinalizou."
+          },
+          "content_removed": {
+            "label": "Remoção do meu conteúdo",
+            "title": "A moderação removeu algo que você postou",
+            "body": "Motivo: {reason}. Você pode recorrer uma vez."
+          },
+          "appeal_decided": {
+            "label": "Decisões sobre meus recursos",
+            "title": "Seu recurso foi decidido",
+            "body": "Veja a decisão onde foi postado."
+          },
+          "restricted": {
+            "label": "Restrições de publicação para mim",
+            "title": "Você não pode postar nem comentar por um tempo",
+            "body": "A moderação restringiu suas publicações até {endsAt}."
+          }
+        },
+        "errors": {
+          "no_person": "Seu usuário não está vinculado a uma pessoa desta empresa.",
+          "unknown_reason": "Escolha um dos motivos.",
+          "note_too_long": "O texto é longo demais (no máximo {max} caracteres).",
+          "reason_too_long": "O motivo é longo demais (no máximo {max} caracteres).",
+          "own_content": "Você não pode sinalizar o que postou. Exclua, se quiser.",
+          "already_reported": "Você já sinalizou isto.",
+          "party_to_case": "Você é parte deste caso: outra pessoa da moderação decide.",
+          "appeal_decider_excluded": "Este recurso é decidido por alguém que não removeu, não sinalizou e não é gestor das pessoas envolvidas.",
+          "reason_required": "Informe um motivo.",
+          "case_closed": "Este caso está encerrado.",
+          "outcome_not_for_stage": "Esta decisão não cabe no caso agora.",
+          "outcome_not_for_target": "Os comentários se fecham numa publicação, não num comentário.",
+          "not_appealable": "Só uma remoção admite recurso.",
+          "already_appealed": "Você já recorreu.",
+          "appeal_text_required": "Diga por que deve voltar.",
+          "already_handed_over": "Este caso já foi encaminhado ao canal de ética.",
+          "ethics_intake_unavailable": "O canal de ética ainda não recebe encaminhamentos.",
+          "ethics_channel_not_receiving": "O canal de ética não está recebendo agora.",
+          "unknown_restriction_reason": "Escolha um dos motivos.",
+          "restriction_days": "Escolha de 1 a {max} dias.",
+          "unknown_person": "Esta pessoa não foi encontrada.",
+          "restrict_self": "Você não pode restringir a si mesmo.",
+          "restriction_not_proposed": "Esta restrição não aguarda confirmação.",
+          "second_person_required": "Uma segunda pessoa da moderação, que não a propôs, confirma.",
+          "restriction_ended": "Esta restrição já terminou.",
+          "word_list_too_long": "A lista tem no máximo {max} entradas.",
+          "word_too_long": "Uma entrada tem no máximo {max} caracteres."
+        }
+      }
+    }
+  }
+}

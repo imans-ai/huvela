@@ -1,0 +1,286 @@
+{
+  "huvela": {
+    "goals": {
+      "plans": {
+        "approval_label": "Plano de metas",
+        "lifecycle": {
+          "open": "Em planejamento",
+          "submitted": "Aguardando decisão",
+          "approved": "Aprovado",
+          "returned": "Devolvido para ajustes",
+          "submit": "Enviar plano",
+          "withdraw": "Retirar plano",
+          "plan_notice": "Esta ação se aplica ao plano inteiro. Os resultados das metas apoiam decisões humanas.",
+          "revision_kind": "Tipo de revisão",
+          "change": "Alteração",
+          "correction": "Correção",
+          "reason": "Motivo da revisão",
+          "baseline": "Linha de base · {date}",
+          "acknowledgement": "Ciência",
+          "acknowledge": "Registrar ciência da meta",
+          "acknowledged": "Ciência registrada pela pessoa responsável",
+          "acknowledgement_notice": "Dar ciência desta meta não significa concordar com ela.",
+          "disagreement": "Discordância (opcional)",
+          "assigned": "Uma liderança atribuiu uma meta a você",
+          "assignment_reminder": "Uma meta ainda aguarda sua ciência"
+        },
+        "new": "Nova meta",
+        "edit": "Editar",
+        "progress": "Progresso",
+        "progress_line": "{percent} % · {coverage} % do peso medido",
+        "progress_hidden": "O progresso deixa de ser mostrado aos colegas quando o ciclo entra em encerramento.",
+        "line_progress": "Progresso: {title}",
+        "line_not_measured": "Ainda não medido: nenhuma atualização trouxe um valor.",
+        "not_measured": "Não medida: esta meta não tem resultados-chave e é acompanhada pela situação declarada.",
+        "not_measured_yet": "Ainda não medida: o progresso aparece com a primeira atualização.",
+        "current": "Valor atual: {value}",
+        "due_on": "Prazo: {date}",
+        "reporter": "Informado por: {name}",
+        "facts": "Detalhes",
+        "added_after_lock": "Incluída após o travamento do plano",
+        "colleague_view": "Você vê esta meta como colega: a definição e o progresso, sem quem participa dela.",
+        "cancelled_on": "Cancelada: {date}",
+        "not_found": {
+          "title": "Meta não encontrada",
+          "description": "Ela não existe ou não está visível para você."
+        },
+        "owner": {
+          "organization": "A Organização",
+          "unit": "Uma unidade",
+          "mine": "Eu",
+          "hidden": "Não exibido"
+        },
+        "states": {
+          "draft": "Rascunho",
+          "proposed": "Proposta",
+          "active": "Ativa",
+          "closed": "Encerrada",
+          "cancelled": "Cancelada"
+        },
+        "statuses": {
+          "not_reported": "Sem atualização ainda",
+          "on_track": "No rumo",
+          "at_risk": "Em risco",
+          "off_track": "Fora do rumo"
+        },
+        "visibility": {
+          "organization": "Todos na Organização",
+          "organization_help": "Qualquer pessoa com acesso a metas pode ler.",
+          "restricted": "Restrita",
+          "restricted_help": "O dono, os gestores dele, quem participa e os responsáveis pelo programa de metas que o abrangem.",
+          "confidential": "Confidencial"
+        },
+        "ambition": {
+          "committed": "Compromisso",
+          "aspirational": "Aspiracional"
+        },
+        "kinds": {
+          "number": "Número",
+          "percentage": "Percentual",
+          "currency": "Valor monetário",
+          "milestone": "Marcos",
+          "binary": "Feito ou não"
+        },
+        "directions": {
+          "increase": "Aumentar",
+          "decrease": "Reduzir",
+          "maintain": "Manter dentro de um limite"
+        },
+        "bounds": {
+          "at_least": "No mínimo",
+          "at_most": "No máximo",
+          "within": "Entre dois valores"
+        },
+        "pace": {
+          "ahead": "À frente da linha reta",
+          "on_pace": "Na linha reta",
+          "behind": "Atrás da linha reta"
+        },
+        "set_by": {
+          "owner": "O dono",
+          "manager": "O gestor",
+          "steward": "Um responsável pelo programa de metas"
+        },
+        "target": {
+          "from_to": "De {from} para {to}",
+          "at_least": "No mínimo {value}",
+          "at_most": "No máximo {value}",
+          "within": "Entre {lower} e {upper}",
+          "binary": "Feito ou não",
+          "milestones": "{count} marco | {count} marcos"
+        },
+        "fields": {
+          "cycle": "Ciclo",
+          "owner": "De quem é a meta",
+          "relationship": "Vínculo",
+          "unit": "Unidade",
+          "accountable": "Responsável pela meta",
+          "accountable_help": "A pessoa que responde pela meta; o líder da unidade quando vazio.",
+          "title": "Título",
+          "description": "Descrição",
+          "description_help": "Escreva sobre o trabalho. Não escreva sobre saúde, família ou outros assuntos pessoais.",
+          "ambition": "Nível de ambição",
+          "ambition_help": "Uma meta aspiracional é um desafio: atingir parte dela é o esperado.",
+          "visibility": "Quem vê",
+          "key_result_title": "Resultado-chave",
+          "kind": "Medido como",
+          "direction": "Sentido",
+          "currency": "Moeda",
+          "currency_help": "Três letras, como BRL ou EUR.",
+          "unit_label": "Unidade de medida",
+          "start_value": "Valor inicial",
+          "target_value": "Meta",
+          "bound": "Limite",
+          "lower_value": "Limite inferior",
+          "upper_value": "Limite superior",
+          "observation_cadence": "Verificado",
+          "milestone_n": "Marco {n}",
+          "period": "Período",
+          "set_by": "Definida por",
+          "activated_on": "Ativa desde"
+        },
+        "form": {
+          "create_title": "Nova meta",
+          "edit_title": "Editar meta",
+          "intro": "Uma meta começa como rascunho. Os resultados-chave dizem como o progresso é medido; os valores vêm das atualizações.",
+          "create": "Salvar rascunho",
+          "save": "Salvar",
+          "key_results": "Resultados-chave",
+          "key_results_help": "Opcional. Uma meta sem resultados-chave é acompanhada pela situação declarada.",
+          "key_result_n": "Resultado-chave {n}",
+          "add_key_result": "Adicionar resultado-chave",
+          "remove_key_result": "Remover este resultado-chave",
+          "add_milestone": "Adicionar marco",
+          "remove_milestone": "Remover o marco {n}",
+          "notice": "O resultado de uma meta é um insumo para uma decisão tomada por pessoas, nunca a decisão. O dono pode discordar e contestar."
+        },
+        "activate": {
+          "title": "Ativar esta meta?",
+          "description": "\"{title}\" fica ativa e passa a ser acompanhada por atualizações.",
+          "submit": "Ativar",
+          "done": "Meta ativada"
+        },
+        "cancel": {
+          "title": "Cancelar a meta",
+          "intro": "\"{title}\" deixa de ser acompanhada. O motivo fica registrado na meta.",
+          "reason": "Motivo",
+          "submit": "Cancelar meta"
+        },
+        "audience": {
+          "title": "Quem vê e participa",
+          "intro": "Os colaboradores da meta leem esta meta e nada mais do dono.",
+          "contributors": "Colaboradores da meta",
+          "contributors_help": "Colegas ou unidades que trabalham nesta meta.",
+          "none": "Nenhum colaborador da meta",
+          "add_person": "Adicionar colega",
+          "add_unit": "Adicionar unidade",
+          "add": "Adicionar",
+          "remove": "Remover: {name}",
+          "unit_added": "Unidade (salva com a meta)"
+        },
+        "mine": {
+          "all_cycles": "Todos os ciclos abertos",
+          "owned": "Minhas metas",
+          "owned_help": "Minhas metas e as metas coletivas pelas quais sou responsável.",
+          "involved": "Metas de que participo",
+          "involved_help": "Metas para as quais contribuo ou informo um resultado-chave.",
+          "no_goals": "Nenhuma meta neste ciclo.",
+          "no_goals_draft": "Nenhuma meta ainda. Crie a primeira.",
+          "nothing": {
+            "title": "Nenhuma meta para você",
+            "description": "As metas aparecem aqui quando um ciclo abrange você ou quando você é indicado como colaborador ou responsável pela meta."
+          }
+        },
+        "collective": {
+          "all_units": "Todas as unidades",
+          "no_cycles": "As metas da empresa e das unidades aparecem aqui quando houver um ciclo.",
+          "empty": {
+            "title": "Nenhuma meta da empresa ou das unidades",
+            "description": "Um responsável pelo programa de metas elabora as metas da Organização e das unidades neste ciclo."
+          }
+        },
+        "tab": {
+          "label": "Metas",
+          "empty": {
+            "title": "Nenhuma meta",
+            "description": "As metas desta pessoa que você pode ver aparecem aqui."
+          }
+        }
+      },
+      "privacy": {
+        "person_goals": "Metas individuais, seus resultados-chave e quem participa delas"
+      },
+      "errors": {
+        "invalid_definition": "A meta não é válida.",
+        "approval_required": "Este ciclo aprova planos: a meta fica ativa quando o plano for aprovado.",
+        "confidential_not_available": "Metas confidenciais ainda não estão disponíveis.",
+        "cycle_closed": "O ciclo está encerrado.",
+        "goal_not_cancellable": "Esta meta não pode mais ser cancelada.",
+        "goal_not_draft": "Só um rascunho pode ser ativado.",
+        "goal_not_editable": "Esta meta não pode mais ser alterada.",
+        "goals_outside_cycle": "Algumas metas ficam fora das novas datas do ciclo.",
+        "late_goals_steward_only": "Após o travamento do plano, só um responsável pelo programa de metas inclui metas neste ciclo.",
+        "named_viewers_confidential_only": "Leitores nomeados são só para metas confidenciais.",
+        "no_performance_trait": "Metas individuais não são mantidas para este tipo de vínculo.",
+        "revision_needed": "Esta alteração requer uma revisão.",
+        "revision_date": "Escolha uma data entre a ativação e hoje. Uma alteração começa hoje.",
+        "plan_under_review": "Retire o plano enviado antes de fazer esta alteração.",
+        "plan_weights_total": "Todas as metas do plano precisam de um peso, que somem 100%.",
+        "plan_not_coverable": "Nenhum fluxo de aprovação abrange este plano.",
+        "plan_empty": "O plano não tem metas para enviar.",
+        "plan_not_submitted": "O plano não está aguardando decisão.",
+        "submit_whole_plan": "Envie o plano com pesos por inteiro.",
+        "acknowledgement_owner_only": "Só a pessoa responsável pode registrar ciência desta meta.",
+        "goal_not_acknowledgeable": "Esta meta não aguarda ciência.",
+        "disagreement_length": "Use até 1.000 caracteres para registrar a discordância.",
+        "accountable_for_person_goal": "Uma meta individual não tem responsável: o dono responde por ela.",
+        "accountable_not_in_force": "A pessoa responsável não está com vínculo ativo nestas datas.",
+        "accountable_required": "Escolha o responsável: a unidade não tem líder.",
+        "cycle_code_taken": "Outro ciclo já usa este código.",
+        "nothing_to_reassign": "Escolha outro dono ou responsável.",
+        "owner_is_contributor": "O dono não pode ser também colaborador da meta.",
+        "owner_outside_scope": "Este dono está fora da abrangência do ciclo.",
+        "parent_cycle_loop": "Um ciclo não pode ser ancestral de si mesmo.",
+        "parent_does_not_contain": "O ciclo pai precisa conter estas datas.",
+        "reason_required": "Informe um motivo.",
+        "relationship_not_in_force": "Este vínculo não está ativo nestas datas.",
+        "unit_not_open": "Esta unidade não está aberta nestas datas.",
+        "unknown_key_result": "Este resultado-chave não pertence à meta.",
+        "unknown_legal_entity": "Empresa desconhecida.",
+        "unknown_parent_cycle": "Ciclo pai desconhecido.",
+        "unknown_unit": "Unidade desconhecida.",
+        "not_your_goal": "Você não pode alterar esta meta.",
+        "widen_owner_only": "Só o dono pode tornar a própria meta visível para mais pessoas.",
+        "ambition": "Escolha uma ambição.",
+        "closing_before_lock": "O encerramento precisa abrir entre o travamento do plano e o fim do ciclo.",
+        "currency": "Informe um código de moeda de três letras.",
+        "cycle_code": "Use letras minúsculas, dígitos, hífens e sublinhados (até 40).",
+        "cycle_ends_before_start": "O ciclo precisa terminar depois de começar.",
+        "cycle_name": "Informe um nome de até 120 caracteres.",
+        "date": "Informe uma data válida.",
+        "decimal": "Informe um número.",
+        "goal_description": "A descrição está longa demais.",
+        "goal_due_before_start": "O prazo da meta precisa ser depois do início.",
+        "goal_outside_cycle": "As datas da meta precisam estar dentro do ciclo.",
+        "goal_title": "Informe um título de até 200 caracteres.",
+        "grace_days": "A tolerância vai de 0 a 30 dias.",
+        "key_result_bound": "Escolha um limite.",
+        "key_result_count": "Uma meta tem no máximo 10 resultados-chave.",
+        "key_result_direction": "Escolha um sentido.",
+        "key_result_duplicate": "Este resultado-chave aparece duas vezes.",
+        "key_result_kind": "Escolha como é medido.",
+        "key_result_title": "Informe um título de até 200 caracteres para o resultado-chave.",
+        "limits_reversed": "O limite superior precisa ser maior que o inferior.",
+        "milestone_count": "Informe de 1 a 20 marcos.",
+        "milestone_duplicate": "Este marco aparece duas vezes.",
+        "milestone_title": "Informe um título para o marco.",
+        "observation_cadence": "Escolha com que frequência é verificado.",
+        "plan_lock_outside_cycle": "O travamento do plano precisa estar dentro do ciclo.",
+        "source_not_available": "Valores de um indicador ou de outra meta ainda não estão disponíveis.",
+        "target_against_direction": "A meta vai contra o sentido escolhido.",
+        "target_equals_start": "A meta precisa ser diferente do valor inicial.",
+        "weight": "Informe um peso entre 0 e 1."
+      }
+    }
+  }
+}

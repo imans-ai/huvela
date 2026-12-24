@@ -1,0 +1,279 @@
+{
+  "huvela": {
+    "time_off_collective": {
+      "request_type": "Ausência coletiva",
+      "stage": "RH",
+      "ports": {
+        "collective": "Revisão da ausência coletiva"
+      },
+      "privacy": {
+        "collective_absences": "Ausências coletivas: quem uma parada alcançou e como"
+      },
+      "notifications": {
+        "applied": {
+          "label": "Ausência coletiva definida pela empresa",
+          "title": "Você faz parte de uma ausência coletiva",
+          "body": "De {startsOn} a {endsOn}."
+        }
+      },
+      "reasons": {
+        "applied": "Ausência coletiva aplicada"
+      },
+      "exclusions": {
+        "on_leave": "Já está ausente nessas datas: programe a ausência individualmente."
+      },
+      "failures": {
+        "no_access": "Fora do seu acesso: não aplicada."
+      },
+      "errors": {
+        "name_required": "Dê um nome.",
+        "periods_required": "Adicione ao menos um período.",
+        "too_many_periods": "Uma ausência coletiva tem no máximo três períodos.",
+        "ends_before_start": "O último dia é anterior ao primeiro.",
+        "periods_overlap": "Dois períodos se sobrepõem.",
+        "scope_required": "Escolha o estabelecimento ou a unidade.",
+        "scope_outside_entity": "Este escopo não pertence à pessoa jurídica.",
+        "scope_unknown": "Esta unidade não existe nessa data.",
+        "type_unknown": "Este tipo não existe para a pessoa jurídica.",
+        "type_inactive": "Este tipo não está mais em uso.",
+        "type_not_collective": "Uma parada é registrada como férias, folga compensatória ou licença remunerada ou não remunerada, nunca como um tipo protegido ou de saúde.",
+        "not_editable": "Só uma ausência coletiva em rascunho ou recusada pode ser alterada.",
+        "not_submittable": "Só uma ausência coletiva em rascunho ou recusada pode ser enviada.",
+        "stale_dataset": "As regras legais para essas datas não estão disponíveis nesta versão.",
+        "review_errors": "As verificações do pacote do país não a permitem como está.",
+        "no_approver": "Ninguém pode aprová-la: indique um aprovador nas rotas de aprovação.",
+        "not_approved": "Ela pode ser aplicada depois de aprovada.",
+        "already_started": "Ela já começou.",
+        "already_cancelled": "Ela já está cancelada.",
+        "reason_required": "Diga o motivo.",
+        "blackout_ended": "Este período de bloqueio foi encerrado.",
+        "blackout_blocks": "Essas datas caem no período de bloqueio “{name}” ({startsOn} a {endsOn}): não são aceitos pedidos nele.",
+        "exception_outside_entity": "Uma exceção deve ser um vínculo da pessoa jurídica."
+      },
+      "states": {
+        "draft": "Rascunho",
+        "pending": "Aguardando aprovação",
+        "approved": "Aprovada, não aplicada",
+        "applied": "Aplicada",
+        "rejected": "Recusada",
+        "cancelled": "Cancelada"
+      },
+      "levels": {
+        "error": "Não permitido",
+        "exception": "Exceção",
+        "warning": "Aviso",
+        "needs_review": "A revisar"
+      },
+      "scopes": {
+        "legal_entity": "Toda a pessoa jurídica",
+        "establishments": "Um estabelecimento",
+        "units": "Uma unidade e as unidades abaixo dela"
+      },
+      "scope_unknown": "Um escopo que não existe mais",
+      "categories": {
+        "vacation": "Férias",
+        "compensatory": "Folga compensatória",
+        "study": "Estudo",
+        "unpaid": "Licença não remunerada",
+        "other": "Outras",
+        "sickness": "Doença",
+        "work_accident": "Acidente de trabalho",
+        "parental": "Licença parental",
+        "bereavement": "Luto",
+        "family_care": "Cuidado familiar",
+        "civic_duty": "Dever cívico",
+        "unjustified": "Falta injustificada",
+        "disciplinary_suspension": "Suspensão disciplinar",
+        "contract_suspension": "Suspensão do contrato"
+      },
+      "columns": {
+        "name": "Nome",
+        "scope": "Quem",
+        "dates": "Datas",
+        "state": "Situação",
+        "members": "Participantes"
+      },
+      "page": {
+        "title": "Ausências coletivas",
+        "intro": "Paradas de um estabelecimento ou de uma unidade, e os períodos de bloqueio em que pedidos são recusados ou avisados. Cada uma é revista pessoa a pessoa antes de qualquer registro.",
+        "filter": "Situação",
+        "all_states": "Todas as situações",
+        "new": "Nova ausência coletiva",
+        "blackouts_link": "Períodos de bloqueio",
+        "drafted": "Rascunho salvo. Confira cada pessoa antes de enviar.",
+        "list": "Ausências coletivas",
+        "days": "{days} dia corrido | {days} dias corridos",
+        "members_applied": "{included} incluídas, {excluded} de fora, {failed} não aplicadas",
+        "members_preview": "Revisão na página dela",
+        "empty": {
+          "title": "Nenhuma ausência coletiva ainda",
+          "description": "Uma parada de um estabelecimento ou de uma unidade aparece aqui depois de criada."
+        }
+      },
+      "picture": {
+        "title": "O próximo ano: ausências coletivas e períodos de bloqueio",
+        "legend": "Ausências coletivas aplicadas aparecem cheias e as demais tracejadas; um período de bloqueio que bloqueia aparece listrado e um que avisa, tracejado. A lista abaixo traz os mesmos dados.",
+        "collective_lane": "Ausências coletivas",
+        "blackout_lane": "Períodos de bloqueio"
+      },
+      "form": {
+        "new_title": "Nova ausência coletiva",
+        "edit_title": "Alterar a ausência coletiva",
+        "intro": "Salvar mantém um rascunho: nada é registrado para ninguém até ser aprovada e aplicada.",
+        "save": "Salvar rascunho",
+        "name": "Nome",
+        "name_help": "Como as pessoas alcançadas vão ler.",
+        "legal_entity": "Pessoa jurídica",
+        "scope": "Quem ela alcança",
+        "establishment": "Estabelecimento",
+        "unit": "Unidade",
+        "unit_help": "As unidades abaixo dela estão incluídas.",
+        "type": "Registrada como",
+        "type_help": "Férias, folga compensatória ou licença remunerada ou não remunerada.",
+        "type_placeholder": "Escolha um tipo",
+        "periods": "Períodos",
+        "periods_help": "Até três. No Brasil, no máximo dois por ano, cada um com ao menos dez dias corridos.",
+        "starts_on": "Primeiro dia do período {number}",
+        "ends_on": "Último dia do período {number}",
+        "add_period": "Adicionar período",
+        "remove_period": "Remover",
+        "remove_period_named": "Remover o período {number}",
+        "note": "Observação"
+      },
+      "members": {
+        "title": "Quem ela alcança",
+        "preview_intro": "Uma prévia: nada é registrado até ser aplicada. A população é lida de novo no primeiro dia de cada período quando é aplicada.",
+        "applied_intro": "O que foi registrado para cada pessoa quando foi aplicada.",
+        "none": "Ninguém está no escopo nessas datas.",
+        "caption": "Participantes",
+        "unnamed": "Uma pessoa",
+        "groups": {
+          "in_preview": "{count} pessoa participaria | {count} pessoas participariam",
+          "out_preview": "{count} pessoa ficaria de fora | {count} pessoas ficariam de fora",
+          "failed_preview": "{count} pessoa não poderia participar | {count} pessoas não poderiam participar",
+          "in": "{count} pessoa participa | {count} pessoas participam",
+          "out": "{count} pessoa de fora | {count} pessoas de fora",
+          "failed": "{count} pessoa não aplicada | {count} pessoas não aplicadas"
+        },
+        "outcomes": {
+          "include": "Participa",
+          "included": "Aplicada",
+          "exclude": "De fora",
+          "excluded": "De fora",
+          "failed": "Não aplicada"
+        },
+        "days": "Ausente {days} dia | Ausente {days} dias",
+        "held": "tem {days} dias de saldo",
+        "held_proportional": "tem {days} dias proporcionais",
+        "paid_leave": "{days} dia além disso como licença remunerada | {days} dias além disso como licença remunerada",
+        "no_figures": "Sem saldo para ler",
+        "hidden": "Mais {count} pessoa fora do seu acesso faz parte. | Mais {count} pessoas fora do seu acesso fazem parte.",
+        "columns": {
+          "person": "Pessoa",
+          "outcome": "Resultado",
+          "days": "Dias",
+          "notes": "Observações"
+        }
+      },
+      "detail": {
+        "breadcrumb": "Ausência coletiva",
+        "what": "O quê e quando",
+        "scope_establishments": "Todos em {names}",
+        "scope_units": "Todos em {names} e nas unidades abaixo",
+        "period": "Período {number}: {from} a {to}",
+        "records_only": "Só registros",
+        "records_only_help": "Nenhum pacote do país a revisa: só registros e suas próprias políticas, sem verificações legais.",
+        "cancel_reason_shown": "Cancelada: {reason}",
+        "issues": "Verificações",
+        "stale_dataset": "As regras legais para essas datas não estão disponíveis nesta versão (cobrem até {until}).",
+        "formalities": "Formalidades",
+        "actions": "Ações",
+        "apply_help": "Aplicar registra a ausência de cada pessoa, tudo ou nada por pessoa; quem tiver datas em conflito é listado e fica como estava.",
+        "submitted": "Enviada para aprovação.",
+        "applied": "Aplicada: {included} incluídas, {excluded} de fora, {failed} não aplicadas.",
+        "cancelled": "Cancelada.",
+        "cancel_title": "Cancelar a ausência coletiva",
+        "cancel_intro": "Se foi aplicada, a ausência de cada pessoa é cancelada e os dias voltam ao saldo.",
+        "cancel_reason": "Motivo"
+      },
+      "actions": {
+        "edit": "Alterar",
+        "submit": "Enviar para aprovação",
+        "apply": "Aplicar",
+        "cancel": "Cancelar"
+      },
+      "blackouts": {
+        "title": "Períodos de bloqueio",
+        "intro": "Datas em que pedidos de trabalhadores são recusados ou apenas avisados. Um período de bloqueio nunca impede o RH de registrar uma ausência, a programação da empresa exigida por um prazo ou um tipo protegido.",
+        "new": "Novo período de bloqueio",
+        "include_ended": "Mostrar encerrados",
+        "saved": "Período de bloqueio salvo.",
+        "edit": "Alterar",
+        "edit_named": "Alterar “{name}”",
+        "ended": "Encerrado",
+        "every_type": "Todo tipo não protegido",
+        "exceptions_line": "Nunca para: {names}",
+        "scope_line": {
+          "legal_entity": "Toda {name}",
+          "establishment": "Estabelecimento: {name}",
+          "unit": "Unidade e as abaixo: {name}"
+        },
+        "scopes": {
+          "legal_entity": "Toda a pessoa jurídica",
+          "establishment": "Um estabelecimento",
+          "unit": "Uma unidade e as unidades abaixo dela"
+        },
+        "effects": {
+          "warn": "Avisa",
+          "block": "Bloqueia pedidos",
+          "warn_help": "Os pedidos seguem, com um aviso que quem aprova vê.",
+          "block_help": "Pedidos de trabalhadores são recusados; a programação da empresa é só avisada."
+        },
+        "columns": {
+          "name": "Nome",
+          "scope": "Onde",
+          "dates": "Datas",
+          "effect": "Efeito",
+          "actions": "Ações"
+        },
+        "empty": {
+          "title": "Nenhum período de bloqueio",
+          "description": "Datas em que pedidos são recusados ou avisados aparecem aqui depois de definidas."
+        },
+        "end": {
+          "action": "Encerrar",
+          "named": "Encerrar “{name}”",
+          "title": "Encerrar este período de bloqueio?",
+          "description": "“{name}” deixará de valer para qualquer pedido.",
+          "confirm": "Encerrar",
+          "done": "Período de bloqueio encerrado."
+        },
+        "form": {
+          "new_title": "Novo período de bloqueio",
+          "edit_title": "Alterar o período de bloqueio",
+          "intro": "Um bloqueio recusa pedidos de trabalhadores de tipos não protegidos. Ele nunca impede o RH de registrar uma ausência, a programação da empresa ou um tipo protegido.",
+          "save": "Salvar",
+          "name": "Nome",
+          "legal_entity": "Pessoa jurídica",
+          "scope": "Onde vale",
+          "establishment": "Estabelecimento",
+          "unit": "Unidade",
+          "unit_help": "As unidades abaixo dela estão incluídas.",
+          "starts_on": "Primeiro dia",
+          "ends_on": "Último dia",
+          "effect": "O que ele faz",
+          "categories": "Só para",
+          "categories_help": "Se você não selecionar categorias nem tipos, a regra vale para todos os tipos não protegidos.",
+          "categories_placeholder": "Escolha categorias",
+          "type_count": "Um tipo específico | {count} tipos específicos",
+          "exceptions": "Nunca para",
+          "exceptions_help": "Pessoas cujos pedidos ele nunca afeta.",
+          "add_exception": "Adicionar pessoa",
+          "remove_exception": "Remover",
+          "remove_exception_named": "Remover {name}",
+          "exception_hidden": "Uma pessoa fora do seu acesso"
+        }
+      }
+    }
+  }
+}

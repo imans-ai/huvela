@@ -1,0 +1,264 @@
+{
+  "huvela": {
+    "journeys": {
+      "hiring": {
+        "permissions": {
+          "participate": "Take part in my own hiring"
+        },
+        "privacy": {
+          "hiring_cases": "Hiring Cases: the data and documents collected before the hire, their review and the signing of the hiring documents."
+        },
+        "hidden": "Hidden",
+        "states": {
+          "drafting": "Waiting for the draft",
+          "collecting": "Collecting",
+          "in_review": "In review",
+          "ready": "Ready to formalize",
+          "formalized": "Formalized",
+          "cancelled": "Cancelled"
+        },
+        "sources": {
+          "manual": "Opened by HR",
+          "offer": "From an accepted offer",
+          "rehire": "Rehire",
+          "conversion": "Conversion of a relationship"
+        },
+        "participation": {
+          "assisted": "Filled in by HR",
+          "linked_user": "The person takes part with their own login"
+        },
+        "participant_states": {
+          "your_action": "Your action",
+          "under_review": "Under review",
+          "accepted": "Accepted",
+          "waiting_on_employer": "Waiting on the employer"
+        },
+        "section_states": {
+          "needed": "To fill in",
+          "on_file": "On file",
+          "submitted": "Sent for review",
+          "returned": "Returned",
+          "accepted": "Accepted"
+        },
+        "sections": {
+          "contact": "Personal contact",
+          "address": "Home address",
+          "emergency_contact": "Emergency contact",
+          "fields": {
+            "personal_email": "Personal e-mail",
+            "personal_phone": "Personal phone",
+            "line1": "Address (street and number)",
+            "line2": "Address line 2",
+            "district": "District",
+            "city": "City",
+            "region": "State or region",
+            "postal_code": "Postal code",
+            "country": "Country (two-letter code)",
+            "contact_name": "Contact's name",
+            "relation": "Relationship",
+            "contact_phone": "Contact's phone",
+            "relation_options": {
+              "spouse": "Spouse",
+              "partner": "Partner",
+              "parent": "Parent",
+              "child": "Child",
+              "sibling": "Sibling",
+              "relative": "Other relative",
+              "friend": "Friend",
+              "other": "Other"
+            }
+          }
+        },
+        "collection": {
+          "title": "Hiring sections",
+          "nothing_left": "Nothing is waiting on you for now.",
+          "left": "No sections left | One section left | Sections left: {count}",
+          "returned_title": "Returned by HR",
+          "under_review": "Sent. HR will review it; you can still correct it before the review.",
+          "on_file": "Already on file and valid; no need to send it again.",
+          "accepted": "Accepted by HR.",
+          "required": "Fill in this field.",
+          "send": "Send",
+          "enter": "Enter for the person"
+        },
+        "review": {
+          "assisted": "Entered by HR",
+          "sent_at": "Sent on {date}",
+          "returned_because": "Returned: {reason}",
+          "values_hidden": "The values sent are hidden from readers without access to personal identity data.",
+          "confirm_on_file": "Confirm what is on file",
+          "accept": "Accept",
+          "return": "Return with a reason",
+          "return_title": "Return the section",
+          "return_intro": "The person reads the reason and corrects this section only. Say what needs to change.",
+          "reason": "Reason"
+        },
+        "clearance": {
+          "purpose": "Cleared to Start",
+          "fix": "Follow it up on the Hiring Case",
+          "unknown": "Clearance not assessed yet",
+          "states": {
+            "cleared": "Cleared to Start",
+            "not_cleared": "Not cleared to start yet"
+          },
+          "handled_by_hr": "HR is handling what is missing.",
+          "hidden": "No other items | One more item you may not see | Items you may not see: {count}",
+          "reasons": {
+            "not_formalized": "The hire is not formalized yet.",
+            "kit_unsigned": "A hiring document is not signed by everyone yet.",
+            "kit_missing": "A hiring document has not been generated yet.",
+            "exam_unknown": "The admission exam's result is not recorded.",
+            "exam_pending": "The admission exam has not taken place yet.",
+            "exam_not_fit": "The admission exam did not find the person fit."
+          }
+        },
+        "kit": {
+          "title": "Hiring documents",
+          "items": {
+            "employment_contract": "Employment contract",
+            "internship_agreement": "Internship agreement"
+          },
+          "generate": "Generate the documents",
+          "not_generated": "The documents have not been generated yet.",
+          "none": "No document is asked for this kind of relationship.",
+          "no_template": "No template in the Organization: record the signed copy.",
+          "signed_on_date": "signed on {date}",
+          "states": {
+            "pending": "Waiting for signature",
+            "complete": "Signed",
+            "superseded": "Superseded",
+            "void": "Void"
+          },
+          "signers": {
+            "subject": "The person hired",
+            "school": "The school",
+            "guardian": "The legal guardian",
+            "training_entity": "The training entity"
+          },
+          "signer_states": {
+            "pending": "pending",
+            "signed": "signed",
+            "refused": "refused",
+            "unable": "could not sign",
+            "superseded": "version superseded",
+            "withdrawn": "request withdrawn"
+          },
+          "record": "Record a signed copy",
+          "record_title": "Record the signed copy",
+          "record_intro": "Record a signature given on paper, with the scanned copy. Nobody accepts in the app on someone else's behalf: this records the paper.",
+          "signer": "Who signed",
+          "scan": "Scanned copy",
+          "scan_help": "A PDF or a photo of the signed document.",
+          "drop": "Choose the file or take a photo",
+          "signed_on": "Date on the paper",
+          "signed_on_help": "Empty: today. Never a later date.",
+          "witnesses": "Witnesses",
+          "witnesses_help": "One name per line, up to five.",
+          "note": "Note"
+        },
+        "cancel": {
+          "title": "Cancel the hiring",
+          "submit": "Cancel the hiring",
+          "intro": "The draft relationship is cancelled and the generated documents become void; signed copies are kept. Whoever follows the vacancy is told.",
+          "reason": "Reason"
+        },
+        "case": {
+          "tabs": {
+            "review": "Review",
+            "entry": "Entry by HR"
+          },
+          "not_found_title": "Hiring Case not found",
+          "not_found_description": "This Hiring Case does not exist or is outside your access.",
+          "starts_on": "Starts on {date}",
+          "hiring_manager": "Hiring manager: {name}",
+          "formalize": "Formalize",
+          "cancel": "Cancel",
+          "formalize_when_ready": "Formalize once every section is accepted and nothing stops the confirmation.",
+          "cancelled_title": "Hiring cancelled",
+          "formalized_title": "Hiring formalized",
+          "formalized_description": "The relationship is confirmed and the onboarding is open.",
+          "open_onboarding": "Open the onboarding",
+          "drafting_title": "The relationship's draft is missing",
+          "drafting_description": "The person is registered. Record the Legal Entity, the kind of relationship, the first day and the contract; the collection starts next.",
+          "draft": "Draft the relationship",
+          "take_draft": "Use the existing draft",
+          "sections_title": "The person's data",
+          "requests_title": "Documents asked for"
+        },
+        "requests": {
+          "open": "Waiting to be sent",
+          "submitted": "Sent for review",
+          "fulfilled": "Received",
+          "cancelled": "Cancelled",
+          "due": "Due: {date}"
+        },
+        "list": {
+          "page_title": "Hiring Cases",
+          "page_description": "Who is about to start: the data to review, the documents to sign and who is Cleared to Start.",
+          "not_cleared": "Not cleared to start",
+          "all": "In progress",
+          "filter": "State",
+          "empty_title": "No Hiring Cases",
+          "empty_description": "A Hiring Case starts when a new person is registered, from an accepted offer or from a draft relationship.",
+          "no_results": "No Hiring Case in this state.",
+          "progress": "Sections done: {done} of {asked}",
+          "returned": "None returned | One returned | Returned: {count}"
+        },
+        "mine": {
+          "page_title": "My hiring",
+          "page_description": "What is still missing before your first day.",
+          "empty_title": "No hiring in progress",
+          "empty_description": "This page shows your hiring while it is in progress, until your first day.",
+          "starts_on": "Your first day: {date}",
+          "sections_title": "Your data",
+          "requests_title": "Documents to send",
+          "upload": "Send a photo or a file",
+          "kit_title": "Documents to sign",
+          "kit_signed": "Signed",
+          "kit_to_sign": "Waiting for your signature",
+          "kit_paper": "For now you sign on paper: HR hands you the document and records the signed copy."
+        },
+        "notifications": {
+          "section_returned": {
+            "label": "Hiring section returned",
+            "description": "When HR returns a section of your hiring for correction.",
+            "title": "A section of your hiring was returned",
+            "body": "See the reason and correct it on My hiring."
+          }
+        },
+        "errors": {
+          "source_ref_required": "Give the offer's reference.",
+          "source_ref": "The reference is too long.",
+          "draft_or_relationship": "Give a new draft or an existing relationship, not both.",
+          "several_drafts": "The person has more than one draft relationship: choose which.",
+          "relationship_not_draft": "This relationship is not a draft.",
+          "case_formalized": "The hiring is already formalized.",
+          "case_cancelled": "The hiring was cancelled.",
+          "case_not_drafted": "Draft the relationship first.",
+          "case_not_ready": "The hiring is not ready to formalize yet.",
+          "reason_required": "Give the reason.",
+          "reason_too_long": "The reason is too long.",
+          "section_unknown": "This section is not asked in this hiring.",
+          "section_accepted": "This section was already accepted.",
+          "section_not_submitted": "This section was not sent for review.",
+          "return_reason_required": "Say what needs to change.",
+          "field_unknown": "This field is not part of the section.",
+          "field_shape": "The value is not in the expected form.",
+          "field_required": "Fill in this field.",
+          "field_too_long": "The value is too long.",
+          "field_choice": "Choose one of the options.",
+          "review_own": "Nobody reviews their own hiring.",
+          "reviewer_is_manager": "The person's line manager does not review their data.",
+          "kit_complete": "Every hiring document was already generated.",
+          "kit_document_closed": "This document no longer waits for a signature.",
+          "signer_required": "Choose who signed.",
+          "signer_unknown": "This signer does not sign this document.",
+          "signer_answered": "This signature was already recorded.",
+          "sections_pending": "Some sections of the hiring are not accepted yet.",
+          "offer_not_handed_over": "This offer opened no Hiring Case.",
+          "start_change_unavailable": "A draft's first day cannot be changed here yet: cancel and draft again, or change it on the relationship."
+        }
+      }
+    }
+  }
+}

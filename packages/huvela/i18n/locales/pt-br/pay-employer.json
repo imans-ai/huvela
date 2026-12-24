@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "pay": {
+      "employer": {
+        "privacy": {
+          "overrides": "Lotação tributária própria de uma relação de emprego",
+          "settings": "Manter a configuração legal de folha do empregador"
+        },
+        "errors": {
+          "allocation_code": "O código tem até 30 letras, números, ponto, hífen ou sublinhado.",
+          "allocation_code_taken": "Já há uma lotação com este código nesta empresa.",
+          "allocation_inactive": "A lotação não está em uso nessa data.",
+          "allocation_kind": "Tipo de lotação não aceito pelo pacote do país.",
+          "allocation_name": "Informe o nome.",
+          "allocation_other_entity": "A lotação é de outra empresa.",
+          "default_needs_establishment": "Uma lotação padrão indica o seu estabelecimento.",
+          "establishment_other_entity": "O estabelecimento é de outra empresa.",
+          "no_override": "Não há lotação própria a retirar nessa data.",
+          "reason_required": "Informe o motivo.",
+          "validity": "O fim deve ser posterior ao início."
+        }
+      }
+    }
+  }
+}

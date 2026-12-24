@@ -1,0 +1,11 @@
+{
+  "huvela": { "safetyCommittee": {
+    "profile": "Integrante del comité de seguridad",
+    "election": "Calendario electoral",
+    "unavailable": "Este registro no está disponible.",
+    "acknowledgements": "Confirmaciones: {count}",
+    "kinds": { "committee": "Comité de seguridad", "representative": "Representante designado" },
+    "steps": { "call": "Convocar las elecciones", "nominationsOpen": "Abrir las inscripciones", "nominationsClose": "Cerrar las inscripciones", "vote": "Votar fuera de Huvela", "takesOffice": "Tomar posesión" },
+    "topics": { "prevention": "Prevención de accidentes", "harassment_prevention": "Prevención del acoso", "emergency_drill": "Simulacro de emergencia" }
+  } }
+}

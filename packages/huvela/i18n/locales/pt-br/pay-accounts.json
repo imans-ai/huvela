@@ -1,0 +1,150 @@
+{
+  "huvela": {
+    "pay": {
+      "permissions": {
+        "request_account": "Pedir troca da própria conta de pagamento"
+      },
+      "accounts": {
+        "request_type": "Troca de conta de pagamento",
+        "stages": {
+          "payroll_approver": "Aprovação da folha"
+        },
+        "privacy": {
+          "accounts": "Contas de pagamento, destinos do salário e solicitações de troca"
+        },
+        "ports": {
+          "payment_schemes": "Meios de pagamento do país"
+        },
+        "schemes": {
+          "iban": "IBAN",
+          "free_reference": "Referência livre"
+        },
+        "notifications": {
+          "request": {
+            "label": "Solicitações de troca de conta de pagamento",
+            "title": "Sua solicitação de troca de conta",
+            "body": "A situação da sua solicitação de troca de conta de pagamento mudou. Veja em Meu pagamento."
+          }
+        },
+        "states": {
+          "pending": "Aguardando decisão",
+          "approved": "Aprovada",
+          "refused": "Recusada",
+          "withdrawn": "Retirada"
+        },
+        "fields": {
+          "bankCode": "Código do banco",
+          "branch": "Agência",
+          "account": "Conta",
+          "checkDigit": "Dígito",
+          "accountType": "Tipo de conta",
+          "keyKind": "Tipo de chave",
+          "key": "Chave Pix",
+          "iban": "IBAN",
+          "bic": "BIC (opcional)",
+          "reference": "Referência"
+        },
+        "options": {
+          "accountType": {
+            "checking": "Conta corrente",
+            "savings": "Conta poupança",
+            "salary": "Conta-salário"
+          },
+          "keyKind": {
+            "cpf": "CPF",
+            "cnpj": "CNPJ",
+            "email": "E-mail",
+            "phone": "Celular",
+            "random": "Chave aleatória"
+          }
+        },
+        "form": {
+          "title": "Pedir troca de conta de pagamento",
+          "intro_own": "O salário passa a ir para a nova conta só depois que outra pessoa conferir e aprovar o pedido.",
+          "intro_hr": "Em nome do trabalhador, com a anotação de como ele pediu. Outra pessoa confere e aprova.",
+          "relationship": "Empresa",
+          "scheme": "Meio de pagamento",
+          "effective_from": "A partir de",
+          "effective_from_help": "Vazio: assim que for aprovada.",
+          "note": "Como o trabalhador pediu",
+          "note_help": "Por exemplo: presencialmente no RH, com documento.",
+          "holder_own": "Confirmo que sou o titular desta conta.",
+          "holder_hr": "Confirmo que o trabalhador é o titular desta conta.",
+          "four_eyes": "Para evitar desvio de salário, quem pede nunca decide: alguém da folha confere a conta com o trabalhador antes de aprovar.",
+          "submit": "Enviar pedido"
+        },
+        "panel": {
+          "title": "Conta de pagamento",
+          "description_own": "Para onde vai o seu salário em cada empresa.",
+          "description_hr": "Para onde vai o salário em cada empresa, sempre mascarado.",
+          "request": "Pedir troca de conta",
+          "none": "Nenhuma relação de emprego em vigor.",
+          "no_destination": "Nenhuma conta registrada.",
+          "since": "desde {date}",
+          "asked_on": "pedida em {date}",
+          "pending": "Há um pedido aguardando decisão: nada muda até alguém da folha conferir e aprovar."
+        },
+        "list": {
+          "intro": "Pedidos de troca de conta de pagamento. Quem pede e o próprio trabalhador nunca decidem.",
+          "filter": "Mostrar",
+          "filter_pending": "Aguardando decisão",
+          "filter_decided": "Decididos",
+          "person": "Pessoa",
+          "account": "Nova conta",
+          "effective_from": "A partir de",
+          "asked": "Pedido",
+          "by_worker": "Pelo trabalhador",
+          "on_behalf": "Pelo RH em nome do trabalhador",
+          "note": "Anotação",
+          "state": "Situação",
+          "waiting_for_you": "Aguarda a sua decisão",
+          "empty_pending_title": "Nenhum pedido aguardando",
+          "empty_pending_description": "Quando alguém pedir troca de conta, o pedido aparece aqui.",
+          "empty_decided_title": "Nenhum pedido decidido",
+          "empty_decided_description": "Os pedidos aprovados, recusados ou retirados aparecem aqui."
+        },
+        "decide": {
+          "open": "Decidir",
+          "open_named": "Decidir pedido: {name}",
+          "title": "Decidir troca de conta",
+          "outcome": "Decisão",
+          "outcomes": {
+            "approved": "Aprovar",
+            "rejected": "Recusar"
+          },
+          "verification": "Como a conta foi conferida",
+          "verification_help": "Por exemplo: ligação para o telefone do cadastro e comprovante de titularidade.",
+          "comment": "Motivo da recusa",
+          "comment_help": "O trabalhador lê este motivo.",
+          "approve": "Aprovar",
+          "refuse": "Recusar"
+        },
+        "errors": {
+          "comment_required": "Informe o motivo da recusa.",
+          "holder_not_confirmed": "Confirme que o trabalhador é o titular da conta.",
+          "not_a_decider": "Esta decisão não está com você.",
+          "not_coverable": "Ninguém pode decidir este pedido: falta quem aprove a folha nesta empresa.",
+          "note_required": "Informe como o trabalhador pediu.",
+          "not_pending": "Este pedido já foi decidido.",
+          "not_the_requester": "Somente quem pediu pode retirar o pedido.",
+          "past_date": "A data não pode ser anterior a hoje.",
+          "request_pending": "Já há um pedido aguardando decisão.",
+          "scheme": "Escolha um meio de pagamento aceito.",
+          "verification_required": "Informe como a conta foi conferida.",
+          "own_account": "Você não pode decidir sobre a sua própria conta.",
+          "own_request": "Quem pediu não pode decidir o próprio pedido.",
+          "iban": "IBAN inválido.",
+          "bic": "BIC inválido.",
+          "reference": "Informe pelo menos 4 caracteres.",
+          "bank_code": "O código do banco tem 3 dígitos.",
+          "branch": "A agência tem até 5 dígitos.",
+          "account": "A conta tem até 13 dígitos.",
+          "check_digit": "O dígito tem 1 ou 2 caracteres (números ou X).",
+          "account_type": "Escolha o tipo de conta.",
+          "pix_kind": "Escolha o tipo de chave Pix.",
+          "pix_key": "Chave Pix inválida para o tipo escolhido."
+        }
+      }
+    }
+  }
+}

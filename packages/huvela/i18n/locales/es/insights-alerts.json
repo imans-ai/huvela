@@ -1,0 +1,11 @@
+{
+  "huvela": { "insights": { "alerts": {
+    "create": "Crear regla de alerta", "details": "Detalles de la regla", "templates": "Plantillas inactivas", "inactive": "Inactiva",
+    "template": { "turnover": "Rotación de doce meses", "overtime_share": "Proporción de horas extra", "over_plan": "Por encima del plan", "absence_rate": "Tasa de ausencias" },
+    "comparison": "Comparación", "threshold": "Umbral", "coordinates": "Valor de la dimensión (dimensión=valor, si aplica)",
+    "comparisons": { "above": "Por encima", "below": "Por debajo", "change": "Cambio absoluto respecto al período anterior" },
+    "conditions": { "ok": "Dentro del umbral", "firing": "Disparada", "unavailable": "No disponible" },
+    "handling": { "unacknowledged": "Sin confirmar", "acknowledged": "Confirmada", "snoozed": "Pospuesta" },
+    "acknowledge": "Confirmar recepción", "snooze": "Posponer un período", "firings": "Historial de disparos", "privacy": "Disparos de alertas de análisis", "review_task": "Revisar una alerta de análisis", "open_task": "Abrir una tarea de revisión para la persona responsable"
+  } } }
+}

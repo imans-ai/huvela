@@ -1,0 +1,72 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "types": {
+            "vacation": "Vacaciones (férias)",
+            "intern_recess": "Receso de pasantía (recesso de estágio)",
+            "sickness": "Licencia por enfermedad",
+            "work_accident": "Licencia por accidente de trabajo",
+            "maternity": "Licencia de maternidad (licença-maternidade)",
+            "paternity": "Licencia de paternidad (licença-paternidade)",
+            "bereavement": "Licencia por fallecimiento (licença nojo)",
+            "marriage": "Licencia por matrimonio (licença gala)",
+            "blood_donation": "Donación de sangre",
+            "electoral_registration": "Inscripción electoral",
+            "military_service": "Servicio militar",
+            "prenatal_appointment": "Consultas prenatales",
+            "child_medical_followup": "Acompañar a un hijo al médico",
+            "partner_prenatal": "Acompañar a la pareja embarazada",
+            "cancer_screening": "Exámenes preventivos de cáncer",
+            "paid_leave": "Licencia remunerada (licença remunerada)",
+            "unpaid_leave": "Licencia sin goce de sueldo",
+            "unjustified": "Ausencia injustificada (falta injustificada)",
+            "disciplinary_suspension": "Suspensión disciplinaria",
+            "officer_suspension": "Suspensión por elección como directivo (diretor)",
+            "union_mandate": "Mandato sindical"
+          },
+          "datasets": {
+            "absence_types": "Tipos de ausencia legales (Tabla 18 de eSocial)",
+            "absence_types_incomplete": "La mayoría de los códigos de motivo de eSocial aún están vacíos: solo vacaciones (15) y licencia remunerada (16) se confirmaron en la tabla oficial.",
+            "absence_types_checked": "La suspensión por elección como director aún no tiene código de motivo de eSocial, y los motivos de la Tabla 18 sin tipo propio (adopción, aborto no punible, prórrogas de la licencia de maternidad) aún no están en el paquete."
+          },
+          "errors": {
+            "health_type_is_statutory": "Una enfermedad o accidente de trabajo usan el tipo legal, cuyo tratamiento fija la ley.",
+            "fraction_between_zero_and_one": "La parte pagada es un número entre 0 y 1."
+          },
+          "notes": {
+            "motive_codes_incomplete": "Los tipos legales tienen los códigos de motivo de la Tabla 18 de eSocial, salvo la suspensión por elección como director; los motivos sin tipo propio aún no están en el paquete.",
+            "treatment_needs_validation": "El tratamiento de cada tipo necesita validación de un especialista.",
+            "collisions_needs_validation": "Lo que ocurre cuando dos ausencias se superponen necesita validación de un especialista."
+          },
+          "treatment": {
+            "vacation": "Las vacaciones se pagan y cuentan como antigüedad.",
+            "maternity": "El empleador paga la prestación por maternidad y la compensa en las contribuciones a la seguridad social.",
+            "paternity": "La licencia de paternidad la paga el empleador.",
+            "justified_absence": "Una ausencia que la ley permite: pagada, sin pérdida del descanso semanal, las vacaciones ni el aguinaldo.",
+            "military_service": "El servicio militar suspende el contrato; cuenta como antigüedad y los depósitos siguen debidos.",
+            "paid_leave": "La licencia remunerada interrumpe el contrato. Más de 30 días en un período de vacaciones pueden hacerlo perder.",
+            "unpaid_leave": "La licencia sin goce suspende el contrato: sin salario ni antigüedad.",
+            "unjustified": "La ausencia injustificada no se paga y reduce los días de vacaciones por tramos.",
+            "disciplinary_suspension": "La suspensión disciplinaria no se paga; más de 30 días no está permitido.",
+            "officer_suspension": "El empleado elegido directivo tiene el contrato suspendido salvo que continúe la subordinación.",
+            "union_mandate": "El mandato sindical fuera del trabajo es licencia sin goce salvo acuerdo distinto.",
+            "unknown_type": "El paquete aún no tiene regla para este tipo: el tratamiento necesita revisión.",
+            "sickness_employer_paid": "El empleador paga los primeros 15 días de la enfermedad.",
+            "accident_employer_paid": "El empleador paga los primeros 15 días tras el accidente de trabajo.",
+            "sickness_benefit_pending": "Desde el día 16 paga la seguridad social, si concede la prestación. Hasta que decida, el pagador está pendiente.",
+            "accident_benefit_pending": "Desde el día 16 la seguridad social paga la prestación por accidente, si se concede; la antigüedad y los depósitos continúan.",
+            "organization_paid": "Pagado por el empleador, como su organización declaró para este tipo.",
+            "organization_unpaid": "Sin goce de sueldo, como su organización declaró para este tipo."
+          },
+          "collisions": {
+            "birth_during_vacation": "Un nacimiento durante las vacaciones las termina el día anterior; los días no usados se devuelven.",
+            "sickness_during_vacation": "Una enfermedad durante las vacaciones no las suspende en Brasil: queda como registro.",
+            "overlap": "Dos ausencias no pueden cubrir el mismo día."
+          }
+        }
+      }
+    }
+  }
+}

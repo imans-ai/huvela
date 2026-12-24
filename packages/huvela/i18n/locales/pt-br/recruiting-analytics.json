@@ -1,0 +1,19 @@
+{
+  "huvela": { "recruiting": { "insights": { "analytics": {
+    "board": "Indicadores de recrutamento",
+    "aggregateOnly": "Os dados das candidaturas só estão disponíveis em agregados de recrutamento.",
+    "fixedScope": "Estes relatórios de recrutamento são divulgados para toda a organização.",
+    "time_to_fill": "Tempo para preencher a vaga",
+    "time_to_fill_rule": "Dias da autorização da posição até o aceite da proposta, por vaga. Os dias até o início são exibidos separadamente.",
+    "time_to_hire": "Tempo até a contratação",
+    "time_to_hire_rule": "Dias da criação da candidatura até o aceite da proposta, por vaga.",
+    "stage_conversion": "Conversão por etapa",
+    "stage_conversion_rule": "Cada candidatura conta uma vez por tipo de etapa. As etapas alcançadas incluem etapas posteriores e contratações; as etapas visitadas incluem apenas entradas reais.",
+    "source_effectiveness": "Eficácia por origem",
+    "source_effectiveness_rule": "Candidaturas, entrevistas realizadas, propostas enviadas e contratações por origem codificada.",
+    "offer_acceptance": "Aceite de propostas",
+    "offer_acceptance_rule": "Propostas aceitas divididas pela soma das aceitas, recusadas e expiradas.",
+    "requisition_ageing": "Tempo em aberto das requisições",
+    "requisition_ageing_rule": "Posições livres agrupadas por dias desde a autorização. Vagas confidenciais são excluídas."
+  } } } }
+}

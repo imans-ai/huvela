@@ -1,0 +1,190 @@
+{
+  "huvela": {
+    "org": {
+      "positions": {
+        "as_of": "A fecha de",
+        "search": "Buscar posiciones",
+        "new": "Nueva posición",
+        "edit": "Editar",
+        "list_label": "Posiciones",
+        "detail_label": "Detalle de la posición",
+        "number_line": "Número: {number}",
+        "not_yet": "Esta posición existe a partir del {date}.",
+        "unknown": "No encontrado",
+        "capacity_use": "{used} de {capacity} equivalentes a tiempo completo en uso",
+        "holders_count": "Nadie la ocupa | {count} persona la ocupa | {count} personas la ocupan",
+        "filters": {
+          "all": "Todas",
+          "occupancy": "Ocupación",
+          "current": "Vigentes (no cerradas)",
+          "state": "Estado"
+        },
+        "empty": {
+          "title": "Aún no hay posiciones",
+          "description": "Las posiciones aparecen aquí cuando el equipo de estructura las crea.",
+          "description_manage": "Cree una posición por cada plaza de la plantilla que quiera controlar.",
+          "action": "Crear posición"
+        },
+        "off": {
+          "title": "La gestión de posiciones está desactivada",
+          "description": "Esta organización registra el área y el puesto de cada persona directamente. Un administrador puede activar la gestión de posiciones en la configuración de Personas.",
+          "description_configure": "Actívela en la configuración de Personas para controlar la plantilla con posiciones. Se crea una posición por cada asignación actual.",
+          "action": "Abrir configuración de Personas"
+        },
+        "states": {
+          "planned": "Planificada",
+          "planned_help": "Aprobada para más adelante; nadie puede ocuparla todavía.",
+          "open": "Abierta",
+          "open_help": "Puede cubrirse.",
+          "frozen": "Congelada",
+          "frozen_help": "Quien la ocupa sigue; no se puede asignar a nadie nuevo.",
+          "closed": "Cerrada",
+          "closed_help": "Deja de existir. Solo es posible cuando nadie la ocupa."
+        },
+        "occupancy": {
+          "vacant": "Vacante",
+          "partly_filled": "Parcialmente cubierta",
+          "filled": "Cubierta"
+        },
+        "versions": {
+          "title": "Historial",
+          "description": "Todas las versiones. Una versión futura ya está registrada y rige desde su fecha.",
+          "kind": "¿Qué es esto?",
+          "change": "Un cambio",
+          "change_help": "Algo cambia desde la fecha indicada; las fechas anteriores conservan lo registrado.",
+          "correction": "Una corrección",
+          "correction_help": "Lo registrado era incorrecto; se reemplaza desde la fecha indicada. Se requiere un motivo."
+        },
+        "fields": {
+          "number": "Número",
+          "number_help": "Único en la organización. Letras, dígitos, puntos, guiones y guiones bajos.",
+          "title": "Título",
+          "unit": "Área",
+          "job": "Puesto",
+          "establishment": "Establecimiento",
+          "capacity": "Capacidad",
+          "capacity_help": "En equivalentes a tiempo completo: 1 para una persona a tiempo completo, 0,5 para media jornada.",
+          "state": "Estado",
+          "overlap_until": "Superposición por traspaso hasta",
+          "overlap_until_help": "Hasta este día quien sale y quien entra pueden ocupar la posición a la vez.",
+          "valid_from": "Válido desde",
+          "valid_from_help": "Una fecha futura programa el cambio.",
+          "exists_from": "Existe desde",
+          "optional": "Opcional",
+          "reason": "Motivo",
+          "holders": "Ocupantes",
+          "filled": "Ocupación"
+        },
+        "form": {
+          "create_title": "Nueva posición",
+          "edit_title": "Editar la posición {number}",
+          "create_intro": "Una posición es una plaza de la plantilla. Las personas se asignan a ella desde su asignación.",
+          "edit_intro": "Los cambios rigen desde la fecha que elija.",
+          "create": "Crear",
+          "save": "Guardar",
+          "moves_holders_title": "Esto también mueve a quienes ocupan la posición",
+          "moves_holders": "Se registra un movimiento para quien ocupa la posición, para que la asignación siga coincidiendo con ella. | Se registra un movimiento para cada una de las {count} personas que la ocupan, para que sus asignaciones sigan coincidiendo con ella.",
+          "holders_moved": "Posición guardada; un movimiento registrado | Posición guardada; {count} movimientos registrados"
+        },
+        "history": {
+          "created": "Creada",
+          "no_change": "Sin cambios",
+          "changed": {
+            "title": "Título cambiado",
+            "unit": "Cambió de área",
+            "job": "Puesto cambiado",
+            "establishment": "Establecimiento cambiado",
+            "capacity": "Capacidad cambiada",
+            "state": "Estado cambiado",
+            "overlap": "Superposición cambiada"
+          }
+        },
+        "holdings": {
+          "title": "Ocupación en el tiempo",
+          "description": "Cuándo se ocupó la posición y en qué medida. Quién la ocupa se muestra en la ficha de cada persona.",
+          "none": "Nadie ha ocupado esta posición.",
+          "between": "Del {from} al {until}",
+          "since": "Desde el {from}",
+          "fte": "{fte} equivalente a tiempo completo"
+        },
+        "not_found": {
+          "title": "Posición no encontrada",
+          "description": "Puede pertenecer a otra organización o no haber existido nunca."
+        },
+        "picker": {
+          "placeholder": "Elija una posición",
+          "free": "{free} libre"
+        },
+        "usage": {
+          "positions": "Posiciones"
+        },
+        "privacy": {
+          "history": "Historial de posiciones: quién registró cada versión de una posición"
+        },
+        "sheet": {
+          "label": "Posiciones",
+          "columns": {
+            "number": "Número",
+            "title": "Título",
+            "unit": "Nombre del área",
+            "job_code": "Código del puesto",
+            "establishment": "Número de registro del establecimiento",
+            "capacity": "Capacidad (equivalentes a tiempo completo)",
+            "state": "Estado",
+            "overlap_until": "Superposición hasta"
+          }
+        },
+        "errors": {
+          "positions_off": "La gestión de posiciones está desactivada en esta organización.",
+          "capacity_invalid": "Indique una capacidad mayor que cero, con cuatro decimales como máximo.",
+          "state_unknown": "Elija un estado.",
+          "overlap_before_start": "La superposición debe terminar en la fecha de vigencia o después.",
+          "establishment_unknown": "Elija un establecimiento de esta organización.",
+          "establishment_inactive": "El establecimiento no está activo el {on}.",
+          "unit_unknown": "Elija un área de esta organización.",
+          "job_unknown": "Elija un puesto del catálogo.",
+          "unit_not_open": "El área no está abierta el {on}.",
+          "job_not_offered": "El puesto no se ofrece el {on}.",
+          "unit_of_another_legal_entity": "El área pertenece a otra empresa distinta de la del establecimiento.",
+          "job_of_another_legal_entity": "El puesto pertenece a otra empresa distinta de la del establecimiento.",
+          "duplicate_number": "Otra posición ya tiene el número {number}.",
+          "position_in_use": "Todavía hay personas en esta posición ({count}). Muévalas antes.",
+          "capacity_below_holders": "El {on} los ocupantes usan {used} equivalentes a tiempo completo, más que el límite de {limit}.",
+          "holders_of_another_legal_entity": "Alguien que ocupa esta posición trabaja para otra empresa distinta de la del establecimiento.",
+          "closed_at_creation": "Una posición nueva no puede empezar cerrada.",
+          "reason_required": "Una corrección necesita un motivo.",
+          "before_position_start": "La posición solo existe desde el {from}.",
+          "correction_moves_holders": "Una corrección no puede cambiar el área o el puesto de una posición ocupada. Registre un cambio.",
+          "backfill_incomplete": "Algunas asignaciones no pudieron vincularse a su posición; no se guardó nada.",
+          "position_required": "Elija una posición: la gestión de posiciones está activada.",
+          "position_unknown": "La posición no existe en la fecha de vigencia.",
+          "position_not_open": "La posición no está abierta a nuevos ocupantes.",
+          "position_of_another_legal_entity": "La posición pertenece a otra empresa.",
+          "position_mismatch": "El área y el puesto deben ser los de la posición.",
+          "position_over_capacity": "El {on} la posición tendría {used} equivalentes a tiempo completo, más que el límite de {limit}.",
+          "sheet_unit_unknown": "Ningún área tiene este nombre en la fecha de corte.",
+          "sheet_unit_ambiguous": "Más de un área tiene este nombre; renombre una antes.",
+          "budget_ref_invalid": "Indique la referencia del presupuesto, con un máximo de 200 caracteres.",
+          "budget_lines_empty": "Elija al menos una línea del presupuesto.",
+          "budget_lines_too_many": "Planifique como máximo {max} líneas del presupuesto a la vez.",
+          "budget_line_repeated": "La línea del presupuesto {line} aparece más de una vez.",
+          "establishment_of_another_legal_entity": "El establecimiento pertenece a otra empresa distinta de la de la línea del presupuesto.",
+          "establishment_unresolved": "La empresa de la línea del presupuesto no tiene sede principal y tiene más de un establecimiento activo, o ninguno. Elija el establecimiento."
+        },
+        "views": {
+          "label": "Vista",
+          "cards": "Tarjetas",
+          "table": "Tabla"
+        },
+        "seats_count": "Ninguna posición | Una posición | {count} posiciones",
+        "overlap_chip": "Traspaso hasta {date}",
+        "unit_panel": {
+          "title": "Posiciones",
+          "empty_title": "Ninguna posición en esta unidad",
+          "empty_description": "Las posiciones creadas para esta unidad aparecen aquí.",
+          "off": "La gestión de posiciones está desactivada: las personas se asignan directamente a esta unidad."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "huvela": {
+    "career": {
+      "team": { "noReports": "No tienes personas a cargo", "noReportsDescription": "Las conversaciones y los perfiles compartidos aparecerán cuando alguien dependa de ti directamente.", "report": "Persona a cargo", "shared": "Perfil de carrera compartido", "nothingShared": "Esta persona no ha compartido ninguna parte de su perfil contigo.", "aspiration": "Aspiración", "interests": "Intereses profesionales", "relocation": "Traslado", "opportunities": "Disponibilidad para oportunidades", "conversations": "Conversaciones de carrera", "nominations": "Tus nominaciones para promoción", "noNominations": "No has nominado a esta persona para una promoción.", "interestKind": { "job": "Puesto", "family": "Familia de puestos", "track": "Trayectoria profesional", "direction": "Dirección" }, "preference": { "no": "No", "named_places": "Lugares seleccionados", "open": "Sí", "true": "Sí", "false": "No", "unknown": "Sin confirmar recientemente" } },
+      "permissions": {
+        "promotions_nominate": "Proponer a un colaborador a cargo para un ascenso",
+        "opportunities_host": "Ofrecer oportunidades internas",
+        "view": "Ver rutas de carrera, oportunidades internas y propuestas",
+        "manage": "Gestionar rutas de carrera y oportunidades internas",
+        "discover": "Buscar personas por interés de carrera",
+        "promotions_manage": "Gestionar condiciones y propuestas de ascenso",
+        "configure": "Configurar reglas de elegibilidad y niveles de preparación"
+      },
+      "nav": {
+        "my_career": "Carrera",
+        "my_career_description": "Mi perfil de carrera, posibilidades por explorar, oportunidades y conversaciones.",
+        "hosting": "Oportunidades que ofrezco",
+        "hosting_description": "Oportunidades internas que ofrezco y quién mostró interés.",
+        "team_career": "Carrera del equipo",
+        "team_career_description": "Lo que compartieron mis colaboradores a cargo, conversaciones y propuestas.",
+        "group": "Carrera",
+        "overview": "Rutas de carrera",
+        "overview_description": "Movimientos posibles entre puestos de la arquitectura de puestos.",
+        "opportunities": "Oportunidades internas",
+        "opportunities_description": "Proyectos, coberturas y retos abiertos a quien ya trabaja aquí.",
+        "promotions": "Ascensos",
+        "promotions_description": "Condiciones y propuestas de ascenso.",
+        "settings": "Carrera",
+        "settings_description": "Reglas de elegibilidad y niveles de preparación."
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. La carrera aparecerá aquí en cuanto esté lista."
+      }
+    }
+  }
+}

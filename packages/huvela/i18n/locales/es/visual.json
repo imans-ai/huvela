@@ -1,0 +1,97 @@
+{
+  "huvela": {
+    "visual": {
+      "graph": {
+        "canvas": "Diagrama",
+        "view_canvas": "Diagrama",
+        "view_list": "Lista",
+        "view_label": "Mostrar como",
+        "zoom_in": "Acercar",
+        "zoom_out": "Alejar",
+        "fit": "Ajustar a la pantalla",
+        "fullscreen": "Pantalla completa",
+        "exit_fullscreen": "Salir de pantalla completa",
+        "keys": "Las flechas se mueven entre las cajas, Enter abre, más y menos acercan y alejan, 0 ajusta el diagrama y Esc sale de la pantalla completa.",
+        "more": "Mostrar {count} más",
+        "collapse": "Contraer {name}",
+        "expand": "Expandir {name}",
+        "selected": "{name} seleccionado",
+        "on_path": "En el camino hacia arriba",
+        "empty": "Nada que dibujar.",
+        "loading": "Dibujando el diagrama"
+      },
+      "as_of": {
+        "label": "Fecha de lectura",
+        "calendar": "Elegir una fecha",
+        "slider": "Recorrer el tiempo",
+        "today": "Hoy",
+        "previous": "Cambio anterior",
+        "next": "Próximo cambio",
+        "ticks": "Fechas en que algo cambia",
+        "tick": "{label}, {date}",
+        "keys": "Las flechas mueven un día, Re Pág y Av Pág saltan entre cambios, T vuelve a hoy.",
+        "today_key": "T"
+      },
+      "stage_track": {
+        "states": {
+          "done": "Completada",
+          "current": "En curso",
+          "waiting": "Aún no alcanzada",
+          "skipped": "Omitida",
+          "returned": "Devuelta",
+          "blocked": "Bloqueada"
+        },
+        "current": "Etapa actual",
+        "quorum": "{needed} de {of}",
+        "due": "Plazo: {date}",
+        "overdue": "Atrasada",
+        "on_behalf_of": "actuó por {name}",
+        "findings": "{count} observación | {count} observaciones"
+      },
+      "lane_timeline": {
+        "since": "Desde {from}",
+        "between": "Del {from} al {to}",
+        "empty": "Nada registrado"
+      },
+      "chart": {
+        "info_label": "Cómo leer este gráfico",
+        "how_to_read": "Cómo leer",
+        "measures": "Qué se mide",
+        "period": "Período",
+        "excludes": "Qué queda fuera",
+        "updated": "Actualizado {time}",
+        "show_table": "Ver como tabla",
+        "hide_table": "Ocultar tabla",
+        "projection": "proyección",
+        "suppressed": "{point}: no se muestra. {reason}",
+        "empty_title": "Todavía no hay nada que mostrar",
+        "empty_description": "El gráfico aparece cuando haya cifras para este período."
+      },
+      "segments": {
+        "item": "{label}: {count} de {total}"
+      },
+      "diff": {
+        "before": "Antes",
+        "after": "Después",
+        "changed_count": "Ningún cambio | 1 cambio | {count} cambios",
+        "unchanged": "Sin cambios",
+        "changed_from": "Cambió de {before} a {after}"
+      },
+      "range": {
+        "min": "Mínimo",
+        "mid": "Punto medio",
+        "max": "Máximo",
+        "below": "Por debajo del mínimo del rango",
+        "above": "Por encima del máximo del rango",
+        "summary": "{value}. Rango: mínimo {min}, punto medio {mid}, máximo {max}"
+      },
+      "sortable": {
+        "keys": "Para reordenar sin el ratón, use los botones de mover antes y mover después de cada elemento.",
+        "earlier": "Mover antes: {name}",
+        "later": "Mover después: {name}",
+        "moved": "{name}: ahora en la posición {position} de {total}",
+        "locked": "No se puede mover: {name}"
+      }
+    }
+  }
+}

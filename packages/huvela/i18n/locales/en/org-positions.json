@@ -1,0 +1,190 @@
+{
+  "huvela": {
+    "org": {
+      "positions": {
+        "as_of": "As of",
+        "search": "Search positions",
+        "new": "New position",
+        "edit": "Edit",
+        "list_label": "Positions",
+        "detail_label": "Position detail",
+        "number_line": "Number: {number}",
+        "not_yet": "This position exists from {date}.",
+        "unknown": "Not found",
+        "capacity_use": "{used} of {capacity} full-time equivalents in use",
+        "holders_count": "Nobody holds it | {count} person holds it | {count} people hold it",
+        "filters": {
+          "all": "All",
+          "occupancy": "Occupancy",
+          "current": "Current (not closed)",
+          "state": "State"
+        },
+        "empty": {
+          "title": "No positions yet",
+          "description": "Positions appear here once the structure team creates them.",
+          "description_manage": "Create a position for each headcount slot you want to control.",
+          "action": "Create a position"
+        },
+        "off": {
+          "title": "Position management is off",
+          "description": "This organization records each person's unit and job directly. An administrator can switch position management on in People settings.",
+          "description_configure": "Switch it on in People settings to control headcount with positions. One position is created for each current assignment.",
+          "action": "Open People settings"
+        },
+        "states": {
+          "planned": "Planned",
+          "planned_help": "Approved for later; nobody can hold it yet.",
+          "open": "Open",
+          "open_help": "Can be filled.",
+          "frozen": "Frozen",
+          "frozen_help": "Current holders stay; nobody new can be placed in it.",
+          "closed": "Closed",
+          "closed_help": "No longer exists. Only possible when nobody holds it."
+        },
+        "occupancy": {
+          "vacant": "Vacant",
+          "partly_filled": "Partly filled",
+          "filled": "Filled"
+        },
+        "versions": {
+          "title": "History",
+          "description": "Every version, oldest last. A future version is already recorded and takes effect on its date.",
+          "kind": "What is this?",
+          "change": "A change",
+          "change_help": "Something changes from the date below; earlier dates keep what was recorded.",
+          "correction": "A correction",
+          "correction_help": "What was recorded was wrong; it is replaced from the date below. A reason is required."
+        },
+        "fields": {
+          "number": "Number",
+          "number_help": "Unique in the organization. Letters, digits, dots, hyphens and underscores.",
+          "title": "Title",
+          "unit": "Unit",
+          "job": "Job",
+          "establishment": "Establishment",
+          "capacity": "Capacity",
+          "capacity_help": "In full-time equivalents: 1 for one full-time person, 0.5 for a half-time one.",
+          "state": "State",
+          "overlap_until": "Handover overlap until",
+          "overlap_until_help": "Until this day the outgoing and the incoming holder may both hold the position.",
+          "valid_from": "Valid from",
+          "valid_from_help": "A future date schedules the change.",
+          "exists_from": "Exists from",
+          "optional": "Optional",
+          "reason": "Reason",
+          "holders": "Holders",
+          "filled": "Filled"
+        },
+        "form": {
+          "create_title": "New position",
+          "edit_title": "Edit position {number}",
+          "create_intro": "A position is a headcount slot. People are placed in it from their assignment.",
+          "edit_intro": "Changes take effect on the date you choose.",
+          "create": "Create",
+          "save": "Save",
+          "moves_holders_title": "This also moves the people who hold it",
+          "moves_holders": "A movement is recorded for the person who holds it, so the assignment keeps matching the position. | A movement is recorded for each of the {count} people who hold it, so their assignments keep matching the position.",
+          "holders_moved": "Position saved; one movement recorded | Position saved; {count} movements recorded"
+        },
+        "history": {
+          "created": "Created",
+          "no_change": "No change",
+          "changed": {
+            "title": "Retitled",
+            "unit": "Moved to another unit",
+            "job": "Job changed",
+            "establishment": "Establishment changed",
+            "capacity": "Capacity changed",
+            "state": "State changed",
+            "overlap": "Handover overlap changed"
+          }
+        },
+        "holdings": {
+          "title": "Holdings",
+          "description": "When the position was held and how much of it. Who holds it is shown on each person's record.",
+          "none": "Nobody has held this position.",
+          "between": "From {from} until {until}",
+          "since": "Since {from}",
+          "fte": "{fte} full-time equivalent"
+        },
+        "not_found": {
+          "title": "Position not found",
+          "description": "It may belong to another organization or never have existed."
+        },
+        "picker": {
+          "placeholder": "Choose a position",
+          "free": "{free} free"
+        },
+        "usage": {
+          "positions": "Positions"
+        },
+        "privacy": {
+          "history": "History of positions: who recorded each version of a position"
+        },
+        "sheet": {
+          "label": "Positions",
+          "columns": {
+            "number": "Number",
+            "title": "Title",
+            "unit": "Unit name",
+            "job_code": "Job code",
+            "establishment": "Establishment registration number",
+            "capacity": "Capacity (full-time equivalents)",
+            "state": "State",
+            "overlap_until": "Handover overlap until"
+          }
+        },
+        "errors": {
+          "positions_off": "Position management is off in this organization.",
+          "capacity_invalid": "Enter a capacity greater than zero, with at most four decimal places.",
+          "state_unknown": "Choose a state.",
+          "overlap_before_start": "The overlap must end on or after the date the values take effect.",
+          "establishment_unknown": "Choose an establishment of this organization.",
+          "establishment_inactive": "The establishment is not active on {on}.",
+          "unit_unknown": "Choose a unit of this organization.",
+          "job_unknown": "Choose a job of the catalogue.",
+          "unit_not_open": "The unit is not open on {on}.",
+          "job_not_offered": "The job is not offered on {on}.",
+          "unit_of_another_legal_entity": "The unit belongs to another company than the establishment.",
+          "job_of_another_legal_entity": "The job belongs to another company than the establishment.",
+          "duplicate_number": "Another position already has number {number}.",
+          "position_in_use": "People still hold this position ({count}). Move them first.",
+          "capacity_below_holders": "On {on} the holders use {used} full-time equivalents, more than the limit of {limit}.",
+          "holders_of_another_legal_entity": "Someone who holds this position works for another company than the establishment.",
+          "closed_at_creation": "A new position cannot start closed.",
+          "reason_required": "A correction needs a reason.",
+          "before_position_start": "The position exists only from {from}.",
+          "correction_moves_holders": "A correction cannot change the unit or job of a position somebody holds. Record a change instead.",
+          "backfill_incomplete": "Some assignments could not be linked to their position; nothing was saved.",
+          "position_required": "Choose a position: position management is on.",
+          "position_unknown": "The position does not exist on the effective date.",
+          "position_not_open": "The position is not open for new holders.",
+          "position_of_another_legal_entity": "The position belongs to another company.",
+          "position_mismatch": "The unit and the job must be the position's.",
+          "position_over_capacity": "On {on} the position would hold {used} full-time equivalents, more than the limit of {limit}.",
+          "sheet_unit_unknown": "No unit has this name on the cutover date.",
+          "sheet_unit_ambiguous": "More than one unit has this name; rename one first.",
+          "budget_ref_invalid": "Give the budget reference, at most 200 characters.",
+          "budget_lines_empty": "Choose at least one budget line.",
+          "budget_lines_too_many": "Plan at most {max} budget lines at a time.",
+          "budget_line_repeated": "Budget line {line} appears more than once.",
+          "establishment_of_another_legal_entity": "The establishment belongs to another company than the budget line.",
+          "establishment_unresolved": "The company of the budget line has no head office and more than one active establishment, or none. Choose the establishment."
+        },
+        "views": {
+          "label": "View",
+          "cards": "Cards",
+          "table": "Table"
+        },
+        "seats_count": "No positions | One position | {count} positions",
+        "overlap_chip": "Handover until {date}",
+        "unit_panel": {
+          "title": "Positions",
+          "empty_title": "No positions in this unit",
+          "empty_description": "Positions created for this unit appear here.",
+          "off": "Position management is off: people are placed in this unit directly."
+        }
+      }
+    }
+  }
+}

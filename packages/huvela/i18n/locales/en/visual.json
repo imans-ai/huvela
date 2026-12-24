@@ -1,0 +1,97 @@
+{
+  "huvela": {
+    "visual": {
+      "graph": {
+        "canvas": "Chart",
+        "view_canvas": "Chart",
+        "view_list": "List",
+        "view_label": "Show as",
+        "zoom_in": "Zoom in",
+        "zoom_out": "Zoom out",
+        "fit": "Fit to screen",
+        "fullscreen": "Full screen",
+        "exit_fullscreen": "Exit full screen",
+        "keys": "Arrow keys move between boxes, Enter opens, plus and minus zoom, 0 fits the chart, Escape leaves full screen.",
+        "more": "Show {count} more",
+        "collapse": "Collapse {name}",
+        "expand": "Expand {name}",
+        "selected": "{name} selected",
+        "on_path": "On the path to the top",
+        "empty": "Nothing to draw.",
+        "loading": "Drawing the chart"
+      },
+      "as_of": {
+        "label": "Reading date",
+        "calendar": "Choose a date",
+        "slider": "Move through time",
+        "today": "Today",
+        "previous": "Previous change",
+        "next": "Next change",
+        "ticks": "Dates where something changes",
+        "tick": "{label}, {date}",
+        "keys": "Arrows move one day, Page Up and Page Down jump between changes, T goes to today.",
+        "today_key": "T"
+      },
+      "stage_track": {
+        "states": {
+          "done": "Done",
+          "current": "In progress",
+          "waiting": "Not reached yet",
+          "skipped": "Skipped",
+          "returned": "Returned",
+          "blocked": "Blocked"
+        },
+        "current": "Current stage",
+        "quorum": "{needed} of {of}",
+        "due": "Due {date}",
+        "overdue": "Overdue",
+        "on_behalf_of": "acted for {name}",
+        "findings": "{count} finding | {count} findings"
+      },
+      "lane_timeline": {
+        "since": "Since {from}",
+        "between": "{from} to {to}",
+        "empty": "Nothing recorded"
+      },
+      "chart": {
+        "info_label": "How to read this chart",
+        "how_to_read": "How to read",
+        "measures": "What is measured",
+        "period": "Period",
+        "excludes": "Left out",
+        "updated": "Updated {time}",
+        "show_table": "Show as table",
+        "hide_table": "Hide table",
+        "projection": "projection",
+        "suppressed": "{point}: not shown. {reason}",
+        "empty_title": "Nothing to show yet",
+        "empty_description": "The chart appears once there are numbers for this period."
+      },
+      "segments": {
+        "item": "{label}: {count} of {total}"
+      },
+      "diff": {
+        "before": "Before",
+        "after": "After",
+        "changed_count": "No changes | 1 change | {count} changes",
+        "unchanged": "No changes",
+        "changed_from": "Changed from {before} to {after}"
+      },
+      "range": {
+        "min": "Minimum",
+        "mid": "Midpoint",
+        "max": "Maximum",
+        "below": "Below the minimum of the range",
+        "above": "Above the maximum of the range",
+        "summary": "{value}. Range: minimum {min}, midpoint {mid}, maximum {max}"
+      },
+      "sortable": {
+        "keys": "To reorder without a pointer, use the move earlier and move later buttons of each item.",
+        "earlier": "Move {name} earlier",
+        "later": "Move {name} later",
+        "moved": "{name} moved to position {position} of {total}",
+        "locked": "{name} cannot be moved"
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "huvela": {
+    "devices": {
+      "permissions": {
+        "manage": "Enrol shared Devices and hand workers their PIN codes"
+      },
+      "nav": {
+        "devices": "Devices",
+        "devices_description": "Kiosks and Notice Screens of each establishment, and the workers' PINs."
+      },
+      "privacy": {
+        "worker_pin": "Identifying a worker at a shared kiosk with a PIN, for what the kiosk records for the employment",
+        "identification": "Recording each attempt to identify at a shared Device, to limit guessing and lock a PIN under attack"
+      },
+      "page": {
+        "description": "Shared Devices of each establishment and the PINs workers use at a kiosk."
+      },
+      "kinds": {
+        "kiosk": "Kiosk",
+        "kiosk_description": "A shared tablet where a worker identifies with a PIN.",
+        "notice_screen": "Notice Screen",
+        "notice_screen_description": "A screen in a common area that shows notices and never asks for a PIN."
+      },
+      "states": {
+        "active": "Active",
+        "revoked": "Revoked",
+        "revoked_on": "Revoked on {date}"
+      },
+      "fields": {
+        "name": "Name",
+        "establishment": "Establishment",
+        "kind": "Kind",
+        "capabilities": "What it may do",
+        "credential": "Credential",
+        "state": "Status",
+        "reason": "Reason"
+      },
+      "list": {
+        "title": "Devices",
+        "description": "A Device holds no user's permissions: it may do only what it was enrolled for.",
+        "actions": "Actions",
+        "actions_of": "Actions: {name}",
+        "credential_line": "Ends in {hint} · issued {date}",
+        "include_revoked": "Show revoked Devices",
+        "empty_title": "No Devices yet",
+        "empty_description": "Enrol a kiosk or a Notice Screen for an establishment. Its credential is shown once, to install on the Device.",
+        "no_capability_title": "Nothing to enrol a Device for yet",
+        "no_capability_description": "A Device is enrolled for what an area offers on it, such as punching at a kiosk. The first one arrives with the time clock's kiosk."
+      },
+      "enrol": {
+        "title": "Enrol a Device",
+        "submit": "Enrol",
+        "intro": "The Device gets a credential of its own, shown once after you enrol it. Install it on the Device; it is never shown again.",
+        "name_help": "What people at the establishment call it, such as \"Gatehouse tablet\".",
+        "capabilities_help": "Only what fits the kind you chose.",
+        "identifies_worker": "The worker identifies with a PIN.",
+        "no_fitting_capability": "Nothing is offered for this kind of Device yet."
+      },
+      "credential": {
+        "title": "Credential of {name}",
+        "description": "Install this credential on the Device now. It is shown only this once; if it is lost, rotate it.",
+        "done": "I installed it"
+      },
+      "rotate": {
+        "action": "Rotate credential",
+        "title": "Rotate the credential of {name}?",
+        "description": "The current credential stops working at once. The Device works again only after you install the new one.",
+        "confirm": "Rotate"
+      },
+      "revoke": {
+        "action": "Revoke",
+        "title": "Revoke {name}",
+        "intro": "The Device stops working at once and for good. To use it again, enrol it as a new Device.",
+        "submit": "Revoke"
+      },
+      "pins": {
+        "title": "Worker PINs",
+        "description": "A worker sets their PIN at a kiosk with a one-time code you hand over in person. You never see or choose the PIN.",
+        "search": "Find a worker by name",
+        "search_hint": "Type at least two letters of the worker's name.",
+        "empty_title": "Nobody found",
+        "empty_description": "Only workers your access covers are listed.",
+        "issue": "Hand over a code",
+        "states": {
+          "none": "No PIN",
+          "code_issued": "Code handed over",
+          "code_expired": "Code expired, not used",
+          "active": "PIN set",
+          "active_since": "PIN set · {date}",
+          "code_issued_until": "Code handed over · valid until {date}"
+        },
+        "reset": {
+          "action": "Reset PIN",
+          "title": "Reset this worker's PIN?",
+          "description": "The current PIN stops working, every lock is lifted, and you get a new one-time code to hand over in person.",
+          "confirm": "Reset"
+        },
+        "issued": {
+          "title": "One-time code for {name}",
+          "description": "Read it out or write it down for the worker now: it is shown only this once. Valid until {date}.",
+          "done": "I handed it over"
+        }
+      },
+      "refusals": {
+        "not_recognised": "This number and PIN did not match. Check them and try again.",
+        "pin_not_set": "You have no PIN yet. Ask HR for a one-time code.",
+        "set_pin": "Set your PIN first, with the one-time code HR gave you.",
+        "no_code": "There is no valid one-time code for you. Ask HR for a new one.",
+        "locked": "Too many tries. This PIN is locked for now.",
+        "device_busy": "Too many tries at this Device. It accepts identifications again shortly."
+      },
+      "fallbacks": {
+        "another_device": "Use another kiosk",
+        "browser": "Use Huvela in a browser",
+        "hr_records": "Ask HR to record it for you",
+        "ask_hr_for_code": "Ask HR for a one-time code"
+      },
+      "errors": {
+        "name_required": "Give the Device a name.",
+        "name_too_long": "The name is too long (80 characters at most).",
+        "unknown_kind": "Choose a kiosk or a Notice Screen.",
+        "establishment_inactive": "This establishment is not in use.",
+        "device_revoked": "This Device was revoked.",
+        "reason_required": "Say why the Device is revoked.",
+        "reason_too_long": "The reason is too long (500 characters at most).",
+        "no_replay": "This answer holds a secret shown once, so it cannot be repeated. Try again.",
+        "capability_missing": "This Device was not enrolled for this.",
+        "no_capability": "Choose at least one thing the Device may do.",
+        "unknown_capability": "This is not something a Device may be enrolled for: {capability}.",
+        "capability_kind": "This does not fit this kind of Device: {capability}.",
+        "pin_active": "This worker already has a PIN. Reset it instead.",
+        "not_a_kiosk": "Only an enrolled kiosk can identify a worker.",
+        "identifier_required": "Type your registration number or scan your badge.",
+        "pin_format": "A PIN has exactly six digits.",
+        "pin_repeated": "A PIN cannot be one digit repeated.",
+        "pin_sequence": "A PIN cannot be a run of digits, such as 123456.",
+        "pin_matches_code": "A PIN cannot be your registration number."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "huvela": { "recruiting": { "insights": {
+    "no_scope": "No recruiting reports are available. Ask an administrator for a Grant to view reports for your area.",
+    "unknown_reason": "Reason unavailable",
+    "funnel": "Selection funnel", "funnel_description": "Actual entries and candidates who reached this or a later stage.",
+    "fill": "Time to fill", "fill_description": "Median days from authorization of the slot to acceptance of the offer.",
+    "sources": "Sources", "sources_description": "Applications, held interviews, sent offers, and hires by source.",
+    "reasons": "Closing reasons", "reasons_description": "Recorded rejection and withdrawal reasons.",
+    "ageing": "Requisition ageing", "ageing_description": "Days since authorization of each unfilled, unreserved slot.",
+    "load": "Recruiting workload", "load_description": "Active candidacies and recruiters by opening.",
+    "diversity": "Diversity funnel", "diversity_description": "Voluntary self-identification by furthest stage in a closed quarter.",
+    "current": "Recorded to date", "excluded": "Confidential openings are excluded.", "group": "Group",
+    "entered": "Entered", "reached": "Reached", "medianDays": "Median days", "days": "Days",
+    "candidacies": "Candidacies", "interviews": "Interviews held", "offers": "Offers sent", "hires": "Hires",
+    "count": "Count", "active": "Active", "recruiters": "Recruiters", "total": "Total",
+    "quarter": "Closed quarter (YYYY-Qn)", "release": "View release", "suppressed": "Hidden to protect privacy",
+    "withheld": "This release is unavailable to protect privacy.", "standing": "The release from {period} still stands.",
+    "not_informed": "Candidates not informed: {count}",
+    "errors": { "insights_scope_required": "You need a recruiting insights grant.", "insights_period_invalid": "Enter a valid quarter." }
+  }, "selection_support": {
+    "selection_record": "Selection record", "add_record": "Add record", "record_kind": "Record type", "correction": "Correction", "declaration": "Eligibility declaration", "accommodation": "Accommodation needs", "reconsideration": "Reconsideration", "target_group": "Target group code", "declared": "Declared eligible", "not_declared": "Declared not eligible", "interpreter": "Interpreter", "accessible_venue": "Accessible venue", "extra_time": "Extra time", "accessible_material": "Accessible material", "means": "Channel", "description": "What was corrected?", "grounds": "Grounds", "requested_at": "Requested at", "outcome": "Outcome", "rationale": "Rationale", "upheld": "Upheld", "reopened": "Reopened",
+    "opening_defaults": "Defaults for new openings", "confidential_default": "Confidential by default", "reveal_identity": "Reveal candidate identity from", "immediate": "Immediately", "default": "Organization default",
+    "capacity": "Headcount plan advice", "off": "Off", "warn": "Show advice", "require": "Include in approval routing", "affirmative_mode": "Affirmative opening", "none": "None", "preferential": "Preferential", "exclusive": "Exclusive", "target_groups": "Target group codes (comma-separated)"
+  } } }
+}

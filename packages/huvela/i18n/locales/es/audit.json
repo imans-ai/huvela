@@ -1,0 +1,10 @@
+{
+  "huvela": {
+    "audit": {
+      "privacy": {
+        "events": "Registro de auditoría: quién cambió qué, cuándo y por qué, para que las decisiones puedan explicarse y probarse después.",
+        "access_log": "Registro de accesos: quién leyó, descargó o exportó datos personales sensibles, para que cada acceso de ese tipo pueda justificarse."
+      }
+    }
+  }
+}

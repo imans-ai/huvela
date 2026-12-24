@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "timeclock": {
+      "device_capabilities": { "punch": "Registrar ponto" },
+      "capture": { "errors": { "invalid_zones": "Use nomes de zona distintos e escolha locais de trabalho ativos neste estabelecimento." } },
+      "kiosk": {
+        "statement_purpose": "Disponibilizar espelhos de ponto emitidos para ciência no quiosque.",
+        "errors": {
+          "kiosk_not_found": "Nenhum quiosque ativo com acesso ao registro de ponto foi encontrado.",
+          "kiosk_not_bound": "Peça à administração para vincular este quiosque a um registrador de ponto.",
+          "invalid_tap_key": "A referência da batida é inválida ou pertence a outra marcação.",
+          "relationship_unavailable": "Este vínculo não está disponível para registro de ponto. Tente pelo navegador ou procure o RH.",
+          "unsupported_headers": "O quiosque precisa verificar o PIN a cada solicitação. Tente novamente pelos controles do quiosque."
+        }
+      }
+    }
+  }
+}

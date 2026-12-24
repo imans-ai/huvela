@@ -1,0 +1,252 @@
+{
+  "huvela": {
+    "people": {
+      "identity_persons": {
+        "ports": {
+          "identity": "Person identity: identifier schemes and names"
+        },
+        "catalogs": {
+          "marital_status": "Marital status"
+        },
+        "entity": "Person",
+        "privacy": {
+          "civil_identity": "Know who the person is: civil names, birth data, nationality and the other civil-document facts the employment relationship and its filings need.",
+          "identifiers": "Keep the identifiers authorities gave the person (such as the CPF), which filings are keyed by."
+        },
+        "chip": {
+          "unknown": "Unknown person"
+        },
+        "tabs": {
+          "overview": "Overview",
+          "personal": "Personal"
+        },
+        "form": {
+          "optional": "Optional",
+          "save": "Save"
+        },
+        "record": {
+          "you": "You",
+          "not_found": {
+            "title": "This person is not here",
+            "description": "The record may have been merged into another one, or the link is wrong.",
+            "action": "Back to people"
+          }
+        },
+        "overview": {
+          "title": "Who this is",
+          "description": "The names this person goes by and the record's own facts.",
+          "everyday_name": "Everyday name",
+          "formal_name": "Formal name",
+          "person_code": "Person Code",
+          "no_code": "None",
+          "not_recorded": "Not recorded",
+          "created": "Recorded on",
+          "custom_fields": "Your organization's fields",
+          "custom_fields_description": "Attributes your organization records about people.",
+          "identifiers_description": "The identification documents in force. The full list and the history are in Personal data.",
+          "open_personal": "See personal data",
+          "no_identifiers": "No identification document in force."
+        },
+        "duplicates": {
+          "title": "Possible duplicates",
+          "description": "People who may be the same human, to review. Nothing is merged automatically.",
+          "draft_title": "This person may already be recorded",
+          "draft_description": "Check these records before you create a new one.",
+          "empty": {
+            "title": "No possible duplicates",
+            "description": "Nobody else has a similar name with the same birth date, or the same contact."
+          },
+          "reasons": {
+            "name_and_birth_date": "Similar name, same birth date",
+            "email": "Same e-mail",
+            "phone": "Same phone"
+          },
+          "born": "born {date}",
+          "score": "{score}% alike"
+        },
+        "civil": {
+          "title": "Civil identity",
+          "description": "As in the person's civil documents, on the date chosen.",
+          "as_of": "As of",
+          "edit": "Change",
+          "unknown": "Nothing is recorded yet.",
+          "unknown_until": "Nothing is known before {date}.",
+          "history": "History ({count})",
+          "period": "{from} to {to}",
+          "since": "since {from}",
+          "replaced": "replaced on {date}",
+          "kinds": {
+            "change": "Change",
+            "change_help": "Something changed from a date, such as a name after a marriage.",
+            "correction": "Correction",
+            "correction_help": "What was recorded was wrong. The earlier value is kept in the history."
+          },
+          "form": {
+            "title": "Change the civil identity",
+            "intro": "Record a change from a date, or correct what was recorded with a reason.",
+            "when": "What and when",
+            "kind": "Kind of change",
+            "from_change": "Holds from",
+            "from_correction": "Wrong from",
+            "reason": "Reason",
+            "names": "Names",
+            "civil": "Civil data",
+            "birth": "Birth and parents",
+            "birth_correction_only": "These change only by Correction."
+          }
+        },
+        "fields": {
+          "legal_name": "Legal name",
+          "legal_name_help": "The full name as in the civil documents.",
+          "given_names": "Given names",
+          "family_names": "Family names",
+          "social_name": "Social name",
+          "social_name_help": "Shown everywhere instead of the legal name, except in legal documents.",
+          "social_given_names": "Social given names",
+          "social_family_names": "Social family names",
+          "sex": "Sex in documents",
+          "sex_help": "As written in the civil documents; gender identity is recorded apart.",
+          "marital_status": "Marital status",
+          "education_level": "Education level",
+          "nationalities": "Nationalities",
+          "birth_date": "Birth date",
+          "birth_place": "Place of birth",
+          "birth_country": "Country of birth",
+          "parent_names": "Parents",
+          "parent_one": "Parent",
+          "parent_two": "Other parent",
+          "issuing_country": "Issuing country",
+          "issuing_country_help": "The country whose authority gave the identifier; its rules check the value.",
+          "scheme": "Kind of identifier",
+          "value": "Number",
+          "right_value": "Right number",
+          "valid_from": "Valid from",
+          "valid_to": "Valid until",
+          "verified_now": "I checked it against the document",
+          "verified_now_help": "Recorded as verified now, by you.",
+          "last_valid_day": "Last valid day",
+          "reason": "Reason"
+        },
+        "identifiers": {
+          "title": "Identifiers",
+          "description": "Numbers authorities gave this person. A unique kind is never held by two people.",
+          "add": "Add identifier",
+          "empty": {
+            "title": "No identifiers yet",
+            "description": "Add the identifiers you have. The primary one is asked when a relationship is confirmed.",
+            "description_view": "Identifiers appear here once someone records them."
+          },
+          "hidden": "Hidden: you do not have access to identifiers",
+          "verified": "Verified",
+          "unverified": "Not verified",
+          "unique": "Unique",
+          "validity": {
+            "valid": "Valid",
+            "not_yet": "Not yet valid",
+            "ended": "Ended"
+          },
+          "verify": "Mark verified",
+          "verify_named": "Mark {scheme} as verified",
+          "correct": "Correct",
+          "correct_named": "Correct {scheme}",
+          "end": "End",
+          "end_named": "End {scheme}",
+          "primary_scheme": "{scheme} (primary)",
+          "other_scheme": "Identifier",
+          "open_conflict": "Open the person who holds it",
+          "form": {
+            "add_title": "Add an identifier",
+            "add_intro": "The number is checked by the rules of the issuing country.",
+            "correct_title": "Correct an identifier",
+            "correct_intro": "The wrong number is kept, marked corrected, and the right one replaces it unverified.",
+            "end_title": "End an identifier",
+            "end_intro": "Record the last day it was valid, such as when a passport expired.",
+            "end_submit": "End"
+          }
+        },
+        "sex": {
+          "female": "Female",
+          "male": "Male",
+          "unspecified": "Unspecified"
+        },
+        "list": {
+          "search": "Search by name or Person Code",
+          "worklist": "Worklist",
+          "everyone": "Everyone",
+          "sort": "Sort",
+          "sorts": {
+            "name_asc": "Name, A to Z",
+            "name_desc": "Name, Z to A",
+            "created_desc": "Recently recorded"
+          },
+          "new": "New person",
+          "count": "No people match | One person matches | {count} people match",
+          "columns": {
+            "name": "Name",
+            "person_code": "Person Code",
+            "created": "Recorded on"
+          },
+          "empty": {
+            "title": "No people yet",
+            "description": "Everyone your organization employs, engages or is about to hire appears here. Start by recording a person.",
+            "description_view": "People appear here once HR records them."
+          },
+          "no_results": {
+            "title": "Nobody matches",
+            "description": "Try other words, or clear the worklist and filters."
+          },
+          "clear_filters": "Clear filters",
+          "filters_title": "Filters",
+          "worklist_help": "A named view of the people who need something done."
+        },
+        "new": {
+          "names": "Names",
+          "names_description": "As in the civil documents. A social name is shown everywhere instead of the legal name, except in legal documents.",
+          "birth": "Birth and nationality",
+          "identifier": "Identifier",
+          "identifier_description": "Optional now; the primary one is asked when a relationship is confirmed.",
+          "submit": "Create person"
+        },
+        "settings": {
+          "title": "Persons",
+          "description": "How your organization numbers people and recognises them by an identifier.",
+          "person_code": "Give new people a Person Code",
+          "person_code_help": "A number that stays with the person through rehires. It is never the registration number.",
+          "primary_scheme": "Primary identifier",
+          "primary_scheme_help": "The kind of identifier that recognises a person: unique in your organization and asked when a relationship is confirmed.",
+          "no_primary": "None"
+        },
+        "errors": {
+          "outside_population": "You do not have access to this person.",
+          "unknown_setting": "This setting does not exist.",
+          "setting_value": "This value does not fit the setting.",
+          "person_exists": "This person already exists.",
+          "group_not_in_source": "This information cannot be recorded here.",
+          "legal_name_required": "Enter the legal name.",
+          "too_long": "This is too long.",
+          "unknown_code": "Choose one of the options.",
+          "country_code": "Choose a country.",
+          "birth_in_future": "A birth date cannot be in the future.",
+          "social_parts_without_name": "Enter the social name before its parts.",
+          "pack_data_not_declared": "These country fields do not apply to this person.",
+          "pack_data_invalid": "A country field is not valid.",
+          "reason_required": "Say why.",
+          "correction_only": "Birth data and parents change only by Correction.",
+          "issuing_country": "Choose the issuing country.",
+          "unknown_scheme": "This kind of identifier does not exist for that country.",
+          "identifier_format": "This number is not written the way this kind of identifier is.",
+          "identifier_check_digits": "The check digits of this number do not match.",
+          "identifier_already_held": "This person already has this identifier.",
+          "identifier_conflict": "Another person in your organization holds this identifier. Review both records before going on.",
+          "identifier_conflict_named": "{name} already holds this identifier. Review both records before going on.",
+          "validity_order": "The end of the validity cannot be before its start.",
+          "identifier_corrected": "This identifier was corrected; change the one that replaced it.",
+          "identifier_verified": "This identifier is already verified.",
+          "identifier_unchanged": "The number is the same as the one recorded.",
+          "unknown_worklist": "This worklist does not exist.",
+          "unknown_filter": "This filter does not exist."
+        }
+      }
+    }
+  }
+}

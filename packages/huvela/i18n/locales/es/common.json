@@ -1,0 +1,16 @@
+{
+  "huvela": {
+    "name": "Huvela",
+    "errors": {
+      "not_found": "Este registro no existe o fue eliminado.",
+      "invalid_input": "Algunos datos no son válidos. Revisa los campos resaltados.",
+      "no_permission": "No tienes permiso para hacer esto.",
+      "no_access": "No tienes acceso a esta información.",
+      "version_conflict": "Otra persona modificó este registro mientras tanto. Vuelve a cargarlo e inténtalo de nuevo.",
+      "idempotency_replay": "Esta solicitud ya se envió con otros datos.",
+      "unsupported": "Esto aún no es compatible con este país o configuración.",
+      "stale_dataset": "Las tablas legales aún no cubren esta fecha. Actualiza el paquete del país e inténtalo de nuevo.",
+      "domain_rule_violated": "Este cambio infringe una regla del registro."
+    }
+  }
+}

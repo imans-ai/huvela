@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "demo": {
+      "installation": "Instalação de demonstração: dados fictícios",
+      "acting_as": "atuando como {name}, {role}",
+      "switch_persona": "Trocar persona",
+      "roles": {
+        "administrator": "Administradora",
+        "hr_generalist": "Generalista de RH",
+        "payroll_analyst": "Analista de folha",
+        "payroll_approver": "Aprovação da folha",
+        "manager": "Gestão de equipe",
+        "employee": "Colaborador",
+        "processor": "Processamento externo da folha"
+      }
+    }
+  }
+}

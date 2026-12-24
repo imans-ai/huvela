@@ -1,0 +1,264 @@
+{
+  "huvela": {
+    "journeys": {
+      "hiring": {
+        "permissions": {
+          "participate": "Participar en la propia contratación"
+        },
+        "privacy": {
+          "hiring_cases": "Contrataciones: los datos y documentos reunidos antes de la contratación, su revisión y la firma de los documentos de la contratación."
+        },
+        "hidden": "Oculto",
+        "states": {
+          "drafting": "Esperando el borrador",
+          "collecting": "Recopilando",
+          "in_review": "En revisión",
+          "ready": "Lista para formalizar",
+          "formalized": "Formalizada",
+          "cancelled": "Cancelada"
+        },
+        "sources": {
+          "manual": "Abierta por RR. HH.",
+          "offer": "De una oferta aceptada",
+          "rehire": "Recontratación",
+          "conversion": "Conversión de la relación"
+        },
+        "participation": {
+          "assisted": "Completada por RR. HH.",
+          "linked_user": "La persona participa con su propio acceso"
+        },
+        "participant_states": {
+          "your_action": "Te toca a ti",
+          "under_review": "En revisión",
+          "accepted": "Aceptada",
+          "waiting_on_employer": "Esperando a la empresa"
+        },
+        "section_states": {
+          "needed": "Por completar",
+          "on_file": "Ya registrada",
+          "submitted": "Enviada para revisión",
+          "returned": "Devuelta",
+          "accepted": "Aceptada"
+        },
+        "sections": {
+          "contact": "Contacto personal",
+          "address": "Domicilio",
+          "emergency_contact": "Contacto de emergencia",
+          "fields": {
+            "personal_email": "Correo electrónico personal",
+            "personal_phone": "Teléfono personal",
+            "line1": "Dirección (calle y número)",
+            "line2": "Complemento",
+            "district": "Barrio",
+            "city": "Ciudad",
+            "region": "Estado o región",
+            "postal_code": "Código postal",
+            "country": "País (código de dos letras)",
+            "contact_name": "Nombre del contacto",
+            "relation": "Relación",
+            "contact_phone": "Teléfono del contacto",
+            "relation_options": {
+              "spouse": "Cónyuge",
+              "partner": "Pareja",
+              "parent": "Padre o madre",
+              "child": "Hijo o hija",
+              "sibling": "Hermano o hermana",
+              "relative": "Otro familiar",
+              "friend": "Amigo o amiga",
+              "other": "Otra relación"
+            }
+          }
+        },
+        "collection": {
+          "title": "Secciones de la contratación",
+          "nothing_left": "Por ahora no hay nada pendiente de tu parte.",
+          "left": "Ninguna sección pendiente | Una sección pendiente | Secciones pendientes: {count}",
+          "returned_title": "Devuelta por RR. HH.",
+          "under_review": "Enviada. RR. HH. la revisará; aún puedes corregirla antes de la revisión.",
+          "on_file": "Ya está registrada y es válida; no hace falta enviarla de nuevo.",
+          "accepted": "Aceptada por RR. HH.",
+          "required": "Completa este campo.",
+          "send": "Enviar",
+          "enter": "Registrar por la persona"
+        },
+        "review": {
+          "assisted": "Registrada por RR. HH.",
+          "sent_at": "Enviada el {date}",
+          "returned_because": "Devuelta: {reason}",
+          "values_hidden": "Los datos enviados quedan ocultos para quien no tiene acceso a datos de identificación personal.",
+          "confirm_on_file": "Confirmar lo registrado",
+          "accept": "Aceptar",
+          "return": "Devolver con motivo",
+          "return_title": "Devolver la sección",
+          "return_intro": "La persona lee el motivo y corrige solo esta sección. Indica qué debe cambiar.",
+          "reason": "Motivo"
+        },
+        "clearance": {
+          "purpose": "Habilitación para empezar",
+          "fix": "Hazle seguimiento en la contratación",
+          "unknown": "Habilitación aún no evaluada",
+          "states": {
+            "cleared": "Habilitado para empezar",
+            "not_cleared": "Aún no habilitado para empezar"
+          },
+          "handled_by_hr": "RR. HH. se está ocupando de lo que falta.",
+          "hidden": "Ningún otro elemento | Un elemento más que no puedes ver | Elementos que no puedes ver: {count}",
+          "reasons": {
+            "not_formalized": "La contratación aún no está formalizada.",
+            "kit_unsigned": "Un documento de la contratación aún no tiene todas las firmas.",
+            "kit_missing": "Un documento de la contratación aún no se ha generado.",
+            "exam_unknown": "El resultado del examen de ingreso no está registrado.",
+            "exam_pending": "El examen de ingreso aún no se ha realizado.",
+            "exam_not_fit": "El examen de ingreso no concluyó la aptitud."
+          }
+        },
+        "kit": {
+          "title": "Documentos de la contratación",
+          "items": {
+            "employment_contract": "Contrato de trabajo",
+            "internship_agreement": "Convenio de prácticas"
+          },
+          "generate": "Generar los documentos",
+          "not_generated": "Los documentos aún no se han generado.",
+          "none": "No se pide ningún documento para este tipo de relación.",
+          "no_template": "Sin plantilla en la organización: registra la copia firmada.",
+          "signed_on_date": "firmado el {date}",
+          "states": {
+            "pending": "Esperando la firma",
+            "complete": "Firmado",
+            "superseded": "Sustituido",
+            "void": "Sin efecto"
+          },
+          "signers": {
+            "subject": "La persona contratada",
+            "school": "El centro educativo",
+            "guardian": "El tutor legal",
+            "training_entity": "La entidad formadora"
+          },
+          "signer_states": {
+            "pending": "pendiente",
+            "signed": "firmó",
+            "refused": "rechazó",
+            "unable": "no pudo firmar",
+            "superseded": "versión sustituida",
+            "withdrawn": "solicitud retirada"
+          },
+          "record": "Registrar una copia firmada",
+          "record_title": "Registrar la copia firmada",
+          "record_intro": "Registra una firma hecha en papel, con la copia escaneada. Nadie acepta en el sistema en nombre de otra persona: esto registra el papel.",
+          "signer": "Quién firmó",
+          "scan": "Copia escaneada",
+          "scan_help": "PDF o foto del documento firmado.",
+          "drop": "Elige el archivo o toma una foto",
+          "signed_on": "Fecha en el papel",
+          "signed_on_help": "Vacío: hoy. Nunca una fecha futura.",
+          "witnesses": "Testigos",
+          "witnesses_help": "Un nombre por línea, hasta cinco.",
+          "note": "Observación"
+        },
+        "cancel": {
+          "title": "Cancelar la contratación",
+          "submit": "Cancelar la contratación",
+          "intro": "La relación en borrador se cancela y los documentos generados quedan sin efecto; las copias firmadas se conservan. Quien sigue la vacante recibe el aviso.",
+          "reason": "Motivo"
+        },
+        "case": {
+          "tabs": {
+            "review": "Revisión",
+            "entry": "Registro por RR. HH."
+          },
+          "not_found_title": "Contratación no encontrada",
+          "not_found_description": "Esta contratación no existe o está fuera de tu acceso.",
+          "starts_on": "Empieza el {date}",
+          "hiring_manager": "Responsable de la contratación: {name}",
+          "formalize": "Formalizar",
+          "cancel": "Cancelar",
+          "formalize_when_ready": "Formaliza cuando todas las secciones estén aceptadas y nada impida la confirmación.",
+          "cancelled_title": "Contratación cancelada",
+          "formalized_title": "Contratación formalizada",
+          "formalized_description": "La relación está confirmada y la incorporación está abierta.",
+          "open_onboarding": "Abrir la incorporación",
+          "drafting_title": "Falta el borrador de la relación",
+          "drafting_description": "La persona está registrada. Registra la empresa, el tipo de relación, el primer día y el contrato; la recopilación empieza a continuación.",
+          "draft": "Registrar la relación",
+          "take_draft": "Usar el borrador existente",
+          "sections_title": "Datos de la persona",
+          "requests_title": "Documentos solicitados"
+        },
+        "requests": {
+          "open": "Esperando el envío",
+          "submitted": "Enviado para revisión",
+          "fulfilled": "Recibido",
+          "cancelled": "Cancelado",
+          "due": "Plazo: {date}"
+        },
+        "list": {
+          "page_title": "Contrataciones",
+          "page_description": "Quién está por empezar: los datos por revisar, los documentos por firmar y quién está habilitado para empezar.",
+          "not_cleared": "No habilitados para empezar",
+          "all": "En curso",
+          "filter": "Estado",
+          "empty_title": "Ninguna contratación",
+          "empty_description": "Una contratación empieza al registrar a una persona nueva, desde una oferta aceptada o desde una relación en borrador.",
+          "no_results": "Ninguna contratación en este estado.",
+          "progress": "Secciones completadas: {done} de {asked}",
+          "returned": "Ninguna devuelta | Una devuelta | Devueltas: {count}"
+        },
+        "mine": {
+          "page_title": "Mi contratación",
+          "page_description": "Lo que aún falta antes de tu primer día.",
+          "empty_title": "Ninguna contratación en curso",
+          "empty_description": "Esta página muestra tu contratación mientras esté en curso, hasta tu primer día.",
+          "starts_on": "Tu primer día: {date}",
+          "sections_title": "Tus datos",
+          "requests_title": "Documentos por enviar",
+          "upload": "Enviar foto o archivo",
+          "kit_title": "Documentos por firmar",
+          "kit_signed": "Firmado",
+          "kit_to_sign": "Esperando tu firma",
+          "kit_paper": "Por ahora la firma es en papel: RR. HH. te entrega el documento y registra la copia firmada."
+        },
+        "notifications": {
+          "section_returned": {
+            "label": "Sección de la contratación devuelta",
+            "description": "Cuando RR. HH. devuelve una sección de tu contratación para corregirla.",
+            "title": "Una sección de tu contratación fue devuelta",
+            "body": "Mira el motivo y corrígela en Mi contratación."
+          }
+        },
+        "errors": {
+          "source_ref_required": "Indica la referencia de la oferta.",
+          "source_ref": "La referencia es demasiado larga.",
+          "draft_or_relationship": "Indica un borrador nuevo o una relación existente, no ambos.",
+          "several_drafts": "La persona tiene más de una relación en borrador: elige cuál.",
+          "relationship_not_draft": "Esta relación no es un borrador.",
+          "case_formalized": "La contratación ya está formalizada.",
+          "case_cancelled": "La contratación fue cancelada.",
+          "case_not_drafted": "Registra primero el borrador de la relación.",
+          "case_not_ready": "La contratación aún no está lista para formalizar.",
+          "reason_required": "Indica el motivo.",
+          "reason_too_long": "El motivo es demasiado largo.",
+          "section_unknown": "Esta sección no se pide en esta contratación.",
+          "section_accepted": "Esta sección ya fue aceptada.",
+          "section_not_submitted": "Esta sección no fue enviada para revisión.",
+          "return_reason_required": "Indica qué debe cambiar.",
+          "field_unknown": "Este campo no forma parte de la sección.",
+          "field_shape": "El valor no tiene el formato esperado.",
+          "field_required": "Completa este campo.",
+          "field_too_long": "El valor es demasiado largo.",
+          "field_choice": "Elige una de las opciones.",
+          "review_own": "Nadie revisa su propia contratación.",
+          "reviewer_is_manager": "La jefatura directa de la persona no revisa sus datos.",
+          "kit_complete": "Todos los documentos de la contratación ya se generaron.",
+          "kit_document_closed": "Este documento ya no espera una firma.",
+          "signer_required": "Elige quién firmó.",
+          "signer_unknown": "Este firmante no firma este documento.",
+          "signer_answered": "Esta firma ya se registró.",
+          "sections_pending": "Hay secciones de la contratación que aún no se aceptaron.",
+          "offer_not_handed_over": "Esta oferta no abrió ninguna contratación.",
+          "start_change_unavailable": "El primer día de un borrador aún no se puede cambiar aquí: cancela y registra de nuevo, o cámbialo en la relación."
+        }
+      }
+    }
+  }
+}

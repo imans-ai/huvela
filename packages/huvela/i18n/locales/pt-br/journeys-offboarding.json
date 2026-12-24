@@ -1,0 +1,397 @@
+{
+  "huvela": {
+    "journeys": {
+      "offboarding": {
+        "hidden": "Oculto",
+        "undisclosed": "Ainda não comunicado",
+        "disclosed": "Comunicado",
+        "states": {
+          "requested": "Solicitado",
+          "planning": "Em planejamento",
+          "deciding": "Aguardando decisão",
+          "decided": "Decidido",
+          "communicated": "Comunicado",
+          "closed": "Encerrado",
+          "withdrawn": "Retirado",
+          "rejected": "Recusado"
+        },
+        "modalities": {
+          "resignation": "Pedido de demissão",
+          "dismissal": "Dispensa sem justa causa",
+          "dismissal_for_cause": "Dispensa por justa causa",
+          "mutual_agreement": "Acordo entre as partes",
+          "end_of_term": "Término do contrato a prazo",
+          "early_term_break": "Rescisão antecipada do contrato a prazo",
+          "death": "Falecimento",
+          "engagement_end": "Fim do vínculo"
+        },
+        "initiators": {
+          "worker": "Pedido pela pessoa",
+          "line_manager": "Pedido pelo gestor",
+          "hr": "Aberto pelo RH",
+          "trial_review": "Da avaliação de experiência",
+          "term_end": "Fim do prazo"
+        },
+        "regimes": {
+          "worked": "Aviso trabalhado",
+          "in_lieu": "Aviso indenizado",
+          "waived": "Aviso dispensado",
+          "none": "Sem aviso"
+        },
+        "regime_help": {
+          "worked": "A pessoa trabalha até o último dia.",
+          "in_lieu": "A pessoa para agora; o aviso é pago e conta como tempo de serviço.",
+          "waived": "O aviso não é cumprido nem pago.",
+          "none": "Este desligamento não tem aviso."
+        },
+        "reduced_hours": {
+          "none": "Não escolhida",
+          "two_hours_daily": "Duas horas a menos por dia",
+          "seven_days": "Sete dias corridos de folga no fim"
+        },
+        "notice_sources": {
+          "law": "lei",
+          "agreement": "convenção coletiva",
+          "contract": "contrato",
+          "organization": "regra da organização"
+        },
+        "list": {
+          "page_title": "Casos de desligamento",
+          "page_description": "Desligamentos pedidos ou abertos, do plano ao encerramento. Um caso ainda não comunicado só é visto pela lista de quem precisa saber.",
+          "filter": "Filtrar por situação",
+          "all": "Todos os casos",
+          "empty_title": "Nenhum caso de desligamento",
+          "empty_description": "Um pedido de demissão, um pedido do gestor ou um caso aberto pelo RH aparece aqui.",
+          "last_day": "Último dia {date}",
+          "confidential": "Caso confidencial de vínculo",
+          "confidential_help": "Abra o caso para ver a quem se refere.",
+          "open": "Abrir o caso"
+        },
+        "case": {
+          "stages_title": "Em que etapa o caso está",
+          "justification": "Motivo: {text}",
+          "statutory_open": "Uma etapa legal da jornada ainda está aberta. | {count} etapas legais da jornada ainda estão abertas.",
+          "open": {
+            "title": "Abrir este caso?",
+            "description": "Você passa a ser responsável pelo planejamento. A pessoa e a equipe não são avisadas.",
+            "submit": "Abrir o caso"
+          },
+          "assess": {
+            "title": "Fazer a avaliação de desligamento?",
+            "description": "Cada fonte registrada é consultada sobre situações de estabilidade na janela do aviso. Uma fonte que não responde fica como desconhecida, para você atestar.",
+            "submit": "Fazer a avaliação"
+          },
+          "submit": {
+            "title": "Enviar para decisão?",
+            "description": "O desligamento vai para os aprovadores. Nada é aplicado e ninguém mais é avisado até a comunicação ser registrada.",
+            "submit": "Enviar para decisão"
+          },
+          "close": {
+            "title": "Encerrar este caso?",
+            "description": "As tarefas operacionais em aberto continuam com seus responsáveis.",
+            "submit": "Encerrar o caso"
+          }
+        },
+        "plan": {
+          "title": "Planejar o desligamento",
+          "revise_title": "Revisar o plano",
+          "submit": "Salvar o plano",
+          "revise_submit": "Salvar a revisão",
+          "intro": "O plano registra uma nova revisão do registro de aviso e prepara o desligamento com as mesmas datas.",
+          "modality": "Tipo de desligamento",
+          "regime": "Aviso prévio",
+          "last_day": "Último dia pedido",
+          "last_day_help": "Deixe em branco para usar o dia que o aviso dá.",
+          "reduced_hours": "Redução de jornada no aviso",
+          "announce_from": "A equipe pode ser avisada a partir de",
+          "announce_from_help": "Antes deste dia, só quem já participa vê o desligamento.",
+          "restarts": "Um novo tipo de desligamento ou de aviso envia o desligamento para decisão de novo."
+        },
+        "warnings": {
+          "last_day_before_notice": "O último dia pedido é anterior ao dia do aviso.",
+          "worked_notice_short": "O aviso trabalhado tem {days} dias, menos que os {noticeDays} dias devidos."
+        },
+        "timeline": {
+          "title": "Linha do tempo do aviso",
+          "table": "Datas do aviso e sua origem",
+          "empty": "Ainda sem plano. Planeje o desligamento para ver as datas e os prazos legais.",
+          "notice_lane": "Aviso",
+          "deadlines_lane": "Prazos legais",
+          "given": "Aviso dado",
+          "last_day": "Último dia trabalhado",
+          "termination": "Data do desligamento",
+          "projected_end": "Fim do aviso indenizado",
+          "deadline": "Prazo: {code}",
+          "days": "Dias de aviso",
+          "days_value": "{base} + {proportional} proporcionais",
+          "revision": "Registro de aviso",
+          "revision_value": "Revisão {revision}, por {source}",
+          "sources": {
+            "notice": "Do registro de aviso",
+            "deadline": "Das regras do país",
+            "communication": "Da comunicação"
+          }
+        },
+        "assessment": {
+          "title": "Avaliação de desligamento",
+          "empty": "Ainda não avaliado.",
+          "window": "Janela de {from} a {until}",
+          "not_current": "Desatualizada: o plano mudou",
+          "attested": "Atestado: {text}",
+          "attest_title": "Atestar",
+          "attest_intro": "Esta fonte não conseguiu responder. Diga o que você verificou e o que encontrou; sua declaração fica com a avaliação.",
+          "attest_submit": "Salvar a declaração",
+          "statement": "Declaração",
+          "statement_help": "Por exemplo: verifiquei os registros médicos, sem restrição.",
+          "outcomes": {
+            "none": "Nenhuma estabilidade encontrada",
+            "clear": "Sem impedimento",
+            "warn": "Atenção",
+            "review": "Precisa de revisão jurídica",
+            "block": "Estável: não pode ser dispensado",
+            "unknown": "Desconhecido"
+          },
+          "sources": {
+            "time_off_protection_facts": "Ausências",
+            "occupational_health_unfit_at_termination": "Saúde ocupacional",
+            "rules_protection_clauses": "Cláusulas de convenção coletiva",
+            "journeys_representation": "Mandato sindical e representação dos empregados"
+          },
+          "codes": {
+            "none_found": "Nada encontrado na janela",
+            "source_unavailable": "Esta fonte não está disponível aqui",
+            "not_readable": "Você não pode consultar esta fonte",
+            "protected": "Uma situação de estabilidade",
+            "pregnancy": "Gestação ou maternidade",
+            "work_accident": "Acidente de trabalho",
+            "paternity": "Licença-paternidade"
+          }
+        },
+        "members": {
+          "title": "Lista de quem precisa saber",
+          "help": "Até a comunicação, só estas pessoas veem o caso.",
+          "added_at": "Incluída em {at}",
+          "add_title": "Incluir na lista de quem precisa saber",
+          "add_intro": "A pessoa é avisada de que um caso confidencial a aguarda, sem nome. Ela só o abre com a permissão de ver casos ainda não comunicados.",
+          "add_submit": "Incluir",
+          "person": "Pessoa"
+        },
+        "communication": {
+          "title": "Registrar a comunicação",
+          "recorded_title": "Comunicação",
+          "intro": "Quando e como a pessoa foi avisada. O registro abre a jornada e avisa quem precisa saber.",
+          "intro_applies": "Quando e como a pessoa foi avisada. O registro aplica o desligamento decidido, abre a jornada e avisa quem precisa saber.",
+          "submit": "Registrar",
+          "communicated_at": "Avisada em",
+          "mode": "Como",
+          "modes": {
+            "in_person": "Pessoalmente",
+            "remote": "Por vídeo ou telefone",
+            "registered_letter": "Carta registrada"
+          },
+          "acknowledgement": "Ciência",
+          "acknowledgements": {
+            "acceptance": "Assinou a ciência",
+            "refused_with_witnesses": "Recusou-se a assinar, diante de testemunhas",
+            "not_reached": "Não foi localizada"
+          },
+          "witnesses": "Testemunhas",
+          "witnesses_help": "Um nome por linha. Obrigatório quando a pessoa se recusou a assinar.",
+          "witnessed_by": "Testemunhas: {names}"
+        },
+        "withdraw": {
+          "title": "Retirar o caso",
+          "intro": "O desligamento não acontece: o desligamento em decisão ou autorizado é retirado junto.",
+          "intro_after": "A pessoa já foi avisada. Retirar o caso não desfaz a comunicação.",
+          "reason": "Motivo",
+          "submit": "Retirar"
+        },
+        "holdings": {
+          "title": "O que a pessoa tem sob sua responsabilidade",
+          "empty": "Nada sob responsabilidade no último dia.",
+          "due": "até {date}",
+          "unanswered": "Não responderam, então é desconhecido: {sources}"
+        },
+        "handover": {
+          "title": "Passagem de trabalho",
+          "progress": "{done} de {total} resolvidos",
+          "edit": "Editar a passagem",
+          "empty": "Nenhum assunto ainda.",
+          "successor_named": "Assumido por {name}",
+          "no_successor": "Ninguém indicado ainda",
+          "due": "até {date}",
+          "form_title": "Passagem de trabalho",
+          "form_intro": "Os assuntos que a pessoa repassa e quem assume cada um. Nada aqui reatribui trabalho em outro módulo.",
+          "item": "Assunto {number}",
+          "topic": "Assunto",
+          "description": "Detalhes",
+          "successor": "Quem assume",
+          "state": "Situação",
+          "due_on": "Prazo",
+          "add": "Incluir assunto",
+          "remove": "Remover este assunto",
+          "submit": "Salvar a passagem",
+          "states": {
+            "open": "Aberto",
+            "agreed": "Combinado",
+            "done": "Concluído",
+            "not_needed": "Não necessário"
+          }
+        },
+        "exit": {
+          "title": "Entrevista de desligamento",
+          "help": "Voluntária e identificada. Nada depende dela, e o gestor direto nunca a lê.",
+          "offer_title": "Oferecer entrevista de desligamento",
+          "offer_description": "A pessoa pode aceitar ou recusar.",
+          "offer_submit": "Oferecer",
+          "record_title": "Registrar a entrevista",
+          "record_intro": "Só quem lê material de desligamento vê o que você escrever aqui.",
+          "record_submit": "Salvar",
+          "outcome": "Resultado",
+          "outcomes": {
+            "held": "Realizada",
+            "declined": "Recusada pela pessoa"
+          },
+          "held_on": "Realizada em",
+          "held_value": "Realizada em {date}",
+          "departure_factors": "Fatores de saída",
+          "notes": "Anotações",
+          "hidden": "O conteúdo só é visto por quem lê material de desligamento.",
+          "states": {
+            "scheduled": "Oferecida",
+            "held": "Realizada",
+            "declined": "Recusada",
+            "not_offered": "Não oferecida"
+          },
+          "factors": {
+            "pay_and_benefits": "Remuneração e benefícios",
+            "career_growth": "Crescimento na carreira",
+            "management": "Gestão",
+            "workload": "Carga de trabalho",
+            "schedule": "Horário de trabalho",
+            "commute": "Deslocamento",
+            "work_environment": "Ambiente de trabalho",
+            "personal_reasons": "Motivos pessoais",
+            "relocation": "Mudança de cidade",
+            "studies": "Estudos",
+            "other": "Outro"
+          }
+        },
+        "rehire": {
+          "section_title": "Nota de recontratação",
+          "title": "Registrar nota de recontratação",
+          "intro": "Uma nota para uma futura recontratação, numa das categorias permitidas. Outra pessoa autorizada precisa confirmá-la; ela expira.",
+          "category": "Categoria",
+          "categories": {
+            "open_legal_matter": "Questão jurídica em aberto",
+            "dismissal_for_cause": "Dispensa por justa causa",
+            "integrity_finding": "Apuração de integridade"
+          },
+          "note": "Nota",
+          "note_help": "Apenas fatos, até 1.000 caracteres.",
+          "submit": "Salvar a nota",
+          "states": {
+            "set": "Aguardando confirmação",
+            "confirmed": "Confirmada"
+          },
+          "expires": "Expira em {date}",
+          "confirm_title": "Confirmar esta nota de recontratação?",
+          "confirm_description": "Você confirma o que outra pessoa escreveu. Quem registrou não pode confirmar.",
+          "confirm_submit": "Confirmar"
+        },
+        "notifications": {
+          "need_to_know": {
+            "label": "Caso confidencial de vínculo",
+            "description": "Quando você é incluído na lista de quem precisa saber de um caso ainda não comunicado.",
+            "title": "Um caso confidencial de vínculo aguarda você",
+            "body": "Abra os casos de desligamento para ver."
+          }
+        },
+        "privacy": {
+          "offboarding_cases": "Casos de desligamento: o pedido, o plano e o registro de aviso, a avaliação de desligamento, a lista de quem precisa saber e a comunicação.",
+          "work_handover": "Passagem de trabalho: os assuntos que a pessoa repassa e quem os assume.",
+          "exit_conversations": "Entrevistas de desligamento: a conversa identificada, suas anotações e fatores de saída.",
+          "rehire_notes": "Notas de recontratação: uma nota confirmada, numa categoria permitida, que expira."
+        },
+        "ports": {
+          "offboarding": "Regras do plano e da avaliação de desligamento"
+        },
+        "guard": {
+          "case_required": "Um desligamento é planejado num caso de desligamento.",
+          "assessment_required": "O caso de desligamento precisa de uma avaliação de desligamento atual."
+        },
+        "errors": {
+          "already_communicated": "O caso já foi comunicado.",
+          "already_member": "Esta pessoa já está na lista.",
+          "assessment_not_current": "A avaliação está desatualizada: faça-a de novo.",
+          "protection_changed": "A proteção identificada mudou depois da decisão. Revise a avaliação e obtenha uma nova decisão antes de registrar a comunicação.",
+          "movement_not_applied": "Não foi possível aplicar o desligamento. Verifique o movimento e as evidências exigidas antes de registrar a comunicação.",
+          "assessment_required": "Faça primeiro a avaliação de desligamento.",
+          "case_closed": "O caso está encerrado.",
+          "case_disclosed": "O caso já foi comunicado.",
+          "case_not_communicated": "O caso ainda não foi comunicado.",
+          "case_not_decided": "O desligamento ainda não foi decidido.",
+          "case_not_open": "O caso não está mais aberto.",
+          "case_not_planning": "O caso não está mais em planejamento.",
+          "case_not_requested": "O caso já foi aberto.",
+          "case_open": "Este vínculo já tem um caso de desligamento aberto.",
+          "communicated_in_future": "A comunicação não pode estar no futuro.",
+          "confirmer_is_setter": "Quem registrou a nota não pode confirmá-la.",
+          "date": "Informe uma data válida.",
+          "departure_factor": "Escolha os fatores de saída da lista.",
+          "document": "O documento do aviso não foi encontrado.",
+          "exit_before_communication": "A entrevista de desligamento vem depois da comunicação.",
+          "exit_not_after_death": "Não há entrevista de desligamento após falecimento.",
+          "exit_not_for_cause": "Não há entrevista de desligamento após justa causa.",
+          "exit_not_offered": "Ofereça primeiro a entrevista de desligamento.",
+          "exit_offered": "A entrevista de desligamento já foi oferecida.",
+          "exit_outcome": "Escolha o resultado da entrevista.",
+          "exit_recorded": "A entrevista de desligamento já foi registrada.",
+          "handover_description": "Os detalhes estão longos demais.",
+          "handover_item": "Um assunto da passagem não foi encontrado.",
+          "handover_state": "Escolha uma situação da lista.",
+          "handover_too_many": "A passagem aceita até {max} assuntos.",
+          "handover_topic": "Informe o assunto, até 200 caracteres.",
+          "held_on": "O dia da entrevista não pode ser futuro nem anterior à comunicação.",
+          "instant": "Informe data e hora válidas.",
+          "interviewer_is_manager": "O gestor direto não pode fazer a entrevista de desligamento.",
+          "justification_required": "Informe o motivo.",
+          "justification_too_long": "O motivo está longo demais (até {max} caracteres).",
+          "member_is_subject": "A pessoa do caso não pode estar na lista.",
+          "modality_required": "Escolha o tipo de desligamento.",
+          "notes_too_long": "As anotações estão longas demais (até {max} caracteres).",
+          "not_yours": "Você só pode pedir o seu desligamento ou o de alguém da sua equipe.",
+          "person": "A pessoa não foi encontrada.",
+          "plan_applied": "O desligamento já foi aplicado: o plano não pode mudar.",
+          "plan_communicated": "Depois da comunicação, só as datas podem mudar.",
+          "plan_required": "Planeje primeiro o desligamento.",
+          "reason_code_required": "Informe o código do motivo.",
+          "reason_code_too_long": "O código do motivo está longo demais (até {max} caracteres).",
+          "reason_required": "Informe o motivo.",
+          "reason_too_long": "O motivo está longo demais (até {max} caracteres).",
+          "rehire_before_communication": "A nota de recontratação vem depois da comunicação.",
+          "rehire_category": "Escolha uma categoria da lista.",
+          "rehire_confirmed": "A nota já foi confirmada.",
+          "rehire_expiry": "A expiração deve ser depois de hoje.",
+          "rehire_note": "Informe a nota, até 1.000 caracteres.",
+          "rehire_note_exists": "Este caso já tem uma nota de recontratação.",
+          "relationship_ending": "Este vínculo já tem data de término.",
+          "relationship_required": "Escolha o vínculo.",
+          "source_attested": "Esta fonte já foi atestada.",
+          "source_not_unknown": "Só uma fonte desconhecida é atestada.",
+          "statement_required": "Escreva o que você verificou.",
+          "statement_too_long": "A declaração está longa demais (até {max} caracteres).",
+          "statutory_open": "Ainda há etapas legais da jornada em aberto.",
+          "unknown_acknowledgement": "Escolha uma ciência da lista.",
+          "unknown_initiator": "Escolha da lista quem pediu.",
+          "unknown_modality": "Escolha um tipo de desligamento da lista.",
+          "unknown_mode": "Escolha como a pessoa foi avisada.",
+          "unknown_reduced_hours": "Escolha uma opção de redução de jornada da lista.",
+          "unknown_regime": "Escolha um aviso da lista.",
+          "witnesses": "Até cinco testemunhas, 200 caracteres cada.",
+          "witnesses_required": "Informe as testemunhas da recusa."
+        }
+      }
+    }
+  }
+}

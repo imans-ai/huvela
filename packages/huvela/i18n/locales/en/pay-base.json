@@ -1,0 +1,163 @@
+{
+  "huvela": {
+    "pay": {
+      "permissions": {
+        "view_own": "View my own pay"
+      },
+      "base": {
+        "group": "Base pay",
+        "ports": {
+          "statutory": "Pay units, schedules and pay floors"
+        },
+        "errors": {
+          "currency": "Enter the amount in the legal entity's currency ({currency}).",
+          "amount_format": "Enter the amount as a number with up to four decimal places.",
+          "amount_positive": "The amount must be greater than zero.",
+          "pay_unit": "Choose how the pay is expressed.",
+          "pay_unit_not_allowed": "This pay unit is not accepted in this country.",
+          "amount_for_variable_only": "Pay that is only variable has no base amount.",
+          "amount_required": "Enter the amount.",
+          "unit_description_required": "Say what is paid for this unit.",
+          "below_floor": "The amount is below the pay floor that applies ({floor} a month, {source}). Correct the amount.",
+          "decrease_needs_reason": "Base pay can only go down under a reason of demotion, collective adjustment or adjustment.",
+          "pay_schedule_unknown": "This pay schedule does not exist.",
+          "pay_schedule_other_entity": "This pay schedule belongs to another legal entity.",
+          "pay_schedule_inactive": "This pay schedule is not in use on that date.",
+          "interval": "The end must not come before the start.",
+          "schedule_name": "Give the schedule a name of up to 80 characters.",
+          "frequency": "Choose a frequency.",
+          "frequency_not_allowed": "This frequency is not accepted in this country.",
+          "payment_rule": "Choose when the pay is due.",
+          "payment_rule_frequency": "A day of the next month only fits monthly and half-monthly schedules.",
+          "payment_offset": "Enter a number of days from 0 to 31.",
+          "cut_off_days": "Enter a number of days from 0 to 31.",
+          "active_until": "The end must come after the start.",
+          "schedule_legal_entity": "A schedule keeps its legal entity."
+        },
+        "units": {
+          "hourly": "Hourly",
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "fortnightly": "Fortnightly",
+          "monthly": "Monthly",
+          "annual": "Annual",
+          "per_unit": "Per unit of work",
+          "variable_only": "Variable pay only"
+        },
+        "per_unit": {
+          "hourly": "{amount} an hour",
+          "daily": "{amount} a day",
+          "weekly": "{amount} a week",
+          "fortnightly": "{amount} a fortnight",
+          "monthly": "{amount} a month",
+          "annual": "{amount} a year",
+          "per_unit": "{amount} per unit",
+          "variable_only": "Variable pay only"
+        },
+        "fields": {
+          "default_schedule": "The legal entity's default schedule",
+          "pay_unit": "Pay unit",
+          "amount": "Amount",
+          "amount_help": "In the legal entity's currency, as the contract states it.",
+          "unit_description": "What is paid",
+          "unit_description_help": "For example: per piece finished, or commission only.",
+          "pay_schedule": "Pay schedule",
+          "floor_help": "The server compares the amount with the pay floor that applies and refuses one below it.",
+          "legal_entity": "Legal entity"
+        },
+        "frequencies": {
+          "monthly": "Monthly",
+          "semimonthly": "Twice a month",
+          "biweekly": "Every two weeks",
+          "weekly": "Weekly"
+        },
+        "payment_rules": {
+          "period_end": "On the last day of the period",
+          "days_after_period_end": "Some days after the period ends",
+          "day_of_next_month": "On a day of the next month"
+        },
+        "schedules": {
+          "default_name": "Default schedule",
+          "title": "Pay schedules",
+          "description": "Each legal entity pays on its own schedules. A person belongs to one schedule, named with their base pay.",
+          "add": "Add schedule",
+          "edit": "Edit",
+          "empty_title": "No pay schedule yet",
+          "empty_description": "A legal entity gets a monthly schedule with its first hire. Add one here to choose the dates yourself.",
+          "default_badge": "Default",
+          "current_period": "Current period: {from} to {to}",
+          "dates": "Inputs close on {cutOff}; pay is due on {payment}",
+          "form": {
+            "edit_title": "Edit pay schedule",
+            "create_title": "New pay schedule",
+            "save": "Save",
+            "create": "Create",
+            "intro": "Huvela uses the schedule to cut periods and to remind you of input and payment dates. It never calculates pay."
+          },
+          "fields": {
+            "name": "Name",
+            "frequency": "Frequency",
+            "frequency_help": "In Brazil pay is monthly (the \"competência\").",
+            "payment_rule": "Pay is due",
+            "payment_day": "Day of the next month",
+            "payment_days_after": "Days after the period ends",
+            "cut_off_days": "Inputs close (days before the period ends)",
+            "cut_off_days_help": "0 closes inputs on the last day of the period.",
+            "active_from": "In use from",
+            "is_default": "Default schedule of the legal entity",
+            "is_default_help": "Base pay that names no schedule uses this one."
+          }
+        },
+        "history": {
+          "amount_hidden": "Amount not shown to you",
+          "between": "From {from} to {to}",
+          "since": "Since {from}",
+          "current": "In force today",
+          "schedule": "Pay schedule: {name}",
+          "nothing_current": "No base pay is in force today for this employment.",
+          "scheduled": "Scheduled",
+          "corrected": "Corrected",
+          "origin": {
+            "movement": "Recorded by a change of employment",
+            "import": "Recorded by an import",
+            "none": "Recorded before origins were kept"
+          }
+        },
+        "tab": {
+          "label": "Pay",
+          "empty_title": "No base pay recorded",
+          "empty_description": "Base pay is recorded with the hire and changed by a pay change. Employments off payroll have none."
+        },
+        "mine": {
+          "description": "Your base pay for each employment, with what is scheduled and what it was before.",
+          "empty_title": "No base pay recorded for you",
+          "empty_description": "Your base pay appears here once HR records it. Your pay statements will have their own page.",
+          "unlinked_title": "Your user is not linked to a person",
+          "unlinked_description": "Ask HR to link your user to your record to see your pay here."
+        },
+        "sheet": {
+          "label": "Base pay",
+          "columns": {
+            "legal_entity_tax_id": "Legal entity tax ID",
+            "registration_number": "Registration number",
+            "effective_date": "Effective date",
+            "amount": "Amount",
+            "pay_unit": "Pay unit",
+            "unit_description": "What is paid",
+            "pay_schedule": "Pay schedule"
+          },
+          "issues": {
+            "legal_entity_unknown": "No legal entity has this tax ID.",
+            "relationship_unknown": "No employment of this legal entity has this registration number."
+          }
+        },
+        "privacy": {
+          "base_pay": "Keeping the base pay agreed in each employment contract and its history, to pay it and prove it."
+        },
+        "parameters": {
+          "salary_floor": "Pay floor: the lowest base pay allowed per month of full-time work, by job, function and weekly hours"
+        }
+      }
+    }
+  }
+}

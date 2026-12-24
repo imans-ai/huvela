@@ -1,0 +1,20 @@
+{
+  "huvela": { "climate": { "journeys": {
+    "series": "Journey Series",
+    "trigger": "Lifecycle event",
+    "releases": "Onboarding and exit survey releases",
+    "triggers": { "onboarding": "New hire", "exit": "Exit", "job_change": "Job change", "returned": "Return from leave", "training": "Training completion" },
+    "templates": {
+      "onboarding": { "name": "Onboarding survey", "description": "Anonymous feedback at 30, 60 and 90 days." },
+      "exit": { "name": "Anonymous exit survey", "description": "Organization-wide feedback released by window, separate from the Exit Conversation." }
+    },
+    "privacy": "Journey survey invitation and eligibility records"
+  }, "errors": {
+    "journey_window_automatic": "Journey windows close automatically.",
+    "journey_trigger_locked": "The trigger cannot be changed after the Series is created.",
+    "series_kind": "Journey windows are opened by events.",
+    "journey_trigger_unknown": "Choose a registered journey trigger.",
+    "journey_survey_required": "Choose a published journey survey.",
+    "journey_occurrence_key": "Provide a valid occurrence reference."
+  } } }
+}

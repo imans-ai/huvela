@@ -1,0 +1,11 @@
+{
+  "huvela": { "benefits": { "analytics": {
+    "label": "Custo patronal estimado dos benefícios",
+    "formula": "Soma das parcelas patronais estimadas nas apurações de benefícios, por mês e moeda.",
+    "initial": "Definição inicial do custo patronal estimado dos benefícios.",
+    "currency": "Moeda",
+    "coverage": "Cobre parcelas patronais calculáveis em meses completos. São estimativas, não valores faturados ou pagos.",
+    "exclusions": "Exclui contribuições de trabalhadores, faturas, dados de dependentes, registros restritos e benefícios sem valor apurável.",
+    "noCoverage": "Não há custo patronal estimado dos benefícios para esta seleção."
+  } } }
+}

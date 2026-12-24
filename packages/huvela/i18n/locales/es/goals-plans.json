@@ -1,0 +1,286 @@
+{
+  "huvela": {
+    "goals": {
+      "plans": {
+        "approval_label": "Plan de objetivos",
+        "lifecycle": {
+          "open": "En planificación",
+          "submitted": "Pendiente de decisión",
+          "approved": "Aprobado",
+          "returned": "Devuelto para ajustes",
+          "submit": "Enviar plan",
+          "withdraw": "Retirar plan",
+          "plan_notice": "Esta acción se aplica a todo el plan. Los resultados de objetivos orientan decisiones humanas.",
+          "revision_kind": "Tipo de revisión",
+          "change": "Cambio",
+          "correction": "Corrección",
+          "reason": "Motivo de la revisión",
+          "baseline": "Línea de base · {date}",
+          "acknowledgement": "Constancia de lectura",
+          "acknowledge": "Marcar el objetivo como leído",
+          "acknowledged": "La persona responsable lo ha leído",
+          "acknowledgement_notice": "Marcar este objetivo como leído no implica estar de acuerdo.",
+          "disagreement": "Desacuerdo (opcional)",
+          "assigned": "Un superior te ha asignado un objetivo",
+          "assignment_reminder": "Todavía tienes un objetivo pendiente de leer"
+        },
+        "new": "Nuevo objetivo",
+        "edit": "Editar",
+        "progress": "Progreso",
+        "progress_line": "{percent} % · {coverage} % del peso medido",
+        "progress_hidden": "El progreso deja de mostrarse a los colegas cuando el ciclo entra en cierre.",
+        "line_progress": "Progreso: {title}",
+        "line_not_measured": "Aún no medido: ninguna actualización trae un valor.",
+        "not_measured": "No medido: este objetivo no tiene resultados clave y se sigue por su estado declarado.",
+        "not_measured_yet": "Aún no medido: el progreso aparece con la primera actualización.",
+        "current": "Valor actual: {value}",
+        "due_on": "Plazo: {date}",
+        "reporter": "Informado por: {name}",
+        "facts": "Detalles",
+        "added_after_lock": "Añadido tras el bloqueo del plan",
+        "colleague_view": "Ves este objetivo como colega: su definición y su progreso, sin quién participa.",
+        "cancelled_on": "Cancelado: {date}",
+        "not_found": {
+          "title": "Objetivo no encontrado",
+          "description": "No existe o no es visible para ti."
+        },
+        "owner": {
+          "organization": "La Organización",
+          "unit": "Una unidad",
+          "mine": "Yo",
+          "hidden": "No se muestra"
+        },
+        "states": {
+          "draft": "Borrador",
+          "proposed": "Propuesto",
+          "active": "Activo",
+          "closed": "Cerrado",
+          "cancelled": "Cancelado"
+        },
+        "statuses": {
+          "not_reported": "Sin actualización aún",
+          "on_track": "En curso",
+          "at_risk": "En riesgo",
+          "off_track": "Desviado"
+        },
+        "visibility": {
+          "organization": "Toda la Organización",
+          "organization_help": "Cualquier persona con acceso a objetivos puede leerlo.",
+          "restricted": "Restringido",
+          "restricted_help": "El dueño, sus responsables, quienes participan y los Responsables de Objetivos que lo cubren.",
+          "confidential": "Confidencial"
+        },
+        "ambition": {
+          "committed": "Comprometido",
+          "aspirational": "Aspiracional"
+        },
+        "kinds": {
+          "number": "Número",
+          "percentage": "Porcentaje",
+          "currency": "Importe",
+          "milestone": "Hitos",
+          "binary": "Hecho o no"
+        },
+        "directions": {
+          "increase": "Aumentar",
+          "decrease": "Reducir",
+          "maintain": "Mantener dentro de un límite"
+        },
+        "bounds": {
+          "at_least": "Como mínimo",
+          "at_most": "Como máximo",
+          "within": "Entre dos valores"
+        },
+        "pace": {
+          "ahead": "Por delante de la línea recta",
+          "on_pace": "En la línea recta",
+          "behind": "Por detrás de la línea recta"
+        },
+        "set_by": {
+          "owner": "El dueño",
+          "manager": "El responsable",
+          "steward": "Un Responsable de Objetivos"
+        },
+        "target": {
+          "from_to": "De {from} a {to}",
+          "at_least": "Como mínimo {value}",
+          "at_most": "Como máximo {value}",
+          "within": "Entre {lower} y {upper}",
+          "binary": "Hecho o no",
+          "milestones": "{count} hito | {count} hitos"
+        },
+        "fields": {
+          "cycle": "Ciclo",
+          "owner": "De quién es el objetivo",
+          "relationship": "Vínculo",
+          "unit": "Unidad",
+          "accountable": "Responsable",
+          "accountable_help": "La persona que responde por el objetivo; el responsable de la unidad si se deja vacío.",
+          "title": "Título",
+          "description": "Descripción",
+          "description_help": "Escribe sobre el trabajo. No escribas sobre salud, familia u otros asuntos personales.",
+          "ambition": "Ambición",
+          "ambition_help": "Un objetivo aspiracional es un reto: alcanzar una parte es lo esperado.",
+          "visibility": "Quién lo ve",
+          "key_result_title": "Resultado clave",
+          "kind": "Medido como",
+          "direction": "Sentido",
+          "currency": "Moneda",
+          "currency_help": "Tres letras, como BRL o EUR.",
+          "unit_label": "Unidad de medida",
+          "start_value": "Valor inicial",
+          "target_value": "Meta",
+          "bound": "Límite",
+          "lower_value": "Límite inferior",
+          "upper_value": "Límite superior",
+          "observation_cadence": "Verificado",
+          "milestone_n": "Hito {n}",
+          "period": "Período",
+          "set_by": "Definido por",
+          "activated_on": "Activo desde"
+        },
+        "form": {
+          "create_title": "Nuevo objetivo",
+          "edit_title": "Editar objetivo",
+          "intro": "Un objetivo empieza como borrador. Sus resultados clave dicen cómo se mide el progreso; los valores vienen de las actualizaciones.",
+          "create": "Guardar borrador",
+          "save": "Guardar",
+          "key_results": "Resultados clave",
+          "key_results_help": "Opcional. Un objetivo sin resultados clave se sigue por su estado declarado.",
+          "key_result_n": "Resultado clave {n}",
+          "add_key_result": "Añadir resultado clave",
+          "remove_key_result": "Quitar este resultado clave",
+          "add_milestone": "Añadir hito",
+          "remove_milestone": "Quitar el hito {n}",
+          "notice": "El resultado de un objetivo es un insumo para una decisión que toman personas, nunca la decisión. El dueño puede discrepar y impugnarlo."
+        },
+        "activate": {
+          "title": "¿Activar este objetivo?",
+          "description": "\"{title}\" se activa y pasa a seguirse con actualizaciones.",
+          "submit": "Activar",
+          "done": "Objetivo activado"
+        },
+        "cancel": {
+          "title": "Cancelar el objetivo",
+          "intro": "\"{title}\" deja de seguirse. El motivo queda registrado en el objetivo.",
+          "reason": "Motivo",
+          "submit": "Cancelar objetivo"
+        },
+        "audience": {
+          "title": "Quién lo ve y participa",
+          "intro": "Los contribuidores leen este objetivo y nada más del dueño.",
+          "contributors": "Contribuidores",
+          "contributors_help": "Colegas o unidades que trabajan en este objetivo.",
+          "none": "Ningún contribuidor",
+          "add_person": "Añadir colega",
+          "add_unit": "Añadir unidad",
+          "add": "Añadir",
+          "remove": "Quitar: {name}",
+          "unit_added": "Unidad (se guarda con el objetivo)"
+        },
+        "mine": {
+          "all_cycles": "Todos los ciclos abiertos",
+          "owned": "Mis objetivos",
+          "owned_help": "Mis objetivos y los objetivos colectivos de los que soy responsable.",
+          "involved": "Objetivos en los que participo",
+          "involved_help": "Objetivos a los que contribuyo o de los que informo un resultado clave.",
+          "no_goals": "Ningún objetivo en este ciclo.",
+          "no_goals_draft": "Todavía no hay objetivos. Redacta el primero.",
+          "nothing": {
+            "title": "Ningún objetivo para ti",
+            "description": "Los objetivos aparecen aquí cuando un ciclo te cubre o cuando te nombran contribuidor o responsable."
+          }
+        },
+        "collective": {
+          "all_units": "Todas las unidades",
+          "no_cycles": "Los objetivos de la empresa y de las unidades aparecen aquí cuando exista un ciclo.",
+          "empty": {
+            "title": "Ningún objetivo de la empresa ni de las unidades",
+            "description": "Un Responsable de Objetivos redacta los objetivos de la Organización y de las unidades en este ciclo."
+          }
+        },
+        "tab": {
+          "label": "Objetivos",
+          "empty": {
+            "title": "Ningún objetivo",
+            "description": "Aquí aparecen los objetivos de esta persona que puedes ver."
+          }
+        }
+      },
+      "privacy": {
+        "person_goals": "Objetivos personales, sus resultados clave y quién participa en ellos"
+      },
+      "errors": {
+        "invalid_definition": "El objetivo no es válido.",
+        "approval_required": "Este ciclo aprueba planes: el objetivo se activa cuando su plan esté aprobado.",
+        "confidential_not_available": "Los objetivos confidenciales aún no están disponibles.",
+        "cycle_closed": "El ciclo está cerrado.",
+        "goal_not_cancellable": "Este objetivo ya no se puede cancelar.",
+        "goal_not_draft": "Solo un borrador se puede activar.",
+        "goal_not_editable": "Este objetivo ya no se puede cambiar.",
+        "goals_outside_cycle": "Algunos objetivos quedan fuera de las nuevas fechas del ciclo.",
+        "late_goals_steward_only": "Tras el bloqueo del plan, solo un Responsable de Objetivos añade objetivos a este ciclo.",
+        "named_viewers_confidential_only": "Los lectores nombrados son solo para objetivos confidenciales.",
+        "no_performance_trait": "No se llevan objetivos individuales para este tipo de vínculo.",
+        "revision_needed": "Este cambio requiere una revisión.",
+        "revision_date": "Elige una fecha entre la activación y hoy. Un cambio entra en vigor hoy.",
+        "plan_under_review": "Retira el plan enviado antes de hacer este cambio.",
+        "plan_weights_total": "Cada objetivo del plan necesita un peso y la suma debe ser del 100 %.",
+        "plan_not_coverable": "Ningún flujo de aprobación cubre este plan.",
+        "plan_empty": "El plan no tiene objetivos para enviar.",
+        "plan_not_submitted": "El plan no está pendiente de decisión.",
+        "submit_whole_plan": "Envía el plan ponderado completo.",
+        "acknowledgement_owner_only": "Solo la persona responsable puede marcar este objetivo como leído.",
+        "goal_not_acknowledgeable": "Este objetivo no está pendiente de lectura.",
+        "disagreement_length": "Usa un máximo de 1.000 caracteres para el desacuerdo.",
+        "accountable_for_person_goal": "Un objetivo personal no tiene responsable: su dueño responde por él.",
+        "accountable_not_in_force": "La persona responsable no tiene vínculo activo en estas fechas.",
+        "accountable_required": "Elige al responsable: la unidad no tiene responsable.",
+        "cycle_code_taken": "Otro ciclo ya usa este código.",
+        "nothing_to_reassign": "Elige otro dueño o responsable.",
+        "owner_is_contributor": "El dueño no puede ser también contribuidor.",
+        "owner_outside_scope": "Este dueño está fuera del alcance del ciclo.",
+        "parent_cycle_loop": "Un ciclo no puede ser su propio antecesor.",
+        "parent_does_not_contain": "El ciclo padre debe contener estas fechas.",
+        "reason_required": "Indica un motivo.",
+        "relationship_not_in_force": "Este vínculo no está activo en estas fechas.",
+        "unit_not_open": "Esta unidad no está abierta en estas fechas.",
+        "unknown_key_result": "Este resultado clave no pertenece al objetivo.",
+        "unknown_legal_entity": "Entidad jurídica desconocida.",
+        "unknown_parent_cycle": "Ciclo padre desconocido.",
+        "unknown_unit": "Unidad desconocida.",
+        "not_your_goal": "No puedes cambiar este objetivo.",
+        "widen_owner_only": "Solo el dueño puede hacer visible su objetivo a más personas.",
+        "ambition": "Elige una ambición.",
+        "closing_before_lock": "El cierre debe abrirse entre el bloqueo del plan y el fin del ciclo.",
+        "currency": "Indica un código de moneda de tres letras.",
+        "cycle_code": "Usa letras minúsculas, dígitos, guiones y guiones bajos (hasta 40).",
+        "cycle_ends_before_start": "El ciclo debe terminar después de empezar.",
+        "cycle_name": "Indica un nombre de hasta 120 caracteres.",
+        "date": "Indica una fecha válida.",
+        "decimal": "Indica un número.",
+        "goal_description": "La descripción es demasiado larga.",
+        "goal_due_before_start": "El plazo del objetivo debe ser posterior al inicio.",
+        "goal_outside_cycle": "Las fechas del objetivo deben estar dentro del ciclo.",
+        "goal_title": "Indica un título de hasta 200 caracteres.",
+        "grace_days": "El margen va de 0 a 30 días.",
+        "key_result_bound": "Elige un límite.",
+        "key_result_count": "Un objetivo tiene como máximo 10 resultados clave.",
+        "key_result_direction": "Elige un sentido.",
+        "key_result_duplicate": "Este resultado clave aparece dos veces.",
+        "key_result_kind": "Elige cómo se mide.",
+        "key_result_title": "Indica un título de hasta 200 caracteres para el resultado clave.",
+        "limits_reversed": "El límite superior debe ser mayor que el inferior.",
+        "milestone_count": "Indica entre 1 y 20 hitos.",
+        "milestone_duplicate": "Este hito aparece dos veces.",
+        "milestone_title": "Indica un título para el hito.",
+        "observation_cadence": "Elige con qué frecuencia se verifica.",
+        "plan_lock_outside_cycle": "El bloqueo del plan debe estar dentro del ciclo.",
+        "source_not_available": "Los valores de un indicador o de otro objetivo aún no están disponibles.",
+        "target_against_direction": "La meta va en contra del sentido elegido.",
+        "target_equals_start": "La meta debe ser distinta del valor inicial.",
+        "weight": "Indica un peso entre 0 y 1."
+      }
+    }
+  }
+}

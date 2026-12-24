@@ -1,0 +1,109 @@
+{
+  "huvela": {
+    "pay": {
+      "elements": {
+        "add": "Add pay element",
+        "add_starter": "Add the starter set",
+        "calculation_kinds": {
+          "fixed_amount": "Fixed amount",
+          "quantity_times_unit": "Quantity times unit value",
+          "rate_of_base": "Rate of base pay",
+          "table_lookup": "Value from a table"
+        },
+        "change_channels": {
+          "command": "Changed by payroll (operational)",
+          "movement": "Changed by a movement (contractual)"
+        },
+        "classification": {
+          "approved": "Approved",
+          "missing": "Not classified",
+          "not_applicable": "Records only",
+          "proposed": "Proposed",
+          "refused": "Refused"
+        },
+        "code": "Code: {code}",
+        "description": "The organization's earnings, deductions and informative lines, and how each is classified for every legal entity. A run using an element whose classification is not approved cannot be approved where the country requires one.",
+        "empty_description": "Choose a legal entity and add the starter set, or add your own elements.",
+        "empty_title": "No pay elements yet",
+        "errors": {
+          "calculation_kinds": "Choose calculations from the list.",
+          "calculation_not_allowed": "This element does not allow that calculation.",
+          "change_channel": "Choose who changes it.",
+          "classification_approved": "An approved version is never rewritten; propose one from a later period.",
+          "classification_not_applicable": "This Legal Entity's country records Pay Elements without classification.",
+          "classification_not_proposed": "Only a proposed classification can be submitted.",
+          "code": "Use lowercase letters, digits and underscores (2 to 49).",
+          "code_taken": "Another element already has this code.",
+          "fixed_pay_earning": "Only an earning counts as fixed pay.",
+          "input_unit": "Choose the input unit.",
+          "kind": "Choose the kind.",
+          "kind_fixed": "The kind never changes; add a new element instead.",
+          "movement_earning": "Only an earning is changed by movements.",
+          "name": "A name has at most 120 characters.",
+          "name_required": "Give the element a name.",
+          "operand": "A value of the calculation is not a valid number.",
+          "recurrence": "Choose the recurrence.",
+          "valid_from_period_start": "A classification starts on the first day of a pay period.",
+          "dataset_unavailable": "The table this classification is checked against ({dataset}) does not cover that date."
+        },
+        "form": {
+          "calculation_kinds": "Calculations allowed",
+          "calculation_kinds_help": "Huvela values a line only from one contractual fact or fixed parameter.",
+          "change_channel": "Who changes a recurring line",
+          "code": "Code",
+          "code_help": "Lowercase letters, digits and underscores; it never changes.",
+          "fixed_pay": "Counts as fixed pay",
+          "input_unit": "Inputs given in",
+          "intro": "A new economic meaning is a new element; its classification is proposed per legal entity afterwards.",
+          "kind": "Kind",
+          "name": "Name",
+          "recurrence": "Recurrence",
+          "submit": "Add element",
+          "title": "Add a pay element"
+        },
+        "input_units": {
+          "amount": "Amount",
+          "days": "Days",
+          "hours": "Hours",
+          "rate": "Rate",
+          "units": "Units"
+        },
+        "kinds": {
+          "deduction": "Deduction",
+          "earning": "Earning",
+          "employer_charge": "Employer charge",
+          "informative": "Informative"
+        },
+        "legal_entity": "Classification for legal entity",
+        "needs_specialist": "For a specialist to fill: {fields}",
+        "ports": {
+          "elements": "Pay element classifications"
+        },
+        "recurrences": {
+          "both": "Both",
+          "one_off": "One-off",
+          "recurring": "Recurring"
+        },
+        "request_type": "Pay element classification",
+        "stages": {
+          "classify": "Payroll approver"
+        },
+        "starter": {
+          "advance_recovery": "Advance recovery",
+          "base_salary": "Base salary",
+          "bonus": "Bonus",
+          "commission": "Commission",
+          "expense_reimbursement": "Expense reimbursement",
+          "other_deduction": "Other deduction",
+          "other_earning": "Other earning",
+          "overtime": "Overtime",
+          "salary_advance": "Salary advance",
+          "unpaid_absence": "Unpaid absence"
+        },
+        "submit_classification": "Submit for approval",
+        "title": "Pay elements",
+        "validate_with_processor": "Starter classifications are only proposals: validate them with whoever processes your payroll."
+      }
+    }
+  }
+}

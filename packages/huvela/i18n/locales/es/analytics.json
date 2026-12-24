@@ -1,0 +1,136 @@
+{
+  "huvela": {
+    "analytics": {
+      "cell_states": {
+        "suppressed": "Suprimido",
+        "unavailable": "No disponible",
+        "not_applicable": "No aplica",
+        "timeout": "Tardó demasiado"
+      },
+      "tiers": {
+        "open": "Abierto",
+        "sensitive": "Sensible",
+        "protected": "Protegido"
+      },
+      "tiers_help": {
+        "open": "Nivel abierto: todas las filas están dentro de su propio acceso, así que nada se suprime por privacidad.",
+        "sensitive": "Nivel sensible: si no puedes leer los registros de origen, los agregados deben respetar el tamaño mínimo de grupo. La supresión no impide todas las deducciones a partir de datos externos, conocimientos previos o comparaciones entre períodos."
+      },
+      "reasons": {
+        "below_minimum": "Muy pocas personas para mostrar",
+        "dominance": "Una o dos personas dominarían esta cifra",
+        "membership_change": "Muy pocas personas cambiaron desde la última cifra",
+        "complementary": "Se oculta para proteger otra cifra",
+        "before_cutover": "Antes de que el historial en Huvela esté completo",
+        "not_closed": "El período aún no está cerrado",
+        "currency_mix": "No se pueden sumar importes en monedas distintas",
+        "no_coverage": "Ninguna fuente cubre esta celda",
+        "zero_denominator": "No hay base para dividir",
+        "timeout": "El cálculo tardó demasiado"
+      },
+      "errors": {
+        "join_cardinality": "Un hecho coincidió con más de un registro ({what}) y se contaría dos veces.",
+        "too_many_cells": "Esta pregunta genera {count} celdas; el límite es {cap}. Elija menos dimensiones o períodos más largos.",
+        "finer_than_source": "La fuente {source} registra períodos completos más largos que los elegidos. Elija una granularidad mayor.",
+        "too_many_dimensions": "Una pregunta desglosa una cifra por {max} dimensiones como máximo.",
+        "dimension_not_allowed": "Esta cifra no se puede desglosar por la dimensión {dimension}.",
+        "too_many_filters": "Una pregunta admite {max} filtros como máximo.",
+        "filter_not_allowed": "Esta cifra no se puede filtrar por la dimensión {dimension}.",
+        "granularity": "Elija mes, trimestre, año o el período completo.",
+        "period": "El período termina antes de empezar.",
+        "guarded_metric": "Esta cifra no se puede combinar con un desglose restringido.",
+        "guarded_filter": "Tu nivel de acceso actual no permite filtrar este desglose restringido.",
+        "freeze_reason": "Indica un motivo de hasta 500 caracteres para guardar este resultado.",
+        "no_spine": "Los datos de plantilla que necesita esta cifra aún no están disponibles.",
+        "no_source": "La fuente {source} que necesita esta cifra no está disponible.",
+        "source_version": "La fuente {source} cambió desde que se definió esta cifra.",
+        "subject_not_joined": "La fuente {source} aún no se puede contar contra la plantilla.",
+        "no_dimension": "La dimensión {dimension} no está disponible.",
+        "as_known_at_unsupported": "Estas fuentes no responden como en un momento pasado: {sources}.",
+        "no_released_cells": "Estas cifras publicadas no están disponibles."
+      },
+      "privacy": {
+        "results": "Conservar las cifras entregadas o guardadas, junto con la información necesaria para explicarlas.",
+        "query_log": "Registrar quién ejecutó o abrió una consulta analítica, sin registrar las cifras ni quién contribuyó a ellas."
+      },
+      "dimensions": {
+        "legal_entity": "Empresa",
+        "establishment": "Establecimiento",
+        "unit": "Unidad"
+      },
+      "granularities": {
+        "month": "Mes",
+        "quarter": "Trimestre",
+        "year": "Año",
+        "total": "Período completo"
+      },
+      "buckets": {
+        "total": "Período completo",
+        "quarter": "T{quarter} {year}"
+      },
+      "scope": {
+        "label": "Alcance",
+        "search": "Buscar alcances",
+        "kinds": {
+          "organization": "Organización completa",
+          "legal_entity": "Empresa",
+          "establishment": "Establecimiento",
+          "unit": "Unidad y las unidades por debajo"
+        },
+        "groups": {
+          "legal_entity": "Empresas",
+          "establishment": "Establecimientos",
+          "unit": "Unidades"
+        }
+      },
+      "period": {
+        "from": "Mes inicial",
+        "to": "Mes final",
+        "granularity": "Desglosar por"
+      },
+      "explanation": {
+        "title": "Cómo se calcula esta cifra",
+        "unknown_value": "No registrado",
+        "numerator": "Numerador",
+        "denominator": "Denominador",
+        "days": "Días del período",
+        "scope": "{kind}. Solo se cuentan las personas a las que usted tiene acceso.",
+        "scope_named": "{kind}: {name}. Solo se cuentan las personas a las que usted tiene acceso.",
+        "current_knowledge": "Conocimiento actual, con las correcciones hechas hasta ahora",
+        "as_known_at": "Tal como se sabía el {at}",
+        "provisional": "Provisional",
+        "components": "Componentes",
+        "what_was_counted": "Qué se contó",
+        "period": "Período",
+        "period_value": "Del {from} al {to}, por {granularity}",
+        "reference_date": "Fecha de referencia",
+        "bucket_end": "Los stocks se cuentan el último día de cada período",
+        "scope_label": "Alcance",
+        "knowledge": "Datos",
+        "exclusions": {
+          "restricted_records": "{count} registro restringido quedó fuera. | {count} registros restringidos quedaron fuera."
+        },
+        "sources": "Fuentes",
+        "source": "{code}, versión {version}",
+        "closed_through": "Definitivo hasta {date}",
+        "not_closed": "Ningún período es definitivo aún",
+        "complete_since": "Historial completo desde {date}",
+        "definition": "Definición",
+        "version": "Versión {version}",
+        "minimum": "No se muestran las celdas con menos de {minimum} personas.",
+        "calculated_at": "Calculado el {at}",
+        "open_catalogue": "Ver la definición en el catálogo"
+      },
+      "tile": {
+        "total": "Total",
+        "period": "Del {from} al {to}",
+        "excludes_nothing": "No queda nada fuera más allá de lo que dice la definición.",
+        "explain_value": "Cómo se calcula la cifra: {metric}",
+        "compared": "Período comparado: {value}",
+        "bucket": "Período",
+        "explain_bucket": "Cómo se calcula la cifra de este período: {bucket}",
+        "explain_row": "Cómo se calcula la cifra de esta fila: {row}"
+      }
+    }
+  }
+}

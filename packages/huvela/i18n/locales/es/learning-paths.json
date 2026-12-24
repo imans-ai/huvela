@@ -1,0 +1,9 @@
+{
+  "huvela": { "learningPaths": {
+    "title": "Itinerarios de aprendizaje", "name": "Nombre", "code": "Código", "newPath": "Nuevo itinerario", "edit": "Editar borrador", "save": "Guardar borrador", "publish": "Publicar versión", "draft": "Borrador", "version": "Versión {number}",
+    "order": "Orden de los pasos", "ordered": "En orden", "free": "Orden libre", "steps": "Pasos", "required": "Obligatorio", "optional": "Opcional", "unavailable": "Formación no visible", "select": "Elegir formación", "add": "Añadir paso", "up": "Subir", "down": "Bajar", "remove": "Eliminar", "empty": "Todavía no hay itinerarios de aprendizaje",
+    "item": "Formación", "path": "Itinerario de aprendizaje", "course": "Formación o itinerario", "certification": "Certificación", "suggestions": "Sugerencias de aprendizaje", "noSuggestions": "Todavía no hay sugerencias", "suggestionsDescription": "Las sugerencias tienen en cuenta tu puesto, tus necesidades de desarrollo y tus intereses profesionales. No asignan formación.",
+    "reason": { "gap": "Tu puesto requiere un nivel de {name} que todavía no se ha alcanzado.", "job": "Relevante para tu puesto actual.", "level": "Relevante para el nivel de tu puesto actual.", "interest": "Relevante para un interés profesional." },
+    "state": { "satisfied": "Cumplido", "available": "Disponible", "blocked": "Pendiente de un paso anterior", "optional": "Opcional", "enrolled": "Inscripción activa", "in_progress": "En curso", "completed": "Completado", "withdrawn": "Retirado" }
+  } }
+}

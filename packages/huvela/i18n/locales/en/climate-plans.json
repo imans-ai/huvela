@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "climatePlans": {
+      "title": "Climate Action Plans",
+      "create": "Create Action Plan",
+      "save": "Save draft",
+      "source": "Released finding",
+      "warning": "Summarize the finding. Do not paste survey comments or describe individuals.",
+      "finding": "What we heard and what we will do",
+      "risk": "This plan is not part of the occupational risk inventory.",
+      "published": "What we are doing after the survey",
+      "listening": "Open Listening",
+      "ownerLeft": "The owner no longer heads this group.",
+      "observed": "Observed change: {before} → {after} ({points} points). This does not establish the plan’s effect.",
+      "small": "Small change",
+      "noComparison": "No comparable result is available yet.",
+      "outcome": "Owner’s assessment",
+      "record": "Record assessment",
+      "invitation": "Since the last survey — actions completed: {completed}; plans not pursued: {notPursued}.",
+      "privacy": "Follow up on released survey findings and record what was done about them.",
+      "fields": { "title": "Plan title", "heard": "What we heard", "objective": "Objective", "willDo": "What we will do", "visibility": "Who can see it" },
+      "visibility": { "owners": "Plan managers only", "group": "Reporting Group", "organization": "Round audience" },
+      "outcomes": { "improved": "Improved", "no_change": "No change", "worse": "Worse", "not_measurable": "Not measurable" },
+      "errors": { "plan_scope": "You cannot manage this Action Plan.", "finding_unavailable": "Choose a released finding you can read." }
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "huvela": {
+    "calendar": {
+      "permissions": {
+        "view": "Ver calendários e feriados",
+        "manage": "Gerenciar os dias da organização nos calendários"
+      },
+      "nav": {
+        "calendars": "Calendários",
+        "calendars_description": "Feriados de cada estabelecimento e os dias que a empresa adiciona"
+      },
+      "datasets": {
+        "day_kinds": "Tipos de dia (dias úteis por finalidade)"
+      },
+      "errors": {
+        "unknown_day_kind": "O tipo de dia \"{dayKind}\" não existe.",
+        "no_business_day": "Não há dia útil do tipo \"{dayKind}\" ao alcance desta regra.",
+        "whole_days": "Conte dias inteiros.",
+        "rule_amount": "O número de dias da regra deve ser inteiro e não negativo.",
+        "rule_day_kind": "Esta regra precisa de um tipo de dia.",
+        "rule_day": "O dia do mês vai de 1 a 31.",
+        "rule_months": "O deslocamento em meses está fora do intervalo aceito.",
+        "rule_empty": "Uma regra \"o que ocorrer primeiro\" ou \"o que ocorrer por último\" precisa de ao menos uma regra.",
+        "establishment_not_open": "O estabelecimento só abre em {openedOn}.",
+        "scope_required": "Escolha uma pessoa jurídica ou um estabelecimento.",
+        "establishment_of_another_legal_entity": "Este estabelecimento pertence a outra pessoa jurídica.",
+        "label_required": "Dê um nome ao dia.",
+        "duplicate_day": "Este dia já está no calendário.",
+        "already_a_pack_holiday": "Este feriado já vem com o produto para este local.",
+        "already_removed": "Este dia já foi removido."
+      },
+      "remove": {
+        "title": "Remover \"{name}\"?",
+        "description": "Prazos calculados depois disso deixam de pular este dia. Prazos já calculados guardam o que usaram.",
+        "confirm": "Remover",
+        "done": "\"{name}\" foi removido."
+      },
+      "form": {
+        "title": "Adicionar um dia",
+        "add": "Adicionar",
+        "intro": "O dia vale para {place}. Adicione os feriados que o produto não traz para este país, os municipais e os dias que a empresa concede.",
+        "source_help": "A lei ou decisão que faz do dia um feriado, por exemplo a lei municipal."
+      },
+      "fields": {
+        "kind": "Tipo",
+        "date": "Data",
+        "name": "Nome",
+        "source": "Fonte",
+        "scope": "Abrangência",
+        "legal_entity": "Pessoa jurídica",
+        "establishment": "Estabelecimento",
+        "year": "Ano"
+      },
+      "day_kinds_organization": {
+        "public_holiday": "Feriado (municipal ou outro que o produto não traz)",
+        "employer_observed": "Dia concedido pela empresa"
+      },
+      "day_kinds": {
+        "labour": "trabalhista",
+        "banking": "bancário"
+      },
+      "stale": {
+        "title": "Os feriados de {year} ainda não vêm com esta versão",
+        "description": "A versão {release} cobre até {until}. Atualize o Huvela para ver este ano e calcular prazos nele."
+      },
+      "coverage": {
+        "unknown": {
+          "national": {
+            "title": "Feriados nacionais desconhecidos",
+            "description": "O produto não traz feriados para este país. Adicione os feriados de {place} como dias da organização; até lá, prazos não os consideram."
+          },
+          "subdivision": {
+            "title": "Feriados estaduais ou regionais desconhecidos",
+            "description": "O produto não traz os feriados da região de {place}. Adicione-os como dias da organização; até lá, prazos não os consideram."
+          },
+          "municipal": {
+            "title": "Feriados municipais desconhecidos",
+            "description": "O produto não traz os feriados municipais de {place} e nenhum foi adicionado para este ano. Prazos não consideram feriados municipais até que você os adicione."
+          }
+        },
+        "organization": {
+          "national": {
+            "title": "Feriados informados pela organização",
+            "description": "O produto não traz feriados para este país: os de {place} são só os que a organização adicionou."
+          },
+          "subdivision": {
+            "title": "Feriados regionais informados pela organização",
+            "description": "Os feriados da região de {place} são só os que a organização adicionou."
+          },
+          "municipal": {
+            "title": "Feriados municipais informados pela organização",
+            "description": "O produto não traz os feriados municipais de {place}: os listados são os que a organização adicionou. Confira se estão completos."
+          }
+        }
+      },
+      "page": {
+        "intro": "Cada feriado mostra sua origem: o pacote do país, com a lei de cada um, quando o produto traz o calendário do país, ou a organização, que adiciona os demais feriados e os dias que a empresa concede. Os prazos de todas as áreas são calculados com este calendário.",
+        "holidays_title": "Feriados de {place} em {year}",
+        "holidays_description": "Cada feriado com sua origem: o pacote do país, citando a lei, ou a organização.",
+        "add": "Adicionar dia",
+        "unconfirmed": "Não confirmado: {note}",
+        "remove": "Remover",
+        "remove_named": "Remover {name}",
+        "empty": {
+          "title": "Nenhum feriado conhecido neste ano",
+          "description": "Adicione os feriados e os dias que a empresa concede para que os prazos os considerem."
+        },
+        "versions": "Dados usados: {versions} (pacote {pack}, versão {release}).",
+        "no_structure": {
+          "title": "Ainda não há pessoa jurídica",
+          "description": "Os calendários aparecem depois que a estrutura da empresa é cadastrada em Configurações, Pessoas jurídicas."
+        },
+        "whole_legal_entity": "A pessoa jurídica inteira"
+      },
+      "weekdays": {
+        "1": "segunda-feira",
+        "2": "terça-feira",
+        "3": "quarta-feira",
+        "4": "quinta-feira",
+        "5": "sexta-feira",
+        "6": "sábado",
+        "7": "domingo"
+      },
+      "scopes": {
+        "national": "Nacional",
+        "subdivision": "Estadual",
+        "municipal": "Municipal",
+        "employer": "Da empresa"
+      },
+      "origins": {
+        "pack": "Pacote do país",
+        "organization": "Organização"
+      },
+      "explanation": {
+        "rules": {
+          "relative_calendar_days_after": "{amount} dias corridos depois da data de referência",
+          "relative_calendar_days_before": "{amount} dias corridos antes da data de referência",
+          "relative_business_days_after": "{amount} dias úteis ({dayKind}) depois da data de referência",
+          "relative_business_days_before": "{amount} dias úteis ({dayKind}) antes da data de referência",
+          "day_of_month_none": "Dia {day} do mês, {months} mês(es) depois do mês de referência",
+          "day_of_month_earlier": "Dia {day} do mês, {months} mês(es) depois do mês de referência; antecipado se não for dia útil ({dayKind})",
+          "day_of_month_later": "Dia {day} do mês, {months} mês(es) depois do mês de referência; adiado se não for dia útil ({dayKind})",
+          "last_business_day": "Último dia útil ({dayKind}) do mês, {months} mês(es) depois do mês de referência",
+          "earliest_of": "O que ocorrer primeiro entre {count} regras",
+          "latest_of": "O que ocorrer por último entre {count} regras"
+        },
+        "rest_day": "descanso semanal ({weekday})",
+        "holiday": "feriado: {name}",
+        "holiday_with_source": "feriado: {name} ({source})",
+        "anchor": "Data de referência",
+        "start": "Data pela regra",
+        "date": "Prazo",
+        "skipped": "Dias pulados",
+        "chosen": "Escolhida",
+        "unknown": {
+          "national": "Os feriados nacionais de {year} não são conhecidos; o prazo não os considera.",
+          "subdivision": "Os feriados estaduais de {year} não são conhecidos; o prazo não os considera.",
+          "municipal": "Os feriados municipais de {year} não são conhecidos; o prazo não os considera."
+        },
+        "versions": "Dados usados: {versions}."
+      },
+      "grid": {
+        "view_label": "Mostrar como",
+        "view_grid": "Ano",
+        "view_list": "Lista",
+        "key_title": "O que os dias indicam",
+        "layers_title": "Mostrar no ano",
+        "layers": {
+          "national": "Feriados nacionais ({count})",
+          "subdivision": "Feriados estaduais ({count})",
+          "municipal": "Feriados municipais ({count})",
+          "employer": "Folgas da empresa ({count})"
+        },
+        "kinds": {
+          "working": "Dia útil",
+          "rest": "Descanso semanal",
+          "holiday": "Feriado",
+          "day_off": "Folga da empresa"
+        },
+        "rest_source": "descanso semanal: {source}",
+        "today": "hoje",
+        "previous_month": "Mês anterior",
+        "next_month": "Próximo mês",
+        "keys_days": "movem entre dias e semanas,",
+        "keys_months": "entre meses,",
+        "keys_open": "abre o formulário do dia.",
+        "open_day": "Incluir ou remover um dia"
+      }
+    }
+  }
+}

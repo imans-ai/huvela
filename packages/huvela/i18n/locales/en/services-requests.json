@@ -1,0 +1,253 @@
+{
+  "huvela": {
+    "services": {
+      "requests": {
+        "source": "Service desk",
+        "request_types": {
+          "service_approval": "Approval of an HR service request"
+        },
+        "stages": {
+          "manager": "Line manager"
+        },
+        "system": {
+          "approval_declined": "The request was not approved, so it was closed without further action."
+        },
+        "privacy": {
+          "requests": "Answer what people ask HR through the service desk"
+        },
+        "notifications": {
+          "category": "HR service requests",
+          "reply_posted": {
+            "label": "A reply to my request",
+            "title": "New reply on request {protocol}",
+            "body": "Open the request to read it.",
+            "description": "When the desk answers one of your requests."
+          },
+          "waiting_for_you": {
+            "label": "A request waiting for me",
+            "title": "Request {protocol} is waiting for you",
+            "body": "The desk needs something from you to continue.",
+            "description": "When the desk asks you for something."
+          },
+          "request_resolved": {
+            "label": "A resolved request",
+            "title": "Request {protocol} was resolved",
+            "body": "See the answer and check that everything is right.",
+            "description": "When one of your requests is resolved."
+          },
+          "request_received": {
+            "label": "A request received",
+            "title": "Request {protocol} was received",
+            "body": "We will tell you when there is an answer.",
+            "description": "When a request is opened in your name, by you or by someone for you."
+          }
+        },
+        "errors": {
+          "relationship_required": "Choose which of your contracts this is about.",
+          "no_relationship": "You have no contract this request could be about.",
+          "no_linked_person": "Your sign-in is not linked to a person. Ask HR to link it.",
+          "about_or_for": "A request is either about a team member or for someone, not both.",
+          "opener_not_allowed": "This service cannot be opened this way.",
+          "unknown_channel": "Choose how the person asked.",
+          "not_for_yourself": "Open your own requests from your services page.",
+          "no_desk": "This service has no desk to answer it yet.",
+          "no_approver": "Nobody can approve this request. Ask HR.",
+          "requester_only": "Only the person who asked can do this.",
+          "body_required": "Write a message.",
+          "body_too_long": "A message has at most 5,000 characters.",
+          "not_in_this_state": "This cannot be done in the request's current state.",
+          "unknown_hold_reason": "Choose why the request waits.",
+          "unknown_resolution_code": "Choose how it was resolved.",
+          "reason_required": "Give a reason.",
+          "reason_too_long": "A reason has at most 500 characters.",
+          "unknown_method": "Choose how the reply was given.",
+          "unknown_outcome": "Say whether it reached the person.",
+          "not_a_desk_reply": "Only a reply from the desk is delivered."
+        },
+        "states": {
+          "received": "Received",
+          "being_handled": "Being handled",
+          "waiting_for_you": "Waiting for you",
+          "resolved": "Resolved",
+          "closed": "Closed",
+          "cancelled": "Cancelled"
+        },
+        "desk_states": {
+          "open": "Open",
+          "waiting_requester": "Waiting for the person",
+          "on_hold": "On hold",
+          "resolved": "Resolved",
+          "closed": "Closed",
+          "cancelled": "Cancelled"
+        },
+        "hold_reasons": {
+          "opinion": "Waiting for an opinion",
+          "third_party": "Waiting for a third party",
+          "approval": "Waiting for approval",
+          "scheduled": "Waiting for a date"
+        },
+        "resolution_codes": {
+          "answered": "Answered",
+          "done": "Done",
+          "declined": "Declined",
+          "referred": "Referred",
+          "duplicate": "Duplicate"
+        },
+        "origins": {
+          "portal": "Online",
+          "counter": "At the counter",
+          "phone": "By phone",
+          "paper": "On paper",
+          "manager": "By the manager"
+        },
+        "methods": {
+          "in_app": "In the app",
+          "in_person": "In person",
+          "phone": "By phone",
+          "printed": "Printed"
+        },
+        "outcomes": {
+          "delivered": "Reached the person",
+          "attempted": "Tried, did not reach"
+        },
+        "events": {
+          "submitted": "Opened",
+          "replied": "Desk replied",
+          "noted": "Internal note",
+          "asked": "Desk asked the person",
+          "requester_replied": "The person wrote",
+          "held": "Put on hold",
+          "resumed": "Back to open",
+          "resolved": "Resolved",
+          "cancelled": "Cancelled",
+          "delivered": "Delivery recorded",
+          "approval_started": "Sent for approval",
+          "approved": "Approved",
+          "rejected": "Not approved"
+        },
+        "form": {
+          "relationship_n": "Contract {number}",
+          "answer_required": "Answer the questions marked as required.",
+          "title": "New request",
+          "relationship": "Which contract is this about?",
+          "restricted": "Only the named people of the HR desk read this request. It is not anonymous: to report harassment or misconduct, use the ethics channel.",
+          "optional": "Optional",
+          "send": "Send request",
+          "save_draft": "Save and finish later",
+          "draft_saved": "Saved. Your answers are kept for seven days.",
+          "sent": "Request {protocol} sent",
+          "about_report": "Which team member is it about?"
+        },
+        "mine": {
+          "protocol": "Protocol {protocol}",
+          "submitted": "Sent on {date}",
+          "resolved_on": "Resolved on {date}",
+          "answers": "What you asked",
+          "about_you_answers": "What was asked",
+          "about_you": "Your manager asked HR about you, and HR lets you see it.",
+          "conversation": "Conversation",
+          "no_messages": "No reply yet. You will be told when the desk answers.",
+          "you": "You",
+          "desk": "HR desk",
+          "system": "Huvela",
+          "asks": "The desk asks",
+          "write": "Write to the desk",
+          "send": "Send",
+          "sent": "Message sent",
+          "cancel": "Cancel request",
+          "cancel_title": "Cancel request {protocol}?",
+          "cancel_description": "The desk stops working on it. You can open a new request later.",
+          "cancelled": "Request cancelled",
+          "not_answered": "Not answered",
+          "not_found": {
+            "title": "Request not found",
+            "description": "It does not exist or is not one of yours. See your requests in My requests."
+          }
+        },
+        "desk": {
+          "title": "Service desk",
+          "new": "New request for someone",
+          "views": {
+            "open": "Open",
+            "to_tell": "To tell"
+          },
+          "empty": {
+            "open": {
+              "title": "No open requests",
+              "description": "Requests on your desks that you may read appear here."
+            },
+            "to_tell": {
+              "title": "Nothing to tell",
+              "description": "Replies to people who cannot sign in wait here until someone tells them."
+            }
+          },
+          "columns": {
+            "protocol": "Protocol",
+            "service": "Service",
+            "requester": "Person",
+            "state": "State",
+            "desk": "Desk",
+            "updated": "Last change"
+          },
+          "to_tell_count": "{count} reply to tell | {count} replies to tell",
+          "new_message": "New message from the person",
+          "restricted": "Confidential",
+          "confidential_service": "Confidential request",
+          "facts": "About this request",
+          "requester": "Person",
+          "subject": "About",
+          "opened_by": "Opened by",
+          "origin": "How it came",
+          "data_class": "Data class",
+          "version": "Version {number}",
+          "no_sign_in": "Cannot sign in: replies are told in person or by phone.",
+          "answers": "Form",
+          "other_party": "Names someone else: the person does not see this answer here.",
+          "internal_note": "Internal note",
+          "to_tell": "To tell",
+          "history": "History",
+          "modes": {
+            "reply": "Reply",
+            "ask": "Ask the person",
+            "note": "Internal note"
+          },
+          "composer": "Message",
+          "send": "Send",
+          "sent": "Saved",
+          "hold": "Put on hold",
+          "resume": "Back to open",
+          "resolve": "Resolve",
+          "resolve_title": "Resolve request {protocol}",
+          "code": "How it was resolved",
+          "closing_reply": "Closing reply to the person",
+          "cancel": "Cancel",
+          "cancel_title": "Cancel request {protocol}",
+          "reason": "Reason",
+          "record_delivery": "Record how it was told",
+          "delivery_title": "How was the reply given?",
+          "method": "How",
+          "outcome": "Result",
+          "save": "Save",
+          "not_found": {
+            "title": "Request not found",
+            "description": "It does not exist, or you cannot read it: it is not on your desks, your access does not cover the person, or it is about you or your team."
+          }
+        },
+        "intake": {
+          "title": "New request for someone",
+          "description": "Record what a person asks at the counter, by phone or on paper. The person is the requester and sees the request when they sign in.",
+          "person": "Person",
+          "service": "Service",
+          "service_placeholder": "Choose a service",
+          "channel": "How the person asked",
+          "send": "Record request",
+          "sent": "Request {protocol} recorded",
+          "no_services": {
+            "title": "No service takes requests at the desk",
+            "description": "A service opens to agents in Settings, Services."
+          }
+        }
+      }
+    }
+  }
+}

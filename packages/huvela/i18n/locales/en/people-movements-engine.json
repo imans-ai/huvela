@@ -1,0 +1,302 @@
+{
+  "huvela": {
+    "people": {
+      "movements_engine": {
+        "types": {
+          "hire": "Hire",
+          "job_change": "Job change",
+          "transfer": "Transfer",
+          "pay_change": "Pay change",
+          "reporting_change": "Reporting change",
+          "contract_change": "Contract change",
+          "termination": "Termination",
+          "reinstatement": "Reinstatement"
+        },
+        "states": {
+          "draft": "Draft",
+          "pending": "Awaiting approval",
+          "authorized": "Authorized, not applied yet",
+          "applied": "Applied",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn",
+          "cancelled": "Cancelled",
+          "stale": "Needs review"
+        },
+        "acceptance_states": {
+          "pending": "Waiting for the person to accept",
+          "accepted": "Accepted",
+          "withdrawn": "Request withdrawn",
+          "superseded": "Replaced by a newer version"
+        },
+        "request_types": {
+          "hire": "Hire",
+          "job_change": "Job change",
+          "transfer": "Transfer",
+          "pay_change": "Pay change",
+          "reporting_change": "Reporting change",
+          "contract_change": "Contract change",
+          "correction": "Correction of a movement"
+        },
+        "stages": {
+          "hr": "HR",
+          "manager": "Manager approval"
+        },
+        "steps": {
+          "contract_terms": "Contract terms"
+        },
+        "start": "Start a movement",
+        "correction_of": "Correction: {type}",
+        "contract": {
+          "type": "Contract type",
+          "indefinite": "Indefinite",
+          "fixed_term": "Fixed term",
+          "planned_end": "Last day of the term",
+          "weekly_hours": "Weekly hours",
+          "full_time_equivalent": "Full-time equivalent",
+          "full_time_equivalent_hint": "Between 0 and 1"
+        },
+        "fields": {
+          "type": "Kind of change",
+          "effective_date": "Effective from",
+          "reason": "Reason",
+          "correction_reason": "What was recorded wrongly",
+          "action_reason": "Reason",
+          "person": "Person",
+          "legal_entity": "Legal entity",
+          "state": "Status",
+          "actions": "Actions"
+        },
+        "form": {
+          "title_new": "New movement",
+          "title_revise": "Revise movement",
+          "title_correct": "Correct movement",
+          "intro_new": "The change is recorded as a draft. Nothing changes in the record until it is approved; a future date takes effect by itself on that day.",
+          "intro_revise": "Change the draft and save it again. A movement that needs review is checked against the record as it is now.",
+          "intro_correct": "A correction replaces what an applied movement recorded, from the same date. The original stays in the history, and so does what was known before.",
+          "effective_date_help": "A past date is retroactive and may affect closed periods.",
+          "no_reason": "No reason",
+          "also_change": "Also change",
+          "no_step": "This information cannot be edited here yet.",
+          "nothing_to_edit": "Nothing this kind of change affects can be edited here yet.",
+          "type_not_available": "This kind of change is not available for this person.",
+          "save": "Save draft",
+          "submit": "Send for approval",
+          "review": "Check before sending",
+          "retroactive": "This change is retroactive: closed periods it touches are flagged for review.",
+          "becomes": "becomes",
+          "date": {
+            "on": "On this date: {label}",
+            "before": "Last change before: {label}, on {date}",
+            "after": "Next change after: {label}, on {date}",
+            "none_before": "Nothing recorded before this date.",
+            "none_after": "Nothing recorded after this date."
+          }
+        },
+        "review": {
+          "acceptance": "The person must accept: {name}",
+          "document": "Required document: {name}",
+          "deadline": "{name}: by {date}",
+          "nothing": "No remarks for this country.",
+          "records_only": "This country's rules are not checked yet: only the record is kept.",
+          "area_unavailable": "The {area} review could not run; check the proposal again later.",
+          "acceptance_will_wait": "The country requires the person to accept a document, and no published template produces it. Once approved, the movement will wait until HR stores the document about it and asks for the acceptance.",
+          "acceptance_not_asked": "The country asks for the person to accept a document, and no published template produces it. The movement will apply without asking for it."
+        },
+        "actions": {
+          "withdraw_title": "Withdraw",
+          "withdraw_submit": "Withdraw movement",
+          "withdraw_intro": "The movement will not be applied and its approval request is closed. Nothing in the record changes.",
+          "cancel_title": "Cancel",
+          "cancel_submit": "Cancel movement",
+          "cancel_intro": "The movement has not taken effect yet. Cancelling it removes what it would have changed from its date on."
+        },
+        "list": {
+          "title": "Movements",
+          "description": "Job changes, transfers, contract changes and corrections, with their approval and status.",
+          "all_states": "All statuses",
+          "all_types": "All kinds",
+          "count": "{count} movement | {count} movements",
+          "empty_title": "No movements",
+          "empty_description": "Start one from a person's History tab."
+        },
+        "requests": {
+          "title": "My requests",
+          "description": "The changes you asked for your team and where they stand.",
+          "empty_title": "No requests yet",
+          "empty_description": "Start a job change, transfer or reporting change from a team member's page.",
+          "revise": "Review and send"
+        },
+        "page": {
+          "effective": "From {date} · {entity}",
+          "revise": "Revise",
+          "correct": "Correct",
+          "stale": "The record changed after this movement was proposed, so it was not applied. Revise it and send it again.",
+          "findings": "What needs attention",
+          "changes": "What changes",
+          "no_changes": "This movement carries no values yet.",
+          "before": "Before: {value}",
+          "after": "After: {value}",
+          "documents": "Documents and acceptances",
+          "no_documents": "No documents were generated for this movement.",
+          "untitled_document": "Document",
+          "accepted_on": "Accepted on {date}",
+          "trail": "Trail",
+          "approval_case": "Open the approval request",
+          "corrected_movement": "Open the movement this corrects",
+          "correction_link": "Correction ({state})",
+          "created": "Created on {date}",
+          "approval_route": "Approval route",
+          "would_decide": "Who would decide it",
+          "unasked_title": "Waiting for an acceptance nobody could ask for",
+          "unasked_description": "Approved, but there was no document to accept ({names}). Store the signed document about this movement and ask for the acceptance, or withdraw the movement."
+        },
+        "merge_fields": {
+          "type": "Movement: kind",
+          "effective_date": "Movement: effective date",
+          "reason": "Movement: reason",
+          "changes": "Movement: what changes"
+        },
+        "notifications": {
+          "movement_applied": {
+            "label": "A change to my employment was recorded",
+            "description": "When a change to your employment, such as a new job, pay or schedule, or a correction, is recorded.",
+            "title": "A change to your employment was recorded",
+            "body": "It takes effect on {effectiveOn}. See your record for the details."
+          },
+          "movement_stale": {
+            "label": "A request of mine needs review",
+            "description": "When a change you asked for could not be applied because the record changed first.",
+            "title": "Your request needs review",
+            "body": "The record changed before the change effective on {effectiveOn} was applied. Review it and send it again."
+          }
+        },
+        "errors": {
+          "unknown_type": "This kind of movement does not exist.",
+          "type_not_available": "This kind of movement cannot be proposed here yet.",
+          "pay_group_not_registered": "Pay changes become available when pay is managed in Huvela.",
+          "type_needs_hr": "Only HR can propose this kind of movement.",
+          "type_fixed": "The kind of a movement cannot change; withdraw it and start another.",
+          "hire_through_draft": "A hire is drafted with its employment relationship.",
+          "relationship_not_confirmed": "This relationship is not confirmed, so it cannot have movements yet.",
+          "unknown_reason": "Choose a reason from the list.",
+          "other_relationship": "This movement belongs to another relationship.",
+          "not_editable": "This movement can no longer be changed.",
+          "not_a_draft": "Only a draft can be sent for approval.",
+          "not_your_movement": "Only who started this movement, or HR, can send it.",
+          "movement_has_findings": "Fix what needs attention before sending.",
+          "route_not_coverable": "Nobody can approve this movement as a whole.",
+          "not_withdrawable": "An applied, rejected or withdrawn movement cannot be withdrawn.",
+          "decided_by_batch": "This movement belongs to a movement batch: change, submit or withdraw it on the batch.",
+          "reason_required": "Give a reason.",
+          "not_applied": "Only an applied movement can be cancelled or corrected.",
+          "cancel_the_relationship": "A hire is cancelled by cancelling its relationship.",
+          "already_effective": "This movement is already in effect: correct it instead.",
+          "correct_the_original": "Correct the original movement, not its correction.",
+          "cancel_instead": "This movement has not taken effect yet: cancel it instead.",
+          "group_not_registered": "Part of this movement can no longer be applied: {group}.",
+          "group_not_cancellable": "Part of this movement cannot be cancelled: {group}.",
+          "group_not_correctable": "This information cannot be corrected: {group}.",
+          "group_not_in_corrected": "A correction may change only what the original movement changed.",
+          "nothing_changes": "Nothing changes compared with what is in force on that date.",
+          "transfer_moves_nothing": "A transfer must change the unit or the workplace.",
+          "hire_awaiting_approval": "This hire waits for its approval: it is confirmed when the approval request is decided.",
+          "origin_invalid": "The record this Movement comes from is not valid.",
+          "origin_fixed": "The record a Movement comes from cannot change after it is created.",
+          "type_not_authorizable": "This type of movement cannot be authorized by another record.",
+          "invariants_only_for_termination": "Modality and notice regime belong to a termination only.",
+          "termination_invariants_required": "A termination is authorized with its modality and notice regime.",
+          "unknown_modality": "Choose a valid modality.",
+          "unknown_notice_regime": "Choose a valid notice regime.",
+          "authority_kind_unknown": "This kind of authority is not available.",
+          "authority_not_found": "The record that should authorize this movement was not found.",
+          "authority_other_subject": "The authorizing record is about another employment relationship.",
+          "authority_type_not_covered": "The authorizing record cannot authorize this type of movement.",
+          "authority_not_resolved": "The authorizing record has not been approved.",
+          "authority_used": "This authority was already used for another movement.",
+          "authority_payload_differs": "The movement is not exactly what was approved. A different change needs a new decision.",
+          "authority_revision_changed": "The authorizing record changed after it authorized this movement.",
+          "authority_present": "This movement already has an authority.",
+          "not_authorized": "This movement is not authorized by another record.",
+          "expiry_in_the_past": "The last day to use the authority cannot be in the past.",
+          "effective_date_covered": "The approved date cannot change: the authority covers it.",
+          "authority_requested": "The approval has not been decided yet.",
+          "authority_applied": "This movement was already applied.",
+          "authority_withdrawn": "This authorization was withdrawn.",
+          "authority_expired": "This authorization expired without being used.",
+          "authority_stale": "The record changed after this authorization, so it can no longer be applied.",
+          "modality_required": "Name how the relationship ends: the authority covers it."
+        },
+        "consequence": {
+          "title": "What this change does",
+          "updating": "Updating…",
+          "waiting": "Fill in the change to see what it does.",
+          "blocking": "Nothing stops it | 1 thing to fix before sending | {count} things to fix before sending",
+          "changes": "Before and after",
+          "no_changes": "Nothing changes yet.",
+          "country": "Country rules",
+          "readiness": {
+            "supported": "This country's rules were checked.",
+            "partial": "Some of this country's rules were checked; the rest are kept as a record.",
+            "records_only": "This country's rules are not checked yet: only the record is kept."
+          },
+          "periods": "Closed periods",
+          "period": "Closed period from {from} to {to}",
+          "no_periods": "No closed period is touched.",
+          "approvers": "Who decides",
+          "nobody": "Nobody can decide this stage yet; a manager of approvals will hand it to someone.",
+          "someone": "Someone without a name on record",
+          "fallback": "as fallback holder",
+          "no_route": "Who decides is shown once the change can be sent.",
+          "as_of": "As of {date}; people may change before each stage starts.",
+          "shortcut": "saves the draft",
+          "route": {
+            "fallback": "Decided by the fallback holder",
+            "sole_authority": "You alone, with a statement",
+            "nobody": "Nobody can decide it yet",
+            "you": "You",
+            "then": "{previous}, then {next}",
+            "explain": {
+              "fallback": "Nobody in this stage can decide, so the fallback holder named by the route decides it.",
+              "sole_authority": "You are the only person with authority here: you decide it yourself and record a statement.",
+              "seats": "This stage would ask nobody | This stage would ask 1 person, resolved today. | This stage would ask {count} people, resolved today."
+            }
+          }
+        },
+        "privacy": {
+          "authorities": "Movement authorities: the record that decided a movement applied later, and what it covered"
+        },
+        "preview": {
+          "fields": {
+            "status": "Status",
+            "worker_category": "Worker category",
+            "contract_type": "Contract type",
+            "contract_subtype": "Contract subtype",
+            "planned_end": "Planned last day",
+            "weekly_hours": "Contracted hours",
+            "full_time_equivalent": "Full-time equivalent",
+            "external_party": "Contracting party",
+            "supervisor": "Supervisor at the school",
+            "coordinator": "Contract coordinator",
+            "establishment": "Establishment",
+            "work_location": "Work location",
+            "arrangement": "Work arrangement",
+            "unit": "Unit",
+            "job": "Job",
+            "function": "Function",
+            "shares": "Cost centres",
+            "mode": "Reports to",
+            "manager": "Manager",
+            "dotted_lines": "Dotted-line managers",
+            "amount": "Amount",
+            "pay_unit": "Pay unit",
+            "unit_description": "What is paid",
+            "control_mode": "Working-time control",
+            "anchor_date": "Rotation starts on",
+            "time_zone": "Time zone",
+            "control_basis": "Legal basis of the control mode"
+          }
+        }
+      }
+    }
+  }
+}

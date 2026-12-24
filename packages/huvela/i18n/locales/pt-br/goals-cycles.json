@@ -1,0 +1,91 @@
+{
+  "huvela": {
+    "goals": {
+      "cycles": {
+        "new": "Novo ciclo",
+        "edit": "Editar ciclo",
+        "goals_link": "Ver as metas",
+        "period": "{from} a {to}",
+        "days": "{count} dia | {count} dias",
+        "yes": "Sim",
+        "no": "Não",
+        "phase_line": "Fases",
+        "phase_line_help": "As datas valem no fuso horário do ciclo ({zone}).",
+        "empty": {
+          "title": "Nenhum ciclo de metas ainda",
+          "description": "Um responsável pelo programa de metas cria um ciclo com suas datas; os planos e as metas são elaborados dentro dele."
+        },
+        "form": {
+          "create_title": "Novo ciclo de metas",
+          "edit_title": "Editar ciclo de metas",
+          "intro": "Um ciclo define quando as metas são planejadas, quando o plano é travado e quando abre o encerramento. Nada é somado de um ciclo filho para o ciclo pai.",
+          "create": "Criar",
+          "save": "Salvar",
+          "settings": "Configurações",
+          "no_parent": "Sem ciclo pai"
+        },
+        "fields": {
+          "name": "Nome",
+          "code": "Código",
+          "code_help": "Letras minúsculas, dígitos, hífens e sublinhados; único na Organização.",
+          "period": "Período",
+          "phase": "Fase hoje",
+          "starts_on": "Início",
+          "ends_on": "Término",
+          "plan_lock_on": "Travamento do plano",
+          "plan_lock_on_help": "Até esta data as metas são editadas livremente; depois, uma mudança é uma revisão.",
+          "closing_opens_on": "Abertura do encerramento",
+          "closing_opens_on_help": "A partir desta data as metas são encerradas e avaliadas.",
+          "parent": "Ciclo pai",
+          "parent_help": "Opcional. O ciclo pai precisa conter as datas deste ciclo.",
+          "scope": "Abrangência",
+          "scope_help": "Quem pode ter metas neste ciclo.",
+          "scope_unit": "Unidade",
+          "scope_legal_entity": "Empresa",
+          "time_zone": "Fuso horário",
+          "time_zone_help": "As datas e fases do ciclo valem neste fuso horário.",
+          "approval": "Aprovação do plano",
+          "approval_help": "Com aprovação, uma meta só fica ativa depois que o plano é aprovado.",
+          "update_cadence": "Frequência de atualização",
+          "grace_days": "Tolerância",
+          "grace_days_help": "Dias após cada janela de atualização antes de a atualização contar como atrasada (0 a 30).",
+          "person_goal_visibility": "Quem vê as metas individuais por padrão",
+          "person_goal_visibility_help": "O dono pode ampliar para a própria meta; quem edita uma meta pode restringir.",
+          "goal_weights": "Pesos das metas",
+          "goal_weights_help": "Cada meta de um plano tem um peso."
+        },
+        "scopes": {
+          "organization": "Toda a Organização",
+          "org_unit": "Uma unidade e suas subunidades",
+          "legal_entity": "Uma empresa"
+        },
+        "phases": {
+          "planning": "Planejamento",
+          "execution": "Execução",
+          "closing": "Encerramento",
+          "closed": "Encerrado"
+        },
+        "milestones": {
+          "starts": "Início",
+          "plan_lock": "Travamento do plano",
+          "closing_opens": "Abertura do encerramento",
+          "ends": "Término"
+        },
+        "approval": {
+          "none": "Sem aprovação",
+          "on_activation": "Na ativação",
+          "on_activation_and_change": "Na ativação e em cada mudança"
+        },
+        "cadence": {
+          "weekly": "Semanal",
+          "biweekly": "Quinzenal",
+          "monthly": "Mensal",
+          "none": "Sem frequência definida"
+        }
+      },
+      "profiles": {
+        "steward": "Responsável pelo programa de metas"
+      }
+    }
+  }
+}

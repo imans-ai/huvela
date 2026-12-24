@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "moves": {
+    "title": "Proposed equipment changes",
+    "description": "Review the proposed changes. Nothing is issued or returned by this preview.",
+    "line": "{name} × {quantity}",
+    "held": "Currently held",
+    "unchanged": "No equipment changes were proposed.",
+    "unavailable": "The equipment proposal is unavailable.",
+    "actions": { "keep": "Keep", "return": "Return", "add": "Add", "carry_over": "Carry over" }
+  } } }
+}

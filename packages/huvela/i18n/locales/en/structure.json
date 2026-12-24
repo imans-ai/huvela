@@ -1,0 +1,188 @@
+{
+  "huvela": {
+    "structure": {
+      "permissions": {
+        "view": "View the employer structure",
+        "manage": "Manage the employer structure"
+      },
+      "nav": {
+        "legal_entities": "Legal entities",
+        "legal_entities_description": "The employers of your organization, each with its country and tax identifier.",
+        "establishments": "Establishments",
+        "establishments_description": "The registered units of each legal entity, with their address and time zone.",
+        "work_locations": "Work locations",
+        "work_locations_description": "Where work physically happens, remote included."
+      },
+      "ports": {
+        "employer_attributes": "Country attributes of employers and establishments"
+      },
+      "privacy": {
+        "employer": "Identify the employer, which may be a natural person, in labour, tax and social-security records."
+      },
+      "errors": {
+        "duplicate_tax_id": "Another legal entity already has this tax identifier.",
+        "duplicate_registration_number": "This legal entity already has an establishment with this registration number.",
+        "head_office_taken": "This legal entity already has a head office. Change that one first.",
+        "nothing_changed": "Nothing was changed.",
+        "already_deactivated": "This record is already deactivated.",
+        "has_active_establishments": "Deactivate its establishments first.",
+        "has_active_work_locations": "Deactivate its work locations first.",
+        "before_opening": "This date is before the establishment opened ({openedOn}).",
+        "legal_entity_inactive": "This legal entity is not in use on that date.",
+        "establishment_inactive": "This establishment is not in use on that date.",
+        "work_location_inactive": "This work location is not in use on that date.",
+        "establishment_of_another_legal_entity": "This establishment belongs to another legal entity.",
+        "work_location_of_another_establishment": "This work location belongs to another establishment.",
+        "not_in_force": "The employment relationship is not in force on {date}.",
+        "already_set_up": "The company is already set up. Add more legal entities under Settings.",
+        "required": "Fill in this field.",
+        "currency": "Use the three-letter currency code, such as BRL or EUR.",
+        "country": "Use the two-letter country code, such as BR or PT.",
+        "pack_data_unsupported": "This country's pack takes no extra attributes.",
+        "pack_data_invalid": "The country attributes are not valid."
+      },
+      "work_location_kinds": {
+        "office": "Office",
+        "plant": "Plant",
+        "warehouse": "Warehouse",
+        "store": "Store",
+        "site": "Site or project",
+        "remote": "Remote"
+      },
+      "fields": {
+        "country": "Country",
+        "country_help": "Two-letter code, such as BR or PT.",
+        "tax_id_kind": "Kind of identifier",
+        "tax_id": "Tax identifier",
+        "legal_name": "Legal name",
+        "trade_name": "Trade name",
+        "currency": "Currency",
+        "currency_help": "Three-letter code, such as BRL or EUR.",
+        "time_zone": "Time zone",
+        "time_zone_help": "Used where an establishment or work location gives none.",
+        "establishment_time_zone_help": "Leave empty to use the legal entity's time zone.",
+        "work_location_time_zone_help": "Leave empty to use the establishment's time zone.",
+        "optional": "Optional",
+        "legal_entity": "Legal entity",
+        "establishment": "Establishment",
+        "registration_kind": "Kind of registration",
+        "registration_number": "Registration number",
+        "head_office": "Head office",
+        "head_office_help": "A legal entity has one head office.",
+        "name": "Name",
+        "kind": "Kind",
+        "status": "Status",
+        "subdivision": "State or region",
+        "subdivision_help": "The code the country uses, such as SP.",
+        "municipality_code": "Municipality code",
+        "opened_on": "Opened on",
+        "opened_on_help": "The first day it existed. Today when left empty.",
+        "effective_from": "Effective from",
+        "effective_from_help": "The new values hold from this day; earlier dates keep the old ones. Today when left empty.",
+        "address": "Address",
+        "street": "Street",
+        "number": "Number",
+        "complement": "Complement",
+        "district": "District",
+        "city": "City",
+        "postal_code": "Postal code"
+      },
+      "form": {
+        "create": "Create",
+        "save": "Save"
+      },
+      "list": {
+        "show_inactive": "Show inactive",
+        "active": "In use",
+        "inactive": "Inactive",
+        "edit": "Edit",
+        "edit_named": "Edit {name}",
+        "deactivate": "Deactivate",
+        "deactivate_named": "Deactivate {name}",
+        "menu": "Actions for {name}",
+        "clear_filters": "Clear filters",
+        "filters_title": "Filters"
+      },
+      "deactivate": {
+        "title": "Deactivate {name}?",
+        "description": {
+          "legal-entities": "From today it can no longer be chosen for new records. Its history stays.",
+          "establishments": "From today it can no longer be chosen for new records. Its history stays.",
+          "work-locations": "From today it can no longer be chosen for new records. Its history stays."
+        },
+        "confirm": "Deactivate",
+        "done": "{name} was deactivated."
+      },
+      "legal_entities": {
+        "new": "New legal entity",
+        "empty": {
+          "title": "No legal entity yet",
+          "description": "Start with your company: a few answers create it and its head office.",
+          "description_view": "An owner of the organization sets up the company here.",
+          "action": "Set up the company"
+        },
+        "form": {
+          "create_title": "New legal entity",
+          "edit_title": "Edit legal entity",
+          "intro": "The employer as registered with the tax authority. The tax identifier is checked by the country's rules."
+        },
+        "search": "Search by name or tax identifier"
+      },
+      "establishments": {
+        "new": "New establishment",
+        "empty": {
+          "title": "No establishment yet",
+          "description": "Each legal entity has at least its head office. Add the other registered units here."
+        },
+        "form": {
+          "create_title": "New establishment",
+          "edit_title": "Edit establishment",
+          "create_intro": "A registered unit of a legal entity, with its own registration number.",
+          "edit_intro": "Changes take effect on the date you choose; past dates keep the values they had.",
+          "registration": "Registration number {number}"
+        },
+        "search": "Search by name, city or registration number"
+      },
+      "work_locations": {
+        "new": "New work location",
+        "empty": {
+          "title": "No work location yet",
+          "description": "Work locations are optional. Add them when work happens somewhere other than the establishment itself."
+        },
+        "form": {
+          "create_title": "New work location",
+          "edit_title": "Edit work location",
+          "intro": "Where work physically happens. Its own time zone and region, when given, win over the establishment's.",
+          "no_establishment": "No establishment"
+        },
+        "search": "Search by name, establishment or city"
+      },
+      "first_run": {
+        "title": "Set up your company",
+        "intro": "A few answers create your company and its head office. You can add more legal entities and establishments later.",
+        "company": {
+          "title": "Company",
+          "description": "The employer as registered with the tax authority."
+        },
+        "site": {
+          "title": "Head office",
+          "description": "Where the company is registered. Everything left empty takes the company's values.",
+          "registration_help": "Leave empty to use the company's tax identifier."
+        },
+        "submit": "Create company",
+        "done": {
+          "title": "Your company is set up",
+          "description": "Add more legal entities, establishments and work locations under Settings.",
+          "action": "Open legal entities"
+        }
+      },
+      "home": {
+        "first_run": {
+          "title": "Set up your company",
+          "description": "Huvela needs to know who the employer is before anything else. It takes a minute.",
+          "action": "Start"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "huvela": { "worktime": { "analytics": {
+    "initial": "Definição inicial",
+    "origin": "Origem da apuração",
+    "scheduleKnown": "Cobertura da jornada prevista",
+    "onlyClosed": "Inclui apurações fechadas e resultados fechados importados. Exclui apurações abertas e reabertas.",
+    "unknownSchedule": "O tempo previsto exclui apurações antigas e dias sem jornada prevista registrada.",
+    "includesImported": "Este período inclui apurações históricas importadas de outro sistema.",
+    "postedBank": "Inclui apenas lançamentos efetivados no banco de horas. Exclui projeções de apurações abertas.",
+    "scheduled_seconds": { "label": "Segundos previstos antes das ausências" },
+    "worked_seconds": { "label": "Segundos trabalhados" },
+    "deficit_seconds": { "label": "Segundos de déficit" },
+    "late_seconds": { "label": "Segundos de atraso" },
+    "overtime_band_1": { "label": "Segundos extras da faixa 1" },
+    "overtime_band_2": { "label": "Segundos extras da faixa 2" },
+    "overtime_rest_day": { "label": "Segundos extras em dias de descanso" },
+    "overtime_holiday": { "label": "Segundos extras em feriados" },
+    "scheduled_hours": { "label": "Horas previstas", "formula": "Tempo previsto antes de descontar as ausências, em horas." },
+    "worked_hours": { "label": "Horas trabalhadas", "formula": "Tempo trabalhado em apurações fechadas, em horas." },
+    "deficit_hours": { "label": "Déficit de horas", "formula": "Déficits de tempo em apurações fechadas, em horas." },
+    "late_hours": { "label": "Horas de atraso", "formula": "Atrasos em apurações fechadas, em horas." },
+    "overtime_band_1_hours": { "label": "Horas extras da faixa 1", "formula": "Tempo extra da primeira faixa em apurações fechadas, em horas." },
+    "overtime_band_2_hours": { "label": "Horas extras da faixa 2", "formula": "Tempo extra da segunda faixa em apurações fechadas, em horas." },
+    "overtime_rest_day_hours": { "label": "Horas extras em dias de descanso", "formula": "Tempo extra em dias de descanso em apurações fechadas, em horas." },
+    "overtime_holiday_hours": { "label": "Horas extras em feriados", "formula": "Tempo extra em feriados em apurações fechadas, em horas." },
+    "bank_balance": { "label": "Saldo do banco de horas", "formula": "Saldo líquido efetivado, em horas, na data de referência." },
+    "bank_lots_expiring": { "label": "Lotes do banco de horas a vencer", "formula": "Lotes com saldo que vencem em até 30 dias, incluindo a data de referência." },
+    "import": {
+      "label": "Apurações históricas fechadas",
+      "legal_entity_country": "País da Entidade Legal",
+      "legal_entity_tax_id": "Identificação fiscal da Entidade Legal",
+      "registration_number": "Matrícula do Vínculo",
+      "month": "Primeiro dia do mês fechado",
+      "issues": {
+        "before_cutover": "Informe o primeiro dia de um mês que terminou antes da data de corte e de hoje.",
+        "unknown_relationship": "Não foi encontrado um Vínculo elegível para esta Entidade Legal, matrícula e mês.",
+        "native_sheet": "Uma apuração do Huvela já cobre parte ou todo este mês.",
+        "already_imported": "Já existem resultados diferentes importados para este mês. Reverta essa importação antes de substituí-los.",
+        "duplicate": "Mais de uma linha indica o mesmo Vínculo e mês.",
+        "seconds": "Informe um número inteiro não negativo de segundos, até 31 dias."
+      }
+    }
+  } } }
+}

@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "obligations": {
+          "datasets": {
+            "layout": "Formato de eventos de eSocial",
+            "definitions": "Obligaciones legales del empleador: eventos de eSocial, FGTS, tributos y declaraciones anuales"
+          },
+          "notes": {
+            "fact_notices_only": "Huvela prepara avisos para el declarante. No transmite eventos a eSocial.",
+            "layout_incomplete": "Está pendiente la revisión especializada del diseño y de los requisitos previos.",
+            "definitions_validation": "Los plazos siguen la investigación de los documentos de eSocial y obligaciones y quedan marcados como no confirmados hasta que un especialista los valide."
+          },
+          "filing_families": {
+            "tables": "Eventos de tabla (eventos de tabela)",
+            "non_periodic": "Eventos no periódicos (eventos não periódicos)",
+            "sst": "Eventos de salud y seguridad en el trabajo (eventos de SST)",
+            "periodic": "Eventos periódicos (eventos periódicos)"
+          },
+          "counterparties": {
+            "esocial": "eSocial",
+            "fgts": "FGTS (Caixa)",
+            "receita_federal": "Hacienda federal (Receita Federal)",
+            "worker": "La persona trabajadora"
+          },
+          "definitions": {
+            "admission_filing": "Alta en eSocial (S-2200)",
+            "preliminary_admission_filing": "Alta preliminar en eSocial (S-2190)",
+            "tsve_start_filing": "Inicio de un trabajador sin contrato de empleo (TSVE, S-2300)",
+            "contract_change_filing": "Cambio de contrato en eSocial (S-2206)",
+            "tsve_change_filing": "Cambio de contrato de un trabajador sin contrato de empleo (TSVE, S-2306)",
+            "personal_data_filing": "Cambio de datos personales en eSocial (S-2205)",
+            "leave_filing": "Licencia en eSocial (S-2230)",
+            "reinstatement_filing": "Reincorporación en eSocial (S-2298)",
+            "termination_filing": "Baja en eSocial (S-2299)",
+            "tsve_end_filing": "Fin de un trabajador sin contrato de empleo (TSVE, S-2399)",
+            "termination_payment": "Pago y documentos de la baja (verbas rescisórias)",
+            "fgts_termination": "Depósito del FGTS de la baja (FGTS rescisório)",
+            "periodic_closing": "Cierre de los eventos periódicos de eSocial (S-1299)",
+            "fgts_monthly": "Depósito mensual del FGTS (FGTS Digital)",
+            "contributions_payment": "Pago de las contribuciones a la seguridad social (DARF previdenciário)",
+            "dctfweb": "Declaración de tributos federales (DCTFWeb)",
+            "efd_reinf": "Declaración de retenciones (EFD-Reinf)",
+            "income_statements": "Comprobantes anuales de rendimientos a los trabajadores (informe de rendimentos)"
+          }
+        }
+      }
+    }
+  }
+}

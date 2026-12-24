@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "timeclock": {
+          "classifications": {
+            "managerial": "Management record (not a REP)",
+            "rep_c": "REP-C (conventional time clock)",
+            "rep_a": "REP-A (alternative system)",
+            "rep_p": "REP-P (registered program)"
+          },
+          "receipt_notices": {
+            "managerial": "Management record: this confirmation is not a REP comprovante (Portaria MTP 671/2021).",
+            "external": "Recorded by an external time clock, which issues its own receipt.",
+            "rep_p": "Receipt of a registered REP-P. Without the qualified signature it is a draft with no statutory effect."
+          },
+          "coverage": {
+            "no_registration": "No Program Registration ships with Huvela: built-in recorders are management records until one is complete."
+          },
+          "layouts": {
+            "afd": "AFD (Arquivo Fonte de Dados)"
+          }
+        }
+      }
+    }
+  }
+}

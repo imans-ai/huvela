@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "issuance": {
+      "permissions": {
+        "perform": "Entregar itens no balcão",
+        "pending_view": "Ver entregas aguardando confirmação",
+        "confirm_on_behalf": "Confirmar uma entrega em nome do trabalhador a partir de uma via assinada"
+      },
+      "nav": {
+        "my_received": "O que recebi",
+        "my_received_description": "Equipamentos e itens sob minha guarda, e entregas aguardando minha confirmação.",
+        "team_received": "Itens recebidos",
+        "team_received_description": "Entregas que meus liderados ainda não confirmaram.",
+        "group": "Balcão de entregas",
+        "counter": "Balcão",
+        "counter_description": "Escolha um trabalhador, veja o que está pendente e entregue.",
+        "pending": "Entregas pendentes",
+        "pending_description": "Entregas não confirmadas, aguardando acesso ou contestadas."
+      },
+      "storeroom": "Almoxarife",
+      "counter": {
+        "worker": "Pessoa que recebe", "change": "Trocar pessoa", "search_hint": "Digite pelo menos duas letras do nome", "no_workers": "Nenhuma pessoa encontrada neste balcão",
+        "due": "Itens a entregar", "due_help": "Selecione os itens que serão entregues neste atendimento.", "item": "Item", "reason": "Motivo", "pick": "Preparar entrega", "include": "Entregar este item", "no_options": "Não há item deste tipo no catálogo.",
+        "model": "Modelo do item", "size": "Tamanho", "quantity": "Quantidade", "guidance": "Orientação dada à pessoa", "exception": "Justificativa da exceção do certificado", "exception_help": "Obrigatória quando o certificado é desconhecido ou inválido.",
+        "place": "Local da entrega", "review": "Revisar {count} item | Revisar {count} itens", "review_help": "Confira os itens entregues neste local: {place}. A pessoa fará uma única confirmação para este atendimento.", "record": "Registrar entrega", "saved": "{count} item entregue | {count} itens entregues", "saved_help": "A entrega aguarda a confirmação de quem recebeu.", "nothing_due": "Nenhum item a entregar neste balcão", "elsewhere": "{count} item aguarda em outro balcão | {count} itens aguardam em outro balcão"
+      },
+      "reason": { "rule": "Requisito de segurança", "kit": "Kit", "replacement": "Substituição", "requested": "Item solicitado" },
+      "kind": { "ppe": "Equipamento de proteção", "asset": "Equipamento", "uniform": "Uniforme", "other": "Outros itens" },
+      "ppe": { "safety_boots": "Botas de segurança", "protective_gloves": "Luvas de proteção", "hearing_protection": "Protetor auditivo", "safety_glasses": "Óculos de proteção", "harness": "Cinturão de segurança", "hard_hat": "Capacete de segurança", "respiratory_protection": "Proteção respiratória", "flame_resistant_clothing": "Vestimenta resistente a chamas" },
+      "state": { "awaiting": "Aguardando confirmação", "confirmed": "Confirmado", "disputed": "Não recebido", "withdrawn": "Retirado pela área responsável", "signed": "Assinado", "refused": "Recusou-se a assinar", "unable": "Não pôde assinar" },
+      "received": {
+        "intro": "Confira cada item abaixo. Você confirma tudo o que recebeu de uma só vez.", "empty": "Nenhuma entrega registrada", "history": "Itens já registrados", "owner_ack": "Abrir a confirmação original", "got_it": "Recebi este item: {item}", "account": "O que você não recebeu?", "owner_queue": "Seu relato será enviado à área responsável pela entrega.", "shared_term": "Este termo também inclui outro item marcado como não recebido. A área responsável precisa revisar antes da confirmação.", "statement": "Ler o termo deste item", "confirm": "Confirmar meu recebimento", "consequence": "Cada item marcado mantém seu próprio termo. | O relato de {count} item vai para a área responsável. | Os relatos de {count} itens vão para as áreas responsáveis.", "saved": "Sua resposta foi registrada", "saved_counts": "Itens confirmados: {confirmed}. Itens informados como não recebidos: {disputed}."
+      },
+      "pending": { "overdue_after": "Marcar como atrasada após este número de dias", "empty": "Nenhuma entrega precisa de atenção", "hidden": "Nome indisponível", "age": "{count} dia em aberto | {count} dias em aberto", "no_login": "Pessoa sem acesso ao aplicativo", "overdue": "Em atraso", "remind": "Enviar lembrete", "sent_worker": "Lembrete enviado à pessoa", "sent_counter": "Lembrete encaminhado ao almoxarifado", "sent_paper": "Resultado do registro em papel salvo" },
+      "paper": { "title": "Confirmação em papel", "intro": "Imprima a entrega com os termos. Anexe a cópia assinada ou informe por que não houve assinatura.", "reference": "Entrega {id} · Versão {version}", "attachment": "Imprima e anexe este documento antes de assinar: {name}", "signature": "Assinatura de quem recebeu: ____________________  Data: _______________", "print": "Imprimir entrega", "save": "Registrar resultado", "outcome": "O que aconteceu", "scan": "Cópia assinada", "note": "Descreva o que aconteceu", "invalid_file": "Selecione um arquivo legível com menos de 10 MB." },
+      "reminders": { "worker": "Confirme seus itens recebidos", "worker_body": "Confira e confirme os itens em O que recebi.", "counter": "Uma entrega precisa de confirmação em papel", "counter_body": "Uma pessoa sem acesso ao aplicativo aguarda confirmação no balcão." }
+    }
+  }
+}

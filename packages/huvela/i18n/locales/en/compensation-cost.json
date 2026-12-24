@@ -1,0 +1,13 @@
+{
+  "huvela": { "compensation": { "cost": {
+    "plan_view": "View workforce plans", "plan_manage": "Edit workforce plans", "cost_viewer": "People cost viewer", "employer_cost": "Employer cost",
+    "budget_approval": "Submit for budget approval", "snapshot_purpose": "Preserve the people costs known at month close", "budget_purpose": "Plan staffing and people costs",
+    "invalid": "Check the value entered.", "invalid_state": "This version cannot be changed or submitted.", "empty": "No records for this selection",
+    "all": "All accessible entities", "entity": "Legal Entity", "month": "Month", "basis": "Cost basis", "group": "Group", "component": "Component", "value": "Value", "status": "Status",
+    "contractual": "Contractual estimate", "actual": "Payroll actual", "unit": "Unit", "cost_centre": "Cost Centre", "organization": "Legal Entity total", "unassigned": "Unassigned",
+    "estimated": "Estimated", "needs_review": "Needs review", "unavailable": "Unavailable", "suppressed": "Hidden to protect individual pay", "not_budgeted": "Not budgeted",
+    "draft": "Draft", "in_approval": "Awaiting approval", "approved": "Approved", "superseded": "Superseded", "existing": "Existing", "addition": "Addition", "reduction": "Reduction",
+    "kind": "Line kind", "planned_fte": "Planned FTE", "budget": "Budget", "stock_hint": "Planned FTE at month-end, with reductions subtracted.", "missing_fte": "Lines without planned FTE are excluded.", "edit": "Edit FTE", "save": "Save", "cancel": "Cancel",
+    "components": { "base_pay": "Base pay", "employer_loading": "Employer loading", "extra_payments": "Extra salary payments", "fte": "Month-end FTE", "thirteenth": "Thirteenth salary", "vacation_premium": "Vacation premium", "fgts": "FGTS", "cpp": "Employer social security", "rat_fap": "Occupational risk contribution", "third_parties": "Third-party contributions", "actual": "Payroll actual", "payroll": "Payroll actual" }
+  } } }
+}

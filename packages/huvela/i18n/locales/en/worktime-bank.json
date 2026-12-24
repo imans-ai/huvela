@@ -1,0 +1,127 @@
+{
+  "huvela": {
+    "worktime": {
+      "bank": {
+        "purposes": {
+          "hour_bank": "Keeping the hour-bank ledger, reservations and manual entries"
+        },
+        "request_types": {
+          "manual_entry": "Manual hour-bank entry"
+        },
+        "stages": {
+          "second_holder": "A second holder"
+        },
+        "notifications": {
+          "lot_expiring": {
+            "label": "Hour-bank hours expiring",
+            "title": "{minutes} minutes of your hour bank expire on {expiresOn}",
+            "body": "What is not compensated by then is paid as overtime."
+          },
+          "manual_decided": {
+            "label": "Manual hour-bank entry decided",
+            "title": "A manual hour-bank entry was {outcome}",
+            "body": "Open the hour bank to see it."
+          }
+        },
+        "entry_kinds": {
+          "credit": "Credit",
+          "debit": "Compensation",
+          "expiry_payout": "Paid at expiry",
+          "settlement": "Settled at termination",
+          "manual_entry": "Manual entry",
+          "opening_balance": "Opening balance",
+          "reversal": "Reversal"
+        },
+        "manual_kinds": {
+          "credit": "Credit",
+          "debit": "Debit",
+          "opening_balance": "Opening balance",
+          "reversal": "Reversal"
+        },
+        "modalities": {
+          "same_period": "Same period",
+          "individual_agreement": "Individual written agreement",
+          "collective_agreement": "Collective agreement (CCT/ACT)"
+        },
+        "position": {
+          "burn_down": "Provisional balance after each expiry",
+          "burn_down_excludes": "Assumes no new hours or compensation.",
+          "expiry": "Expiry",
+          "balance": "Posted balance",
+          "projection": "Projection of the open period",
+          "reserved": "Reserved for time off",
+          "available": "Available",
+          "not_enrolled": "You are not in an hour-bank plan: overtime is paid.",
+          "lots": "Hours by expiry",
+          "lot_line": "Earned {earned}, expires {expires}",
+          "history": "Movements"
+        },
+        "mine": {
+          "empty": {
+            "title": "No hour bank yet",
+            "description": "Hours are posted to your bank when a period closes."
+          },
+          "unlinked": {
+            "title": "Your user is not linked to a person",
+            "description": "Ask HR to link your user to see your hour bank."
+          }
+        },
+        "page": {
+          "caption": "Hour-bank balances",
+          "person": "Person",
+          "balance": "Balance",
+          "expiring": "Expiring in 30 days",
+          "next_expiry": "Next expiry",
+          "plans": "Plans",
+          "plan_version": "Version {number} from {from}: {modality}, {months} months",
+          "manual": "Manual entry",
+          "fields": {
+            "document": "Evidence document ID",
+            "relationship": "Contract",
+            "kind": "Kind",
+            "hours": "Hours",
+            "earned_on": "Earned on",
+            "expires_on": "Expires on",
+            "reason": "Reason"
+          },
+          "send_manual": "Send for a second holder's decision",
+          "manual_sent": "Manual entry sent",
+          "failed": "It could not be done",
+          "empty": {
+            "title": "No hour-bank balances",
+            "description": "Balances appear once periods close for people in an hour-bank plan."
+          }
+        },
+        "errors": {
+          "already_reversed": "That entry was already reversed.",
+          "code_invalid": "Use lower-case letters, digits and underscores.",
+          "configure_required": "You may not configure time tracking.",
+          "discount_basis_required": "Name the clause a discount rests on.",
+          "document_required": "Attach an evidence document.",
+          "document_invalid": "Choose an issued document for this contract.",
+          "source_already_used": "That absence already has a different reservation.",
+          "earned_on_required": "Give the date the hours were earned.",
+          "entry_required": "Choose the entry to reverse.",
+          "expires_on_invalid": "The expiry comes after the date earned.",
+          "factor_invalid": "The factor is a decimal such as 1 or 1.5.",
+          "feeds_incomplete": "Say for every overtime kind whether it goes to the bank or to pay.",
+          "interval_reversed": "The end comes after the start.",
+          "limit_out_of_range": "The limit is not valid.",
+          "name_required": "Give a name.",
+          "not_enough_balance": "There are not enough hours in the bank.",
+          "not_in_population": "This person is outside your access.",
+          "plan_not_found": "Plan not found.",
+          "reason_required": "Give a reason.",
+          "route_not_coverable": "Nobody can decide this entry; check the approval routes.",
+          "seconds_out_of_range": "The amount of time is not valid.",
+          "source_required": "The reservation needs its source.",
+          "version_not_after_previous": "A new version starts after the previous one.",
+          "warnings_out_of_range": "Up to four warnings, 1 to 120 days before.",
+          "window_out_of_range": "The window is 1 to 24 months.",
+          "text_too_long": "The text is too long.",
+          "demo_only": "Only in a demonstration organization."
+        }
+      }
+    }
+  }
+}

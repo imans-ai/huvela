@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "notes": {
+            "relationship_records_only": "Records only: categories and contract types are generic, and nothing is checked against the country's labour rules."
+          },
+          "categories": {
+            "employee": "Employee",
+            "intern": "Intern",
+            "officer": "Officer",
+            "contractor": "Contractor",
+            "external_worker": "External worker"
+          },
+          "contract_types": {
+            "indefinite": "Without a fixed term",
+            "fixed_term": "Fixed term"
+          }
+        }
+      }
+    }
+  }
+}

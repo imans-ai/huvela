@@ -1,0 +1,127 @@
+{
+  "huvela": {
+    "timeclock": {
+      "files": {
+        "purposes": {
+          "recorder_files": "Raw files of external time recorders, their imports and the attribution of their marks to workers."
+        },
+        "errors": {
+          "builtin_recorder": "A recorder built into Huvela receives its marks as they are punched; only an external clock or program imports files.",
+          "recorder_closed": "This recorder is closed and records nothing more.",
+          "file_name_required": "Choose the file to send.",
+          "file_empty": "The file is empty.",
+          "file_too_large": "The file is larger than {megabytes} MB. Export a shorter period from the clock.",
+          "file_unreadable": "The file could not be read.",
+          "files_unsupported": "This country has no raw-file layout Huvela reads.",
+          "file_refused": "The file was refused: {count} lines could not be read, the first on line {line}.",
+          "employer_mismatch": "The file names another employer.",
+          "recorder_mismatch": "The file comes from another recorder (number {number}).",
+          "file_missing": "The stored copy of the file is missing.",
+          "import_failed": "The import stopped because of an unexpected error.",
+          "reason_required": "Say why this worker is the one behind the identifier.",
+          "not_attributable": "Only an imported mark no worker was matched to can be attributed.",
+          "relationship_of_another_legal_entity": "That worker is employed by another legal entity than the recorder.",
+          "already_attributed": "These marks are already attributed to that worker.",
+          "outside_relationship_dates": "The marks fall outside the dates of that employment.",
+          "acquisition_range": "Choose a period of up to {days} days.",
+          "acquisition_scope": "Choose an establishment or a recorder.",
+          "demo_only": "Only in a demo organisation."
+        },
+        "schemes": {
+          "cpf": "CPF",
+          "pis": "PIS"
+        },
+        "recorder": {
+          "not_found": {
+            "title": "Recorder not found",
+            "description": "It may have been removed, or the link is wrong. Go back to the recorders."
+          },
+          "serial": "Serial {serial}",
+          "backing": "Authorised by collective agreement {reference}"
+        },
+        "acquisition": {
+          "title": "Acquisition",
+          "description_external": "Whether the marks of each of the last fourteen days have arrived: a file covers the day, none of the clock's numbers is missing and nothing waits for an attribution.",
+          "description_builtin": "This recorder receives its marks as they are punched.",
+          "empty": {
+            "title": "Nothing to show yet",
+            "description": "Days appear here once the recorder has marks or files."
+          },
+          "states": {
+            "complete": "Complete",
+            "waiting": "Waiting for attribution",
+            "gap": "Missing",
+            "not_due": "Not due yet",
+            "direct": "Punched directly"
+          },
+          "marks": "No marks | 1 mark | {n} marks",
+          "unattributed": "None waiting | 1 waiting | {n} waiting",
+          "sequence_gap": "The clock's numbers {after} to {before} skip {missing}: those records never arrived.",
+          "covered_through": "Files received cover up to {date}."
+        },
+        "list": {
+          "title": "Files received",
+          "description": "Every file is kept as it was received and can be downloaded again, byte for byte.",
+          "file": "File",
+          "range": "Period",
+          "import": "Import",
+          "queued": "Importing…",
+          "counts": "{journalled} recorded, {skipped} already there, {unmatched} without a worker",
+          "layout": "{layout}, version {version}",
+          "numbers": "Numbers {first} to {last}",
+          "warnings": "No warnings | 1 warning kept with the file | {n} warnings kept with the file",
+          "download": "Download",
+          "empty": {
+            "title": "No files yet",
+            "description": "Export the file from the clock and send it here; its marks join the recorder's journal."
+          }
+        },
+        "states": {
+          "queued": "Queued",
+          "imported": "Imported",
+          "failed": "Failed"
+        },
+        "upload": {
+          "button": "Send a file",
+          "title": "Send a file of {name}",
+          "submit": "Send",
+          "intro": "Huvela reads the layout and version from the file, checks that it is this employer's and this clock's, and imports it in the background. The same file again changes nothing.",
+          "file": "File",
+          "file_help": "The text file exported from the clock (in Brazil, the AFD).",
+          "received": "{name} was received and is being imported.",
+          "replayed": "{name} had already been received: nothing changed."
+        },
+        "inbox": {
+          "title": "Marks without a worker",
+          "description": "Imported marks whose identifier no recorder knows yet. Say once who the worker is: every mark of that identifier is attributed and the next files match it by themselves.",
+          "worker": "Identifier",
+          "recorder": "Recorder",
+          "marks": "Marks",
+          "identifier": "{scheme} {value}",
+          "reasons": {
+            "unknown_identifier": "Nobody has said who this is yet",
+            "outside_enrolment": "Known, but not for these dates"
+          },
+          "waiting": "No marks wait for a worker | 1 mark waits for a worker | {n} marks wait for a worker",
+          "open": "Open the list",
+          "empty": {
+            "title": "Every mark has its worker",
+            "description": "Marks of an imported file whose identifier no recorder knows appear here."
+          }
+        },
+        "attribute": {
+          "button": "Attribute",
+          "title": "Who is this worker?",
+          "submit": "Attribute the marks",
+          "intro": "{count} marks on {recorder}, from {from} to {to}, wait for a worker. The marks themselves never change: the attribution is kept beside them.",
+          "worker": "Worker",
+          "worker_help": "Someone employed by the recorder's legal entity on those dates.",
+          "reason": "Reason",
+          "reason_help": "How you know: the clock's enrolment list, the badge handed over, the worker's own confirmation.",
+          "done": "No mark was attributed | 1 mark was attributed | {n} marks were attributed",
+          "left_out": "None left waiting | 1 mark outside the dates of that employment still waits | {n} marks outside the dates of that employment still wait"
+        }
+      }
+    }
+  }
+}

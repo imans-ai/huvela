@@ -1,0 +1,363 @@
+{
+  "huvela": {
+    "time_off": {
+      "leaves": {
+        "optional": "Opcional",
+        "none": "Não informado",
+        "no_diagnosis": "Nunca escreva aqui um diagnóstico ou um código de doença.",
+        "employer_days_used": "Dias pagos pela empresa já usados por um afastamento anterior: {count} | Dias pagos pela empresa já usados por um afastamento anterior: {count} | Dias pagos pela empresa já usados por um afastamento anterior: {count}",
+        "return_exam_required": "É preciso o exame de retorno ao trabalho antes de a pessoa voltar às atividades.",
+        "certificates": "Nenhum atestado | Atestado | Atestados ({count})",
+        "received_on": "Recebido em {date}",
+        "certificate_period": "Cobre de {from} a {to}",
+        "review_in_queue": "Revisar na fila de atestados",
+        "dates": "{from} a {to}",
+        "open_end": "sem fim definido",
+        "detail": "Caso de afastamento",
+        "back": "Voltar à lista",
+        "open": "Abrir",
+        "open_named": "Abrir o afastamento de {name}",
+        "open_absence": "Abrir a ausência",
+        "filter": "Mostrar",
+        "tabs": {
+          "cases": "Casos",
+          "formalities": "Formalidades"
+        },
+        "filters": {
+          "open": "Casos em aberto",
+          "benefit_due": "Pedido de benefício a fazer",
+          "return_due": "Retorno não registrado",
+          "return_cases": "Casos de retorno",
+          "all": "Todos"
+        },
+        "columns": {
+          "person": "Pessoa",
+          "category": "Afastamento",
+          "dates": "Datas",
+          "benefit": "Benefício",
+          "attention": "A fazer"
+        },
+        "attention": {
+          "benefit_due": "Pedido de benefício a fazer",
+          "return_due": "Retorno não registrado",
+          "certificates": "Nenhum atestado aguardando | 1 atestado aguardando | {count} atestados aguardando",
+          "reported": "Comunicado, a confirmar"
+        },
+        "empty": {
+          "title": "Nenhum caso de afastamento",
+          "description": "Afastamentos por doença, acidente de trabalho e licenças parentais das pessoas que você acompanha aparecem aqui, com o benefício e o retorno."
+        },
+        "categories": {
+          "sickness": "Doença",
+          "work_accident": "Acidente de trabalho",
+          "parental": "Licença parental"
+        },
+        "certificate_states": {
+          "received": "Recebido",
+          "accepted": "Aceito",
+          "needs_information": "Informação pedida",
+          "rejected": "Recusado"
+        },
+        "benefit_states": {
+          "not_required": "Não necessário",
+          "to_request": "A requerer",
+          "requested": "Requerido",
+          "under_review": "Em análise",
+          "granted": "Concedido",
+          "denied": "Indeferido",
+          "appeal": "Em recurso",
+          "ceased": "Cessado"
+        },
+        "return_states": {
+          "open": "Aberto",
+          "readaptation": "Readaptação",
+          "appeal": "Recurso",
+          "returned": "Retornou",
+          "legal_decision": "Decisão jurídica"
+        },
+        "benefit": {
+          "title": "Benefício do INSS",
+          "record_step": "Registrar etapa",
+          "due_from": "Devido a partir de {date}",
+          "protocol": "Protocolo",
+          "requested_on": "Requerido em",
+          "decided_on": "Decidido em",
+          "granted_from": "Concedido a partir de",
+          "granted_until": "Concedido até",
+          "ceased_on": "Cessado em",
+          "denial_outcome": "Depois do indeferimento",
+          "denial_outcome_help": "Como ficam os dias depois dos dias pagos pela empresa. Decida com a folha ou com o jurídico.",
+          "outcomes": {
+            "employer_paid_leave": "Pagos pela empresa",
+            "unpaid_leave": "Licença não remunerada",
+            "unjustified": "Falta injustificada",
+            "return_to_work": "Retorno ao trabalho",
+            "appeal": "Recurso pendente"
+          },
+          "form_title": "Registrar etapa do benefício",
+          "form_intro": "Registre a resposta do INSS. Uma decisão muda quem paga os dias a partir do 16º, e a folha dos meses fechados é avisada.",
+          "step": "Etapa",
+          "note": "Observação",
+          "evidence": "Carta de decisão ou comprovante",
+          "save": "Registrar etapa"
+        },
+        "return_case": {
+          "title": "Casos de retorno",
+          "open_title": "Abrir caso de retorno",
+          "update_title": "Atualizar",
+          "intro": "Um caso de retorno mantém visível o intervalo depois da alta até que seja decidido: os dias continuam provisórios e ninguém fica registrado como pagador.",
+          "reason": "Motivo",
+          "state": "Situação",
+          "fitness_label": "Aptidão para o trabalho",
+          "decided_on": "Decidido em",
+          "note": "Observação",
+          "save": "Salvar",
+          "opened_on": "Aberto em {date}",
+          "reasons": {
+            "benefit_ceased": "O benefício cessou",
+            "benefit_denied": "O benefício foi indeferido",
+            "fitness_unknown": "A aptidão para o trabalho é desconhecida"
+          },
+          "fitness": {
+            "fit": "Apto",
+            "unfit": "Inapto",
+            "restricted": "Apto com restrições",
+            "pending": "Exame pendente",
+            "unknown": "Desconhecida"
+          }
+        },
+        "parental": {
+          "title": "Licença parental",
+          "form_title": "Registrar licença parental",
+          "form_intro": "Registre o evento e as escolhas; o fim da licença e as partes dela vêm das regras vigentes na data do evento.",
+          "summary": "{event}: {days} dias legais.",
+          "extension": "Sem dias de prorrogação | Mais 1 dia de prorrogação | Mais {count} dias de prorrogação",
+          "person_search": "Encontre a pessoa",
+          "person": "Pessoa",
+          "no_person": "Ninguém encontrado",
+          "no_person_help": "Digite pelo menos duas letras do nome.",
+          "event": "Evento",
+          "role": "Responsável",
+          "expected_on": "Data prevista",
+          "event_on": "Data do evento",
+          "leave_start": "Primeiro dia da licença",
+          "leave_start_help": "No parto, entre 28 dias antes do parto e a data do parto.",
+          "extension_requested": "A pessoa pediu a prorrogação do Empresa Cidadã",
+          "extension_requested_help": "Vale só se a empresa estiver inscrita no programa na data.",
+          "hospitalisation_from": "Internação desde",
+          "discharged_on": "Alta em",
+          "evidence": "Certidão ou decisão judicial",
+          "calculate": "Calcular",
+          "plan": "Licença calculada",
+          "plan_dates": "De {from} a {to}",
+          "plan_days": "{statutory} dias legais, {extension} dias de prorrogação",
+          "record": "Registrar licença",
+          "events": {
+            "birth": "Nascimento",
+            "adoption": "Adoção",
+            "guardianship": "Guarda para fins de adoção",
+            "miscarriage": "Perda gestacional",
+            "stillbirth": "Natimorto"
+          },
+          "roles": {
+            "birth_parent": "Gestante",
+            "other_parent": "Outro responsável",
+            "adoptive_parent": "Adotante"
+          }
+        },
+        "protection": {
+          "title": "Estabilidade",
+          "protected": "Estabilidade",
+          "window": "De {from} a {to}",
+          "window_open": "Desde {from}, fim ainda desconhecido",
+          "confirm": "Confirmar",
+          "dismiss": "Descartar",
+          "note_placeholder": "Observação (obrigatória para descartar)",
+          "bases": {
+            "pregnancy": "Gestação",
+            "work_accident": "Acidente de trabalho",
+            "paternity": "Paternidade"
+          },
+          "states": {
+            "proposed": "Proposta",
+            "confirmed": "Confirmada",
+            "ended": "Encerrada",
+            "dismissed": "Descartada"
+          }
+        },
+        "clinical": {
+          "title": "Registro clínico",
+          "description": "Só quem tem acesso clínico vê esta parte. Toda alteração fica registrada.",
+          "continues": "Continua um afastamento anterior da mesma causa",
+          "continues_help": "Afastamentos da mesma causa dentro de 60 dias dividem os dias pagos pela empresa.",
+          "not_linked": "Sem vínculo",
+          "spell": "Afastamento de {from} a {to}",
+          "save_link": "Salvar vínculo",
+          "diagnosis": "Código do diagnóstico",
+          "diagnosis_help": "Registre só se o paciente autorizou por escrito. Atestado sem diagnóstico é válido.",
+          "authorised": "O paciente autorizou registrar o diagnóstico",
+          "save_details": "Salvar"
+        },
+        "review": {
+          "received": "Recebido em {date}, enviado por {by}",
+          "submitters": {
+            "self": "a própria pessoa",
+            "manager": "a liderança",
+            "hr": "o RH"
+          },
+          "absence": "Ausência de {from} a {to}",
+          "beyond_end": "O atestado cobre mais dias que a ausência registrada. Talvez o RH precise prorrogar a ausência.",
+          "earlier_spell": "Outro afastamento por doença desta pessoa terminou pouco antes deste. Decida se a causa é a mesma.",
+          "file_title": "Arquivo do atestado",
+          "file_help": "A abertura do arquivo fica registrada com o seu motivo.",
+          "reason": "Por que você vai abrir",
+          "open_file": "Abrir o arquivo",
+          "no_file": "A pessoa ainda não enviou o arquivo.",
+          "issued_on": "Emitido em",
+          "days_recommended": "Dias de afastamento indicados",
+          "period_from": "Período de",
+          "period_to": "Período até",
+          "issuer_name": "Emitido por",
+          "issuer_registration": "Registro profissional",
+          "note": "Observação para a pessoa",
+          "note_help": "Obrigatória para pedir informação ou recusar. A pessoa lê. Nunca um diagnóstico.",
+          "accept": "Aceitar",
+          "ask_information": "Pedir informação",
+          "reject": "Recusar"
+        },
+        "queue": {
+          "filter": "Mostrar",
+          "filters": {
+            "open": "A revisar",
+            "accepted": "Aceitos",
+            "rejected": "Recusados"
+          },
+          "columns": {
+            "person": "Pessoa",
+            "received": "Recebido",
+            "period": "Período",
+            "state": "Situação"
+          },
+          "period": "{from} a {to}",
+          "no_period": "Sem período informado",
+          "open": "Revisar",
+          "open_named": "Revisar o atestado de {name}",
+          "detail": "Atestado",
+          "back": "Voltar à fila",
+          "empty": {
+            "title": "Nenhum atestado para revisar",
+            "description": "Os atestados que as pessoas enviam pelo celular e os que o RH digitaliza aguardam a revisão aqui."
+          }
+        },
+        "my": {
+          "page_title": "Afastado por doença",
+          "page_intro": "Avise o RH que você está afastado por doença ou que sofreu um acidente de trabalho, e envie o atestado por foto.",
+          "title": "Meus afastamentos e atestados",
+          "tell_sick": "Estou doente",
+          "starts_on": "Primeiro dia de ausência",
+          "starts_on_help": "Até {days} dias atrás. Para ausências mais antigas, fale com o RH.",
+          "ends_on": "Último dia de ausência",
+          "ends_on_help": "Conforme o atestado, se ele disser.",
+          "work_accident": "Foi um acidente de trabalho",
+          "work_accident_help": "O RH e a saúde ocupacional acompanham o acidente.",
+          "file": "Foto ou PDF do atestado",
+          "file_help": "Você pode enviar agora ou depois.",
+          "file_too_large": "O arquivo tem mais de 5 MB.",
+          "privacy_title": "Quem vê o seu atestado",
+          "privacy_body": "Só as pessoas que a empresa indicou para revisar atestados podem abrir o arquivo, e cada abertura fica registrada. A sua liderança vê só as datas. Atestado sem diagnóstico é válido.",
+          "send": "Enviar",
+          "send_file": "Enviar o atestado",
+          "sent_title": "Enviado",
+          "sent_with_file": "O RH recebeu o seu atestado e vai revisá-lo.",
+          "sent_without_file": "O RH sabe que você está ausente. Envie o atestado quando tiver.",
+          "not_linked": "O seu usuário ainda não está vinculado a uma pessoa nesta empresa.",
+          "nothing": "Nada por aqui ainda.",
+          "absences": "Meus afastamentos",
+          "certificates": "Atestados enviados",
+          "protections": "Minha estabilidade",
+          "dates": "{from} a {to}",
+          "open_end": "sem fim definido",
+          "waiting_hr": "Aguardando a confirmação do RH",
+          "sent_on": "Enviado em {date}",
+          "no_file_yet": "Arquivo ainda não enviado",
+          "protected_until": "Estabilidade de {from} a {to}",
+          "protected_open": "Estabilidade desde {from}",
+          "absence": "Ausência"
+        },
+        "notifications": {
+          "update": {
+            "label": "Novidades sobre as suas ausências",
+            "title": "Uma novidade sobre as suas ausências",
+            "body": "Abra a sua página de ausências para ver."
+          }
+        },
+        "profiles": {
+          "medical_certificate_reviewer": "Revisor de atestados médicos"
+        },
+        "purposes": {
+          "certificates": "Receber e revisar atestados médicos e manter o registro clínico das ausências",
+          "leave_cases": "Administrar afastamentos por doença, acidente e licenças parentais, o benefício, o retorno e a estabilidade que geram"
+        },
+        "reasons": {
+          "benefit_facts": "Decisão do benefício registrada",
+          "parental_plan": "Licença parental calculada",
+          "continuation": "Vinculado a um afastamento anterior"
+        },
+        "ports": {
+          "leaves": "Regras de afastamentos",
+          "reporting": "Afastamentos a informar",
+          "protection": "Períodos de estabilidade"
+        },
+        "errors": {
+          "absence_closed": "Esta ausência foi cancelada ou descartada.",
+          "not_linked": "O seu usuário não está vinculado a uma pessoa.",
+          "not_yours": "Esta ausência não é sua.",
+          "not_a_sickness": "Esta ausência não é por doença nem por acidente de trabalho.",
+          "start_required": "Informe o primeiro dia de ausência.",
+          "no_relationship": "Você não tem vínculo de trabalho nessa data.",
+          "choose_relationship": "Escolha a qual vínculo isto se refere.",
+          "end_before_start": "O último dia é anterior ao primeiro.",
+          "too_far_back": "Isto foi há mais de {days} dias. Fale com o RH.",
+          "locked_period": "Estas datas estão num período fechado. Fale com o RH.",
+          "no_sickness_type": "A empresa não tem um tipo de ausência por doença configurado.",
+          "other_relationship": "O atestado e a ausência são de vínculos diferentes.",
+          "already_reviewed": "Este atestado já foi revisado.",
+          "note_required": "Escreva uma observação.",
+          "absence_required": "Vincule o atestado a uma ausência antes de aceitá-lo.",
+          "reason_required": "Informe um motivo.",
+          "clinical_grant_required": "Abrir um atestado exige uma concessão com acesso clínico.",
+          "no_file": "Não há arquivo.",
+          "diagnosis_needs_authorisation": "O diagnóstico só é registrado com a autorização do paciente.",
+          "self_link": "Uma ausência não pode continuar a si mesma.",
+          "not_an_earlier_spell": "Escolha um afastamento anterior por doença do mesmo vínculo.",
+          "days_recommended": "Os dias indicados devem ser um número inteiro de 0 a 730.",
+          "period_order": "O período termina antes de começar.",
+          "benefit_step": "O benefício não pode passar desta situação para a escolhida.",
+          "decided_on_required": "Informe a data da decisão.",
+          "granted_from_required": "Informe a data de início do benefício.",
+          "granted_until_order": "O fim da concessão é anterior ao início.",
+          "ceased_on_required": "Informe a data de cessação do benefício.",
+          "ceased_before_grant": "O benefício não pode cessar antes de ser concedido.",
+          "no_return_case": "Um caso de retorno só é aberto para doença, acidente ou licença parental.",
+          "return_case_closed": "Este caso de retorno está encerrado.",
+          "confirmed_in_future": "A data de confirmação está no futuro.",
+          "not_proposed": "Só uma estabilidade proposta pode ser confirmada ou descartada.",
+          "no_parental_rules": "Não há regras de licença parental para o país desta empresa. Registre a licença com um tipo de ausência da própria empresa.",
+          "outside_population": "Você não pode ver as ausências desta pessoa.",
+          "parental": {
+            "employer_not_enrolled": "A empresa não está inscrita no Empresa Cidadã nesta data.",
+            "maternity_start_window": "A licença deve começar entre {earliest} e o parto.",
+            "dataset_unavailable": "As regras de licença parental para {on} não estão disponíveis."
+          }
+        },
+        "return_check": {
+          "fit": "A saúde ocupacional considerou a pessoa apta para o retorno.",
+          "restricted": "A saúde ocupacional considerou a pessoa apta para o retorno, com restrições.",
+          "unfit": "A saúde ocupacional considerou a pessoa inapta para o retorno.",
+          "pending": "O exame de retorno está agendado e o resultado ainda não saiu. Não atribua atividades até lá.",
+          "unknown": "Nenhum exame de retorno está agendado e a saúde ocupacional ainda não respondeu. Não atribua atividades antes do exame de retorno."
+        }
+      }
+    }
+  }
+}

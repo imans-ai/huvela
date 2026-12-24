@@ -1,0 +1,369 @@
+{
+  "huvela": {
+    "assets": {
+      "equipment": {
+        "catalogs": {
+          "asset_type": "Asset type"
+        },
+        "asset_types": {
+          "notebook": "Notebook",
+          "monitor": "Monitor",
+          "mobile_phone": "Mobile phone",
+          "badge": "Badge",
+          "uniform": "Uniform",
+          "headset": "Headset"
+        },
+        "document_types": {
+          "assets_responsibility_term": "Term of responsibility for equipment",
+          "assets_return_receipt": "Equipment return receipt",
+          "assets_evidence": "Equipment evidence"
+        },
+        "trackings": {
+          "individual": "One by one, with a tag",
+          "quantity": "By quantity"
+        },
+        "asset_states": {
+          "available": "Available",
+          "reserved": "Reserved",
+          "in_custody": "With someone",
+          "in_repair": "In repair",
+          "missing": "Missing",
+          "retired": "Retired"
+        },
+        "conditions": {
+          "good": "Good",
+          "worn": "Worn",
+          "damaged": "Damaged",
+          "not_working": "Not working",
+          "incomplete": "Incomplete"
+        },
+        "occurrence_kinds": {
+          "loss": "Loss",
+          "theft": "Theft",
+          "damage": "Damage",
+          "malfunction": "Malfunction",
+          "not_returned": "Not returned",
+          "not_received": "Worker says item was not received"
+        },
+        "outcomes": {
+          "repair": "Sent for repair",
+          "replace": "Replaced",
+          "write_off": "Written off",
+          "recovered": "Recovered",
+          "no_action": "No action"
+        },
+        "request_states": {
+          "pending": "Waiting",
+          "approved": "Approved",
+          "rejected": "Not approved",
+          "withdrawn": "Withdrawn"
+        },
+        "return_reasons": {
+          "returned": "Returned",
+          "transferred": "Carried over to another relationship",
+          "replaced": "Replaced",
+          "written_off": "Written off",
+          "recatalogued": "Recatalogued without a physical return"
+        },
+        "arrangements": {
+          "on_site": "On site",
+          "hybrid": "Hybrid",
+          "remote": "Remote"
+        },
+        "request_type": "Equipment request",
+        "stages": {
+          "manager": "Line manager"
+        },
+        "privacy": {
+          "custody": "Keep the record of equipment entrusted to each person: deliveries, terms, returns, requests and occurrences."
+        },
+        "sheet": {
+          "label": "Assets",
+          "columns": {
+            "tag": "Tag",
+            "asset_type": "Asset type code",
+            "serial_number": "Serial number",
+            "model": "Model",
+            "legal_entity_tax_id": "Owner company tax ID",
+            "notes": "Notes"
+          }
+        },
+        "notifications": {
+          "queue_item": {
+            "label": "Equipment queue",
+            "description": "When something new reaches the equipment queue you look after.",
+            "title": "Something new in your equipment queue",
+            "body": "Open the queue to see what to provide, collect or look into."
+          },
+          "return_due": {
+            "label": "Equipment to return",
+            "description": "When equipment in your care must be returned, and by when.",
+            "title": "Please return your equipment by {dueOn}",
+            "body": "See what to return, where and how in My equipment."
+          },
+          "return_pending": {
+            "label": "Team returns pending",
+            "description": "When someone in your team still has equipment to return.",
+            "title": "Someone in your team has a return pending"
+          }
+        },
+        "errors": {
+          "name_required": "Give it a name.",
+          "tracking_invalid": "Choose how it is tracked.",
+          "tracking_in_use": "Items of this type were already delivered; its tracking cannot change.",
+          "asset_type_code_unknown": "This code is not in the asset type list.",
+          "asset_type_code_taken": "There is already a type with this code.",
+          "asset_type_by_quantity": "This type is tracked by quantity and has no individual items.",
+          "asset_type_inactive": "This type is no longer offered.",
+          "asset_type_unknown": "Choose an asset type.",
+          "tag_required": "Give it a tag.",
+          "tag_taken": "Another item already has this tag.",
+          "state_not_restorable": "Only an item in repair or missing can be made available again.",
+          "reason_required": "Say why.",
+          "kit_lines_required": "Add at least one line.",
+          "kit_line_repeated": "The same item appears twice.",
+          "quantity_invalid": "Check the quantity.",
+          "provision_closed": "This line is already closed.",
+          "asset_wrong_type": "This item is not of the type asked for.",
+          "asset_not_available": "This item is not available.",
+          "reservation_in_past": "The reservation must end today or later.",
+          "delivery_lines_required": "Add at least one item.",
+          "delivered_in_future": "The delivery cannot be in the future.",
+          "condition_invalid": "Choose the condition.",
+          "condition_required": "Choose the condition it came back in.",
+          "protective_type": "Record protective equipment in Health and Safety, not in the asset catalogue.",
+          "original_delivery_required": "Enter the date and time of the original delivery.",
+          "disputed_receipt_no_charge": "A disputed delivery cannot be referred for a charge.",
+          "provision_of_another_holder": "This line belongs to someone else.",
+          "asset_repeated": "The same item appears twice.",
+          "asset_or_type_required": "Choose an item or a type.",
+          "asset_required_for_type": "Choose which item, by its tag.",
+          "term_not_applicable": "Items held by a place have no term.",
+          "custody_closed": "This item was already returned.",
+          "received_in_future": "The return cannot be in the future.",
+          "carry_over_needs_relationship": "Only items held by a person can be carried over.",
+          "carry_over_same_relationship": "Choose another relationship.",
+          "carry_over_other_person": "The new relationship must be of the same person.",
+          "custodies_required": "Choose at least one item.",
+          "return_due_closed": "This return is already settled.",
+          "tracking_required": "Give the tracking reference.",
+          "justification_required": "Say why you need it.",
+          "custody_of_another_holder": "That item belongs to someone else.",
+          "no_decider": "Nobody can decide this request yet; ask HR.",
+          "request_closed": "This request is already closed.",
+          "occurrence_kind_invalid": "Choose what happened.",
+          "description_required": "Describe what happened.",
+          "occurred_in_future": "The date cannot be in the future.",
+          "outcome_invalid": "Choose the outcome.",
+          "occurrence_resolved": "This occurrence is already resolved.",
+          "charge_needs_relationship": "Only an item held by a person can be referred.",
+          "charge_already_referred": "This occurrence was already referred.",
+          "grace_days_invalid": "Give a number of days between 0 and 365.",
+          "legal_entity_unknown": "No company has this tax ID.",
+          "work_resource_unavailable": "Kits can name work resources once work access is available.",
+          "invalid": "This could not be saved.",
+          "asset_retired": "This item is already retired.",
+          "asset_held": "Someone holds this item; record its return first."
+        },
+        "fields": {
+          "accessories": "Accessories",
+          "active": "In use",
+          "arrangements": "Work arrangements",
+          "asset": "Item",
+          "asset_type": "Asset type",
+          "catalog_code": "Code",
+          "condition": "Condition",
+          "description": "What happened",
+          "expected_return": "Expected return",
+          "grace_days": "Grace period (days)",
+          "holder": "Held by",
+          "inspection_on_return": "Inspected on return",
+          "item": "Item",
+          "justification": "Why you need it",
+          "model": "Model",
+          "name": "Name",
+          "notes": "Notes",
+          "occurred_on": "When",
+          "occurrence_kind": "What happened",
+          "outcome": "Outcome",
+          "owner": "Owner company",
+          "place": "Place",
+          "quantity": "Quantity",
+          "reason": "Reason",
+          "relationship": "Employment",
+          "requires_approval": "Requests need the line manager",
+          "returnable": "Returned at the end",
+          "serial_number": "Serial number",
+          "shipping_instructions": "Shipping instructions for remote returns",
+          "state": "State",
+          "tag": "Tag",
+          "term_required": "Needs a term of responsibility",
+          "tracking": "Tracking",
+          "tracking_reference": "Tracking reference",
+          "worker_account": "The worker's account"
+        },
+        "form": {
+          "choose_asset": "Choose an item",
+          "create": "Create",
+          "save": "Save",
+          "expected_return_help": "For a loan; leave empty while it is the person’s to keep.",
+          "optional": "Optional",
+          "relationship_n": "Employment {n}",
+          "reserved_asset": "The reserved item",
+          "worker_account_help": "What the person says happened. Payroll decides; nothing is deducted here."
+        },
+        "actions": {
+          "print_term": "Download term to print",
+          "signed_term_title": "Record signed term",
+          "signed_term_intro": "Upload the Term of Responsibility signed on paper. The acceptance records you as the recorder.",
+          "signed_term_submit": "Record acceptance",
+          "signed_term_file": "Signed scan",
+          "signed_term_date": "Date signed",
+          "reserve_title": "Reserve an item",
+          "reserve_submit": "Reserve",
+          "reserve_intro": "Hold an available item for this person until the delivery.",
+          "deliver_title": "Deliver",
+          "deliver_submit": "Record delivery",
+          "deliver_intro": "A term of responsibility is generated and asked of the person.",
+          "waive_title": "Not needed",
+          "waive_submit": "Close the line",
+          "waive_intro": "Close this line without delivering it.",
+          "return_title": "Record return",
+          "return_submit": "Record return",
+          "return_intro": "Record what came back and its condition. A receipt is generated for the person.",
+          "dispatch_title": "I sent it back",
+          "dispatch_submit": "Save",
+          "dispatch_intro": "Give the tracking reference of the shipment.",
+          "request_title": "Ask for an item",
+          "request_submit": "Send request",
+          "request_intro": "Some items need your line manager’s approval first.",
+          "occurrence_title": "Report a problem",
+          "occurrence_submit": "Report",
+          "occurrence_intro": "Loss, theft, damage or malfunction. Attach evidence in My documents if asked.",
+          "resolve_title": "Resolve",
+          "resolve_submit": "Save outcome",
+          "resolve_intro": "How this occurrence ended.",
+          "charge_title": "Refer a charge",
+          "charge_submit": "Refer to payroll",
+          "charge_intro": "Payroll decides whether anything is charged. Nothing is deducted here."
+        },
+        "holder": {
+          "unknown": "Someone"
+        },
+        "custody": {
+          "delivered_on": "Delivered on {date}",
+          "held": "Held",
+          "overdue": "1 day late | {days} days late",
+          "returned": "Returned",
+          "term_pending": "Term not accepted yet"
+        },
+        "asset": {
+          "history": "Who held it",
+          "now": "now",
+          "period": "{from} to {to}"
+        },
+        "asset_form": {
+          "create_title": "New item",
+          "edit_title": "Edit item",
+          "intro": "An item tracked one by one, with a tag unique in the organization.",
+          "restore": "Back from repair or found: make it available",
+          "tag_help": "The label stuck on the item."
+        },
+        "type_form": {
+          "create_title": "New asset type",
+          "edit_title": "Edit asset type",
+          "intro": "The rules every item of this type follows.",
+          "code_help": "A code from the asset type list in Settings › Catalogs.",
+          "ppe_note": "Personal protective equipment is recorded by health and safety, not here.",
+          "classification": "Is this ordinary equipment or protective equipment?",
+          "ordinary": "Ordinary equipment",
+          "protective": "Protective equipment",
+          "open_safety": "Open protective equipment"
+        },
+        "kit_form": {
+          "create_title": "New kit",
+          "edit_title": "Edit kit",
+          "intro": "Every kit that matches a person applies; a repeated item keeps the higher quantity.",
+          "arrangements_help": "Empty: every arrangement.",
+          "add_line": "Add item",
+          "remove_line": "Remove item"
+        },
+        "inventory": {
+          "add": "Add item",
+          "all_states": "Every state",
+          "all_types": "Every type",
+          "description": "Items tracked one by one and who holds them.",
+          "empty_title": "No items yet",
+          "empty_description": "Add items here or import them from a spreadsheet.",
+          "held_by_place": "Shared, held by a place",
+          "holder_hidden": "Held by someone outside your access",
+          "search": "Tag, serial or model"
+        },
+        "queue": {
+          "description": "What to provide, collect and look into, with only what you need to know about each person.",
+          "empty_title": "Nothing waiting",
+          "empty_description": "New hires, leavers, requests and occurrences appear here.",
+          "mine": "Only lines I took",
+          "claim": "Take it",
+          "provide": "To provide | To provide (1) | To provide ({count})",
+          "returns": "Returns | Returns (1) | Returns ({count})",
+          "terms": "Terms waiting | Terms waiting (1) | Terms waiting ({count})",
+          "requests": "Requests | Requests (1) | Requests ({count})",
+          "occurrences": "Occurrences | Occurrences (1) | Occurrences ({count})",
+          "provide_line": "{item} × {quantity}",
+          "reserved": "Reserved: {tag} until {until}",
+          "due_on": "Due on {date}",
+          "dispatched": "Sent back, tracking {tracking}",
+          "awaiting_approval": "Waiting for the line manager",
+          "not_returned_note": "Not returned after the grace period. This establishes no liability by itself.",
+          "stat_provide": "To provide",
+          "stat_returns": "Returns due",
+          "stat_terms": "Terms waiting",
+          "stat_occurrences": "Occurrences"
+        },
+        "mine": {
+          "description": "What you hold, what to return and how, and what you asked for.",
+          "unlinked_title": "Your user is not linked to a person yet",
+          "unlinked_description": "Ask HR to link it to see your equipment here.",
+          "holding": "With you",
+          "holding_empty": "You hold no equipment.",
+          "term_to_accept": "Accept the term of responsibility in your Inbox.",
+          "return_by": "Return by {date}",
+          "requests": "Your requests",
+          "returned": "Returned",
+          "receipt_in_documents": "Your receipt is in My documents.",
+          "occurrences": "What you reported",
+          "occurrence_open": "Being looked into"
+        },
+        "tab": {
+          "label": "Equipment and access",
+          "equipment": "Equipment",
+          "empty_title": "No equipment",
+          "empty_description": "Deliveries to this person appear here."
+        },
+        "home": {
+          "title": "My queue",
+          "open": "Open the queue",
+          "provide": "Nothing to provide | 1 item to provide | {count} items to provide",
+          "returns": "No returns | 1 return | {count} returns",
+          "occurrences": "No occurrences | 1 occurrence | {count} occurrences"
+        },
+        "settings": {
+          "description": "Asset types, kits and returns.",
+          "types": "Asset types",
+          "kits": "Kits",
+          "returns": "Returns",
+          "edit": "Edit",
+          "inactive": "not in use",
+          "kit_lines": "No items | 1 item | {count} items",
+          "kits_empty_title": "No kits yet",
+          "kits_empty_description": "A kit says what a person gets by job, place or arrangement.",
+          "grace_help": "Days after the expected return before a \"not returned\" occurrence opens."
+        },
+        "profiles": {
+          "asset_custodian": "Asset custodian"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+import { expect, it } from 'vitest';
+import { completeParticipation, discover, expressInterest, myOpportunityActivity, opportunitiesIHost, publishOpportunity, saveOpportunity, select, withdrawInterest } from '../../../server/areas/career';
+import { privacy } from '../../../server/areas/career/privacy';
+import { register } from '../../../server/composition/career/opportunities';
+import { register as registerProfile } from '../../../server/composition/career/profile';
+import { caseState, decideCase } from '../../../server/kernel/approvals';
+import { newId } from '../../../server/kernel/ids';
+import { registerProcessingDeclarations } from '../../../server/kernel/privacy';
+import { LocalDate } from '../../../server/kernel/time';
+import { createTestContext, expectAuditEvent, linkFor, testLegalEntities } from '../../support';
+
+registerProfile();
+register();
+registerProcessingDeclarations(privacy.filter(({ activity }) => activity === 'career.opportunities').map(declaration => ({ module: 'career', declaration })));
+
+it('hides expressions from the manager until selection and activates only after release', async () => {
+  const t = await createTestContext({ permissions: 'all' });
+  const [legalEntityId] = await testLegalEntities(t, 1);
+  const on = LocalDate.parse('2026-11-14');
+  const host = t.people.addRelationship({ name: 'Ana Reis', legalEntityId: legalEntityId!, start: on });
+  const lead = t.people.addRelationship({ name: 'Eva Paz', legalEntityId: legalEntityId!, start: on });
+  const member = t.people.addRelationship({ name: 'Ivo Paz', legalEntityId: legalEntityId!, start: on, managerId: lead.relationshipId });
+  const h = await t.asUser({ id: 'host' }, { permissions: 'all' });
+  const m = await t.asUser({ id: 'manager' }, { permissions: 'all' });
+  const w = await t.asUser({ id: 'worker' }, { permissions: 'all' });
+  await linkFor(t, h, host.personId);
+  await linkFor(t, m, lead.personId);
+  await linkFor(t, w, member.personId);
+  const draft = await saveOpportunity(h.ctx, { hostRelationshipId: host.relationshipId, title: 'Quality project', description: 'Help test a process', kind: 'project', share: 20, startsOn: on, endsOn: on, closesOn: on, seats: 1 });
+  await publishOpportunity(h.ctx, { opportunityId: draft.id }, { expectedVersion: draft.version });
+  const expression = await expressInterest(w.ctx, { opportunityId: draft.id, relationshipId: member.relationshipId, note: 'I would like to help' });
+  expect(await opportunitiesIHost(m.ctx, {})).toEqual([]);
+  await expect(myOpportunityActivity(m.ctx, { relationshipId: member.relationshipId })).rejects.toMatchObject({ code: 'no_access' });
+  expect(await myOpportunityActivity(w.ctx, { relationshipId: member.relationshipId })).toMatchObject({ expressions: [{ id: expression.id, state: 'submitted' }], participations: [] });
+  expect(await opportunitiesIHost(h.ctx, {})).toMatchObject([{ expressions: [{ id: expression.id }] }]);
+  await expect(discover(h.ctx, { jobId: newId() })).rejects.toMatchObject({ code: 'no_access' });
+  const selected = await select(h.ctx, { expressionId: expression.id, reason: 'Experience with the process' });
+  expect(selected.state).toBe('proposed');
+  await expect(withdrawInterest(w.ctx, { expressionId: expression.id })).rejects.toMatchObject({ details: { rule: 'expression_not_open' } });
+  const caseId = selected.releaseCaseId!;
+  const release = await caseState(m.ctx, { caseId });
+  await expectAuditEvent(t, { action: 'career.participation.released' }, () => decideCase(m.ctx, { caseId, outcome: 'approved' }, { expectedVersion: release!.version }));
+  const input = { participationId: selected.id, statement: 'Documented the new process' };
+  expect(await completeParticipation(h.ctx, input)).toMatchObject({ state: 'active' });
+  expect(await completeParticipation(w.ctx, { ...input, disagreement: true })).toMatchObject({ state: 'active', disagreement: true });
+  expect(await completeParticipation(w.ctx, input)).toMatchObject({ state: 'completed' });
+  expect(await myOpportunityActivity(w.ctx, { relationshipId: member.relationshipId })).toMatchObject({ participations: [{ id: selected.id, state: 'completed' }] });
+});

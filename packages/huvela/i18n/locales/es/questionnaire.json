@@ -1,0 +1,110 @@
+{
+  "huvela": {
+    "questionnaire": {
+      "nav": {
+        "mine": "Cuestionarios",
+        "mine_description": "Encuestas, seguimientos y formularios que esperan su respuesta."
+      },
+      "identity_modes": {
+        "identified": "Identificado",
+        "confidential": "Confidencial",
+        "anonymous": "Anónimo"
+      },
+      "protocols": {
+        "survey": "Encuesta anónima",
+        "rater_group": "Feedback anónimo"
+      },
+      "mine": {
+        "questions": "Preguntas: {count}",
+        "empty": {
+          "title": "Nada para responder",
+          "description": "Cuando le inviten a una encuesta, un seguimiento o un formulario, aparecerá aquí hasta que responda."
+        }
+      },
+      "answer": {
+        "breadcrumb": "Cuestionario",
+        "notice": {
+          "identified": "Sus respuestas se guardan con su nombre, y las personas que gestionan este cuestionario pueden leerlas.",
+          "confidential": "Sus respuestas se guardan con su nombre, pero quienes gestionan este cuestionario solo ven resultados de grupos de personas, nunca sus respuestas por separado.",
+          "anonymous": "Sus respuestas se guardan sin ningún vínculo con usted, así que nadie puede saber cuáles son las suyas, ni siquiera un administrador. Solo registramos que respondió. Los resultados se muestran solo para grupos lo bastante grandes como para proteger a cada persona, y solo cuando el cuestionario se cierra.",
+          "survey": "Sus respuestas se guardan sin su nombre y sin nada que las vincule con usted. Huvela registra aparte que participó, para no volver a recordárselo; ese registro no está vinculado con sus respuestas. Los resultados se calculan una sola vez, cuando la encuesta se cierra, y solo para grupos de al menos {minimum} respuestas; ninguna pantalla muestra una respuesta como suya, ni a RR. HH. ni a los administradores. Si todas las personas de un grupo pequeño responden lo mismo, el resultado muestra cómo respondió cada una. Los comentarios solo se guardan cuando suficientes personas escribieron uno, sin vínculo con el resto de sus respuestas: evite detalles que lo identifiquen a usted o a otras personas. Esto lo protege de todos los que usan Huvela, pero no de alguien con acceso técnico a la base de datos, a sus copias de seguridad o a los registros del servidor mientras la encuesta está abierta.",
+          "rater_group": "Sus respuestas se guardan sin su nombre y son definitivas: una vez enviadas, no se pueden cambiar ni retirar. La persona evaluada sabe a quién pidió feedback y ve cuántas personas respondieron, nunca quiénes. Los resultados solo aparecen cuando el formulario se cierra, sumados a las respuestas de al menos {minimum} personas, o no aparecen. En un grupo tan pequeño, su forma de escribir, un comentario o una puntuación que todos dieron aún pueden señalarlo. Queda registrado si respondió, para poder recordárselo, sin vínculo con sus respuestas."
+        },
+        "optional": "(opcional)",
+        "required": "Responda esta pregunta.",
+        "refused": "Esta respuesta no encaja con la pregunta. Revísela e inténtelo de nuevo.",
+        "missing": "Queda {count} pregunta obligatoria sin responder. | Quedan {count} preguntas obligatorias sin responder.",
+        "max_selections": "Elija hasta {max}.",
+        "scale_ends": "De {low} a {high}",
+        "nps_low": "Nada probable",
+        "nps_high": "Muy probable",
+        "submit": "Enviar respuestas",
+        "back": "Volver a los cuestionarios",
+        "done": {
+          "title": "Gracias, sus respuestas se enviaron",
+          "identified": "Las personas que gestionan este cuestionario ya pueden leerlas.",
+          "confidential": "Cuentan en los resultados de su grupo; nadie las ve por separado.",
+          "anonymous": "Se guardaron sin ningún vínculo con usted. Solo se registró que respondió."
+        },
+        "closed": {
+          "title": "Este cuestionario está cerrado",
+          "description": "Ya no recibe respuestas."
+        },
+        "not_found": {
+          "title": "Cuestionario no encontrado",
+          "description": "Puede que no exista, o que se enviara a otra persona."
+        },
+        "yes": "Sí",
+        "no": "No",
+        "not_applicable": "No aplica",
+        "comment_required": "(obligatorio para esta respuesta)",
+        "person_placeholder": "Buscar por nombre",
+        "person_empty": "Escriba al menos dos letras de un nombre.",
+        "person_none": "No se encontró a nadie con ese nombre.",
+        "attachment_unavailable": "Todavía no se pueden adjuntar archivos en esta página. Pregunte a quien le envió este cuestionario cómo enviarlo."
+      },
+      "errors": {
+        "answers_invalid": "Faltan algunas respuestas o no encajan con su pregunta.",
+        "already_answered": "Ya respondió este cuestionario. Las respuestas no se pueden enviar dos veces.",
+        "already_admitted": "Esta persona ya fue invitada a responder.",
+        "collection_closed": "Este cuestionario está cerrado y ya no recibe respuestas.",
+        "identity_mode_locked": "La forma en que se guardan las respuestas no puede cambiar después de que alguien responda.",
+        "min_group_size": "El tamaño mínimo de grupo debe ser un número entero de al menos {floor}.",
+        "results_after_close": "Los resultados de un cuestionario anónimo o confidencial están disponibles cuando se cierra.",
+        "version_breaks_previous": "Esta versión elimina o cambia preguntas u opciones de la anterior. Ocúltelas en su lugar.",
+        "no_individual_results": "Las respuestas individuales de este cuestionario no están disponibles; solo los resultados de grupos.",
+        "no_anonymous_drafts": "Los borradores de un cuestionario anónimo quedan en su dispositivo; nunca se guardan con su nombre.",
+        "return_identified_only": "Solo las respuestas de un cuestionario identificado pueden devolverse para ajustes.",
+        "already_returned": "Estas respuestas ya fueron devueltas y esperan nuevas respuestas.",
+        "anonymous_not_per_person": "Las respuestas de un cuestionario anónimo no tienen vínculo con nadie, por eso no pueden descartarse para una persona.",
+        "admission_withdrawn": "Esta invitación a responder ya fue retirada.",
+        "admission_answered": "Esta persona ya respondió, por eso la invitación no puede retirarse.",
+        "anonymous_about": "Un cuestionario anónimo no puede preguntar sobre una persona o un registro concretos: sus respuestas se agrupan.",
+        "on_behalf_identified_only": "Solo un cuestionario identificado acepta respuestas registradas en nombre de quien responde.",
+        "on_behalf_not_declared": "Este cuestionario no acepta respuestas registradas en nombre de quien responde.",
+        "identifying_items_anonymous": "Un cuestionario anónimo no puede pedir un archivo ni una persona, porque cualquiera de los dos identificaría a quien respondió.",
+        "release_plan_invalid": "Este desglose de los resultados de la encuesta no se puede proteger. Use el total, un desglose a la vez o un desglose contenido en otro.",
+        "survey_conditions": "Una encuesta anónima hace todas las preguntas a todos, así que una pregunta no puede depender de otra respuesta ({items}).",
+        "survey_item_types": "Una encuesta anónima solo puede tener escalas, puntuaciones de recomendación, opciones, sí o no y comentarios ({items}).",
+        "protocol_anonymous_only": "Solo un cuestionario anónimo es una encuesta o un feedback anónimo.",
+        "survey_mode_fixed": "Una encuesta es anónima desde que se abre y sigue siéndolo.",
+        "survey_release_only": "Los resultados de una encuesta son su única publicación, calculada cuando se cierra.",
+        "admission_status_survey": "Una encuesta nunca indica si una persona respondió. Envíe un recordatorio: solo llega a quienes aún no respondieron.",
+        "survey_only": "Solo una encuesta tiene la publicación de sus resultados.",
+        "minimum_unchanged": "El tamaño mínimo de grupo ya es {minimum}.",
+        "rater_group_only": "Solo la evaluación anónima de un grupo de evaluadores tiene estos resultados.",
+        "rater_group_one_dimension": "La evaluación anónima de evaluadores se agrupa solo por la relación.",
+        "rater_relations_incomplete": "Incluya todas las relaciones que respondieron, para que los resultados se dividan de una sola forma."
+      },
+      "privacy": {
+        "participation": "Cuestionarios: quién fue invitado a responder cada cuestionario y si respondió.",
+        "identified_responses": "Cuestionarios: respuestas dadas con el nombre de quien responde (cuestionarios identificados y confidenciales).",
+        "anonymous_responses": "Cuestionarios: respuestas a cuestionarios anónimos, guardadas sin ningún vínculo con quien responde. No se pueden localizar, exportar ni eliminar por persona; que una persona respondió se registra aparte, como participación."
+      },
+      "permissions": {
+        "configure": "Aumentar el tamaño mínimo de grupo de los cuestionarios anónimos",
+        "minimum_lower": "Reducir el tamaño mínimo de grupo de los cuestionarios anónimos"
+      }
+    }
+  }
+}

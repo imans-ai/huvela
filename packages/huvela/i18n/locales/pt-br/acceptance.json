@@ -1,0 +1,378 @@
+{
+  "huvela": {
+    "acceptance": {
+      "permissions": {
+        "templates": "Gerir modelos de documento",
+        "policies": "Publicar políticas e pedir aceite"
+      },
+      "nav": {
+        "mine": "Políticas e aceites",
+        "policies": "Políticas documentais",
+        "templates": "Modelos de documento"
+      },
+      "ports": {
+        "levels": "Nível mínimo de aceite por tipo de documento",
+        "br_awaiting_validation": "Níveis mínimos ainda sem validação por especialista; não é parecer jurídico."
+      },
+      "privacy": {
+        "acceptance": "Prova de ciência, concordância ou assinatura de textos pela pessoa: versão e hash do que foi exibido, declaração, momento, forma de autenticação e origem",
+        "follow_up_reader": "O acompanhamento de confirmações da intranet, para um comunicado que aponta para uma política, mostra de cada pessoa endereçada apenas se aceitou a versão em vigor, se o aceite está pendente ou se ela não está na lista de membros"
+      },
+      "notifications": {
+        "requested": {
+          "label": "Aceite pedido a você",
+          "description": "Quando um texto, como uma política ou um termo, aguarda o seu aceite.",
+          "title": "Há um texto aguardando o seu aceite",
+          "body": "Abra para ler e registrar o seu aceite."
+        }
+      },
+      "fields": {
+        "person_name": "Nome da pessoa",
+        "legal_entity_name": "Razão social do empregador",
+        "document_date": "Data de emissão"
+      },
+      "levels": {
+        "acknowledgement": "Ciência",
+        "simple_signature": "Assinatura eletrônica simples",
+        "qualified_signature": "Assinatura qualificada"
+      },
+      "member_states": {
+        "accepted": "Aceitou",
+        "pending": "Pendente",
+        "not_asked": "Sem pedido"
+      },
+      "errors": {
+        "signature_provider_unavailable": "Este nível exige um provedor de assinatura, e nenhum está configurado. Nada foi registrado.",
+        "version_not_issued": "O documento ainda não tem uma versão emitida para aceitar.",
+        "document_of_another_person": "Este documento é de outra pessoa.",
+        "acceptance_closed": "Este pedido de aceite já foi encerrado.",
+        "version_superseded": "Há uma versão mais recente deste texto. Abra-a para ler e aceitar.",
+        "content_changed": "O texto mudou desde que foi exibido. Abra-o de novo antes de aceitar.",
+        "level_not_available": "Este nível de assinatura não pode ser registrado aqui.",
+        "confirmation_required": "Marque a declaração para registrar o aceite.",
+        "acceptance_requires_person": "Somente a própria pessoa, conectada com a sua conta, pode registrar este aceite.",
+        "acceptance_not_yours": "Este pedido de aceite foi feito a outra pessoa.",
+        "kiosk_acknowledgement_only": "No quiosque só é possível dar ciência de um texto. Assine este pelo aplicativo.",
+        "detached_signing_unavailable": "Nenhum provedor de assinatura tem este certificado. O arquivo é gerado como rascunho sem assinatura, sem efeito legal.",
+        "signing_holder_unknown": "Escolha de quem é o certificado que assina o arquivo: do desenvolvedor ou do empregador.",
+        "signing_empty_file": "Não há o que assinar: o arquivo está vazio.",
+        "signing_employer_entity": "Informe o empregador cujo certificado assina o arquivo.",
+        "template_empty": "Escreva o texto do modelo.",
+        "merge_expression_refused": "Entre as chaves vai apenas o nome de um campo, sem fórmulas. Trecho recusado: {at}",
+        "merge_field_unknown": "O campo {at} não existe. Use um dos campos listados.",
+        "merge_braces_unbalanced": "Há chaves sem par no texto.",
+        "merge_field_class": "O campo {at} tem dados de uma classe que este modelo não cobre.",
+        "merge_value_missing": "Falta o valor do campo {at}.",
+        "merge_value_not_expected": "O campo {at} não recebe valor de quem gera o documento.",
+        "template_title_required": "Informe o título do documento gerado.",
+        "template_code_invalid": "O código usa letras minúsculas, números e sublinhado, começando por uma letra.",
+        "template_name_required": "Informe o nome do modelo.",
+        "template_code_taken": "Já existe um modelo com este código.",
+        "policy_title_required": "Informe o título da política.",
+        "policy_text_required": "Escreva o texto da política.",
+        "policy_reason_required": "Informe o motivo da nova versão.",
+        "member_unknown": "Uma das pessoas escolhidas não foi encontrada na lista de membros desta política.",
+        "audience_version_mismatch": "Essa versão não pertence ao público escolhido.",
+        "policy_members_by_hand": "A lista de membros desta política é preenchida à mão, por isso não pode receber um público.",
+        "too_many_people": "Consulte no máximo 5.000 pessoas de uma vez.",
+        "signed_copy_required": "Anexe a via digitalizada que a pessoa assinou.",
+        "note_required": "Descreva o que aconteceu quando a pessoa foi chamada a assinar.",
+        "too_many_witnesses": "Informe no máximo cinco testemunhas.",
+        "bundle_empty": "Escolha pelo menos um texto para confirmar.",
+        "bundle_too_large": "Textos demais para uma só confirmação. Confirme em grupos menores.",
+        "bundle_repeated": "O mesmo texto foi escolhido duas vezes.",
+        "bundle_of_several_people": "Uma confirmação cobre os textos de uma única pessoa.",
+        "signed_copy_not_issued": "A via assinada indicada não tem versão emitida.",
+        "signed_copy_of_another_person": "A via assinada indicada pertence a outra pessoa.",
+        "signed_copy_class_required": "Estes textos têm dados de classes diferentes. Informe a classe da via assinada.",
+        "signed_on_future": "A data do papel não pode ser posterior a hoje.",
+        "on_behalf_of_self": "Você não pode registrar o próprio aceite em seu nome. Aceite pelo aplicativo.",
+        "version_not_in_force": "Somente a versão vigente pode receber signatários.",
+        "signers_required": "Indique pelo menos um signatário.",
+        "too_many_signers": "Uma versão aceita no máximo vinte signatários.",
+        "signer_role_invalid": "O papel do signatário é um código de letras minúsculas, dígitos e sublinhados.",
+        "signer_name_required": "Informe o nome do signatário externo como consta no papel.",
+        "signer_person_required": "Escolha a pessoa que assina, ou informe um signatário externo.",
+        "signer_repeated": "Esta pessoa já é signatária desta versão."
+      },
+      "mine": {
+        "empty": {
+          "title": "Nada para aceitar",
+          "description": "Quando a empresa pedir a sua ciência ou assinatura de uma política ou acordo, ele aparece aqui."
+        },
+        "unlinked": {
+          "title": "A sua conta ainda não está ligada a uma pessoa",
+          "description": "Peça ao RH para ligar a sua conta ao seu cadastro; depois disso, as políticas e acordos que pedirem o seu aceite aparecem aqui."
+        },
+        "pending": "Aguardando o seu aceite",
+        "accepted": "Aceitos por você",
+        "nothing_pending": "Nada aguarda o seu aceite.",
+        "nothing_accepted": "Você ainda não aceitou nenhum texto.",
+        "asked_on": "Pedido em {date}",
+        "accepted_on": "Aceito em {date}",
+        "open": {
+          "acknowledgement": "Ler e dar ciência",
+          "simple_signature": "Ler e assinar",
+          "qualified_signature": "Ler e assinar"
+        },
+        "open_named": "Abrir: {name}",
+        "receipt": "Ver o comprovante",
+        "receipt_named": "Ver o comprovante: {name}"
+      },
+      "dialog": {
+        "intro": {
+          "acknowledgement": "Leia o texto abaixo, exatamente como foi publicado. Ao confirmar, fica registrado que você tomou ciência desta versão.",
+          "simple_signature": "Leia o texto abaixo, exatamente como foi publicado. Ao confirmar, você o assina eletronicamente nesta versão.",
+          "qualified_signature": "Este texto pede assinatura qualificada, feita por um provedor de assinatura."
+        },
+        "submit": {
+          "acknowledgement": "Confirmar ciência",
+          "simple_signature": "Assinar",
+          "qualified_signature": "Assinar"
+        },
+        "text_frame": "Texto de {name}",
+        "file_help": "Baixe e leia o arquivo antes de confirmar.",
+        "open_file": "Baixar {file}",
+        "agreed_value": "Valor acordado: {value}",
+        "provider_needed": "Este nível de assinatura exige um provedor de assinatura, que ainda não está disponível.",
+        "confirm_required": "Marque a declaração para continuar.",
+        "evidence_note": "Ficam registrados a versão e o hash do texto exibido, a declaração, a data e hora, a sua conta, o navegador e um código derivado do endereço de rede."
+      },
+      "policies": {
+        "intro": "Textos que a empresa publica para as pessoas de uma lista de membros. Cada pessoa é convidada a aceitar cada versão publicada; um aceite antigo não vale para uma nova versão.",
+        "new": "Nova política",
+        "empty": {
+          "title": "Nenhuma política publicada",
+          "description": "Crie uma política, escolha quem deve aceitá-la, e acompanhe aqui quem já aceitou."
+        },
+        "columns": {
+          "title": "Política",
+          "level": "Nível de aceite",
+          "version": "Versão em vigor",
+          "accepted": "Aceites"
+        },
+        "version": "Versão {number}",
+        "accepted": "{accepted} de {members} ({share}%)",
+        "details": "Ver aceites",
+        "details_named": "Ver aceites: {name}"
+      },
+      "policy": {
+        "breadcrumb": "Política",
+        "summary": "Versão {number} em vigor · Nível: {level} · Aceites: {accepted} de {members} ({share}%)",
+        "new_version": "Publicar nova versão",
+        "add_people": "Incluir pessoas",
+        "no_members": "Ninguém da lista de membros desta política está no seu alcance de acesso.",
+        "from_audience": "A lista de membros vem de um público salvo: as pessoas que fazem parte dele no dia de cada publicação são incluídas e convidadas a aceitar.",
+        "caption": "Quem aceitou a versão em vigor",
+        "columns": {
+          "person": "Pessoa",
+          "state": "Situação",
+          "accepted_at": "Aceito em"
+        },
+        "unnamed": "Pessoa sem nome visível",
+        "accepted_earlier": "Aceitou uma versão anterior, que não vale para esta.",
+        "not_found": {
+          "title": "Política não encontrada",
+          "description": "Ela pode ter sido removida, ou o link está errado."
+        },
+        "back": "Voltar às políticas"
+      },
+      "policy_form": {
+        "title": {
+          "create": "Nova política",
+          "version": "Nova versão da política",
+          "members": "Incluir pessoas na lista de membros"
+        },
+        "submit": {
+          "create": "Publicar e pedir aceite",
+          "version": "Publicar nova versão",
+          "members": "Incluir e pedir aceite"
+        },
+        "intro": {
+          "create": "O texto é publicado como está escrito e não é traduzido. Cada pessoa escolhida recebe um pedido de aceite.",
+          "version": "A nova versão substitui a atual. Todas as pessoas da lista de membros são convidadas a aceitar de novo: aceites anteriores não valem para o novo texto.",
+          "members": "As pessoas incluídas recebem um pedido de aceite da versão em vigor."
+        },
+        "legal_entity": "Empregador que publica",
+        "level": "Nível de aceite",
+        "level_help": "O pacote do país pode exigir um nível maior para alguns tipos de documento.",
+        "policy_title": "Título",
+        "text": "Texto",
+        "text_help": "Uma linha em branco separa parágrafos.",
+        "reason": "Motivo da nova versão",
+        "reason_help": "Fica registrado com a versão.",
+        "members": "Lista de membros",
+        "members_help": "Digite ao menos duas letras do nome e inclua cada pessoa.",
+        "members_required": "Escolha ao menos uma pessoa.",
+        "source": {
+          "label": "Quem precisa aceitar",
+          "list": "Pessoas escolhidas pelo nome",
+          "audience": "Um público salvo"
+        },
+        "saved_audience": "Público salvo",
+        "saved_audience_help": "As pessoas que fazem parte dele no dia de cada publicação entram na lista de membros e são convidadas a aceitar. Ninguém sai da lista depois por causa dele.",
+        "saved_audience_placeholder": "Escolha um público",
+        "saved_audience_required": "Escolha um público salvo.",
+        "search": "Buscar pessoas",
+        "add": "Incluir",
+        "add_named": "Incluir {name}",
+        "remove": "Retirar",
+        "remove_named": "Retirar {name}",
+        "chosen": "Pessoas escolhidas: {count}"
+      },
+      "templates": {
+        "intro": "Textos com campos de mesclagem a partir dos quais o Huvela gera documentos. Uma versão publicada não muda: uma alteração é uma nova versão.",
+        "new": "Novo modelo",
+        "empty": {
+          "title": "Nenhum modelo de documento",
+          "description": "Crie um modelo para gerar declarações e cartas com os dados de cada pessoa."
+        },
+        "columns": {
+          "name": "Modelo",
+          "code": "Código",
+          "version": "Versão em uso"
+        },
+        "version": "Versão {number}",
+        "details": "Ver versões",
+        "details_named": "Ver versões: {name}"
+      },
+      "template": {
+        "breadcrumb": "Modelo",
+        "summary": "Código {code} · Versões publicadas: {count}",
+        "new_version": "Publicar nova versão",
+        "in_use": "Em uso",
+        "fields": "Campos: {fields}",
+        "not_found": {
+          "title": "Modelo não encontrado",
+          "description": "Ele pode ter sido removido, ou o link está errado."
+        },
+        "back": "Voltar aos modelos"
+      },
+      "template_form": {
+        "title_create": "Novo modelo de documento",
+        "title_version": "Nova versão do modelo",
+        "submit": "Publicar",
+        "intro": "Escreva o texto e insira campos entre chaves duplas. Apenas os campos listados são aceitos, sem fórmulas nem condições.",
+        "name": "Nome do modelo",
+        "code": "Código",
+        "code_help": "Letras minúsculas, números e sublinhado; não muda depois.",
+        "data_class": "Classe dos dados gerados",
+        "data_class_help": "Quem gera um documento precisa de acesso a esta classe.",
+        "document_title": "Título do documento gerado",
+        "body": "Texto",
+        "body_help": "Uma linha em branco separa parágrafos.",
+        "fields": "Campos disponíveis"
+      },
+      "request_states": {
+        "pending": "Pendente",
+        "accepted": "Aceito",
+        "superseded": "Substituído",
+        "withdrawn": "Retirado",
+        "refused": "Recusou-se a assinar",
+        "unable": "Impossibilitado de assinar"
+      },
+      "signer_states": {
+        "pending": "Aguardando assinatura",
+        "signed": "Assinado",
+        "refused": "Recusou-se a assinar",
+        "unable": "Impossibilitado de assinar",
+        "superseded": "Versão substituída",
+        "withdrawn": "Retirado"
+      },
+      "means": {
+        "in_app": "Pelo aplicativo",
+        "provider": "Por provedor de assinatura",
+        "on_behalf": "Em papel, registrado em seu nome",
+        "kiosk": "No quiosque, com o PIN do trabalhador"
+      },
+      "ceremony": {
+        "title": "Confirme o que você recebeu",
+        "intro": "Leia cada texto abaixo. Uma única confirmação registra o seu aceite de todos eles, cada um com a sua própria declaração.",
+        "item": "Texto {index} de {count}: {name}",
+        "confirm": "Li todos os textos acima e faço cada uma das declarações apresentadas.",
+        "confirm_required": "Marque a confirmação para continuar.",
+        "submit": "Confirmar tudo",
+        "evidence_note": "Para cada texto, ficam registrados a versão e o hash apresentados, a declaração, a data e a hora, a sua conta, o navegador e um código derivado do endereço de rede.",
+        "provider_needed": "Um destes textos exige um provedor de assinatura, que ainda não está disponível. Confirme-o separadamente.",
+        "count": "Nenhum texto | Um texto | {count} textos"
+      },
+      "reader": {
+        "subtitle": "{level} · Versão {number}",
+        "back": "Voltar para a lista",
+        "gone": "Este texto não aguarda mais o seu aceite. Volte para a lista para ver o que aguarda.",
+        "bar": {
+          "acknowledgement": "Depois de ler, registre que você tomou ciência desta versão.",
+          "simple_signature": "Depois de ler, assine esta versão eletronicamente.",
+          "qualified_signature": "Este texto exige assinatura qualificada, por um provedor de assinatura."
+        },
+        "action": {
+          "acknowledgement": "Dar ciência",
+          "simple_signature": "Assinar",
+          "qualified_signature": "Assinar"
+        },
+        "confirm": {
+          "title": {
+            "acknowledgement": "Dar ciência de \"{name}\"?",
+            "simple_signature": "Assinar \"{name}\"?",
+            "qualified_signature": "Assinar \"{name}\"?"
+          },
+          "submit": {
+            "acknowledgement": "Sim, dou ciência",
+            "simple_signature": "Sim, assino",
+            "qualified_signature": "Sim, assino"
+          }
+        }
+      },
+      "receipt": {
+        "title": "Comprovante do seu aceite",
+        "version": "Versão",
+        "version_value": "Versão {number}",
+        "accepted_at": "Registrado em",
+        "how": "Como",
+        "hash": "Hash do texto exibido (SHA-256)",
+        "statement": "Declaração feita",
+        "methods": {
+          "host_session": "no aplicativo, com a sua conta",
+          "signature_provider": "por um provedor de assinatura",
+          "recorded_on_behalf": "em papel, registrado em seu nome a partir da via assinada",
+          "kiosk_pin": "no quiosque, com o seu PIN"
+        }
+      },
+      "bundle": {
+        "offer": "Nenhum texto aguarda você | Um texto aguarda você | {count} textos aguardam você: dá para ler todos juntos e confirmar de uma vez.",
+        "open": "Ler todos juntos",
+        "show_text": "Mostrar o texto completo",
+        "hide_text": "Ocultar o texto",
+        "action": "Confirmar nenhum texto | Confirmar o texto | Confirmar os {count} textos",
+        "done": "Nenhum texto confirmado | Texto confirmado | {count} textos confirmados",
+        "confirm": {
+          "title": "Confirmar nenhum texto? | Confirmar este texto? | Confirmar estes {count} textos?",
+          "submit": "Sim, confirmo"
+        }
+      },
+      "follow_up": {
+        "title": "Acompanhamento por versão",
+        "help": "Cada barra conta todas as pessoas da lista de membros. Escolha um segmento para listar essas pessoas; só são nomeadas as pessoas dentro do seu acesso.",
+        "version_current": "Versão {number}, publicada em {date}",
+        "version_earlier": "Versão {number}, publicada em {date}",
+        "in_force": "Em vigor",
+        "superseded": "Substituída",
+        "bar_label": "Aceites da versão {number}",
+        "list_all": "Todas as pessoas da lista, versão {number}",
+        "list_state": "Versão {number}: {state}",
+        "nobody": "Ninguém está neste grupo.",
+        "accepted_at": "Aceito em {date}",
+        "hidden": "Nenhuma pessoa fora do seu acesso | Uma pessoa fora do seu acesso é contada, mas não nomeada | {count} pessoas fora do seu acesso são contadas, mas não nomeadas",
+        "no_versions": "Esta política ainda não tem versão publicada.",
+        "states": {
+          "accepted": "Aceito",
+          "pending": "Pendente",
+          "not_accepted": "Não aceito",
+          "not_applicable": "Não se aplica",
+          "no_sign_in": "Sem acesso ao aplicativo",
+          "kiosk_only": "Só no quiosque"
+        }
+      }
+    }
+  }
+}

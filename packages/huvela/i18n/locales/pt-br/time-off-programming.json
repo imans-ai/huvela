@@ -1,0 +1,359 @@
+{
+  "huvela": {
+    "time_off_programming": {
+      "ports": {
+        "vacation": "Férias legais: verificações, rescisão e prazos"
+      },
+      "parameters": {
+        "notice_days": "Aviso de férias (dias)",
+        "extra_days": "Dias de férias além da faixa legal",
+        "start_restricted_days": "Dias antes de feriado ou repouso em que as férias não podem começar",
+        "alert_lead_days": "Primeiro alerta antes da data-limite do aviso (dias)"
+      },
+      "errors": {
+        "no_periods": "Inclua ao menos um período.",
+        "period_dates": "Um período termina antes de começar.",
+        "sold_days": "Os dias vendidos devem ser um número inteiro.",
+        "sold_with_period": "Escolha um dos períodos para os dias vendidos.",
+        "regime_unsupported": "As férias legais não são calculadas para esta pessoa.",
+        "stale_dataset": "As tabelas legais ainda não cobrem estas datas: atualize o Huvela.",
+        "review_errors": "Algumas verificações não permitem estas férias. | Algumas verificações não permitem estas férias.",
+        "exceptions_undecided": "Informe um motivo para cada exceção.",
+        "override_required": "Somente quem pode autorizar exceções legais pode programar isto.",
+        "not_editable": "Esta proposta não pode mais ser editada.",
+        "not_withdrawable": "Esta proposta não pode mais ser retirada.",
+        "route_not_coverable": "Ninguém pode decidir esta proposta: fale com o RH.",
+        "not_awaiting_programming": "Estas férias não aguardam programação.",
+        "lot_unknown": "O período aquisitivo é desconhecido: registre primeiro a situação inicial.",
+        "not_awaiting_acceptance": "Estas férias não aguardam a sua concordância.",
+        "acceptance_missing": "A sua concordância ainda não foi dada.",
+        "notice_not_due": "O aviso já foi emitido ou não é devido.",
+        "documents_permission": "Emitir o aviso exige permissão para gerir documentos.",
+        "reason_required": "Informe um motivo.",
+        "already_closed": "Esta programação já está encerrada.",
+        "already_started": "Estas férias já começaram: altere a ausência.",
+        "thirteenth_not_elected": "O adiantamento do 13º não foi pedido em janeiro desse ano.",
+        "relationship_unknown": "Este vínculo não foi encontrado.",
+        "requested_in_future": "A data do pedido não pode estar no futuro.",
+        "election_window_closed": "O adiantamento do 13º só pode ser pedido entre {from} e {to}.",
+        "election_unknown": "Este pedido não foi encontrado.",
+        "opening_row": "A situação inicial não é válida: {code}"
+      },
+      "request_types": {
+        "vacation_proposal": "Proposta de férias",
+        "stages": {
+          "manager": "Gestor"
+        }
+      },
+      "notifications": {
+        "programmed": {
+          "label": "Férias programadas pela empresa",
+          "title": "Suas férias foram programadas ou alteradas",
+          "body": "Começam em {startsOn}."
+        },
+        "acceptance": {
+          "label": "Sua concordância com as férias",
+          "title": "Sua concordância é necessária para as férias",
+          "body": "Férias a partir de {startsOn}: fracionamento, dias vendidos ou aviso curto."
+        },
+        "decided": {
+          "label": "Proposta de férias decidida",
+          "title": "Sua proposta de férias foi decidida",
+          "body": "Abra para ver o próximo passo."
+        },
+        "risk_hr": {
+          "label": "Férias a programar",
+          "title": "Há férias a programar",
+          "body": "Aviso até {latestNoticeOn}; prazo {useByOn}."
+        },
+        "risk_manager": {
+          "label": "Proponha datas de férias para a equipe",
+          "title": "Proponha datas de férias para um liderado",
+          "body": "O aviso deve ser dado até {latestNoticeOn}."
+        },
+        "must_start": {
+          "label": "Prazo das suas férias",
+          "title": "Suas férias devem começar até {latestStartOn}",
+          "body": "Proponha suas datas ou fale com seu gestor."
+        }
+      },
+      "document_types": {
+        "vacation_notice": "Aviso de férias",
+        "vacation_agreement": "Concordância com a programação de férias"
+      },
+      "privacy": {
+        "vacation_programming": "Programação de férias legais: períodos, escolhas, prazos e situação inicial"
+      },
+      "import": {
+        "sheet": "Situação inicial de férias",
+        "columns": {
+          "legal_entity_country": "País da empresa",
+          "legal_entity_tax_id": "CNPJ da empresa",
+          "registration_number": "Matrícula",
+          "regime": "Regime",
+          "sequence": "Número do período",
+          "earn_from": "Início do período aquisitivo",
+          "days_taken": "Dias gozados",
+          "days_sold": "Dias vendidos",
+          "unjustified_absences": "Faltas injustificadas"
+        },
+        "issues": {
+          "legal_entity_unknown": "Nenhuma empresa tem este país e CNPJ.",
+          "relationship_unknown": "Nenhum vínculo tem esta matrícula.",
+          "regime_unsupported": "Este regime não é oferecido para esta empresa."
+        }
+      },
+      "settlement": {
+        "title": "Conciliar os dias de férias para o desligamento",
+        "blockers": {
+          "opening_missing": "Falta a situação inicial de férias.",
+          "lot_needs_review": "Um período de férias aguarda revisão."
+        }
+      },
+      "lot": {
+        "accruing": "Cerca de {days} dia está sendo adquirido e ainda não pode ser marcado. | Cerca de {days} dias estão sendo adquiridos e ainda não podem ser marcados.",
+        "needs_review": "Este período aguarda revisão do RH.",
+        "available": "Você tem {days} dia para tirar. | Você tem {days} dias para tirar.",
+        "start_by": "Elas devem começar até {date}.",
+        "cash_out": "Você pode converter até {days} dia em dinheiro (abono pecuniário); peça até {date}. | Você pode converter até {days} dias em dinheiro (abono pecuniário); peça até {date}.",
+        "details": "Detalhes",
+        "states": {
+          "forfeited": "Sem férias deste período.",
+          "expired": "Este período não pode mais ser usado.",
+          "closed": "Este período está encerrado."
+        },
+        "figures": {
+          "taken": "Gozados",
+          "scheduled": "Programados",
+          "reserved": "Reservados",
+          "sold": "Vendidos"
+        }
+      },
+      "risk": {
+        "title": "Férias em risco",
+        "buckets": {
+          "to_program": "A programar",
+          "notice_due": "Aviso a dar",
+          "expiring": "Vencendo",
+          "overdue": "Vencidas",
+          "cash_out_window_open": "Abono pode ser pedido"
+        },
+        "columns": {
+          "person": "Pessoa",
+          "bucket": "Situação",
+          "days": "Dias a programar",
+          "latest_notice": "Aviso até",
+          "use_by": "Prazo"
+        },
+        "card": {
+          "days": "{days} dia a programar | {days} dias a programar",
+          "latest_notice": "Aviso até {date}",
+          "use_by": "Prazo {date}"
+        },
+        "empty": {
+          "title": "Nenhuma férias em risco",
+          "description": "As férias aparecem aqui conforme o prazo se aproxima."
+        }
+      },
+      "checks": {
+        "title": "Verificações",
+        "none": "Todas as verificações estão em ordem.",
+        "period": "Período {number}",
+        "levels": {
+          "error": "Não permitido",
+          "exception": "Exceção",
+          "warning": "Aviso",
+          "needs_review": "Requer revisão"
+        }
+      },
+      "choices": {
+        "split": "o fracionamento",
+        "cash_out": "os dias vendidos",
+        "short_notice": "o aviso com prazo menor"
+      },
+      "states": {
+        "draft": "Rascunho",
+        "pending": "Aguardando o gestor",
+        "returned": "Devolvida para ajustes",
+        "awaiting_programming": "Aguardando o RH",
+        "awaiting_acceptance": "Aguardando a concordância do colaborador",
+        "confirmed": "Confirmada",
+        "rejected": "Recusada",
+        "withdrawn": "Retirada",
+        "cancelled": "Cancelada"
+      },
+      "doors": {
+        "proposal": "Proposta pelo colaborador ou pelo gestor",
+        "employer": "Programada pela empresa"
+      },
+      "actions": {
+        "place": "Marcar período",
+        "place_for": "Marcar período para {name}",
+        "propose": "Propor datas",
+        "open": "Abrir",
+        "review_and_accept": "Revisar e concordar",
+        "manage": "Retirar",
+        "confirm": "Confirmar programação",
+        "issue_notice": "Emitir o aviso",
+        "cancel": "Cancelar férias"
+      },
+      "form": {
+        "lot": "Período aquisitivo",
+        "lot_option": "Período {sequence}: {days} dia livre | Período {sequence}: {days} dias livres",
+        "periods": "Períodos",
+        "starts_on": "Início do período {number}",
+        "days": "Dias corridos",
+        "remove_period": "Remover",
+        "add_period": "Adicionar período",
+        "sold_days": "Dias a converter em abono",
+        "sold_days_help": "Até {days} dia. | Até {days} dias.",
+        "sold_with_period": "Pagar o abono com",
+        "thirteenth_advance": "Receber metade do 13º com estas férias",
+        "student": "Estudante menor de 18 anos",
+        "student_help": "As férias devem coincidir com as férias escolares.",
+        "school_holidays_from": "Férias escolares de",
+        "school_holidays_to": "Férias escolares até",
+        "notice_on": "Data do aviso",
+        "notice_on_help": "Hoje, se ficar em branco.",
+        "note": "Observação",
+        "optional": "Opcional",
+        "period_summary": "Período {number}: {days} dia, pagamento até {payBy}. | Período {number}: {days} dias, pagamento até {payBy}.",
+        "late_days": "{days} dia após o prazo. | {days} dias após o prazo.",
+        "acceptances": "O colaborador precisa concordar com {choices}.",
+        "exception_reason": "Motivo para prosseguir: {check}",
+        "exception_reason_required": "Informe um motivo com até 1.000 caracteres.",
+        "program_title": "Programar férias",
+        "propose_title": "Propor datas de férias",
+        "program_submit": "Programar",
+        "propose_submit": "Enviar proposta",
+        "program_intro": "As verificações rodam enquanto você digita. Fracionamento, abono ou aviso curto aguardam a concordância do colaborador.",
+        "propose_intro": "Seu gestor decide; depois o RH confirma e envia o aviso.",
+        "fix_errors": "Altere as datas: algumas verificações não as permitem."
+      },
+      "thirteenth": {
+        "title": "13º com as férias",
+        "sentence": "Receba metade do seu 13º junto com as férias.",
+        "requested": "Pedido em {date}.",
+        "open_until": "Você pode pedir até {date}.",
+        "closed": "Pode ser pedido de {from} a {to}.",
+        "ask": "Pedir",
+        "withdraw": "Retirar o pedido"
+      },
+      "list": {
+        "sold": "{days} dia vendido | {days} dias vendidos"
+      },
+      "unknown_person": "Pessoa não exibida",
+      "me": {
+        "title": "Minhas férias",
+        "intro": "O que você tem para tirar, até quando, e suas propostas.",
+        "breadcrumb": "Férias",
+        "lots_title": "Suas férias",
+        "programmings_title": "Propostas e férias programadas",
+        "acceptance_missing": "A concordância ainda não está pronta; tente de novo em instantes.",
+        "withdrawn": "Proposta retirada.",
+        "withdraw_confirm": {
+          "title": "Retirar esta proposta?",
+          "description": "Sua liderança deixará de vê-la. Você pode propor novas datas depois."
+        },
+        "after_acceptance": {
+          "confirmed": "Suas férias estão confirmadas.",
+          "waiting": "Obrigado: o RH concluirá a programação."
+        },
+        "proposed": "Proposta enviada ao seu gestor.",
+        "saved_draft": "Proposta salva.",
+        "empty": {
+          "title": "Ainda sem férias",
+          "description": "Suas férias aparecem aqui quando forem adquiridas."
+        },
+        "not_linked": {
+          "title": "Sua conta não está vinculada a uma pessoa",
+          "description": "Peça ao RH para vincular seu usuário ao seu cadastro."
+        },
+        "unsupported": {
+          "title": "As férias legais não são calculadas aqui",
+          "description": "A política própria da empresa, se houver, aparece em Minhas ausências."
+        }
+      },
+      "board": {
+        "caption": "Quadro de programação de férias",
+        "away": "Ausente",
+        "deadline": "Prazo {date}",
+        "previous": "Anteriores",
+        "next": "Seguintes",
+        "empty": {
+          "title": "Ninguém a programar",
+          "description": "Pessoas com férias legais aparecem aqui."
+        },
+        "lot": "Período {sequence}: {days} dia livre | Período {sequence}: {days} dias livres",
+        "period": "Férias, {days} dia | Férias, {days} dias",
+        "late": "{days} dia após o prazo | {days} dias após o prazo",
+        "must_start": "Período {sequence}: último dia para começar",
+        "list": "Períodos por pessoa"
+      },
+      "page": {
+        "intro": "Programe férias, veja o que está em risco e conclua o que aguarda o RH.",
+        "tabs": {
+          "board": "Quadro",
+          "risks": "Em risco",
+          "worklist": "Pendências"
+        },
+        "programmed": "Férias programadas.",
+        "load_failed": "Não foi possível abrir as férias desta pessoa. Tente novamente."
+      },
+      "worklist": {
+        "toProgram": "A programar ({count}) | A programar ({count})",
+        "awaitingAcceptance": "Aguardando o colaborador ({count}) | Aguardando o colaborador ({count})",
+        "noticeToIssue": "Aviso a emitir ({count}) | Avisos a emitir ({count})",
+        "pending": "Com gestores ({count}) | Com gestores ({count})",
+        "empty": {
+          "title": "Nada aguarda o RH",
+          "description": "Propostas e programações que precisam do RH aparecem aqui."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Programação",
+        "thirteenth": "Adiantamento do 13º",
+        "exception_decided": "Exceção decidida em {date}: {reason}",
+        "paperwork": "Concordância e aviso",
+        "choices": {
+          "pending": "O colaborador ainda não concordou.",
+          "accepted": "O colaborador concordou.",
+          "superseded": "A concordância foi substituída por outra.",
+          "withdrawn": "O pedido de concordância foi retirado."
+        },
+        "notice": {
+          "pending": "Aviso emitido; ciência ainda não dada.",
+          "accepted": "Ciência do aviso registrada.",
+          "superseded": "Um aviso mais novo o substituiu.",
+          "withdrawn": "O pedido de ciência foi retirado.",
+          "missing": "O aviso ainda não foi emitido."
+        },
+        "confirmed": "Programação confirmada.",
+        "notice_issued": "Aviso emitido.",
+        "cancelled": "Férias canceladas.",
+        "cancel_title": "Cancelar estas férias?",
+        "cancel_reason": "Motivo"
+      },
+      "team": {
+        "title": "Férias da equipe",
+        "intro": "Liderados com férias a programar: proponha as datas.",
+        "proposed": "Proposta enviada.",
+        "empty": {
+          "title": "Nada a programar na equipe",
+          "description": "Os liderados aparecem aqui conforme o prazo das férias se aproxima."
+        }
+      },
+      "basis": {
+        "opening_anchor": "Situação inicial: período {sequence} a partir de {from}"
+      },
+      "reasons": {
+        "opening": "Situação inicial registrada antes do Huvela",
+        "before_opening": "Anterior à situação inicial registrada"
+      },
+      "nav": {
+        "my_vacation": "Minhas férias",
+        "team_vacation": "Férias da equipe"
+      }
+    }
+  }
+}

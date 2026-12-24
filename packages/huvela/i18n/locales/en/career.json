@@ -1,0 +1,37 @@
+{
+  "huvela": {
+    "career": {
+      "team": { "noReports": "You have no direct reports", "noReportsDescription": "Career conversations and shared profiles appear when someone reports to you.", "report": "Direct report", "shared": "Shared career profile", "nothingShared": "This person has not shared any parts of their profile with you.", "aspiration": "Aspiration", "interests": "Career interests", "relocation": "Relocation", "opportunities": "Open to opportunities", "conversations": "Career conversations", "nominations": "Your promotion nominations", "noNominations": "You have not nominated this person for promotion.", "interestKind": { "job": "Job", "family": "Job family", "track": "Career track", "direction": "Direction" }, "preference": { "no": "No", "named_places": "Selected places", "open": "Open", "true": "Yes", "false": "No", "unknown": "Not confirmed recently" } },
+      "permissions": {
+        "promotions_nominate": "Nominate a report for promotion",
+        "opportunities_host": "Host Internal Opportunities",
+        "view": "View Career Links, Internal Opportunities and nominations",
+        "manage": "Manage Career Links and Internal Opportunities",
+        "discover": "Search people by career interest",
+        "promotions_manage": "Manage promotion conditions and nominations",
+        "configure": "Configure career eligibility rules and readiness levels"
+      },
+      "nav": {
+        "my_career": "Career",
+        "my_career_description": "My career profile, possibilities to explore, opportunities and conversations.",
+        "hosting": "Opportunities I host",
+        "hosting_description": "Internal Opportunities I host and who showed interest.",
+        "team_career": "Team career",
+        "team_career_description": "What my reports shared, conversations and nominations.",
+        "group": "Career",
+        "overview": "Career Links",
+        "overview_description": "Possible moves between Jobs of the job architecture.",
+        "opportunities": "Internal Opportunities",
+        "opportunities_description": "Projects, cover and stretch work open to people inside.",
+        "promotions": "Promotions",
+        "promotions_description": "Promotion conditions and nominations.",
+        "settings": "Career",
+        "settings_description": "Eligibility rules and readiness levels."
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Career will appear here as soon as it is ready."
+      }
+    }
+  }
+}

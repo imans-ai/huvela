@@ -1,0 +1,363 @@
+{
+  "huvela": {
+    "time_off": {
+      "leaves": {
+        "optional": "Opcional",
+        "none": "Sin indicar",
+        "no_diagnosis": "Nunca escriba aquí un diagnóstico ni un código de enfermedad.",
+        "employer_days_used": "Días pagados por la empresa ya usados por una baja anterior: {count} | Días pagados por la empresa ya usados por una baja anterior: {count} | Días pagados por la empresa ya usados por una baja anterior: {count}",
+        "return_exam_required": "Se requiere el examen de reincorporación antes de que la persona vuelva al trabajo.",
+        "certificates": "Ningún certificado | Certificado | Certificados ({count})",
+        "received_on": "Recibido el {date}",
+        "certificate_period": "Cubre del {from} al {to}",
+        "review_in_queue": "Revisar en la cola de certificados",
+        "dates": "{from} a {to}",
+        "open_end": "sin fin definido",
+        "detail": "Caso de baja",
+        "back": "Volver a la lista",
+        "open": "Abrir",
+        "open_named": "Abrir la baja de {name}",
+        "open_absence": "Abrir la ausencia",
+        "filter": "Mostrar",
+        "tabs": {
+          "cases": "Casos",
+          "formalities": "Formalidades"
+        },
+        "filters": {
+          "open": "Casos abiertos",
+          "benefit_due": "Solicitud de prestación pendiente",
+          "return_due": "Regreso no registrado",
+          "return_cases": "Casos de regreso",
+          "all": "Todos"
+        },
+        "columns": {
+          "person": "Persona",
+          "category": "Baja",
+          "dates": "Fechas",
+          "benefit": "Prestación",
+          "attention": "Pendiente"
+        },
+        "attention": {
+          "benefit_due": "Solicitud de prestación pendiente",
+          "return_due": "Regreso no registrado",
+          "certificates": "Ningún certificado en espera | 1 certificado en espera | {count} certificados en espera",
+          "reported": "Comunicada, por confirmar"
+        },
+        "empty": {
+          "title": "Ningún caso de baja",
+          "description": "Las bajas por enfermedad, accidente de trabajo y las licencias parentales de las personas que usted sigue aparecen aquí, con la prestación y el regreso."
+        },
+        "categories": {
+          "sickness": "Enfermedad",
+          "work_accident": "Accidente de trabajo",
+          "parental": "Licencia parental"
+        },
+        "certificate_states": {
+          "received": "Recibido",
+          "accepted": "Aceptado",
+          "needs_information": "Información solicitada",
+          "rejected": "Rechazado"
+        },
+        "benefit_states": {
+          "not_required": "No necesaria",
+          "to_request": "Por solicitar",
+          "requested": "Solicitada",
+          "under_review": "En análisis",
+          "granted": "Concedida",
+          "denied": "Denegada",
+          "appeal": "En recurso",
+          "ceased": "Cesada"
+        },
+        "return_states": {
+          "open": "Abierto",
+          "readaptation": "Readaptación",
+          "appeal": "Recurso",
+          "returned": "Regresó",
+          "legal_decision": "Decisión jurídica"
+        },
+        "benefit": {
+          "title": "Prestación de la seguridad social (INSS)",
+          "record_step": "Registrar paso",
+          "due_from": "Debida desde el {date}",
+          "protocol": "Protocolo",
+          "requested_on": "Solicitada el",
+          "decided_on": "Decidida el",
+          "granted_from": "Concedida desde",
+          "granted_until": "Concedida hasta",
+          "ceased_on": "Cesada el",
+          "denial_outcome": "Tras la denegación",
+          "denial_outcome_help": "Cómo quedan los días después de los pagados por la empresa. Decídalo con nómina o con el asesor jurídico.",
+          "outcomes": {
+            "employer_paid_leave": "Pagados por la empresa",
+            "unpaid_leave": "Licencia no remunerada",
+            "unjustified": "Falta injustificada",
+            "return_to_work": "Regreso al trabajo",
+            "appeal": "Recurso pendiente"
+          },
+          "form_title": "Registrar paso de la prestación",
+          "form_intro": "Registre la respuesta de la seguridad social. Una decisión cambia quién paga los días a partir del 16.º, y se avisa a la nómina de los meses cerrados.",
+          "step": "Paso",
+          "note": "Observación",
+          "evidence": "Carta de decisión o comprobante",
+          "save": "Registrar paso"
+        },
+        "return_case": {
+          "title": "Casos de regreso",
+          "open_title": "Abrir caso de regreso",
+          "update_title": "Actualizar",
+          "intro": "Un caso de regreso mantiene visible el intervalo tras el alta hasta que se decida: los días siguen provisionales y nadie queda registrado como pagador.",
+          "reason": "Motivo",
+          "state": "Situación",
+          "fitness_label": "Aptitud para el trabajo",
+          "decided_on": "Decidido el",
+          "note": "Observación",
+          "save": "Guardar",
+          "opened_on": "Abierto el {date}",
+          "reasons": {
+            "benefit_ceased": "La prestación cesó",
+            "benefit_denied": "La prestación fue denegada",
+            "fitness_unknown": "Se desconoce la aptitud para el trabajo"
+          },
+          "fitness": {
+            "fit": "Apto",
+            "unfit": "No apto",
+            "restricted": "Apto con restricciones",
+            "pending": "Examen pendiente",
+            "unknown": "Desconocida"
+          }
+        },
+        "parental": {
+          "title": "Licencia parental",
+          "form_title": "Registrar licencia parental",
+          "form_intro": "Registre el hecho y las elecciones; el fin de la licencia y sus partes vienen de las reglas vigentes en la fecha del hecho.",
+          "summary": "{event}: {days} días legales.",
+          "extension": "Sin días de prórroga | Más 1 día de prórroga | Más {count} días de prórroga",
+          "person_search": "Busque a la persona",
+          "person": "Persona",
+          "no_person": "No se encontró a nadie",
+          "no_person_help": "Escriba al menos dos letras del nombre.",
+          "event": "Hecho",
+          "role": "Progenitor",
+          "expected_on": "Fecha prevista",
+          "event_on": "Fecha del hecho",
+          "leave_start": "Primer día de la licencia",
+          "leave_start_help": "En un parto, entre 28 días antes del parto y la fecha del parto.",
+          "extension_requested": "La persona pidió la prórroga del programa Empresa Cidadã",
+          "extension_requested_help": "Vale solo si la entidad está inscrita en el programa en esa fecha.",
+          "hospitalisation_from": "Hospitalización desde",
+          "discharged_on": "Alta el",
+          "evidence": "Certificado o resolución judicial",
+          "calculate": "Calcular",
+          "plan": "Licencia calculada",
+          "plan_dates": "Del {from} al {to}",
+          "plan_days": "{statutory} días legales, {extension} días de prórroga",
+          "record": "Registrar licencia",
+          "events": {
+            "birth": "Nacimiento",
+            "adoption": "Adopción",
+            "guardianship": "Guarda con fines de adopción",
+            "miscarriage": "Pérdida gestacional",
+            "stillbirth": "Mortinato"
+          },
+          "roles": {
+            "birth_parent": "Gestante",
+            "other_parent": "Otro progenitor",
+            "adoptive_parent": "Adoptante"
+          }
+        },
+        "protection": {
+          "title": "Protección del empleo",
+          "protected": "Protegido",
+          "window": "Del {from} al {to}",
+          "window_open": "Desde el {from}, fin aún desconocido",
+          "confirm": "Confirmar",
+          "dismiss": "Descartar",
+          "note_placeholder": "Observación (obligatoria para descartar)",
+          "bases": {
+            "pregnancy": "Embarazo",
+            "work_accident": "Accidente de trabajo",
+            "paternity": "Paternidad"
+          },
+          "states": {
+            "proposed": "Propuesta",
+            "confirmed": "Confirmada",
+            "ended": "Terminada",
+            "dismissed": "Descartada"
+          }
+        },
+        "clinical": {
+          "title": "Registro clínico",
+          "description": "Solo quien tiene acceso clínico ve esta parte. Cada cambio queda registrado.",
+          "continues": "Continúa una baja anterior de la misma causa",
+          "continues_help": "Las bajas de la misma causa dentro de 60 días comparten los días pagados por la empresa.",
+          "not_linked": "Sin vínculo",
+          "spell": "Baja del {from} al {to}",
+          "save_link": "Guardar vínculo",
+          "diagnosis": "Código del diagnóstico",
+          "diagnosis_help": "Regístrelo solo si el paciente lo autorizó por escrito. Un certificado sin diagnóstico es válido.",
+          "authorised": "El paciente autorizó registrar el diagnóstico",
+          "save_details": "Guardar"
+        },
+        "review": {
+          "received": "Recibido el {date}, enviado por {by}",
+          "submitters": {
+            "self": "la propia persona",
+            "manager": "su responsable",
+            "hr": "RR. HH."
+          },
+          "absence": "Ausencia del {from} al {to}",
+          "beyond_end": "El certificado cubre más días que la ausencia registrada. Quizá RR. HH. deba prorrogar la ausencia.",
+          "earlier_spell": "Otra baja por enfermedad de esta persona terminó poco antes de esta. Decida si la causa es la misma.",
+          "file_title": "Archivo del certificado",
+          "file_help": "La apertura del archivo queda registrada con su motivo.",
+          "reason": "Por qué lo abre",
+          "open_file": "Abrir el archivo",
+          "no_file": "La persona aún no envió el archivo.",
+          "issued_on": "Emitido el",
+          "days_recommended": "Días de reposo indicados",
+          "period_from": "Período desde",
+          "period_to": "Período hasta",
+          "issuer_name": "Emitido por",
+          "issuer_registration": "Registro profesional",
+          "note": "Observación para la persona",
+          "note_help": "Obligatoria para pedir información o rechazar. La persona la lee. Nunca un diagnóstico.",
+          "accept": "Aceptar",
+          "ask_information": "Pedir información",
+          "reject": "Rechazar"
+        },
+        "queue": {
+          "filter": "Mostrar",
+          "filters": {
+            "open": "Por revisar",
+            "accepted": "Aceptados",
+            "rejected": "Rechazados"
+          },
+          "columns": {
+            "person": "Persona",
+            "received": "Recibido",
+            "period": "Período",
+            "state": "Situación"
+          },
+          "period": "{from} a {to}",
+          "no_period": "Sin período indicado",
+          "open": "Revisar",
+          "open_named": "Revisar el certificado de {name}",
+          "detail": "Certificado",
+          "back": "Volver a la cola",
+          "empty": {
+            "title": "Ningún certificado por revisar",
+            "description": "Los certificados que las personas envían desde el móvil y los que RR. HH. digitaliza esperan aquí la revisión."
+          }
+        },
+        "my": {
+          "page_title": "De baja por enfermedad",
+          "page_intro": "Avise a RR. HH. de que está de baja por enfermedad o de que tuvo un accidente de trabajo, y envíe el certificado con una foto.",
+          "title": "Mis bajas y certificados",
+          "tell_sick": "Estoy enfermo",
+          "starts_on": "Primer día de ausencia",
+          "starts_on_help": "Hasta hace {days} días. Para ausencias más antiguas, hable con RR. HH.",
+          "ends_on": "Último día de ausencia",
+          "ends_on_help": "Según el certificado, si lo indica.",
+          "work_accident": "Fue un accidente de trabajo",
+          "work_accident_help": "RR. HH. y salud laboral hacen el seguimiento del accidente.",
+          "file": "Foto o PDF del certificado",
+          "file_help": "Puede enviarlo ahora o después.",
+          "file_too_large": "El archivo supera los 5 MB.",
+          "privacy_title": "Quién ve su certificado",
+          "privacy_body": "Solo las personas que su empresa designó para revisar certificados pueden abrir el archivo, y cada apertura queda registrada. Su responsable ve solo las fechas. Un certificado sin diagnóstico es válido.",
+          "send": "Enviar",
+          "send_file": "Enviar el certificado",
+          "sent_title": "Enviado",
+          "sent_with_file": "RR. HH. recibió su certificado y lo revisará.",
+          "sent_without_file": "RR. HH. sabe que está ausente. Envíe el certificado cuando lo tenga.",
+          "not_linked": "Su usuario aún no está vinculado a una persona de esta empresa.",
+          "nothing": "Aún no hay nada aquí.",
+          "absences": "Mis bajas",
+          "certificates": "Certificados enviados",
+          "protections": "Mi protección del empleo",
+          "dates": "{from} a {to}",
+          "open_end": "sin fin definido",
+          "waiting_hr": "En espera de la confirmación de RR. HH.",
+          "sent_on": "Enviado el {date}",
+          "no_file_yet": "Archivo aún no enviado",
+          "protected_until": "Protegido del {from} al {to}",
+          "protected_open": "Protegido desde el {from}",
+          "absence": "Ausencia"
+        },
+        "notifications": {
+          "update": {
+            "label": "Novedades sobre sus ausencias",
+            "title": "Una novedad sobre sus ausencias",
+            "body": "Abra su página de ausencias para verla."
+          }
+        },
+        "profiles": {
+          "medical_certificate_reviewer": "Revisor de certificados médicos"
+        },
+        "purposes": {
+          "certificates": "Recibir y revisar certificados médicos y llevar el registro clínico de las ausencias",
+          "leave_cases": "Administrar las bajas por enfermedad, accidente y las licencias parentales, la prestación, el regreso y la protección del empleo que generan"
+        },
+        "reasons": {
+          "benefit_facts": "Decisión de la prestación registrada",
+          "parental_plan": "Licencia parental calculada",
+          "continuation": "Vinculada a una baja anterior"
+        },
+        "ports": {
+          "leaves": "Reglas de bajas",
+          "reporting": "Bajas a declarar",
+          "protection": "Períodos de protección del empleo"
+        },
+        "errors": {
+          "absence_closed": "Esta ausencia fue cancelada o descartada.",
+          "not_linked": "Su usuario no está vinculado a una persona.",
+          "not_yours": "Esta ausencia no es suya.",
+          "not_a_sickness": "Esta ausencia no es por enfermedad ni por accidente de trabajo.",
+          "start_required": "Indique el primer día de ausencia.",
+          "no_relationship": "No tiene relación laboral en esa fecha.",
+          "choose_relationship": "Elija a qué relación laboral se refiere.",
+          "end_before_start": "El último día es anterior al primero.",
+          "too_far_back": "Esto fue hace más de {days} días. Hable con RR. HH.",
+          "locked_period": "Estas fechas están en un período cerrado. Hable con RR. HH.",
+          "no_sickness_type": "Su empresa no tiene configurado un tipo de ausencia por enfermedad.",
+          "other_relationship": "El certificado y la ausencia son de relaciones laborales distintas.",
+          "already_reviewed": "Este certificado ya fue revisado.",
+          "note_required": "Escriba una observación.",
+          "absence_required": "Vincule el certificado a una ausencia antes de aceptarlo.",
+          "reason_required": "Indique un motivo.",
+          "clinical_grant_required": "Abrir un certificado requiere una concesión con acceso clínico.",
+          "no_file": "No hay archivo.",
+          "diagnosis_needs_authorisation": "El diagnóstico solo se registra con la autorización del paciente.",
+          "self_link": "Una ausencia no puede continuarse a sí misma.",
+          "not_an_earlier_spell": "Elija una baja anterior por enfermedad de la misma relación laboral.",
+          "days_recommended": "Los días indicados deben ser un número entero de 0 a 730.",
+          "period_order": "El período termina antes de empezar.",
+          "benefit_step": "La prestación no puede pasar de esta situación a la elegida.",
+          "decided_on_required": "Indique la fecha de la decisión.",
+          "granted_from_required": "Indique desde cuándo se concede la prestación.",
+          "granted_until_order": "El fin de la concesión es anterior a su inicio.",
+          "ceased_on_required": "Indique la fecha en que cesó la prestación.",
+          "ceased_before_grant": "La prestación no puede cesar antes de concederse.",
+          "no_return_case": "Un caso de regreso solo se abre para una enfermedad, un accidente o una licencia parental.",
+          "return_case_closed": "Este caso de regreso está cerrado.",
+          "confirmed_in_future": "La fecha de confirmación está en el futuro.",
+          "not_proposed": "Solo una protección propuesta puede confirmarse o descartarse.",
+          "no_parental_rules": "No hay reglas de licencia parental para el país de esta empresa. Registre la licencia con un tipo de ausencia propio.",
+          "outside_population": "No puede ver las ausencias de esta persona.",
+          "parental": {
+            "employer_not_enrolled": "La entidad no está inscrita en Empresa Cidadã en esta fecha.",
+            "maternity_start_window": "La licencia debe empezar entre el {earliest} y el parto.",
+            "dataset_unavailable": "Las reglas de licencia parental para el {on} no están disponibles."
+          }
+        },
+        "return_check": {
+          "fit": "Salud ocupacional consideró a la persona apta para volver.",
+          "restricted": "Salud ocupacional consideró a la persona apta para volver, con restricciones.",
+          "unfit": "Salud ocupacional consideró a la persona no apta para volver.",
+          "pending": "El examen de reincorporación está programado y su resultado aún no está. No asigne tareas hasta entonces.",
+          "unknown": "No hay ningún examen de reincorporación programado y salud ocupacional no ha respondido. No asigne tareas antes del examen de reincorporación."
+        }
+      }
+    }
+  }
+}

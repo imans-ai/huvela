@@ -1,0 +1,139 @@
+{
+  "huvela": {
+    "people": {
+      "identity_lifecycle": {
+        "tabs": {
+          "access": "Acesso"
+        },
+        "badges": {
+          "merged": "Unificado com outro registro"
+        },
+        "privacy": {
+          "merges": "Unificação de registros duplicados de uma pessoa"
+        },
+        "errors": {
+          "reason_required": "Diga por que estes registros são unificados.",
+          "same_person": "Um registro não pode ser unificado com ele mesmo.",
+          "already_merged": "Um destes registros já foi unificado.",
+          "identifier_conflict": "Os registros têm valores diferentes de um identificador único ({schemes}): podem ser duas pessoas.",
+          "both_linked": "Os dois registros entram como usuário: podem ser duas pessoas.",
+          "record_in_use": "Este registro ainda está em uso normal: abra-o em Pessoas.",
+          "deletion_reason_required": "Diga por que este rascunho é excluído.",
+          "not_a_draft": "Só um rascunho pode ser excluído.",
+          "draft_submitted": "Este rascunho foi enviado para aprovação: cancele-o.",
+          "draft_too_old": "Um rascunho só pode ser excluído até {days} dias depois de criado: cancele-o.",
+          "draft_referenced": "Outros registros se referem a este rascunho: cancele-o."
+        },
+        "settings": {
+          "title": "Ex-colaboradores",
+          "description": "Por quanto tempo o registro de um ex-colaborador fica em uso normal do RH depois do último dia, para a rescisão e correções de declarações. O perfil e os contatos de emergência saem do uso normal no dia seguinte ao último dia.",
+          "operational_window_days": "Janela operacional (dias)",
+          "operational_window_days_help": "Depois dela, o registro fica restrito: fora da busca e das listas, lido só com a Permissão de registros retidos e um motivo.",
+          "operational_window_days_invalid": "Entre {min} e {max} dias.",
+          "save": "Salvar janela",
+          "validation_note": "O padrão de 180 dias é uma política, não um prazo legal, e está listado para validação por um especialista."
+        },
+        "access": {
+          "title": "Quem pode ver esta pessoa",
+          "description": "Hoje: a própria pessoa, os gestores diretos e cada Concessão cuja população cobre um dos vínculos.",
+          "self": "A própria pessoa",
+          "self_detail": "Entra como usuário e lê o próprio registro.",
+          "rule_self": "Próprio registro",
+          "rule_manager": "Linha de reporte",
+          "no_manager": "Sem gestor hoje",
+          "sources": {
+            "explicit": "Gestor nomeado",
+            "unit_head": "Responsável pela unidade",
+            "inherited": "Responsável por uma unidade acima (chefia vaga)",
+            "acting": "Gestor interino",
+            "none": "Ninguém responde como gestor"
+          },
+          "until": "até {date}",
+          "kinds": {
+            "standard": "Concessão",
+            "temporary": "Concessão temporária",
+            "break_glass": "Acesso emergencial"
+          },
+          "profile_unnamed": "Perfil sem nome",
+          "nobody": "Ninguém alcança esta pessoa hoje.",
+          "empty": {
+            "title": "Nada para mostrar",
+            "description": "Quem pode ver esta pessoa aparece aqui."
+          }
+        },
+        "stage": {
+          "title": "Retenção do registro",
+          "description": "Depois que o último vínculo termina, o registro fica em uso normal do RH por {days} dias e depois fica restrito até o fim da retenção.",
+          "active": "Em uso normal",
+          "ended": "Ex-colaborador",
+          "restricted": "Restrito",
+          "active_detail": "Há um vínculo em vigor, ainda por começar, ou ainda não há nenhum.",
+          "ended_detail": "Perfil e contatos de emergência fora de uso desde {since}. O restante fica restrito a partir de {restrictedFrom}.",
+          "restricted_detail": "Fora da busca e das listas; lido só com a Permissão de registros retidos e um motivo."
+        },
+        "merge": {
+          "review": "Revisar unificação",
+          "breadcrumb": "Revisão de unificação",
+          "title": "Unificar dois registros de uma pessoa",
+          "description": "Compare os dois registros. Se forem o mesmo ser humano, unifique-os: o registro absorvido passa a apontar para o que fica, e os dois históricos são mantidos.",
+          "swap": "Trocar qual fica",
+          "open_form": "Unificar…",
+          "refused": "Estes registros não podem ser unificados",
+          "refusals": {
+            "same_person": "É o mesmo registro duas vezes.",
+            "already_merged": "Um deles já foi unificado.",
+            "identifier_conflict": "Eles têm valores diferentes de um identificador único ({schemes}).",
+            "both_linked": "Os dois entram como usuário."
+          },
+          "roles": {
+            "survivor": "Fica",
+            "absorbed": "É absorvido"
+          },
+          "person_code": "Código da pessoa",
+          "none": "Nenhum",
+          "birth_date": "Data de nascimento",
+          "signs_in": "Entra como usuário",
+          "yes": "Sim",
+          "no": "Não",
+          "identifiers": "Documentos de identificação",
+          "no_identifiers": "Nenhum registrado.",
+          "match": {
+            "same": "Mesmo valor",
+            "differs": "Valor diferente",
+            "only_here": "Só neste registro"
+          },
+          "relationships": "Vínculos",
+          "no_relationships": "Nenhum vínculo.",
+          "unknown_entity": "Outra empresa",
+          "period_ended": "{start} a {end}",
+          "period_open": "desde {start}",
+          "moves_title": "O que a unificação faz",
+          "moves_description": "Tudo o que se refere ao registro absorvido ({name}) passa para o que fica, de uma vez.",
+          "moves_relationships": "Nenhum vínculo passa | 1 vínculo passa, com o histórico | {count} vínculos passam, com o histórico",
+          "moves_identifiers": "Nenhum documento de identificação passa | 1 documento de identificação passa | {count} documentos de identificação passam",
+          "moves_references": "Documentos, dependentes, solicitações, tarefas, aprovações, notificações e o vínculo de usuário acompanham.",
+          "moves_kept": "Os nomes, contatos e endereços do registro absorvido ficam nele como histórico; a evidência de auditoria nunca é reescrita.",
+          "done": "Registros unificados",
+          "form_title": "Unificar os registros",
+          "submit": "Unificar",
+          "consequence": "{absorbed} é absorvido em {survivor}.",
+          "no_undo": "Uma unificação não pode ser desfeita.",
+          "reason": "Motivo",
+          "reason_help": "Fica na trilha de auditoria com a unificação."
+        },
+        "retained": {
+          "breadcrumb": "Registro retido",
+          "title": "Ler um registro retido",
+          "description": "O registro deste ex-colaborador está restrito. Diga por que precisa dele: o motivo é registrado com a leitura.",
+          "reason": "Motivo",
+          "reason_help": "Por exemplo, um pedido do titular, uma reclamação trabalhista ou uma correção de declaração.",
+          "open": "Abrir o registro",
+          "no_name": "Nome indisponível",
+          "logged": "Esta leitura foi registrada com o seu motivo.",
+          "last_day": "Último dia do último vínculo",
+          "number": "Nº {number}"
+        }
+      }
+    }
+  }
+}

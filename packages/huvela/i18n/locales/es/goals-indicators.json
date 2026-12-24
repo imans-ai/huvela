@@ -1,0 +1,24 @@
+{
+  "huvela": { "goals_indicators": {
+    "create": "Nuevo indicador", "empty": "Todavía no hay indicadores", "definition": "Datos del indicador", "reading": "Registrar una lectura", "correction": "Corregir lectura",
+    "history": "Historial de lecturas", "no_readings": "No hay lecturas en este período", "excludes": "El gráfico no incluye las lecturas reemplazadas.",
+    "from": "Desde", "to": "Hasta", "observedOn": "Fecha de observación", "value": "Valor", "reason": "Motivo de la corrección", "sourceRef": "Referencia de la fuente",
+    "code": "Código", "name": "Nombre", "kind": "Medición", "unitLabel": "Unidad", "currency": "Moneda", "direction": "Dirección", "cadence": "Frecuencia de lectura",
+    "ownerUnitId": "ID de la unidad responsable (vacío para la organización)", "maintainerIds": "IDs de relaciones responsables (separados por comas)",
+    "smallPopulationJustification": "Justificación para una población pequeña", "small_population": "Este indicador puede identificar personas.",
+    "attentionLower": "Límite de atención inferior", "attentionUpper": "Límite de atención superior", "percentage": "Porcentaje", "number": "Número",
+    "higher_better": "Más alto es mejor", "lower_better": "Más bajo es mejor", "band": "Mantener dentro de un rango", "weekly": "Semanal", "monthly": "Mensual", "quarterly": "Trimestral",
+    "privacy": "Registrar quién mantiene y registra las lecturas de indicadores de negocio",
+    "source": "Fuente de medición", "source_update": "Actualización de meta", "source_indicator": "Indicador", "source_goal": "Meta colectiva",
+    "source_indicator_id": "ID del indicador", "source_goal_id": "ID de la meta fuente", "binding_mode": "Agregación de lecturas", "mode_latest": "Última", "mode_sum": "Suma", "mode_average": "Promedio"
+  }, "goals": { "errors": {
+    "invalid_indicator": "Revisa los datos del indicador.", "unknown_indicator": "El indicador no existe.", "cannot_manage_indicator": "No puedes administrar este indicador.",
+    "indicator_small_population": "Indica el motivo para usar un indicador en una unidad con menos de cinco relaciones activas.",
+    "indicator_unit_required": "Indica una unidad o moneda adecuada para la medición.", "indicator_attention_limits": "El límite inferior no puede superar el superior.",
+    "indicator_measure_fixed": "El tipo y la unidad de medición no se pueden cambiar.", "indicator_code_taken": "El código del indicador ya se usa.",
+    "indicator_maintainer_inactive": "Elige relaciones activas como responsables.", "cannot_record_indicator": "No puedes registrar lecturas para este indicador.",
+    "future_indicator_reading": "La fecha de observación no puede ser futura.", "indicator_reading_exists": "Corrige la lectura existente para cambiar su valor.",
+    "indicator_reading_not_current": "Elige una lectura vigente para corregir.", "indicator_window": "La fecha final es anterior a la inicial.",
+    "indicator_measure_mismatch": "Elige un indicador con el mismo tipo y unidad de medición."
+  } } }
+}

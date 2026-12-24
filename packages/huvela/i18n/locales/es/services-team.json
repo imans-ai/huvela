@@ -1,0 +1,17 @@
+{
+  "huvela": { "services": {
+    "team": {
+      "title": "Servicios para el equipo", "status": "Solicitudes de tu equipo", "no_status": "No hay solicitudes cuyo estado puedas consultar.",
+      "count": "{count} solicitud del equipo | {count} solicitudes del equipo", "away": "Mientras estoy ausente",
+      "contacts": "A quién avisar", "contacts_help": "Pide a estas personas que acudan a RR. HH.",
+      "preference": "Preferencia de contacto", "edit_contact": "Cambiar preferencia de contacto", "method": "Cómo prefieres recibir la respuesta", "note": "Nota opcional", "save": "Guardar",
+      "contact_help": "Indica a RR. HH. cómo prefieres recibir la respuesta. Si eliges la supervisión, pueden pedirle que te derive a RR. HH. sin compartir la solicitud.",
+      "agent_help": "Registra solo lo que pidió la persona. No incluyas información sobre la solicitud.",
+      "contact_purpose": "Recordar cómo prefiere la persona que RR. HH. se ponga en contacto.",
+      "methods": { "in_app": "En Huvela", "in_person": "En persona", "phone": "Por teléfono", "via_supervisor": "A través de la supervisión" },
+      "bulletin": { "info": "Aviso de atención", "disruption": "Interrupción de la atención", "title": "Avisos de atención", "add": "Añadir aviso", "surface": "Dónde se muestra", "catalog": "Catálogo de servicios", "desk": "Centro de atención", "service": "Un servicio", "key": "Código del centro o servicio", "kind": "Tipo", "from": "Primer día", "until": "Último día", "text_pt-br": "Texto en portugués", "text_en": "Texto en inglés", "text_es": "Texto en español", "audience_needed": "Elige a quién va dirigido el aviso." }
+    },
+    "offer": { "errors": { "bulletin_surface": "Elige dónde mostrar el aviso.", "bulletin_kind": "Elige un tipo de aviso.", "bulletin_period": "La fecha de fin debe ser igual o posterior a la de inicio.", "bulletin_text": "Escribe un aviso de hasta 200 caracteres por idioma." } },
+    "desk": { "errors": { "contact_method": "Elige un medio de contacto.", "contact_note": "Usa hasta 200 caracteres en la nota." } }
+  } }
+}

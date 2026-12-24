@@ -1,0 +1,30 @@
+{
+  "source": "app-shell",
+  "commit": "4dc84e90ce16a7b60e09fc74b16070c0b44a32fa",
+  "commitDate": "2026-11-19T10:17:41-03:00",
+  "vendoredAt": "2026-11-19T13:19:05Z",
+  "dirty": false,
+  "packages": [
+    {
+      "name": "@imans/tokens",
+      "version": "0.3.0",
+      "file": "imans-tokens-0.3.0.tgz",
+      "sha256": "64421feb63b277eaa139e394efb1e7525085d84dea97faf7d87ecf33765e2d15",
+      "bytes": 21056
+    },
+    {
+      "name": "@imans/shell",
+      "version": "0.1.0",
+      "file": "imans-shell-0.1.0.tgz",
+      "sha256": "8c799f864292b30191c18ad028707aaf579c18de1faccf261f92228d6f344da7",
+      "bytes": 210227
+    },
+    {
+      "name": "@imans/eslint-plugin-design",
+      "version": "0.1.0",
+      "file": "imans-eslint-plugin-design-0.1.0.tgz",
+      "sha256": "0622dd32aa7cd27b31e2480b5117a940d93dadef9b982f562ecbbf387303011e",
+      "bytes": 25529
+    }
+  ]
+}

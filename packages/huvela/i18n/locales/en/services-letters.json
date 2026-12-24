@@ -1,0 +1,32 @@
+{
+  "huvela": {
+    "services": {
+      "letters": {
+        "issued": "The letter has been issued.",
+        "privacy_issuers": "Configuring printed signatories for employment letters",
+        "automatic_failed": "The letter could not be issued automatically. The Desk can review this request.",
+        "automatic_failed_fields": "The letter could not be issued automatically. Check these merge fields: {fields}.",
+        "errors": {
+          "attachment_limit": "These files exceed the attachment limits for this service, or attachments are not allowed.",
+          "automatic_issue_not_allowed": "A restricted service or a service that requires approval cannot issue letters automatically.",
+          "issue_mode": "Choose how this service issues letters.",
+          "letter_fields_unsafe": "This template uses fields that cannot be included in an automatic letter.",
+          "letter_issue_disabled": "A letter cannot be issued for this request.",
+          "letter_issuer_invalid": "Enter the signatory’s name, title and letter language.",
+          "letter_number_required": "Add the document number merge field to the template.",
+          "letter_template": "Choose a published letter template version for this service."
+        },
+        "fields": {
+          "choice": "Request answer (choice item)",
+          "document_number": "Document number",
+          "issuer_name": "Issuing legal entity",
+          "issuer_tax_id": "Issuer tax ID",
+          "protocol": "Request protocol number",
+          "signatory_name": "Printed signatory name",
+          "signatory_title": "Signatory job title",
+          "submitted_on": "Request submission date"
+        }
+      }
+    }
+  }
+}

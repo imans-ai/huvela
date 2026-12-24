@@ -1,0 +1,188 @@
+{
+  "huvela": {
+    "structure": {
+      "permissions": {
+        "view": "Ver la estructura del empleador",
+        "manage": "Gestionar la estructura del empleador"
+      },
+      "nav": {
+        "legal_entities": "Entidades legales",
+        "legal_entities_description": "Los empleadores de su organización, cada uno con su país y su identificador fiscal.",
+        "establishments": "Establecimientos",
+        "establishments_description": "Las unidades registradas de cada entidad legal, con su dirección y zona horaria.",
+        "work_locations": "Lugares de trabajo",
+        "work_locations_description": "Dónde se realiza el trabajo, incluido el remoto."
+      },
+      "ports": {
+        "employer_attributes": "Atributos del país para empleadores y establecimientos"
+      },
+      "privacy": {
+        "employer": "Identificar al empleador, que puede ser una persona física, en los registros laborales, fiscales y de seguridad social."
+      },
+      "errors": {
+        "duplicate_tax_id": "Ya existe una entidad legal con este identificador fiscal.",
+        "duplicate_registration_number": "Esta entidad legal ya tiene un establecimiento con este número de registro.",
+        "head_office_taken": "Esta entidad legal ya tiene una sede principal. Cambie esa primero.",
+        "nothing_changed": "No se cambió nada.",
+        "already_deactivated": "Este registro ya está desactivado.",
+        "has_active_establishments": "Desactive primero sus establecimientos.",
+        "has_active_work_locations": "Desactive primero sus lugares de trabajo.",
+        "before_opening": "Esta fecha es anterior a la apertura del establecimiento ({openedOn}).",
+        "legal_entity_inactive": "Esta entidad legal no está en uso en esa fecha.",
+        "establishment_inactive": "Este establecimiento no está en uso en esa fecha.",
+        "work_location_inactive": "Este lugar de trabajo no está en uso en esa fecha.",
+        "establishment_of_another_legal_entity": "Este establecimiento pertenece a otra entidad legal.",
+        "work_location_of_another_establishment": "Este lugar de trabajo pertenece a otro establecimiento.",
+        "not_in_force": "La relación laboral no está vigente el {date}.",
+        "already_set_up": "La empresa ya está configurada. Añada más entidades legales en Configuración.",
+        "required": "Complete este campo.",
+        "currency": "Use el código de moneda de tres letras, como BRL o EUR.",
+        "country": "Use el código de país de dos letras, como BR o PT.",
+        "pack_data_unsupported": "El paquete de este país no admite atributos adicionales.",
+        "pack_data_invalid": "Los atributos del país no son válidos."
+      },
+      "work_location_kinds": {
+        "office": "Oficina",
+        "plant": "Planta",
+        "warehouse": "Almacén",
+        "store": "Tienda",
+        "site": "Obra o proyecto",
+        "remote": "Remoto"
+      },
+      "fields": {
+        "country": "País",
+        "country_help": "Código de dos letras, como BR o PT.",
+        "tax_id_kind": "Tipo de identificador",
+        "tax_id": "Identificador fiscal",
+        "legal_name": "Razón social",
+        "trade_name": "Nombre comercial",
+        "currency": "Moneda",
+        "currency_help": "Código de tres letras, como BRL o EUR.",
+        "time_zone": "Zona horaria",
+        "time_zone_help": "Se usa cuando el establecimiento o el lugar de trabajo no indican otra.",
+        "establishment_time_zone_help": "Déjelo vacío para usar la zona horaria de la entidad legal.",
+        "work_location_time_zone_help": "Déjelo vacío para usar la zona horaria del establecimiento.",
+        "optional": "Opcional",
+        "legal_entity": "Entidad legal",
+        "establishment": "Establecimiento",
+        "registration_kind": "Tipo de registro",
+        "registration_number": "Número de registro",
+        "head_office": "Sede principal",
+        "head_office_help": "Una entidad legal tiene una sola sede principal.",
+        "name": "Nombre",
+        "kind": "Tipo",
+        "status": "Estado",
+        "subdivision": "Estado o región",
+        "subdivision_help": "El código que usa el país, como SP.",
+        "municipality_code": "Código del municipio",
+        "opened_on": "Abierto el",
+        "opened_on_help": "El primer día en que existió. Hoy si se deja vacío.",
+        "effective_from": "Vigente desde",
+        "effective_from_help": "Los nuevos valores rigen desde este día; las fechas anteriores conservan los anteriores. Hoy si se deja vacío.",
+        "address": "Dirección",
+        "street": "Calle",
+        "number": "Número",
+        "complement": "Complemento",
+        "district": "Barrio",
+        "city": "Ciudad",
+        "postal_code": "Código postal"
+      },
+      "form": {
+        "create": "Crear",
+        "save": "Guardar"
+      },
+      "list": {
+        "show_inactive": "Mostrar inactivos",
+        "active": "En uso",
+        "inactive": "Inactivo",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "deactivate": "Desactivar",
+        "deactivate_named": "Desactivar {name}",
+        "menu": "Acciones de {name}",
+        "clear_filters": "Borrar filtros",
+        "filters_title": "Filtros"
+      },
+      "deactivate": {
+        "title": "¿Desactivar {name}?",
+        "description": {
+          "legal-entities": "A partir de hoy ya no se puede elegir en nuevos registros. Su historial se conserva.",
+          "establishments": "A partir de hoy ya no se puede elegir en nuevos registros. Su historial se conserva.",
+          "work-locations": "A partir de hoy ya no se puede elegir en nuevos registros. Su historial se conserva."
+        },
+        "confirm": "Desactivar",
+        "done": "{name} fue desactivado."
+      },
+      "legal_entities": {
+        "new": "Nueva entidad legal",
+        "empty": {
+          "title": "Aún no hay entidades legales",
+          "description": "Empiece por su empresa: unas pocas respuestas la crean junto con su sede principal.",
+          "description_view": "Un propietario de la organización configura la empresa aquí.",
+          "action": "Configurar la empresa"
+        },
+        "form": {
+          "create_title": "Nueva entidad legal",
+          "edit_title": "Editar entidad legal",
+          "intro": "El empleador tal como está registrado ante la autoridad fiscal. El identificador fiscal se verifica con las reglas del país."
+        },
+        "search": "Buscar por nombre o identificador fiscal"
+      },
+      "establishments": {
+        "new": "Nuevo establecimiento",
+        "empty": {
+          "title": "Aún no hay establecimientos",
+          "description": "Cada entidad legal tiene al menos su sede principal. Añada aquí las otras unidades registradas."
+        },
+        "form": {
+          "create_title": "Nuevo establecimiento",
+          "edit_title": "Editar establecimiento",
+          "create_intro": "Una unidad registrada de una entidad legal, con su propio número de registro.",
+          "edit_intro": "Los cambios rigen desde la fecha elegida; las fechas pasadas conservan los valores que tenían.",
+          "registration": "Número de registro {number}"
+        },
+        "search": "Buscar por nombre, ciudad o número de registro"
+      },
+      "work_locations": {
+        "new": "Nuevo lugar de trabajo",
+        "empty": {
+          "title": "Aún no hay lugares de trabajo",
+          "description": "Los lugares de trabajo son opcionales. Añádalos cuando el trabajo se realice en otro lugar que no sea el propio establecimiento."
+        },
+        "form": {
+          "create_title": "Nuevo lugar de trabajo",
+          "edit_title": "Editar lugar de trabajo",
+          "intro": "Dónde se realiza el trabajo. Su propia zona horaria y región, si se indican, prevalecen sobre las del establecimiento.",
+          "no_establishment": "Sin establecimiento"
+        },
+        "search": "Buscar por nombre, establecimiento o ciudad"
+      },
+      "first_run": {
+        "title": "Configure su empresa",
+        "intro": "Unas pocas respuestas crean su empresa y su sede principal. Podrá añadir más entidades legales y establecimientos después.",
+        "company": {
+          "title": "Empresa",
+          "description": "El empleador tal como está registrado ante la autoridad fiscal."
+        },
+        "site": {
+          "title": "Sede principal",
+          "description": "Donde está registrada la empresa. Lo que quede vacío toma los datos de la empresa.",
+          "registration_help": "Déjelo vacío para usar el identificador fiscal de la empresa."
+        },
+        "submit": "Crear empresa",
+        "done": {
+          "title": "Su empresa está configurada",
+          "description": "Añada más entidades legales, establecimientos y lugares de trabajo en Configuración.",
+          "action": "Abrir entidades legales"
+        }
+      },
+      "home": {
+        "first_run": {
+          "title": "Configure su empresa",
+          "description": "Huvela necesita saber quién es el empleador antes que nada. Lleva un minuto.",
+          "action": "Empezar"
+        }
+      }
+    }
+  }
+}

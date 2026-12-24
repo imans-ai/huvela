@@ -1,0 +1,217 @@
+{
+  "huvela": {
+    "people": {
+      "movements_batches": {
+        "request_type": "Lote de movimentações",
+        "stages": {
+          "hr": "RH"
+        },
+        "privacy": {
+          "batches": "Lotes de movimentações: vários vínculos alterados por uma só decisão"
+        },
+        "types": {
+          "job_change": "Mudança de cargo",
+          "transfer": "Transferência",
+          "reporting_change": "Mudança de gestor",
+          "contract_change": "Alteração contratual",
+          "pay_change": "Alteração salarial",
+          "hire": "Admissão",
+          "termination": "Desligamento",
+          "reinstatement": "Reintegração"
+        },
+        "states": {
+          "draft": "Rascunho",
+          "pending": "Aguardando aprovação",
+          "applied": "Aplicado",
+          "rejected": "Recusado",
+          "withdrawn": "Retirado",
+          "split": "Dividido"
+        },
+        "sources": {
+          "filter": "Por filtro",
+          "sheet": "Por planilha",
+          "reorganization": "Por reorganização"
+        },
+        "reasons": {
+          "none": "Sem motivo"
+        },
+        "fields": {
+          "type": "Tipo de mudança",
+          "effective_date": "Data de vigência",
+          "reason": "Motivo",
+          "worklist": "Lista de trabalho",
+          "withdraw_reason": "Por que retirar este lote?"
+        },
+        "form": {
+          "title": "Novo lote de movimentações",
+          "intro": "Escolha quem muda e o que muda para todos. O lote fica em rascunho, com a prévia de cada linha, antes de qualquer aprovação.",
+          "submit": "Criar rascunho",
+          "what": "O que muda",
+          "who": "Quem entra no lote",
+          "who_help": "Todos que os filtros encontram na data de vigência, dentro do seu acesso. Quem passar a corresponder depois não entra no lote.",
+          "picked": "Nenhuma pessoa escolhida na lista | Uma pessoa escolhida na lista | {count} pessoas escolhidas na lista",
+          "everyone": "Todos",
+          "values": "Novos valores",
+          "values_help": "Campos deixados em branco mantêm o valor atual de cada pessoa.",
+          "no_steps": "Nada do que este tipo altera pode ser editado aqui ainda.",
+          "date_help": "Uma data passada gera impactos em períodos já fechados.",
+          "date_required": "Escolha a data de vigência."
+        },
+        "list": {
+          "new": "Novo lote",
+          "change_these": "Alterar estas pessoas",
+          "state_filter": "Situação",
+          "all_states": "Todas as situações",
+          "open": "Abrir",
+          "open_named": "Abrir o lote “{type}” de {date}",
+          "people": "Nenhuma pessoa | Uma pessoa | {count} pessoas",
+          "excluded": "Ninguém ficou de fora | Uma pessoa encontrada pelos filtros ficou de fora: você não pode alterar seu próprio registro nem alguém fora do seu acesso | {count} pessoas encontradas pelos filtros ficaram de fora: você não pode alterar seu próprio registro nem alguém fora do seu acesso",
+          "no_results": "Nenhum lote nesta situação.",
+          "columns": {
+            "type": "Mudança",
+            "date": "Vigência",
+            "size": "Pessoas",
+            "state": "Situação"
+          },
+          "empty": {
+            "title": "Nenhum lote de movimentações ainda",
+            "description": "Altere várias pessoas de uma vez: escolha-as com os filtros da lista de pessoas ou envie uma planilha de alterações em Importações. Cada lote tem prévia e é aprovado de uma vez."
+          },
+          "choose": {
+            "title": "Escolha um lote",
+            "description": "A prévia mostra cada linha antes e depois, o que impede o envio e quem aprova."
+          }
+        },
+        "preview": {
+          "title": "Lote: {type}",
+          "summary": "Vigência em {date} · nenhuma pessoa | Vigência em {date} · uma pessoa | Vigência em {date} · {count} pessoas",
+          "submit": "Enviar para aprovação",
+          "submitted": "Enviado para aprovação.",
+          "split_done": "Nenhum aprovador cobre todos, então o lote foi dividido | Nenhum aprovador cobre todos, então o lote foi dividido em uma parte | Nenhum aprovador cobre todos, então o lote foi dividido em {count} partes, cada uma com sua aprovação",
+          "withdraw": "Retirar",
+          "withdraw_confirm": "Retirar o lote",
+          "keep": "Manter",
+          "open_case": "Abrir a aprovação",
+          "open_part": "Abrir uma parte",
+          "open_movement": "Abrir a movimentação",
+          "remove": "Remover",
+          "remove_named": "Remover {name} do lote",
+          "errors": "Nenhum erro | Um erro impede o envio | {count} erros impedem o envio",
+          "errors_help": "Corrija os valores ou remova as linhas com erro e envie.",
+          "stale": "Nenhuma linha mudou | Uma linha mudou desde que o lote foi criado | {count} linhas mudaram desde que o lote foi criado",
+          "stale_help": "Alguém alterou o registro dessas pessoas nesse meio-tempo. O lote voltou a rascunho; confira as linhas e envie de novo.",
+          "retroactive": "A data de vigência já passou",
+          "retroactive_help": "Ao aplicar, são gerados impactos em períodos já fechados.",
+          "approvers": "Quem aprova",
+          "approvers_help": "Uma pessoa cujo acesso cubra todas as linhas aprova o lote inteiro. Se ninguém cobrir todas, o lote é dividido no envio.",
+          "access": "Quem ganha ou perde acesso",
+          "access_hidden": "Só quem vê as concessões de acesso vê esta parte.",
+          "access_none": "Ninguém ganha ou perde acesso a essas pessoas.",
+          "access_change": "{user} · passam a ser visíveis: {gained} · deixam de ser visíveis: {lost}",
+          "someone": "Alguém",
+          "hidden_rows": "Nenhuma linha oculta | Uma linha está fora do seu acesso e não aparece | {count} linhas estão fora do seu acesso e não aparecem",
+          "rows": "Linhas do lote",
+          "row_stale": "Mudou desde a criação",
+          "records_only": "Somente registro: as regras do país não são verificadas",
+          "unit_unknown": "Uma unidade",
+          "columns": {
+            "person": "Pessoa",
+            "legal_entity": "Empregador",
+            "changes": "Antes → depois",
+            "findings": "Apontamentos"
+          }
+        },
+        "sheet": {
+          "label": "Alterações de vínculos",
+          "columns": {
+            "legal_entity": "Empregador (CNPJ ou nome)",
+            "registration_number": "Matrícula",
+            "movement_type": "Tipo de mudança",
+            "effective_date": "Data de vigência",
+            "reason": "Motivo",
+            "unit": "Unidade",
+            "job_code": "Código do cargo",
+            "cost_centre_code": "Código do centro de custo",
+            "manager_registration_number": "Matrícula do gestor",
+            "arrangement": "Modalidade de trabalho"
+          },
+          "issues": {
+            "rows_disagree": "Todas as linhas do arquivo precisam ter o mesmo tipo de mudança, data de vigência e motivo.",
+            "unknown_legal_entity": "Nenhum empregador tem esse CNPJ ou nome.",
+            "unknown_registration_number": "Nenhum vínculo confirmado deste empregador tem essa matrícula.",
+            "unknown_unit": "Nenhuma unidade aberta tem esse nome na data de vigência.",
+            "ambiguous_unit": "Mais de uma unidade tem esse nome; renomeie uma delas antes.",
+            "unknown_job": "Nenhum cargo tem esse código.",
+            "unknown_cost_centre": "Nenhum centro de custo tem esse código.",
+            "unknown_manager": "Nenhum vínculo deste empregador tem a matrícula do gestor.",
+            "no_change": "A linha não altera nada: preencha ao menos unidade, cargo, centro de custo, gestor ou modalidade."
+          }
+        },
+        "errors": {
+          "type_not_batchable": "Este tipo de mudança não pode ser feito em lote.",
+          "filter_or_rows": "Informe um filtro com novos valores ou linhas, não os dois.",
+          "common_required": "Defina ao menos um novo valor.",
+          "outside_population": "Algumas dessas pessoas estão fora do seu acesso.",
+          "unknown_relationship": "Uma das linhas indica um vínculo que não existe.",
+          "relationship_not_confirmed": "Só vínculos confirmados podem ser alterados em lote.",
+          "unknown_worklist": "Esta lista de trabalho não existe mais.",
+          "unknown_filter": "Um dos filtros não existe mais.",
+          "unknown_reason": "Este motivo não está disponível.",
+          "group_not_allowed": "Este tipo de mudança não pode alterar isto.",
+          "batch_empty": "O lote não tem linhas.",
+          "batch_too_large": "Um lote comporta no máximo {max} pessoas; refine os filtros.",
+          "duplicate_row": "O mesmo vínculo aparece duas vezes.",
+          "batch_not_editable": "Não é mais possível adicionar ou remover linhas.",
+          "batch_not_draft": "Só um lote em rascunho pode ser enviado.",
+          "batch_not_withdrawable": "Este lote não pode mais ser retirado.",
+          "batch_of_reorganization": "Este lote pertence a uma reorganização; altere o plano.",
+          "batch_has_errors": "Linhas com erro impedem o envio.",
+          "batch_stale": "Algumas linhas mudaram desde que o lote foi criado.",
+          "batch_would_be_empty": "Um lote não pode ficar sem linhas; retire-o.",
+          "batch_not_coverable_after_change": "Depois desta mudança nenhum aprovador cobre o lote inteiro; retire-o e comece de novo.",
+          "nothing_to_remove": "Nenhuma dessas pessoas está no lote.",
+          "nothing_to_add": "Essas pessoas já estão no lote.",
+          "row_changes_required": "Informe os novos valores de cada linha adicionada.",
+          "reason_required": "Diga o motivo.",
+          "sheet_rows_disagree": "Todas as linhas do arquivo precisam ter o mesmo tipo de mudança e data de vigência.",
+          "unknown_movement": "Esta movimentação não faz parte da importação."
+        },
+        "grid": {
+          "bar": "Linhas por situação: nenhuma | Linhas por situação: uma linha | Linhas por situação: {count} linhas",
+          "status": {
+            "error": "Com erros",
+            "warning": "Com avisos",
+            "ok": "Prontas"
+          },
+          "error": "Erro",
+          "warning": "Aviso",
+          "jump": "Próxima linha com erro",
+          "none_with_status": "Nenhuma linha nesta situação.",
+          "actions": "Ações",
+          "reference": "Definido",
+          "changed": "{field} muda de {before} para {after}",
+          "unchanged": "Sem mudança",
+          "fields": {
+            "unitId": "Unidade",
+            "jobId": "Cargo",
+            "functionJobId": "Função",
+            "establishmentId": "Estabelecimento",
+            "workLocationId": "Local de trabalho",
+            "arrangement": "Modalidade de trabalho",
+            "shares": "Rateio de centro de custo",
+            "mode": "Forma de gestão",
+            "managerRelationshipId": "Gestor",
+            "dottedLineIds": "Linhas pontilhadas",
+            "status": "Situação",
+            "workerCategory": "Categoria do trabalhador",
+            "contractType": "Tipo de contrato",
+            "contractSubtype": "Subtipo de contrato",
+            "plannedEnd": "Término previsto",
+            "weeklyHours": "Horas semanais",
+            "fullTimeEquivalent": "Equivalente em tempo integral"
+          }
+        }
+      }
+    }
+  }
+}

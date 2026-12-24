@@ -1,0 +1,38 @@
+{
+  "huvela": {
+    "time_off": {
+      "categories": {
+        "vacation": "Vacation",
+        "sickness": "Sickness",
+        "work_accident": "Work accident",
+        "parental": "Parental leave",
+        "bereavement": "Bereavement",
+        "family_care": "Family care",
+        "civic_duty": "Civic duty",
+        "study": "Study",
+        "unpaid": "Unpaid leave",
+        "unjustified": "Unjustified absence",
+        "disciplinary_suspension": "Disciplinary suspension",
+        "contract_suspension": "Contract suspension",
+        "compensatory": "Time off in lieu",
+        "other": "Other"
+      },
+      "types": {
+        "ports": {
+          "types": "Absence types"
+        },
+        "catalog_kind": "Absence types",
+        "privacy": {
+          "history": "History of the absence type settings: who recorded each version"
+        },
+        "errors": {
+          "type_not_found": "This absence type is not offered for this employer on that date.",
+          "code_taken": "This code is already used by another type.",
+          "effects_required": "Say whether the days of this type are paid and whether they count as service.",
+          "labels_required": "Give the type a name.",
+          "delivery_days_negative": "The days to deliver the evidence cannot be negative."
+        }
+      }
+    }
+  }
+}

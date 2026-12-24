@@ -1,0 +1,50 @@
+{
+  "huvela": {
+    "intranet": {
+      "spaces": {
+        "company_name": "Company Space",
+        "company_description": "Official announcements of the group and its companies.",
+        "owned_by": "Owner: {names}",
+        "mine": {
+          "description": "The Spaces you belong to today. Spaces bound to your unit or site follow you when you move.",
+          "empty_title": "No Space for you yet",
+          "empty_description": "Spaces appear when your company publishes for you."
+        },
+        "admin": {
+          "description": "Every Space, with its owners and state. Never its content or members."
+        },
+        "kinds": {
+          "company": "Company Space",
+          "rule_bound": "Bound to a unit or site",
+          "community": "Community",
+          "representatives_board": "Representatives' Board",
+          "welcome": "Welcome Space"
+        },
+        "states": {
+          "active": "Active",
+          "orphaned": "Without an owner",
+          "archived": "Archived"
+        },
+        "fields": {
+          "name": "Name",
+          "description": "What it is for",
+          "unit": "Owned by the head of",
+          "kind": "Kind",
+          "owners": "Owners",
+          "state": "State"
+        },
+        "form": {
+          "create_title": "New Space",
+          "edit_title": "Edit",
+          "create": "Create",
+          "save": "Save",
+          "intro": "Who belongs is worked out every time: nobody joins or leaves.",
+          "unit_help": "Its head owns the Space and may announce in the unit’s name.",
+          "by_criteria": "Choose who belongs by criteria (otherwise: the unit and the units below it)",
+          "change_audience": "Change who belongs",
+          "audience_help": "A site Space may include agency or contractor staff."
+        }
+      }
+    }
+  }
+}

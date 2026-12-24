@@ -1,0 +1,16 @@
+{
+  "huvela": { "payroll": {
+    "ports": { "quantities": "Statutory payroll quantities" },
+    "run_windows": { "thirteenth": "The first instalment opens from February to November; the second opens in December." },
+    "privacy": { "individual_runs": "Individual payroll run inputs", "late_inputs": "Late payroll input decisions" },
+    "individual": { "vacation": "Vacation quantities", "termination": "Termination quantities", "thirteenth": "Proposed 13th salary twelfths", "base_reference": "Contractual pay reference" },
+    "errors": { "individual_trigger_required": "Open the run from its approved vacation grant or termination record.", "individual_fact_missing": "The approved source record is unavailable.", "individual_schedule_missing": "No pay schedule was found for this relationship.", "late_disposition": "This decision is not available at this stage of the run.", "late_already_decided": "This change already has a decision.", "late_target": "Choose an open regular run on the same schedule in a later period." },
+    "late": {
+      "title": "Late Inputs", "description": "Review changes that arrived after approval. Record why and where each change will be handled.",
+      "select_run": "Select an approved run", "empty": "No changes to review for this run", "person": "Employment relationship",
+      "pending": "Awaiting decision", "target_run": "Corrective run", "decide": "Decide what to do", "save": "Record decision",
+      "disposition": "Decision", "reason": "Reason", "processor_notice": "Correction for the processor",
+      "dispositions": { "no_effect": "No effect", "difference_on": "Carry to a later run", "supplementary_run": "Open a supplementary run", "revised_package": "Prepare a revised package", "new_result_requested": "Request a new result", "reopened": "Run reopened" }
+    }
+  } }
+}

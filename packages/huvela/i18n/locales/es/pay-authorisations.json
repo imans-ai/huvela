@@ -1,0 +1,159 @@
+{
+  "huvela": {
+    "pay": {
+      "authorisations": {
+        "privacy": {
+          "authorisations": "Autorizaciones de descuento, su base legal y beneficiarios",
+          "oppositions": "Oposiciones a contribuciones previstas en cláusula colectiva"
+        },
+        "bases": {
+          "law": "Por ley",
+          "court_order": "Orden judicial",
+          "individual_authorisation": "Autorización del trabajador",
+          "plan_adhesion": "Adhesión a plan",
+          "collective_clause": "Cláusula colectiva",
+          "proven_advance": "Anticipo comprobado",
+          "government_instruction": "Instrucción gubernamental"
+        },
+        "basis_help": {
+          "law": "Un descuento que la ley impone; ningún documento que guardar.",
+          "court_order": "El oficio judicial y el número de expediente; el beneficiario recibe el importe.",
+          "individual_authorisation": "La autorización firmada por el trabajador, con el límite que aceptó.",
+          "plan_adhesion": "El formulario de adhesión a un plan (salud, previsión).",
+          "collective_clause": "La cláusula aprobada del convenio colectivo.",
+          "proven_advance": "El comprobante del anticipo, con el límite a descontar.",
+          "government_instruction": "La instrucción del gobierno (crédito con descuento en nómina) y el número del contrato."
+        },
+        "limits": {
+          "none": "Sin límite",
+          "amount": "Importe máximo",
+          "rate": "Porcentaje máximo",
+          "set_off_cap": "Tope de compensación"
+        },
+        "states": {
+          "active": "Activa",
+          "revoked": "Revocada",
+          "opposed": "Con oposición",
+          "expired": "Vencida",
+          "not_yet": "Aún no vigente"
+        },
+        "channels": {
+          "in_person": "En persona",
+          "letter": "Carta",
+          "email": "Correo electrónico",
+          "union": "Por el sindicato",
+          "huvela": "En Huvela",
+          "other": "Otro"
+        },
+        "list": {
+          "intro": "La base legal de cada descuento, con su estado de hoy, su validez, su límite y quién recibe el importe.",
+          "person": "Persona",
+          "basis": "Base legal",
+          "validity": "Validez",
+          "limit": "Límite",
+          "limit_amount": "Hasta {amount}",
+          "limit_rate": "Hasta {percent} %",
+          "payee": "Beneficiario",
+          "payee_missing": "Falta el beneficiario: descuentos retenidos",
+          "state": "Estado",
+          "from": "Desde {date}",
+          "valid_between": "{from} a {to}",
+          "empty_title": "Ninguna autorización de descuento",
+          "empty_description": "Registre la base legal antes de iniciar un descuento recurrente."
+        },
+        "form": {
+          "open": "Registrar autorización",
+          "title": "Registrar autorización de descuento",
+          "intro": "Ningún descuento sin base legal: el formulario pide lo que exige la base elegida.",
+          "person": "Persona",
+          "person_first": "Elija primero la persona.",
+          "basis": "Base legal",
+          "evidence": "Documento probatorio",
+          "evidence_help": "Un documento de la persona ya guardado en Huvela; súbalo desde la ficha de la persona si aún no está.",
+          "pick_document": "Elija un documento",
+          "no_documents": "Ningún documento de la persona",
+          "agreement": "Convenio colectivo",
+          "clause": "Cláusula",
+          "pick_clause": "Elija una cláusula aprobada",
+          "reference": "Número de expediente o contrato",
+          "reference_help": "Como figura en el oficio o la instrucción.",
+          "limit": "Límite",
+          "limit_required": "Esta base exige un límite.",
+          "limit_amount": "Importe máximo",
+          "limit_percent": "Porcentaje máximo",
+          "valid_from": "Válida desde",
+          "valid_until": "Válida hasta",
+          "note": "Observación",
+          "submit": "Registrar"
+        },
+        "revoke": {
+          "open": "Revocar",
+          "open_named": "Revocar autorización: {name}",
+          "title": "Revocar autorización",
+          "intro": "{basis}. Los descuentos que se apoyan en ella se detienen el día elegido.",
+          "from": "A partir de",
+          "reason": "Motivo",
+          "submit": "Revocar"
+        },
+        "payee": {
+          "open": "Beneficiario",
+          "open_named": "Beneficiario de la autorización: {name}",
+          "title": "Beneficiario del descuento",
+          "intro": "{basis}. Mientras no haya beneficiario, los descuentos quedan retenidos.",
+          "name": "Nombre",
+          "identifier": "Identificador fiscal",
+          "identifier_help": "Opcional.",
+          "submit": "Guardar beneficiario"
+        },
+        "opposition": {
+          "open": "Registrar oposición",
+          "title": "Registrar oposición",
+          "intro": "En un paso, sin aprobación: los descuentos de la cláusula se detienen el día en que se recibió la oposición.",
+          "list_intro": "Quién se opuso a una contribución de cláusula colectiva, cuándo y cómo. Dato protegido.",
+          "received_on": "Recibida el",
+          "channel": "Medio",
+          "submit": "Registrar",
+          "in_force": "Vigente",
+          "withdrawn_on": "Retirada el {date}",
+          "withdraw_open": "Registrar retirada",
+          "withdraw_named": "Registrar retirada de la oposición: {name}",
+          "withdraw_title": "Retirada de la oposición",
+          "withdraw_intro": "La retirada es un segundo registro; nada se cobra retroactivamente.",
+          "withdraw_submit": "Registrar retirada",
+          "empty_title": "Ninguna oposición",
+          "empty_description": "Las oposiciones recibidas por RR. HH. o registradas por el trabajador aparecen aquí."
+        },
+        "mine": {
+          "title": "Descuentos autorizados",
+          "description": "La base legal de cada descuento en su pago.",
+          "paid_to": "Pagado a: {name}",
+          "oppositions": "Mis oposiciones",
+          "opposed_on": "Oposición recibida el {date}"
+        },
+        "errors": {
+          "agreement_required": "Elija el convenio colectivo.",
+          "already_opposed": "Ya hay una oposición vigente a esta cláusula.",
+          "already_withdrawn": "Esta oposición ya fue retirada.",
+          "before_opposition": "La retirada no puede ser anterior a la oposición.",
+          "before_start": "La fecha es anterior al inicio de la autorización.",
+          "clause_not_approved": "La cláusula no tiene versión aprobada.",
+          "not_active": "La autorización no está activa.",
+          "opposed": "Hay una oposición vigente a esta cláusula: ningún descuento nuevo.",
+          "payee_name": "Indique el nombre del beneficiario.",
+          "payee_not_for_basis": "Esta base legal no paga a terceros.",
+          "reason_required": "Indique el motivo.",
+          "basis_required": "Elija la base legal.",
+          "evidence_required": "Esta base exige el documento probatorio.",
+          "clause_required": "Elija la cláusula.",
+          "clause_not_for_basis": "Solo la base cláusula colectiva lleva una cláusula.",
+          "reference_required": "Indique el número de expediente o contrato.",
+          "limit_kind": "Elija el tipo de límite.",
+          "limit_required": "Esta base exige un límite.",
+          "limit_amount": "Indique un importe máximo mayor que cero.",
+          "limit_rate": "Indique un porcentaje máximo entre 0 y 100.",
+          "validity": "El fin de la validez debe ser posterior al inicio."
+        }
+      }
+    }
+  }
+}

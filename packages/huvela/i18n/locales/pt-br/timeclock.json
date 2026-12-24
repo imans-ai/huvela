@@ -1,0 +1,49 @@
+{
+  "huvela": {
+    "timeclock": {
+      "permissions": {
+        "punch": "Registrar marcações de ponto",
+        "manage": "Gerenciar registradores de ponto",
+        "inspect": "Exportar registros de ponto para fiscalização",
+        "register": "Gerenciar o registro do programa de ponto"
+      },
+      "nav": {
+        "my_time": "Ponto",
+        "my_time_description": "Registre entradas e saídas e veja as marcações de hoje e suas confirmações."
+      },
+      "inspection": {
+        "title": "Fiscalização de ponto",
+        "establishment": "Estabelecimento",
+        "period": "Período de ponto",
+        "generate": "Preparar pacote de fiscalização",
+        "download": "Baixar pacote",
+        "draft": "Apenas um rascunho. Este AEJ não tem efeito legal.",
+        "warnings": {
+          "establishment_without_formal_recorder": "Não há registrador formal ativo no Huvela. Os registros podem ser feitos fora do Huvela.",
+          "control_basis_missing": "Uma exceção ou isenção está sem comprovação.",
+          "program_registration_missing": "O programa de tratamento não tem registro."
+        },
+        "exclusions": {
+          "managerial_recorder": "Registrador gerencial",
+          "exempt": "Isenção do controle de ponto",
+          "no_arrangement": "Sem regime de jornada",
+          "sheet_not_closed": "Folha de ponto não fechada",
+          "no_formal_marks": "Sem marcações formais",
+          "identity_missing": "Identificação do trabalhador indisponível",
+          "recording_incomplete": "Registro incompleto"
+        }
+      },
+      "breadcrumbs": {
+        "recorders": "Registradores",
+        "recorder": "Registrador",
+        "attribution": "Marcações sem vínculo",
+        "inspection": "Fiscalização",
+        "receipts": "Confirmações de marcação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está em construção. Os registros de ponto aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

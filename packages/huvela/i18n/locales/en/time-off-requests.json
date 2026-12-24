@@ -1,0 +1,231 @@
+{
+  "huvela": {
+    "time_off_requests": {
+      "request_types": {
+        "request": "Time off request"
+      },
+      "stages": {
+        "manager": "Manager"
+      },
+      "kinds": {
+        "request": "Time off",
+        "notice": "Absence notice"
+      },
+      "states": {
+        "draft": "Draft",
+        "pending": "Waiting for a decision",
+        "returned": "Returned for changes",
+        "approved": "Approved",
+        "rejected": "Not approved",
+        "withdrawn": "Withdrawn",
+        "cancelled": "Cancelled"
+      },
+      "phases": {
+        "scheduled": "Scheduled",
+        "in_progress": "In progress",
+        "taken": "Taken"
+      },
+      "outcomes": {
+        "approved": "Approved by {name}",
+        "rejected": "Not approved by {name}",
+        "returned": "Returned by {name}"
+      },
+      "end_reasons": {
+        "withdrawn": "The request was withdrawn.",
+        "expired": "Nobody decided in time; the request expired.",
+        "cancelled": "The approval was cancelled."
+      },
+      "day_parts": {
+        "full": "Whole days",
+        "first_half": "First half of the day",
+        "second_half": "Second half of the day",
+        "interval": "From one time to another"
+      },
+      "day_parts_on": {
+        "full": "{date}",
+        "first_half": "{date}, first half",
+        "second_half": "{date}, second half",
+        "interval": "{date}, part of the day"
+      },
+      "me": {
+        "ask": "Request time off",
+        "balances": "Your balance",
+        "no_balances": "No balance to show. Absences that need no balance can still be requested.",
+        "upcoming": "Coming up",
+        "no_upcoming": "Nothing scheduled.",
+        "requests": "Your requests",
+        "no_requests": "No requests yet. Use \"Request time off\" to ask for days or give notice of an absence.",
+        "past": "Past absences ({n}) | Past absence ({n}) | Past absences ({n})",
+        "empty": {
+          "title": "No time off yet",
+          "description": "Your balances, requests and absences appear here."
+        },
+        "unlinked": {
+          "title": "Nothing here for you",
+          "description": "Your user is not linked to a person with a work relationship, so there is no time off to show. Ask HR to link it."
+        }
+      },
+      "form": {
+        "title": "Request time off",
+        "title_edit": "Change the request",
+        "intro": "Choose the type and the dates. Your manager decides; you are told when they do.",
+        "intro_notice": "This absence is your right: it needs no approval. HR confirms it with the document, if one is needed.",
+        "type": "Type",
+        "starts_on": "From",
+        "ends_on": "To (last day)",
+        "day_part": "How much of the day",
+        "start_time": "From",
+        "end_time": "To",
+        "note": "Note for your manager",
+        "note_help": "Optional. Never write a diagnosis or health details here.",
+        "send": "Send request",
+        "give_notice": "Give notice",
+        "save_draft": "Save as draft",
+        "ends_before_start": "The last day comes before the first.",
+        "partial_one_day": "Part of a day is for one date only.",
+        "times_required": "Give both times."
+      },
+      "preview": {
+        "counts": "This counts as {quantity}.",
+        "assumed": "Counted on the usual working week, since your schedule is not recorded: it is assumed.",
+        "after": "Available now: {before}. After this request: {after}.",
+        "negative": "This takes your balance below zero, which your company's policy allows up to a limit.",
+        "shortfall": "Not enough balance: you have {available}. The request cannot be sent as it is.",
+        "notice": "This is a notice: no approval is needed.",
+        "coverage": "{n} others away meanwhile | {n} other away meanwhile | {n} others away meanwhile"
+      },
+      "coverage": {
+        "title": "Who else is away",
+        "nobody": "Nobody else in the team is away then.",
+        "away": "{name}: away from {from} to {to}",
+        "pending": "{name}: asked for {from} to {to}"
+      },
+      "list": {
+        "dates": "{from} to {to}",
+        "interval": "{date}, {from} to {to}",
+        "away": "Away",
+        "part_of_day": "part of the day",
+        "awaiting_confirmation": "Awaiting HR confirmation"
+      },
+      "detail": {
+        "number": "Request {number}",
+        "requested_by": {
+          "manager": "Requested by your manager on your behalf.",
+          "hr": "Recorded by HR on your behalf.",
+          "self": "Requested by you."
+        },
+        "periods": "Dates",
+        "total": "In total: {quantity}.",
+        "note": "Note: {note}",
+        "end_reason": "Reason: {reason}",
+        "trail": "Decisions",
+        "someone": "someone",
+        "edit": "Change",
+        "change_and_send": "Change and send again",
+        "withdraw": "Withdraw",
+        "cancel": "Cancel these days",
+        "not_found": {
+          "title": "Request not found",
+          "description": "It does not exist or you may not see it."
+        }
+      },
+      "withdraw": {
+        "title": "Withdraw this request?",
+        "description": "Nobody will decide it any more, and the days it held return to your balance.",
+        "confirm": "Withdraw"
+      },
+      "cancel": {
+        "title": "Cancel approved days",
+        "intro": "The absence is removed and its days return to your balance. This is possible only before it starts.",
+        "reason": "Why",
+        "confirm": "Cancel the days"
+      },
+      "toasts": {
+        "sent": "Request sent",
+        "draft_saved": "Draft saved",
+        "withdrawn": "Request withdrawn",
+        "cancelled": "Days cancelled"
+      },
+      "team": {
+        "to_decide": "Requests to decide ({n}) | Request to decide ({n}) | Requests to decide ({n})",
+        "nothing_to_decide": "No request waits for you.",
+        "away": "Who is away",
+        "from": "From",
+        "to": "To",
+        "nobody_away": "Nobody in your team is away in these dates.",
+        "empty": {
+          "title": "No team time off",
+          "description": "Absences and requests of the people you manage appear here."
+        },
+        "nobody": {
+          "title": "Nothing here for you",
+          "description": "You manage nobody at the moment. When people report to you, their time off appears here."
+        },
+        "timeline_title": "Who is away, by person",
+        "pending_segment": "Request waiting for a decision",
+        "count_strip": "People away per day",
+        "away_on_day": "{date}: nobody away | {date}: {count} person away | {date}: {count} people away",
+        "by_day": "Who is away, by day"
+      },
+      "notifications": {
+        "request_decided": {
+          "label": "Time-off request decided",
+          "description": "When a time-off request of yours is approved or refused.",
+          "title": "An update on your time off",
+          "body": "Your request for {startsOn} to {endsOn} was decided."
+        },
+        "request_for_you": {
+          "label": "Time-off request made on your behalf",
+          "description": "When someone asks for time off on your behalf.",
+          "title": "An update on your time off",
+          "body": "A request for {startsOn} to {endsOn} was made on your behalf."
+        },
+        "team_member_away": {
+          "label": "Someone in your team gave notice of an absence",
+          "description": "When someone in your team gives notice of an absence.",
+          "title": "A time-off item needs your attention",
+          "body": "Someone in your team is away from {startsOn} to {endsOn}."
+        }
+      },
+      "privacy": {
+        "requests": "Time-off requests and notices, with their dates and decisions"
+      },
+      "errors": {
+        "already_started": "These days have already started; ask HR to change them.",
+        "no_approver": "Nobody can decide this request; ask HR.",
+        "no_linked_person": "Your user is not linked to a person.",
+        "not_cancellable": "Only an approved request can be cancelled.",
+        "not_editable": "Only a draft or a returned request can be changed.",
+        "not_found_or_hidden": "This request does not exist or you may not see it.",
+        "nothing_to_take": "These dates count as nothing: they fall on days off.",
+        "notice_too_old": "A notice reaches back {days} days at most; ask HR for older dates.",
+        "not_submittable": "Only a draft or a returned request can be sent.",
+        "not_withdrawable": "This request can no longer be withdrawn.",
+        "outside_relationship": "The dates fall outside the work relationship.",
+        "overlaps_absence": "You are already away between {from} and {to}.",
+        "overlaps_request": "Another request already covers {from} to {to}.",
+        "periods_overlap": "Two of the periods overlap.",
+        "periods_required": "Give at least one date.",
+        "quantity_unknown": "{date} cannot be counted yet (the calendar for it is not available).",
+        "range_too_long": "Choose a range of at most 120 days, ending after it starts.",
+        "reason_required": "Say why.",
+        "relationship_required": "Choose which work relationship this is for.",
+        "too_many_periods": "At most ten periods.",
+        "type_not_requestable": "This type is recorded by HR only.",
+        "unknown_type": "This absence type does not exist.",
+        "vacation_use_proposal": "Use My vacation to propose annual vacation dates.",
+        "use_notice": "This absence needs no approval: give notice instead.",
+        "use_request": "This type needs approval: send a request instead.",
+        "ends_before_start": "The last day comes before the first.",
+        "partial_not_allowed": "This type is taken in whole days.",
+        "partial_spans_days": "Part of a day is for one date only.",
+        "interval_times_required": "Give both times.",
+        "interval_ends_before_start": "The end time comes before the start time.",
+        "insufficient_balance": "Not enough balance: {missing} more than is available ({available})."
+      },
+      "permissions": {
+        "request": "Ask for time off (own and for reports)"
+      }
+    }
+  }
+}

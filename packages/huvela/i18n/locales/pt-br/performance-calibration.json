@@ -1,0 +1,24 @@
+{
+  "huvela": { "performance": {
+    "calibration": {
+      "none": "Nenhuma", "optional": "Opcional", "required": "Obrigatória", "items": { "agility": "Agilidade de aprendizagem", "scope": "Ampliação do escopo assumido", "drive": "Iniciativa" },
+      "title": "Calibração", "talent_partner": "Parceiro de talentos", "finished": "Calibração concluída", "changed_count": "Nenhuma avaliação sob sua responsabilidade mudou. | 1 avaliação sob sua responsabilidade mudou. | {count} avaliações sob sua responsabilidade mudaram.",
+      "privacy": "Avaliações de potencial, decisões de calibração e posições na matriz", "stale": "Desatualizada", "unplaced": "Sem posição", "no_placements": "Nenhuma posição disponível",
+      "cycle": "Ciclo de avaliação", "all_cycles": "Todos os ciclos", "new_session": "Nova sessão de calibração", "no_sessions": "Nenhuma sessão de calibração disponível", "session_name": "Nome da sessão",
+      "open_session": "Abrir sessão", "conclude": "Concluir sessão", "notes": "Notas da sessão", "notes_hint": "Mantenha as notas gerais. Não cite nomes.",
+      "own_hidden": "Sua própria avaliação não é exibida.", "distribution": "Distribuição das avaliações", "actual": "Proporção observada", "guideline": "Referência", "guideline_advisory": "A referência orienta a conversa e não estabelece cotas.",
+      "reviews": "Avaliações", "overall": "Nota geral", "potential": "Avaliação de potencial", "potential_value": "Potencial: {value}", "potential_notice": "Este modelo registra potencial. Esse dado não faz parte do seu resultado.",
+      "suggested": "Sugerida: {value}", "decided": "Decidida: {value}", "current": "Calibrada: {value}", "change_overall": "Alterar nota geral", "change_potential": "Alterar potencial",
+      "open_change": "Abrir alteração de calibração", "confirm": "Confirmar sem alterações", "return": "Devolver", "waive": "Dispensar calibração", "save": "Salvar", "new_rating": "Nova nota", "proposer": "Proposta por", "justification": "Justificativa",
+      "states": { "draft": "Rascunho", "open": "Aberta", "concluded": "Concluída" },
+      "actions": { "overall": "Nota geral alterada", "potential": "Potencial alterado", "confirmed": "Confirmada sem alterações", "sent_back": "Devolvida", "waived": "Calibração dispensada", "return": "Devolver", "notes": "Notas da sessão" }
+    },
+    "errors": {
+      "potential_invalid": "Preencha as notas de potencial e a justificativa ou verifique a configuração do modelo.", "matrix_invalid": "A matriz deve mapear cada nota a um único eixo e nomear todas as células.",
+      "calibration_text_required": "Preencha o texto obrigatório.", "calibration_state": "A sessão não está no estado necessário.", "calibration_review_state": "A avaliação não permite essa ação de calibração.",
+      "calibration_ids": "Selecione pelo menos uma avaliação elegível.", "calibration_facilitator": "A pessoa facilitadora precisa ter um cadastro de pessoa vinculado.", "calibration_conflict": "Ninguém pode participar de uma sessão que inclua sua própria avaliação.",
+      "calibration_guideline": "Informe uma proporção para cada nota. A soma deve ser 100%.", "calibration_already_covered": "A avaliação já tem uma sessão ou um desfecho registrado.",
+      "calibration_rating": "Escolha uma nota diferente na escala fixada.", "calibration_incomplete": "Resolva todas as avaliações incluídas antes de concluir.", "calibration_not_opened": "Quem conduz a avaliação precisa abrir a alteração de calibração antes da divulgação."
+    }
+  } }
+}

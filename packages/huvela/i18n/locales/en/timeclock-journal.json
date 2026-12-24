@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "timeclock": {
+      "journal": {
+        "page": {
+          "unlinked": {
+            "title": "Your access is not linked to a person yet",
+            "description": "Punching needs your account to be linked to your employee record. Ask HR to link it."
+          },
+          "none": {
+            "title": "No employment here tracks working time",
+            "description": "You have no current employment whose working time is recorded. If that is wrong, ask HR."
+          },
+          "relationship": "Employment",
+          "today": "Today's marks",
+          "today_empty": "No marks today yet.",
+          "recent": "Last 48 hours",
+          "recent_description": "Every confirmation stays available; older ones are in the full list.",
+          "recent_empty": "No marks in the last 48 hours.",
+          "recent_count": "No marks | 1 mark in the last 48 hours | {n} marks in the last 48 hours",
+          "all_receipts": "All confirmations"
+        },
+        "punch": {
+          "region": "Punch",
+          "server_time": "Server time",
+          "zone": "Recorded in the time zone {zone}",
+          "button": "Punch",
+          "confirm_title": "Record a punch now, at the time shown above?",
+          "confirm": "Confirm punch",
+          "recording": "Recording…",
+          "cancel": "Cancel",
+          "failed": "The punch was not recorded",
+          "retry": "Try again",
+          "recorded_title": "Punch recorded",
+          "replayed_title": "This punch was already recorded; nothing was recorded twice",
+          "recorded_at": "Recorded at {time} ({zone}), sequence number {sequence}.",
+          "location_notice_title": "Your position is read only now, for this punch",
+          "location_notice_default": "Your position is compared with the workplace for this punch only. Refusing it never prevents the punch.",
+          "location_unavailable": "Your position was not shared. The punch was recorded anyway.",
+          "not_allowed": {
+            "title": "You cannot punch from this session",
+            "description": "Your access does not include recording time punches. Ask your administrator."
+          }
+        },
+        "receipt": {
+          "title_confirmation": "Punch confirmation",
+          "title_receipt": "Punch receipt",
+          "aria": "Mark at {time} on {date}",
+          "download": "Download confirmation",
+          "not_statutory": "This confirmation records the mark in Huvela. It is not a statutory time-clock receipt.",
+          "records_only": "Records only: this confirmation records the mark in Huvela and has no statutory form in this country.",
+          "fields": {
+            "employer": "Employer",
+            "worker": "Worker",
+            "registration_number": "Registration number",
+            "date": "Date",
+            "time": "Time",
+            "zone": "Time zone",
+            "recorder": "Recorder",
+            "sequence": "Sequence number",
+            "recorded_at": "Recorded by the server",
+            "method": "Method",
+            "hash": "Hash",
+            "previous_hash": "Previous hash"
+          }
+        },
+        "receipts_page": {
+          "title": "My punch confirmations",
+          "description": "Every mark you recorded, newest first, each with its confirmation file.",
+          "empty": {
+            "title": "No punches yet",
+            "description": "Your marks appear here as soon as you punch."
+          },
+          "more": "Show older"
+        },
+        "collectors": {
+          "web": "Browser",
+          "mobile": "Phone",
+          "kiosk": "Kiosk",
+          "device": "Time clock",
+          "desktop": "Desktop",
+          "other": "Other"
+        },
+        "annotations": {
+          "outside_zone": "Outside the zone",
+          "zone_unknown": "Place not known",
+          "unknown_device": "Unknown device",
+          "clock_skew": "Device clock differs",
+          "clock_untrusted": "Device clock not trusted",
+          "status_not_active": "Outside the employment dates",
+          "probable_duplicate": "Probable repeat",
+          "device_zone_differs": "Device in another time zone"
+        },
+        "errors": {
+          "not_linked": "Your access is not linked to a person, so no punch can be recorded.",
+          "not_your_relationship": "That employment is not yours.",
+          "no_relationship": "You have no employment that tracks working time.",
+          "choose_relationship": "Choose which employment this punch is for.",
+          "not_tracked": "Working time is not recorded for this employment.",
+          "idempotency_key_required": "The punch was sent without its key. Reload the page and try again.",
+          "demo_only": "Demo punches can only be created in a demo organisation.",
+          "recorder_closed": "This recorder is closed.",
+          "recorder_suspended": "This recorder is suspended until its sequence is recovered.",
+          "relationship_cancelled": "That employment was cancelled.",
+          "relationship_not_confirmed": "That employment is not confirmed yet."
+        },
+        "purposes": {
+          "punches": "Record when each worker punched in and out, so working time can be calculated and shown to them."
+        }
+      }
+    }
+  }
+}

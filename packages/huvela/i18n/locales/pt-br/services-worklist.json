@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "services": {
+      "worklist": {
+        "title": "Central de atendimento",
+        "search": "Buscar por protocolo, pessoa ou serviço",
+        "views": {
+          "mine": "Meus",
+          "unassigned": "Sem atendente",
+          "waiting": "Aguardando a pessoa",
+          "on_hold": "Em espera",
+          "to_tell": "A avisar",
+          "routing_gaps": "Lacunas de encaminhamento",
+          "all": "Todas as minhas centrais"
+        },
+        "empty": {
+          "mine": {
+            "title": "Nada atribuído a você",
+            "description": "Assuma um pedido em \"Sem atendente\" ou aguarde o responsável pela central atribuir."
+          },
+          "unassigned": {
+            "title": "Todo pedido tem atendente",
+            "description": "Pedidos novos chegam aqui até alguém assumir."
+          },
+          "waiting": {
+            "title": "Ninguém para aguardar",
+            "description": "Aparecem aqui os pedidos em que a central perguntou algo à pessoa."
+          },
+          "on_hold": {
+            "title": "Nada em espera",
+            "description": "Aparecem aqui os pedidos que aguardam terceiros, uma data ou uma aprovação."
+          },
+          "to_tell": {
+            "title": "Nada a avisar",
+            "description": "Respostas para quem não entra no sistema esperam aqui até alguém avisar a pessoa."
+          },
+          "routing_gaps": {
+            "title": "Nenhuma lacuna de encaminhamento",
+            "description": "Um pedido que ninguém da central consegue ler apareceria aqui, só com o protocolo."
+          },
+          "all": {
+            "title": "Nenhum pedido aberto",
+            "description": "Os pedidos às centrais que você atende aparecem aqui."
+          }
+        },
+        "columns": {
+          "protocol": "Protocolo",
+          "service": "Serviço",
+          "requester": "Pessoa",
+          "state": "Situação",
+          "assignee": "Atendente",
+          "desk": "Central",
+          "updated": "Última atividade"
+        },
+        "filters": {
+          "category": "Categoria",
+          "legal_entity": "Empresa",
+          "origin": "Como chegou",
+          "anyone": "Qualquer pessoa"
+        },
+        "filters_title": "Filtrar pedidos",
+        "clear_filters": "Limpar filtros",
+        "unassigned": "Sem atendente",
+        "confidential": "Pedido confidencial",
+        "gap": "Lacuna de encaminhamento",
+        "gap_detail": "Ninguém desta central conseguia ler o pedido quando chegou. O responsável pela central pode pedir uma concessão de acesso ou nomear um membro e depois atribuí-lo.",
+        "gaps_note": "Pedidos que ninguém da central consegue ler, só com protocolo, empresa e central. Você os vê porque é responsável por uma central.",
+        "away": "Ausente hoje",
+        "open": "Abrir",
+        "claim": "Assumir",
+        "claimed": "O pedido {protocol} agora é seu",
+        "claim_failed": "Não foi possível assumir o pedido.",
+        "assign": "Atribuir",
+        "unassign": "Deixar sem atendente",
+        "assigned_toast": "Salvo",
+        "menu": "Ações do pedido {protocol}",
+        "events": {
+          "assigned": "Atendente alterado"
+        },
+        "panel": {
+          "title": "Sobre a pessoa",
+          "person": "Pessoa",
+          "away": "Ausente hoje",
+          "relationship": "Empresa",
+          "registration": "Matrícula {number}",
+          "establishment": "Estabelecimento",
+          "job": "Cargo",
+          "manager": "Gestor",
+          "not_covered": "Seu acesso não cobre os dados de vínculo desta pessoa. Você vê só o que está no pedido.",
+          "other_requests": "Outros pedidos que você pode abrir",
+          "no_other_requests": "Nenhum."
+        },
+        "templates": {
+          "page": "Respostas prontas",
+          "description": "Textos prontos para as respostas das suas centrais. A resposta pronta preenche o nome da pessoa, o protocolo, o serviço e o seu nome; você lê e ajusta antes de enviar.",
+          "desk": "Central",
+          "add": "Nova resposta pronta",
+          "edit": "Editar “{title}”",
+          "save": "Salvar resposta pronta",
+          "saved": "Resposta pronta salva",
+          "empty": "Esta central ainda não tem respostas prontas.",
+          "no_desk": "Você ainda não atende nenhuma central, então não há respostas prontas para escrever.",
+          "key": "Chave",
+          "key_hint": "Letras minúsculas, números e sublinhados; não pode mudar depois.",
+          "locale": "Idioma",
+          "locales": {
+            "pt-br": "Português (Brasil)",
+            "en": "Inglês",
+            "es": "Espanhol"
+          },
+          "title_field": "Título",
+          "body": "Texto",
+          "fields": "Campos que você pode usar: {fields}",
+          "retired": "Desativada",
+          "retired_hint": "Uma resposta pronta desativada fica aqui e deixa de ser oferecida.",
+          "retired_badge": "Desativada",
+          "insert": "Inserir resposta pronta",
+          "manage": "Gerenciar respostas prontas"
+        },
+        "routing": {
+          "tab": "Encaminhamento",
+          "gaps_title": "Lacunas de encaminhamento",
+          "gaps_description": "Regras cuja central não tem ninguém que atenda as pessoas que recebe. Os pedidos encaminhados para lá chegam sem ninguém que possa lê-los. Resolva com uma concessão de acesso, um membro ou outra regra.",
+          "no_gaps": {
+            "title": "Nenhuma lacuna de encaminhamento",
+            "description": "Toda regra tem alguém para as pessoas que recebe."
+          },
+          "gap_line": "{desk}, ninguém para: {entity}",
+          "default_desk": "Central padrão",
+          "rule_n": "Regra {number}",
+          "rules_title": "Regras por serviço",
+          "no_services": {
+            "title": "Nenhum serviço de central",
+            "description": "Crie primeiro um serviço de central."
+          },
+          "columns": {
+            "service": "Serviço",
+            "default_desk": "Central padrão",
+            "rules": "Regras, em ordem"
+          },
+          "no_rules": "Tudo vai para a central padrão.",
+          "rules_count": "Nenhuma regra | {count} regra | {count} regras",
+          "unknown_place": "(não existe mais)",
+          "edit": "Encaminhamento: {name}",
+          "save": "Salvar regras",
+          "saved": "Regras salvas",
+          "order_hint": "A primeira regra que vale para o vínculo da pessoa escolhe a central; quando nenhuma vale, o pedido vai para a central padrão ({desk}).",
+          "restricted_hint": "Este serviço é confidencial: só pode ir para centrais com lista de membros.",
+          "condition": "Critério",
+          "kinds": {
+            "establishment": "Estabelecimento",
+            "legal_entity": "Empresa",
+            "country": "País"
+          },
+          "country_placeholder": "Duas letras, como PT",
+          "desk": "Enviar para",
+          "add_rule": "Adicionar regra",
+          "move_up": "Subir a regra {number}",
+          "move_down": "Descer a regra {number}",
+          "remove": "Remover a regra {number}"
+        },
+        "errors": {
+          "service_retired": "Este serviço foi desativado.",
+          "unknown_desk": "Escolha uma das centrais.",
+          "restricted_needs_member_list": "Um serviço confidencial só vai para uma central com lista de membros.",
+          "unknown_legal_entity": "Escolha uma das empresas.",
+          "unknown_establishment": "Escolha um dos estabelecimentos.",
+          "routing_rules": "As regras são uma lista.",
+          "too_many": "No máximo {max}.",
+          "desk_key": "Escolha uma das centrais.",
+          "routing_condition": "Escolha um estabelecimento, uma empresa ou um país.",
+          "routing_country": "Um país tem duas letras, como PT ou BR.",
+          "routing_condition_required": "Cada regra precisa de um critério; a central padrão recebe o resto.",
+          "routing_rule_repeated": "Outra regra já tem este critério.",
+          "not_in_this_state": "Não é possível com o pedido nesta situação.",
+          "no_linked_person": "Seu usuário não está vinculado a uma pessoa do diretório.",
+          "already_yours": "Este pedido já é seu.",
+          "already_assigned": "Alguém já cuida deste pedido; o responsável pela central pode reatribuí-lo.",
+          "lead_only": "Só o responsável por esta central atribui os pedidos dela.",
+          "assignee_cannot_read": "Esta pessoa não consegue ler o pedido: escolha um agente da central que consiga.",
+          "no_change": "O pedido já está com esta pessoa.",
+          "template_key": "A chave tem letras minúsculas, números e sublinhados.",
+          "template_locale": "Escolha um idioma.",
+          "title_required": "Dê um título à resposta pronta.",
+          "title_too_long": "O título tem no máximo {max} caracteres.",
+          "body_required": "Escreva o texto da resposta pronta.",
+          "body_too_long": "O texto tem no máximo {max} caracteres.",
+          "unknown_template_field": "{name} não é um campo que a resposta pronta preenche.",
+          "retired_flag": "Diga se a resposta pronta está desativada."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "huvela": {
+    "performance": {
+      "feedback": {
+        "card": {
+          "someone": "Alguém",
+          "to": "Para {name}",
+          "from": "De {name}",
+          "between": "{author} para {recipient}",
+          "edited": "editado",
+          "new": "Novo",
+          "answer": "Resposta a um pedido",
+          "reported": "Denunciado",
+          "menu": "Ações: {name}",
+          "sealed": "Você recebeu um feedback. Abra quando quiser ler.",
+          "open": "Abrir",
+          "redacted": "A moderação removeu o texto deste feedback.",
+          "edit": "Editar",
+          "withdraw": "Retirar",
+          "withdraw_title": "Retirar este feedback?",
+          "withdraw_description": "Ninguém mais o verá, nem {name}. Ele fica guardado com acesso restrito por 90 dias e depois é eliminado.",
+          "withdrawn": "Feedback retirado",
+          "archive": "Arquivar",
+          "unarchive": "Voltar para recebidos",
+          "archived": "Feedback arquivado",
+          "unarchived": "Feedback de volta aos recebidos",
+          "report": "Denunciar",
+          "failed": "Não foi possível concluir. Tente de novo."
+        },
+        "frameworks": {
+          "none": "Texto livre",
+          "sbi": "Situação, comportamento, impacto",
+          "start_stop_continue": "Começar, parar, continuar"
+        },
+        "frameworks_help": {
+          "none": "Escreva com suas palavras.",
+          "sbi": "Descreva um momento, o que a pessoa fez e o que isso mudou.",
+          "start_stop_continue": "Sugira o que começar, o que parar e o que continuar fazendo."
+        },
+        "parts": {
+          "text": "Feedback",
+          "situation": "Situação",
+          "behaviour": "Comportamento",
+          "impact": "Impacto",
+          "start": "Começar",
+          "stop": "Parar",
+          "continue": "Continuar"
+        },
+        "parts_help": {
+          "text": "O que você quer dizer sobre o trabalho da pessoa.",
+          "situation": "Quando e onde aconteceu.",
+          "behaviour": "O que a pessoa fez, como você viu.",
+          "impact": "O que isso mudou para você, para o time ou para o trabalho.",
+          "start": "Algo que a pessoa poderia começar a fazer.",
+          "stop": "Algo que a pessoa poderia deixar de fazer.",
+          "continue": "Algo que a pessoa deve continuar fazendo."
+        },
+        "visibility": {
+          "recipient": "Somente quem recebe",
+          "recipient_and_manager": "Quem recebe e a liderança atual dessa pessoa"
+        },
+        "visibility_short": {
+          "recipient": "Só para quem recebe",
+          "recipient_and_manager": "Quem recebe e liderança"
+        },
+        "composer": {
+          "title": "Dar feedback",
+          "edit_title": "Editar feedback",
+          "answer_title": "Feedback sobre {name}",
+          "intro": "Feedback é sobre o trabalho. Seja específico e gentil. Você pode editar até a pessoa abrir; depois disso, só é possível retirar.",
+          "recipient": "Para",
+          "recipient_required": "Escolha quem vai receber.",
+          "no_account": "{name} ainda não usa o Huvela; o feedback aparecerá quando a pessoa tiver acesso.",
+          "framework": "Formato",
+          "sensitive": "Não escreva sobre saúde, religião, atividade sindical, opinião política ou outros assuntos sensíveis.",
+          "competency": "Competência (opcional)",
+          "no_competency": "Nenhuma",
+          "visibility": "Quem pode ler",
+          "relationship": "Qual vínculo",
+          "relationship_placeholder": "Escolha um",
+          "relationship_with_manager": "Vínculo {number}, liderado por {manager}",
+          "relationship_without_manager": "Vínculo {number}, sem liderança hoje",
+          "reads_recipient": "Somente {name} vai ler.",
+          "reads_manager": "{name} e {manager}, que lidera essa pessoa hoje, vão ler. Se a liderança mudar, quem assumir passa a ler.",
+          "reads_no_manager": "{name} não tem liderança hoje: por enquanto só essa pessoa vai ler.",
+          "choose_relationship": "Escolha o vínculo para ver quem vai ler.",
+          "send": "Enviar",
+          "save": "Salvar",
+          "sent": "Feedback enviado",
+          "saved": "Feedback salvo"
+        },
+        "request": {
+          "title": "Pedir feedback",
+          "title_report": "Pedir feedback sobre um liderado",
+          "intro": "Quem você convidar pode responder, recusar ou deixar o prazo passar. As respostas são só para você, a menos que a pessoa escolha incluir sua liderança.",
+          "intro_report": "As respostas vão para a pessoa e, por padrão, para você como liderança atual.",
+          "subject": "Sobre",
+          "subject_placeholder": "Escolha um liderado",
+          "subject_required": "Escolha sobre quem é o feedback.",
+          "invitees": "Colegas para convidar",
+          "invitees_help": "Até {max} pessoas.",
+          "remove": "Remover {name}",
+          "prompt": "Sobre o que você quer ouvir? (opcional)",
+          "prompt_help": "Uma pergunta ou uma entrega ajuda a pessoa a responder.",
+          "due": "Responder até (opcional)",
+          "due_help": "Duas semanas a partir de hoje, a menos que você escolha outra data, até 90 dias.",
+          "submit": "Enviar pedido",
+          "done": "Pedido enviado"
+        },
+        "requests": {
+          "about_me": "Feedback sobre mim",
+          "about": "Feedback sobre {name}"
+        },
+        "request_states": {
+          "open": "Aberto",
+          "closed": "Encerrado"
+        },
+        "invitation_states": {
+          "pending": "Aguardando resposta",
+          "answered": "Respondido",
+          "declined": "Recusado",
+          "expired": "Prazo encerrado"
+        },
+        "invitations": {
+          "title": "Nenhum pedido para você | 1 pedido para você | {count} pedidos para você",
+          "about_asker": "{asker} pediu seu feedback",
+          "about_report": "{asker} pediu seu feedback sobre {subject}",
+          "due": "Responder até {date}",
+          "answer": "Responder",
+          "decline": "Recusar",
+          "decline_title": "Recusar este pedido?",
+          "decline_intro": "Quem pediu fica sabendo que você recusou, com o motivo se você informar.",
+          "reason": "Motivo (opcional)",
+          "declined": "Pedido recusado"
+        },
+        "section": {
+          "title": "Feedback",
+          "give": "Dar feedback",
+          "ask": "Pedir feedback",
+          "received": "Recebidos ({count})",
+          "given": "Enviados ({count})",
+          "requests": "Meus pedidos ({count})",
+          "archived": "Nenhum feedback arquivado | 1 feedback arquivado | {count} feedbacks arquivados",
+          "none_received": "Nada recebido ainda.",
+          "none_given": "Você ainda não deu feedback.",
+          "none_asked": "Você ainda não pediu feedback.",
+          "empty_title": "Nenhum feedback ainda",
+          "empty_description": "Os feedbacks que você dá, recebe e pede aparecem aqui. Comece agradecendo algo específico a um colega ou perguntando como foi uma entrega."
+        },
+        "team": {
+          "title": "Pedidos de feedback sobre o meu time",
+          "ask": "Pedir sobre um liderado",
+          "empty_title": "Nenhum pedido ainda",
+          "empty_description": "Peça a colegas um feedback sobre um liderado; as respostas incluem você por padrão.",
+          "show": "Mostrar o feedback que posso ler",
+          "hide": "Ocultar feedback",
+          "none_title": "Nada para ler",
+          "none_description": "Você só lê o feedback enviado a {name} que inclui a liderança."
+        },
+        "report": {
+          "title": "Denunciar este feedback",
+          "intro": "A moderação abre somente este item e decide se mantém, remove o texto ou retira o feedback. Você e quem escreveu ficam sabendo do resultado.",
+          "reason": "Motivo",
+          "note": "Observação (opcional)",
+          "submit": "Denunciar",
+          "done": "Enviado para a moderação",
+          "reasons": {
+            "abusive": "Ofensivo ou abusivo",
+            "not_about_work": "Não é sobre o trabalho",
+            "personal_data": "Informação pessoal ou sensível",
+            "other": "Outro motivo"
+          }
+        },
+        "moderation": {
+          "title": "Moderação de feedback",
+          "description": "Feedbacks denunciados sobre pessoas que o seu acesso cobre. Só esses itens abrem, e toda abertura fica registrada.",
+          "empty_title": "Nada para moderar",
+          "empty_description": "Os feedbacks denunciados aparecem aqui até alguém decidir.",
+          "by": {
+            "recipient": "denunciado por quem recebeu",
+            "manager": "denunciado pela liderança"
+          },
+          "outcomes": {
+            "dismissed": "Manter",
+            "redacted": "Remover o texto",
+            "withdrawn": "Retirar"
+          },
+          "confirm": {
+            "dismissed": "Manter este feedback?",
+            "redacted": "Remover o texto deste feedback?",
+            "withdrawn": "Retirar este feedback?"
+          },
+          "intro": {
+            "dismissed": "As denúncias são encerradas e o feedback continua como está.",
+            "redacted": "O texto é removido de vez; quem lê vê que a moderação o removeu.",
+            "withdrawn": "Ninguém mais o verá. Ele fica guardado com acesso restrito por 90 dias e depois é eliminado."
+          },
+          "reason": "Motivo (opcional)",
+          "done": {
+            "dismissed": "Feedback mantido",
+            "redacted": "Texto removido",
+            "withdrawn": "Feedback retirado"
+          }
+        },
+        "counts": {
+          "title": "Feedback nos últimos 90 dias",
+          "description": "Somente contagens, para as pessoas que o seu acesso cobre. Uma contagem com menos pessoas que o mínimo não é mostrada.",
+          "received": "Feedbacks recebidos",
+          "given": "Feedbacks enviados",
+          "people": "por nenhuma pessoa | por 1 pessoa | por {count} pessoas",
+          "withheld": "Não mostrado",
+          "withheld_help": "Menos de {minimum} pessoas: não mostrado."
+        },
+        "inbox": {
+          "invitation": "Pedido de feedback sobre {subject}",
+          "reported": "Feedback denunciado para moderar"
+        },
+        "notifications": {
+          "category": "Feedback",
+          "received": {
+            "label": "Feedback recebido",
+            "title": "{author} enviou um feedback para você",
+            "body": "Abra em Desenvolvimento quando quiser ler."
+          },
+          "requested": {
+            "label": "Pedido de feedback",
+            "title": "{asker} pediu seu feedback sobre {subject}",
+            "body": "Responda ou recuse até {dueOn}."
+          },
+          "declined": {
+            "label": "Pedido de feedback recusado",
+            "title": "{invitee} recusou seu pedido de feedback",
+            "body": "Veja o motivo nos seus pedidos."
+          },
+          "expired": {
+            "label": "Prazo do pedido de feedback encerrado",
+            "title": "Seu pedido de feedback encerrou sem resposta de alguns colegas | Seu pedido de feedback encerrou sem resposta de 1 colega | Seu pedido de feedback encerrou sem resposta de {count} colegas",
+            "body": "Você pode pedir de novo quando quiser."
+          },
+          "moderated": {
+            "label": "Resultado da moderação de feedback",
+            "title": "A moderação decidiu sobre um feedback denunciado",
+            "body": "Veja em Desenvolvimento."
+          }
+        },
+        "privacy": {
+          "feedback": "Feedback contínuo entre colegas, pedidos de feedback com seus convites e denúncias à moderação"
+        },
+        "errors": {
+          "own_feedback": "Você não pode dar feedback para si.",
+          "body_required": "Escreva o feedback (em situação, comportamento, impacto: ao menos o comportamento).",
+          "part_too_long": "Este trecho está longo demais.",
+          "unknown_part": "Este trecho não pertence ao formato escolhido.",
+          "unknown_framework": "Escolha um formato.",
+          "unknown_visibility": "Escolha quem pode ler.",
+          "recipient_required": "Escolha quem vai receber.",
+          "recipient_not_subject": "Uma resposta vai para a pessoa do pedido.",
+          "recipient_not_active": "Esta pessoa não tem vínculo ativo.",
+          "relationship_not_of_recipient": "Este vínculo não é dessa pessoa.",
+          "relationship_required": "Esta pessoa tem mais de um vínculo: escolha qual, para a liderança certa ler.",
+          "unknown_competency": "Esta competência não está na biblioteca.",
+          "invitation_closed": "Este pedido não aguarda mais a sua resposta.",
+          "already_opened": "O feedback já foi aberto: agora só é possível retirá-lo.",
+          "not_editable": "Este feedback não pode mais ser editado.",
+          "not_linked": "Seu usuário não está vinculado a uma pessoa no Huvela.",
+          "date_invalid": "Informe uma data válida.",
+          "due_out_of_range": "Escolha uma data depois de hoje e em até {days} dias.",
+          "text_too_long": "No máximo {max} caracteres.",
+          "subject_not_active": "Esta pessoa não tem vínculo ativo.",
+          "relationship_not_of_subject": "Este vínculo não é dessa pessoa.",
+          "not_manager": "Você só pode pedir sobre alguém enquanto for a liderança dessa pessoa.",
+          "invitee_count": "Convide de 1 a {max} colegas.",
+          "subject_invited": "A pessoa do feedback não pode ser convidada.",
+          "invitee_not_active": "Um dos colegas não tem vínculo ativo.",
+          "own_feedback_report": "Você não pode denunciar um feedback que escreveu; retire-o.",
+          "not_reportable": "Este feedback não pode mais ser denunciado.",
+          "unknown_reason": "Escolha um motivo.",
+          "already_reported": "Você já denunciou; a moderação vai decidir.",
+          "unknown_outcome": "Escolha um resultado.",
+          "nothing_to_decide": "Não há denúncia aberta para este feedback.",
+          "period_invalid": "O fim vem antes do início."
+        }
+      }
+    }
+  }
+}

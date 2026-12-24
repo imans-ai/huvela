@@ -1,0 +1,210 @@
+{
+  "huvela": {
+    "worktime": {
+      "closing": {
+        "permissions": { "review": "Revisar apurações da equipe" },
+        "document_types": {
+          "time_statement": "Espelho de ponto"
+        },
+        "purposes": {
+          "closing": "Fechamento das apurações e guarda do que cada versão fechada usou"
+        },
+        "notifications": {
+          "statement_available": {
+            "label": "Meu espelho de ponto está disponível",
+            "title": "Seu espelho de {fromOn} a {toOn} está disponível",
+            "body": "Abra para dar ciência de que o viu, ou para contestar."
+          },
+          "sheet_reopened": {
+            "label": "Minha apuração foi reaberta",
+            "title": "Sua apuração de {fromOn} a {toOn} foi reaberta",
+            "body": "Uma nova versão do espelho será emitida quando fechar de novo."
+          }
+        },
+        "states": {
+          "open": "Aberta",
+          "ready": "Pronta",
+          "blocked": "Bloqueada",
+          "reviewed": "Revisada",
+          "closed": "Fechada",
+          "accepted": "Aceita pela folha",
+          "superseded": "Substituída por nova versão",
+          "discarded": "Descartada"
+        },
+        "period_states": {
+          "open": "Aberto",
+          "in_review": "Em conferência",
+          "closed": "Fechado"
+        },
+        "responses": {
+          "pending": "Aguardando ciência",
+          "acknowledged": "Ciente",
+          "contested": "Contestado",
+          "not_acknowledged": "Sem ciência"
+        },
+        "gates": {
+          "period_ended": "Período encerrado",
+          "manager_review": "Revisão da chefia",
+          "acquisition": "Todas as marcações chegaram",
+          "blocking_findings": "Inconsistências que bloqueiam o fechamento",
+          "pending_treatment": "Pedidos aguardando decisão",
+          "open_contest": "Contestações abertas"
+        },
+        "sheets": {
+          "person": "Pessoa",
+          "dates": "Datas",
+          "state": "Situação",
+          "gates": "O que bloqueia",
+          "response": "Resposta do trabalhador",
+          "caption": "Apurações",
+          "select": "Selecionar esta apuração",
+          "unnamed": "Sem nome",
+          "period": "Período",
+          "all_states": "Todas as situações",
+          "mark_reviewed": "Marcar como revisada",
+          "close": "Fechar selecionadas",
+          "closed": "{closed} fechadas, {refused} ainda bloqueadas",
+          "failed": "Não foi possível concluir",
+          "empty": {
+            "title": "Nenhuma apuração",
+            "description": "As apurações abrem quando há um calendário de períodos e as pessoas têm jornada definida."
+          }
+        },
+        "team": {
+          "mark_reviewed": "Marcar como revisada",
+          "reviewed": "Nenhuma apuração revisada | Uma apuração revisada | {count} apurações revisadas",
+          "failed": "Não foi possível concluir",
+          "empty": {
+            "title": "Nenhuma apuração para revisar",
+            "description": "As apurações abertas da sua equipe aparecem aqui a partir do fim do período."
+          }
+        },
+        "detail": {
+          "heading": "{name} · {from} – {to} · versão {version}",
+          "gates": "Condições para fechar",
+          "passed": "Atendida",
+          "waived": "Dispensada",
+          "blocked": "Bloqueada ({count})",
+          "reason": "Motivo (obrigatório)",
+          "waive_review": "Dispensar a revisão da chefia",
+          "waive_acquisition": "Dispensar as marcações pendentes",
+          "reopen": "Reabrir como nova versão",
+          "versions": "Versões",
+          "version_line": "Versão {version}: {state}",
+          "carried": "Diferenças trazidas de períodos fechados",
+          "statement": "Espelho provisório",
+          "failed": "Não foi possível concluir"
+        },
+        "progress": {
+          "no_establishment": "Sem estabelecimento",
+          "acquisition_gaps": "Apurações com marcações pendentes",
+          "links": "Páginas do ponto",
+          "go": {
+            "sheets": "Apurações",
+            "exceptions": "Inconsistências",
+            "requests": "Pedidos",
+            "closing": "Fechamento",
+            "hour_bank": "Banco de horas",
+            "handoffs": "Envios à folha"
+          },
+          "period": "{from} – {to} · competência {competence}",
+          "impacts": "Impactos",
+          "deadlines": "Conferir até {review}, fechar até {closing}",
+          "empty": {
+            "title": "Nenhum período ainda",
+            "description": "Defina um calendário de períodos na página de fechamento para abrir o primeiro período."
+          }
+        },
+        "page": {
+          "impacts": "Alterações tardias em apurações fechadas",
+          "impacts_empty": {
+            "title": "Nada mudou depois do fechamento",
+            "description": "Uma marcação, tratamento ou lançamento tardio numa apuração fechada aparece aqui para ser resolvido."
+          },
+          "impact_line": "{cause} a partir de {from}",
+          "note": "Observação",
+          "reopen": "Reabrir a apuração",
+          "carry": "Levar a diferença",
+          "no_effect": "Sem efeito",
+          "resolved": "Resolvido",
+          "periods": "Períodos",
+          "periods_empty": {
+            "title": "Nenhum período",
+            "description": "Os períodos são gerados pelo calendário abaixo."
+          },
+          "calendars": "Calendários de períodos",
+          "calendar_line": "A partir do dia {day}, desde {from}; conferir {review} e fechar {closing} dias após o fim",
+          "competence": {
+            "end_month": "Mês em que o período termina",
+            "start_month": "Mês em que o período começa"
+          },
+          "fields": {
+            "legal_entity": "Empresa",
+            "start_day": "Primeiro dia de cada período",
+            "competence": "Competência da folha",
+            "review_days": "Dias para conferir",
+            "closing_days": "Dias para fechar",
+            "effective_from": "Vigente a partir de",
+            "review_gate": "A revisão da chefia é exigida para fechar"
+          },
+          "save_calendar": "Salvar o calendário",
+          "saved": "Calendário salvo",
+          "failed": "Não foi possível concluir"
+        },
+        "my_statement": {
+          "day_hours": "Previstas {expected} h · Trabalhadas {worked} h · Diferença {difference} h",
+          "findings": "Ocorrências a conferir",
+          "timeline_unavailable": "Não há linha do tempo para este dia. Consulte os detalhes no espelho abaixo.",
+          "contest_for_date": "Contestar o dia {date}",
+          "heading": "{from} – {to} · versão {version}",
+          "provisional": "Provisório",
+          "seeing_title": "Dar ciência não é concordar",
+          "acknowledge": "Estou ciente",
+          "acknowledged": "Ciência registrada",
+          "contest": "Contestar",
+          "contest_day": "Dia (vazio para o espelho inteiro)",
+          "contest_text": "O que está errado",
+          "send_contest": "Enviar contestação",
+          "contested": "Contestação enviada",
+          "optional": "Opcional",
+          "frame": "Espelho de ponto",
+          "others": "Meus espelhos",
+          "others_empty": {
+            "title": "Nenhum espelho ainda",
+            "description": "Um espelho é emitido a cada fechamento do seu período."
+          },
+          "failed": "Não foi possível concluir"
+        },
+        "errors": {
+          "own_review": "Você não pode revisar sua própria apuração.",
+          "review_not_started": "A apuração ainda não está em revisão.",
+          "bulk_size": "Escolha de 1 a 500 apurações.",
+          "calendar_not_found": "Calendário não encontrado.",
+          "choose_relationship": "Escolha o vínculo.",
+          "close_required": "Você não pode fechar apurações.",
+          "configure_required": "Você não pode configurar o ponto.",
+          "day_outside_sheet": "O dia está fora da apuração.",
+          "gate_not_waivable": "Essa condição não pode ser dispensada.",
+          "impact_not_found": "Impacto não encontrado ou já resolvido.",
+          "month_required": "Escolha um mês.",
+          "no_open_sheet": "Não há apuração aberta para levar a diferença.",
+          "nothing_to_carry": "Nada mudou nas quantidades.",
+          "not_linked": "Seu usuário não está ligado a uma pessoa.",
+          "not_your_statement": "Este espelho não é seu.",
+          "own_sheet": "Ninguém revisa a própria apuração.",
+          "period_not_found": "Período não encontrado.",
+          "reason_required": "Informe um motivo.",
+          "reopen_required": "Você não pode reabrir apurações.",
+          "sheet_not_closed": "A apuração não está fechada.",
+          "sheet_not_found": "Apuração não encontrada.",
+          "sheet_not_open": "A apuração não está aberta.",
+          "statement_not_issued": "O espelho ainda não foi emitido.",
+          "start_day_out_of_range": "O primeiro dia fica entre 1 e 28.",
+          "review_days_out_of_range": "De 0 a 31 dias para conferir.",
+          "closing_days_out_of_range": "Fechar não antes da conferência, em até 45 dias.",
+          "text_too_long": "O texto é longo demais."
+        }
+      }
+    }
+  }
+}

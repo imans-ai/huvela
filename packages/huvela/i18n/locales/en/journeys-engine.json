@@ -1,0 +1,507 @@
+{
+  "huvela": {
+    "journeys": {
+      "engine": {
+        "kinds": {
+          "hiring": "Hiring",
+          "onboarding": "Onboarding",
+          "offboarding": "Offboarding",
+          "move": "Internal move",
+          "return": "Return"
+        },
+        "states": {
+          "proposed": "Proposed",
+          "open": "Open",
+          "completed": "Completed",
+          "cancelling": "Being cancelled",
+          "cancelled": "Cancelled"
+        },
+        "task_states": {
+          "open": "Open",
+          "done": "Done",
+          "waived": "Waived",
+          "cancelled": "Cancelled"
+        },
+        "classes": {
+          "statutory": "Statutory",
+          "operational": "Operational"
+        },
+        "origins": {
+          "pack": "Country Pack",
+          "template": "Template",
+          "ad_hoc": "Added to this Journey",
+          "reversal": "Reversal"
+        },
+        "outcomes": {
+          "included": "Included",
+          "excluded": "Left out",
+          "unresolved": "Applicability unresolved"
+        },
+        "reasons": {
+          "pack_block": "From the Country Pack",
+          "template": "From the template",
+          "condition_failed": "A condition does not hold",
+          "condition_unknown": "A fact is not known yet",
+          "reference_missing": "Its date counts from a Reference Date this Journey does not have",
+          "due_item_excluded": "Its date counted from an item that was left out",
+          "dependency_excluded": "An item it waited for was left out",
+          "action_unsupported": "Its Journey Action is not supported in this installation: completed by confirmation"
+        },
+        "predicates": {
+          "legal_entity": "Legal Entity",
+          "establishment": "Establishment",
+          "work_location": "Work Location",
+          "unit": "Organisational Unit",
+          "job": "Job",
+          "relationship_kind": "Relationship kind",
+          "worker_category": "Worker Category",
+          "work_arrangement": "Work arrangement",
+          "tenure": "Tenure",
+          "manages_people": "Manages people"
+        },
+        "predicate_values": {
+          "employee": "Employee",
+          "intern": "Intern",
+          "officer": "Officer",
+          "contractor": "Contractor",
+          "external_worker": "External worker",
+          "on_site": "On site",
+          "hybrid": "Hybrid",
+          "remote": "Remote"
+        },
+        "reference_dates": {
+          "start_date": "Start date",
+          "case_opened": "Case opened",
+          "last_day_worked": "Last day worked",
+          "termination_date": "Termination date",
+          "communicated_at": "Communicated on",
+          "projected_end": "Projected end",
+          "effective_date": "Effective date"
+        },
+        "waiver_classes": {
+          "not_applicable": "Not applicable",
+          "held_outside": "Held outside Huvela",
+          "superseded": "Superseded",
+          "exception": "Exception, with a follow-up"
+        },
+        "reversal": {
+          "reversed": "Reversed by its owner",
+          "needs_human": "Needs someone to undo it: a reversal Task was opened",
+          "nothing_to_reverse": "Nothing to reverse",
+          "review": "Done by hand: HR reviews it in a reversal Task"
+        },
+        "owners": {
+          "line_manager": "Line manager",
+          "unit_head": "Unit Head",
+          "hr": "HR",
+          "role": "A Journey Role"
+        },
+        "roles": {
+          "subject": "The person",
+          "title": "Bind a Journey Role",
+          "intro": "Choose who holds a role of this Journey, such as the buddy. Its open Tasks go to them.",
+          "submit": "Bind the role",
+          "role": "Role",
+          "role_help": "A short name in lowercase, such as buddy.",
+          "known": "Roles of this Journey: {roles}.",
+          "person": "Person"
+        },
+        "hidden_name": "Not shown to you",
+        "no_due": "No due date",
+        "progress": "{done} of {total} done",
+        "findings": {
+          "needs_template": "No template matched",
+          "unresolved": "{count} item to resolve | {count} items to resolve",
+          "applicability_unresolved": "Applicability unresolved"
+        },
+        "worklists": {
+          "startingSoon": "Starting soon ({count})",
+          "leavingSoon": "Leaving soon ({count})",
+          "proposed": "To release ({count})",
+          "needsTemplate": "Without a template ({count})",
+          "unresolved": "To resolve ({count})"
+        },
+        "board": {
+          "all_kinds": "Every kind",
+          "kind_filter": "Kind of Journey",
+          "worklists": "Worklists",
+          "empty_title": "No Journey is running",
+          "empty_description": "Journeys appear here when a hiring, an ending or a move opens one, or when HR opens one by hand.",
+          "worklist_empty": "No Journey is on this worklist.",
+          "no_phase": "No Phase",
+          "overdue_role": "Overdue: {role}",
+          "overdue_other": "Overdue",
+          "reference": {
+            "hiring": "Starts on {date}",
+            "onboarding": "Starts on {date}",
+            "offboarding": "Last day on {date}",
+            "move": "Effective on {date}",
+            "return": "Returns on {date}"
+          }
+        },
+        "view": {
+          "phases": "Phases",
+          "ruler": "Tasks on the calendar",
+          "tasks": "Tasks",
+          "roles": "Journey Roles",
+          "progress": "Progress",
+          "template": "Template {name}, version {number}",
+          "pack_only": "Country Pack items only",
+          "open_tasks": "{count} open | {count} open",
+          "no_owner": "No owner yet",
+          "due": "due on {date}",
+          "was_due": "was due on {date}",
+          "overdue": "Overdue",
+          "waived": "Waived: {reason}. {note}",
+          "cancel_reason": "Cancelled because: {reason}",
+          "action_unsupported": "Not supported in this installation",
+          "action_blocked": "Blocked at its owner",
+          "explanations": "Items left out or unresolved",
+          "explanations_help": "What the template had that this Journey did not get, and why.",
+          "not_found_title": "This Journey does not exist",
+          "not_found_description": "It may be outside the people you can see."
+        },
+        "release": {
+          "title": "Release this Journey?",
+          "description": "Its Tasks go to their owners' Inboxes and they are told. Its Journey Actions start.",
+          "submit": "Release"
+        },
+        "cancel": {
+          "title": "Cancel the Journey",
+          "intro": "Open Tasks are cancelled. What was already done is undone by its owner, or becomes a reversal Task for HR. Signed documents and acceptances stay.",
+          "submit": "Cancel the Journey"
+        },
+        "dates": {
+          "title": "Move a date",
+          "intro": "Change a Reference Date and see which Tasks move before you apply it. The dates the Journey opened with stay on record.",
+          "preview": "See what moves",
+          "what_moves": "What moves",
+          "nothing_moves": "No open Task moves.",
+          "becomes": "becomes",
+          "already_missed": "This deadline had already passed.",
+          "missed_after": "The new deadline is already past.",
+          "preview_first": "See what moves before applying the change.",
+          "apply": "Apply the change",
+          "original": "opened with {date}"
+        },
+        "add_task": {
+          "title": "Add a Task",
+          "submit": "Add the Task"
+        },
+        "waive": {
+          "title": "Waive",
+          "submit": "Waive the item",
+          "reason_class": "Reason",
+          "note": "Note",
+          "follow_up": "Follow-up on",
+          "follow_up_help": "A Task for HR is due on this day."
+        },
+        "fields": {
+          "reason": "Reason",
+          "title": "Title",
+          "phase": "Phase",
+          "owner": "Owner",
+          "offset": "Due, in days from the Reference Date",
+          "offset_help": "Negative before the {reference}, positive after it; empty for no due date."
+        },
+        "conditions": {
+          "kind": "Criterion",
+          "values": "Values",
+          "add": "Add a criterion",
+          "remove": "Remove the criterion"
+        },
+        "editor": {
+          "name": "Name",
+          "catch_all": "This is the shipped template of its kind: it is used when no other template matches, so it has no selection.",
+          "selection": "Used for",
+          "selection_none": "Every relationship: the template is selected when the ones before it do not match.",
+          "auto_open": "Open the Journey at once",
+          "auto_open_help": "Otherwise a move Journey waits on the board for HR to release it.",
+          "phases": "Phases and items",
+          "phases_help": "Phases group the items; order comes from what each item waits for. The ruler runs from 10 days before to 90 days after the {reference}.",
+          "phase_title": "Phase title",
+          "phase_up": "Move the Phase up",
+          "phase_down": "Move the Phase down",
+          "remove_phase": "Remove the Phase",
+          "add_phase": "Add a Phase",
+          "first_phase": "First steps",
+          "new_phase": "New Phase",
+          "ruler": "Where the Phase's items fall from 10 days before to 90 days after the Reference Date",
+          "offset": "Day {sign}{days}",
+          "after": "{days} days after another item",
+          "from_reference": "From the {reference}",
+          "no_due": "No due date",
+          "optional": "Optional",
+          "conditional": "{count} condition | {count} conditions",
+          "move_to": "Move to Phase",
+          "item_up": "Move the item up",
+          "item_down": "Move the item down",
+          "edit_item": "Edit the item",
+          "new_item": "Add an item",
+          "item_intro": "What one Task of the Journey is: its owner, its due date, its conditions and what completes it.",
+          "remove": "Remove",
+          "remove_title": "Remove {title}?",
+          "save": "Save the draft",
+          "publish": "Publish",
+          "retire": "Retire the template",
+          "retire_intro": "A retired template is no longer selected. Journeys that use it keep it.",
+          "in_force": "Version {number} is in force; running Journeys keep the version they started with.",
+          "never_published": "Not published yet: no Journey uses it.",
+          "problem_item": "Check the item {title}",
+          "problem_phase": "Check the Phase {title}",
+          "problem_selection": "Check the selection",
+          "problem_other": "Check the template",
+          "required": "Required for the Journey to complete",
+          "statutory": "Statutory Item",
+          "statutory_help": "A legal duty. It never waits for an Operational Item.",
+          "level": "Manager level",
+          "profile": "Access Profile",
+          "due": "Due",
+          "days": "Days",
+          "unit": "Counted in",
+          "direction": "Before or after",
+          "reference": "Reference Date",
+          "after_item": "After the item",
+          "depends_on": "Waits for",
+          "conditions": "Only when",
+          "conditions_none": "Always included.",
+          "completion": "Completed by",
+          "document_type": "Document type",
+          "action": "Journey Action",
+          "action_help": "The owning module prepares the work and says when it is done.",
+          "action_not_provided": "{key} (not supported in this installation)",
+          "keep_item": "Keep the item",
+          "cancel": "Cancel",
+          "owner_kinds": {
+            "line_manager": "Line manager",
+            "unit_head": "Unit Head",
+            "profile_holders": "Holders of an Access Profile",
+            "role": "A Journey Role"
+          },
+          "due_kinds": {
+            "none": "No due date",
+            "reference": "From a Reference Date",
+            "after_item": "After another item"
+          },
+          "completion_kinds": {
+            "confirmation": "A confirmation",
+            "document": "A document",
+            "acceptance": "An acceptance",
+            "questionnaire": "A questionnaire",
+            "action": "A Journey Action"
+          },
+          "units": {
+            "calendar": "Calendar days",
+            "business": "Business days"
+          },
+          "directions": {
+            "before": "Before",
+            "after": "After"
+          }
+        },
+        "preview": {
+          "title": "Preview",
+          "intro": "What a Journey would get for one person on a date, with the saved draft.",
+          "save_first": "Save the draft to preview it.",
+          "person": "Person",
+          "date": "On",
+          "run": "Preview",
+          "on": "Facts read on {date}",
+          "template_outcomes": {
+            "selected": "Selected",
+            "not_matched": "Does not match",
+            "unresolved": "Not decided: a fact is unknown",
+            "not_tried": "Not tried"
+          }
+        },
+        "templates": {
+          "empty_title": "No Journey Template yet",
+          "empty_description": "The shipped templates of each kind are installed with the reference defaults.",
+          "new": "New template",
+          "published": "Version {number} in force since {date}",
+          "has_draft": "Draft being edited",
+          "catch_all": "Used when no other matches",
+          "earlier": "Try it earlier",
+          "later": "Try it later",
+          "not_found_title": "This template does not exist",
+          "not_found_description": "It may have been removed.",
+          "states": {
+            "draft": "Draft, never published",
+            "published": "Published",
+            "retired": "Retired"
+          }
+        },
+        "holdings": {
+          "empty_title": "Nothing to list",
+          "empty_description": "No module that lists what a person holds is installed.",
+          "nothing": "This relationship holds nothing that a module lists.",
+          "unanswered": "The {owner} module did not answer: what it holds is not known.",
+          "actions": {
+            "reassign": "Reassign",
+            "appoint_acting": "Appoint someone acting",
+            "end": "End it",
+            "revoke": "Revoke",
+            "return": "Return it",
+            "carry_over": "Carry it over"
+          }
+        },
+        "tab": {
+          "title": "Journeys",
+          "empty_title": "No Journey",
+          "empty_description": "Hirings, onboardings, offboardings and moves of this person appear here."
+        },
+        "mine": {
+          "empty_title": "No plan for you right now",
+          "empty_description": "When you start, leave or move, your plan and your Tasks appear here.",
+          "unlinked_title": "Your user is not linked to a person",
+          "unlinked_description": "Ask HR to link your user to your record.",
+          "as_role": "{role} of {name}",
+          "yours": "Yours"
+        },
+        "team": {
+          "empty_title": "No Journey in your team",
+          "empty_description": "Onboardings, offboardings and moves of your reports appear here once HR releases them.",
+          "overdue": "{count} Task overdue | {count} Tasks overdue"
+        },
+        "home": {
+          "my_plan": "My plan",
+          "open_plan": "Open my plan",
+          "my_tasks": "You have {count} Task in your plan | You have {count} Tasks in your plan",
+          "starting_title": "Starting this week",
+          "leaving_title": "Leaving this week",
+          "starting": "{count} person starts in the next 7 days | {count} people start in the next 7 days",
+          "leaving": "{count} person leaves in the next 7 days | {count} people leave in the next 7 days",
+          "open_board": "Open the board"
+        },
+        "privacy": {
+          "journeys": "Running the onboarding, offboarding, move and return plans of each Employment Relationship"
+        },
+        "ports": {
+          "blocks": "Journey Pack Blocks"
+        },
+        "defaults": {
+          "hiring": {
+            "phases": {
+              "collection": "Collection",
+              "contract": "Contract"
+            },
+            "items": {
+              "collect_documents": "Check the data and documents",
+              "sign_contract": "Collect the contract signature"
+            }
+          },
+          "onboarding": {
+            "phases": {
+              "before_start": "Before the start",
+              "first_day": "First day",
+              "first_month": "First month"
+            },
+            "items": {
+              "prepare_workplace": "Prepare the workplace",
+              "welcome": "Welcome the person and introduce the team",
+              "read_policies": "Read the company policies",
+              "first_month_talk": "First-month conversation"
+            }
+          },
+          "offboarding": {
+            "phases": {
+              "handover": "Work hand-over",
+              "last_day": "Last day"
+            },
+            "items": {
+              "handover_plan": "Agree the work hand-over",
+              "farewell": "Team farewell"
+            }
+          },
+          "move": {
+            "phases": {
+              "preparation": "Preparation",
+              "after_move": "After the move"
+            },
+            "items": {
+              "brief_new_manager": "Introduce the person to the new manager",
+              "settle_in": "Follow-up conversation"
+            }
+          },
+          "return": {
+            "phases": {
+              "return": "Return"
+            },
+            "items": {
+              "welcome_back": "Welcome the person back",
+              "catch_up": "Tell the person what changed"
+            }
+          }
+        },
+        "errors": {
+          "template_name_required": "Give the template a name.",
+          "template_kind_fixed": "A template keeps its kind.",
+          "template_retired": "This template is retired.",
+          "template_no_draft": "There is no draft to publish.",
+          "reason_required": "Give a reason.",
+          "note_required": "Write a note.",
+          "order_incomplete": "List every active template of the kind once.",
+          "kind_required": "Choose the kind of Journey.",
+          "kind_mismatch": "The template is of another kind.",
+          "reference_unknown": "This Journey kind has no such Reference Date.",
+          "reference_date": "Give a calendar date.",
+          "reference_required": "Give the Journey's main Reference Date.",
+          "role_name": "A role is a short name in lowercase; the person's own role cannot be bound.",
+          "role_holder_unknown": "This person was not found.",
+          "role_holder_subject": "The person the Journey is about cannot hold another of its roles.",
+          "trigger_ref": "Give a reference of up to 200 characters.",
+          "journey_not_open": "This Journey is not running.",
+          "journey_not_proposed": "This Journey was already released.",
+          "nothing_to_do": "No template matched and the Country Pack adds nothing: there is no Journey to open.",
+          "item_title": "Give the Task a title.",
+          "item_phase": "Choose a Phase of this Journey.",
+          "owner_role": "A role is a short name in lowercase.",
+          "due_reference": "This Journey has no such Reference Date.",
+          "due_unknown_item": "There is no such item.",
+          "waiver_own_journey": "You cannot waive an item of a Journey about you or one of your reports.",
+          "item_not_open": "This item is already closed.",
+          "waiver_never": "The Country Pack never lets this item be waived.",
+          "waiver_held_outside_only": "This item can only be recorded as held outside Huvela.",
+          "waiver_subject_acceptance": "The person's own required acceptance cannot be waived.",
+          "follow_up_required": "Give a follow-up date from today.",
+          "date_change": {
+            "unknown_reference": "This Journey kind has no such Reference Date.",
+            "reference_not_set": "This Journey was opened without this date.",
+            "nothing_changes": "The dates given are the dates in force."
+          },
+          "template": {
+            "catch_all_selection": "The shipped template has no selection.",
+            "selection": "A criterion of the selection is not valid.",
+            "phases_required": "Add at least one Phase.",
+            "too_many_phases": "A template has at most 12 Phases.",
+            "phase_key": "A Phase key is in lowercase with underscores.",
+            "phase_duplicate_key": "Two Phases have the same key.",
+            "phase_title": "Give every Phase a title.",
+            "items_required": "Add at least one item.",
+            "too_many_items": "A template has at most 80 items.",
+            "item_key": "An item key is in lowercase with underscores and does not start with pack_.",
+            "item_duplicate_key": "Two items have the same key.",
+            "item_title": "Give every item a title.",
+            "item_phase": "An item is in a Phase that does not exist.",
+            "item_class": "An item is neither Statutory nor Operational.",
+            "owner_role": "A role is a short name in lowercase.",
+            "owner_level": "A manager level is from 1 to 5.",
+            "owner_profile": "Name the Access Profile.",
+            "due_offset": "A due date counts a whole number of days, up to 550.",
+            "due_reference": "This kind has no such Reference Date.",
+            "due_after_itself": "An item cannot count from itself.",
+            "due_unknown_item": "An item counts from an item that does not exist.",
+            "depends_on_itself": "An item cannot wait for itself.",
+            "unknown_dependency": "An item waits for an item that does not exist.",
+            "item_conditions": "A condition of an item is not valid.",
+            "completion_document_type": "Name the document type.",
+            "action_unknown": "This Journey Action is not in the catalogue.",
+            "action_statutory": "A statutory Journey Action belongs to a Statutory Item.",
+            "statutory_waits_on_operational": "A Statutory Item never waits for an Operational one.",
+            "circular_dependency": "Some items wait for each other in a circle."
+          }
+        }
+      }
+    }
+  }
+}

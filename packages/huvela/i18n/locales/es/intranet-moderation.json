@@ -1,0 +1,240 @@
+{
+  "huvela": {
+    "intranet": {
+      "moderation": {
+        "profiles": {
+          "community_moderator": "Moderación de la comunidad"
+        },
+        "privacy": {
+          "moderation": "Moderación de la intranet: señalamientos de contenido, casos y decisiones, recursos, derivaciones al canal de ética y restricciones de publicación"
+        },
+        "reasons": {
+          "offensive": "Ofensivo o irrespetuoso",
+          "harassment": "Acoso o discriminación",
+          "my_image": "Mi imagen o mis datos personales",
+          "private_matter": "Salud o vida privada de otra persona",
+          "confidential": "Información confidencial",
+          "spam": "Spam o fuera de tema",
+          "other": "Otro motivo"
+        },
+        "reason_help": {
+          "offensive": "Insultos, burlas o lenguaje que ofende.",
+          "harassment": "Acoso o discriminación contra alguien.",
+          "my_image": "Una foto mía o datos míos, publicados sin mi acuerdo. Se oculta al momento.",
+          "private_matter": "Salud, familia o vida privada de alguien. Se oculta al momento.",
+          "confidential": "Información que la empresa mantiene en reserva.",
+          "spam": "Publicidad, cadenas o contenido que no corresponde aquí.",
+          "other": "Otra cosa que la moderación deba ver."
+        },
+        "report": {
+          "open": "Señalar",
+          "title": "Señalar contenido",
+          "intro": "La moderación revisa lo que señalas. El autor nunca sabe quién lo señaló.",
+          "reason": "¿Por qué lo señalas?",
+          "reason_required": "Elige un motivo.",
+          "note": "Algo que la moderación deba saber",
+          "note_help": "Opcional. La moderación lo lee; el autor no.",
+          "submit": "Enviar señalamiento",
+          "sent": "Señalamiento enviado",
+          "hidden": "Queda oculto mientras la moderación lo revisa.",
+          "queued": "La moderación lo revisará.",
+          "ethics_title": "Esto no es el canal de ética",
+          "ethics_notice": "El señalamiento va a la moderación de la intranet. Para comunicar acoso o discriminación, usa el canal de ética: acepta comunicaciones anónimas y sigue un procedimiento propio.",
+          "ethics_address": "Canal de ética: {address}. Acepta comunicaciones anónimas.",
+          "ethics_no_address": "Pregunta al equipo de personas cómo llegar al canal de ética. Acepta comunicaciones anónimas.",
+          "share": "Si la moderación deriva esto al canal de ética, puede decir que fui yo",
+          "share_help": "Sin esto, tu nombre nunca llega al canal de ética."
+        },
+        "appeal": {
+          "open": "Recurrir",
+          "title": "Recurrir la retirada",
+          "intro": "Puedes recurrir una vez. Decide alguien que no lo retiró ni lo señaló.",
+          "removed_for": "Se retiró por: {reason}",
+          "text": "Por qué debe volver",
+          "submit": "Enviar recurso",
+          "pending": "Tu recurso espera una decisión."
+        },
+        "queue": {
+          "description": "Publicaciones y comentarios señalados o retenidos, recursos y restricciones de publicación.",
+          "pending": "Por decidir",
+          "decided": "Decididos",
+          "cases": "Casos",
+          "no_cases": "Nada espera una decisión.",
+          "empty_title": "Nada que moderar",
+          "empty_description": "El contenido señalado o retenido aparece aquí.",
+          "urgent": "Decidir primero",
+          "reports": "Ningún señalamiento | 1 señalamiento | {count} señalamientos"
+        },
+        "held_by": {
+          "threshold": "Oculto por señalamientos",
+          "immediate": "Oculto al momento",
+          "word_list": "Retenido por la lista de palabras"
+        },
+        "states": {
+          "open": "Abierto",
+          "decided": "Decidido",
+          "appealed": "Recurrido",
+          "closed": "Cerrado"
+        },
+        "stages": {
+          "first": "Decisión",
+          "appeal": "Decisión del recurso"
+        },
+        "attachments": {
+          "report": "Reportar archivo adjunto",
+          "report_named": "Reportar archivo adjunto: {name}",
+          "removed": "El equipo de moderación retiró un archivo adjunto.",
+          "appeal": "Apelar la retirada del archivo adjunto",
+          "open": "Abrir archivo adjunto reportado"
+        },
+        "targets": {
+          "attachment": "Archivo adjunto",
+          "post": "Publicación",
+          "announcement": "Comunicado",
+          "event": "Evento",
+          "comment": "Comentario"
+        },
+        "outcomes": {
+          "dismiss": "Mantener",
+          "hide": "Ocultar durante la revisión",
+          "remove": "Retirar",
+          "lock_comments": "Cerrar comentarios",
+          "uphold": "Mantener retirado",
+          "reverse": "Restablecer"
+        },
+        "outcome_help": {
+          "dismiss": "Nada incumple las normas. Vuelve a mostrarse si estaba oculto.",
+          "hide": "Ocúltalo mientras lo revisas. El caso sigue abierto.",
+          "remove": "Retíralo. El motivo se muestra en su lugar y al autor, que puede recurrir una vez.",
+          "lock_comments": "Mantenlo y cierra sus comentarios.",
+          "uphold": "La retirada se mantiene.",
+          "reverse": "La retirada se deshace y vuelve a mostrarse."
+        },
+        "decision": {
+          "title": "Decidir",
+          "appeal_title": "Decidir el recurso",
+          "intro": "Tu decisión y su motivo quedan registrados. El autor ve el motivo de una retirada; quien señaló sabe que el caso se decidió.",
+          "outcome": "Decisión",
+          "outcome_required": "Elige una decisión.",
+          "reason": "Motivo",
+          "reason_help": "Necesario para retirar, para ocultar y en un recurso. Escríbelo para que lo lea el autor.",
+          "submit": "Registrar decisión"
+        },
+        "case": {
+          "not_found_title": "Caso no encontrado",
+          "not_found_description": "Este caso de moderación no existe o ya no se conserva.",
+          "open_target": "Abrir donde se publicó",
+          "reports": "Señalamientos",
+          "reporters_notice": "Quién señaló se muestra a la moderación que decide, nunca al autor.",
+          "no_reports": "Nadie lo señaló: lo retuvo la lista de palabras.",
+          "shares_with_ethics": "acepta ser identificado ante el canal de ética",
+          "history": "Decisiones",
+          "appeal": "Recurso del autor",
+          "actions": "Qué puedes hacer",
+          "ethics_title": "Este señalamiento describe acoso o discriminación",
+          "ethics_address": "Puedes derivar el caso al canal de ética ({address}). Quien señaló solo se identifica si lo aceptó.",
+          "ethics_no_intake": "El canal de ética no recibe derivaciones ahora. Indica a quien señaló cómo llegar a él.",
+          "hand_over": "Derivar al canal de ética",
+          "handed_over": "Derivado al canal de ética",
+          "handed_with_reporter": "Derivado al canal de ética el {date}, con el nombre de quien señaló, como aceptó.",
+          "handed_without_reporter": "Derivado al canal de ética el {date}, sin el nombre de quien señaló."
+        },
+        "restriction_reasons": {
+          "repeated_offence": "Incumplimientos repetidos de las normas",
+          "harassment": "Acoso o discriminación",
+          "spam": "Spam",
+          "other": "Otro incumplimiento de las normas"
+        },
+        "restriction": {
+          "open": "Restringir publicación",
+          "title": "Restringir publicación",
+          "intro": "{name} no podrá publicar ni comentar durante los días que elijas. La lectura y las confirmaciones no cambian, y esto no es un registro disciplinario.",
+          "scope": "Dónde",
+          "this_space": "En {space}",
+          "all_spaces": "En todos los espacios",
+          "all_spaces_help": "Entra en vigor cuando una segunda persona de la moderación lo confirme.",
+          "days": "Durante cuántos días",
+          "days_help": "De 1 a 30 días.",
+          "reason": "Motivo, que se muestra a la persona",
+          "reason_required": "Elige un motivo.",
+          "note": "Nota para la moderación",
+          "submit": "Restringir",
+          "list": "Restricciones de publicación",
+          "none": "Ninguna restricción de publicación.",
+          "until": "hasta el {date}",
+          "confirm": "Confirmar como segunda persona",
+          "confirmed": "Restricción confirmada",
+          "end": "Terminar ahora",
+          "ended": "Restricción terminada",
+          "states": {
+            "proposed": "Espera una segunda confirmación",
+            "active": "En vigor",
+            "ended": "Terminada"
+          }
+        },
+        "word_list": {
+          "title": "Lista de palabras",
+          "help": "Palabras o frases cortas, una por línea, que retienen una publicación o un comentario para la moderación antes de aparecer. Mayúsculas y acentos no importan. Nada se rechaza ni se reescribe.",
+          "save": "Guardar la lista de palabras",
+          "saved": "Lista de palabras guardada"
+        },
+        "notifications": {
+          "queue": {
+            "label": "Cola de moderación",
+            "title": "Algo espera a la moderación",
+            "body": "Una publicación o un comentario se ocultó o retuvo, o un autor recurrió."
+          },
+          "report_decided": {
+            "label": "Decisiones sobre mis señalamientos",
+            "title": "Tu señalamiento se decidió",
+            "body": "La moderación revisó lo que señalaste."
+          },
+          "content_removed": {
+            "label": "Retirada de mi contenido",
+            "title": "La moderación retiró algo que publicaste",
+            "body": "Motivo: {reason}. Puedes recurrir una vez."
+          },
+          "appeal_decided": {
+            "label": "Decisiones sobre mis recursos",
+            "title": "Tu recurso se decidió",
+            "body": "Mira la decisión donde se publicó."
+          },
+          "restricted": {
+            "label": "Restricciones de publicación para mí",
+            "title": "No puedes publicar ni comentar durante un tiempo",
+            "body": "La moderación restringió tus publicaciones hasta el {endsAt}."
+          }
+        },
+        "errors": {
+          "no_person": "Tu usuario no está vinculado a una persona de esta empresa.",
+          "unknown_reason": "Elige uno de los motivos.",
+          "note_too_long": "El texto es demasiado largo (como máximo {max} caracteres).",
+          "reason_too_long": "El motivo es demasiado largo (como máximo {max} caracteres).",
+          "own_content": "No puedes señalar lo que publicaste. Elimínalo si quieres.",
+          "already_reported": "Ya señalaste esto.",
+          "party_to_case": "Eres parte de este caso: decide otra persona de la moderación.",
+          "appeal_decider_excluded": "Este recurso lo decide alguien que no lo retiró, no lo señaló y no es responsable de las personas implicadas.",
+          "reason_required": "Indica un motivo.",
+          "case_closed": "Este caso está cerrado.",
+          "outcome_not_for_stage": "Esta decisión no corresponde al caso ahora.",
+          "outcome_not_for_target": "Los comentarios se cierran en una publicación, no en un comentario.",
+          "not_appealable": "Solo una retirada admite recurso.",
+          "already_appealed": "Ya recurriste.",
+          "appeal_text_required": "Di por qué debe volver.",
+          "already_handed_over": "Este caso ya se derivó al canal de ética.",
+          "ethics_intake_unavailable": "El canal de ética todavía no recibe derivaciones.",
+          "ethics_channel_not_receiving": "El canal de ética no está recibiendo ahora.",
+          "unknown_restriction_reason": "Elige uno de los motivos.",
+          "restriction_days": "Elige de 1 a {max} días.",
+          "unknown_person": "No se encontró a esta persona.",
+          "restrict_self": "No puedes restringirte a ti mismo.",
+          "restriction_not_proposed": "Esta restricción no espera confirmación.",
+          "second_person_required": "La confirma una segunda persona de la moderación, que no la propuso.",
+          "restriction_ended": "Esta restricción ya terminó.",
+          "word_list_too_long": "La lista tiene como máximo {max} entradas.",
+          "word_too_long": "Una entrada tiene como máximo {max} caracteres."
+        }
+      }
+    }
+  }
+}

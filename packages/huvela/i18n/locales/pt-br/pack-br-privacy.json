@@ -1,0 +1,14 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "privacy": {
+          "datasets": {
+            "retention_minima": "Prazos mínimos de guarda",
+            "legal_bases": "Bases legais da LGPD"
+          }
+        }
+      }
+    }
+  }
+}

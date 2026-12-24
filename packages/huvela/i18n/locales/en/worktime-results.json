@@ -1,0 +1,330 @@
+{
+  "huvela": {
+    "worktime": {
+      "results": {
+        "ports": {
+          "classification": "Working-time classification"
+        },
+        "notes": {
+          "generic_classification": "Records only: classified by the company policy values, with no statutory rule."
+        },
+        "privacy": {
+          "results": "Daily and weekly working-time results and acknowledgements of findings.",
+          "overtime_authorisations": "Overtime authorisations asked ahead and their decisions."
+        },
+        "permissions": {
+          "time_acknowledge": "Acknowledge findings of my team",
+          "overtime_request": "Ask for overtime"
+        },
+        "nav": {
+          "exceptions": "Time findings"
+        },
+        "errors": {
+          "range_order": "The end date is before the start date.",
+          "range_too_long": "Choose at most {max} days.",
+          "month_format": "Give the month as YYYY-MM.",
+          "finding_changed": "This day changed since it was shown. Refresh and try again.",
+          "finding_not_acknowledgeable": "This finding blocks closing and is resolved by its own path, not by an acknowledgement.",
+          "relationship_not_found": "Relationship not found.",
+          "nothing_to_acknowledge": "Choose at least one finding.",
+          "authorisation_not_found": "Overtime authorisation not found.",
+          "authorisation_too_long": "Ask for at most {max} days at once.",
+          "authorisation_seconds": "Give between a few minutes and 12 hours a day.",
+          "reason_required": "Give a reason.",
+          "no_decider": "Nobody can decide this request yet. Ask HR to set who approves it.",
+          "authorisation_closed": "This request was already decided or withdrawn."
+        },
+        "day": {
+          "flexible": "Flexible",
+          "provisional": "Provisional",
+          "computed": "Recalculated now",
+          "expected": "Expected: {expected}",
+          "marks": "Marks",
+          "no_marks": "No marks",
+          "unpaired": "No pair",
+          "slices": "How the day counts",
+          "night_extension": "night by extension",
+          "night": "night",
+          "quantities": "Totals",
+          "findings": "Needs attention",
+          "acknowledged": "Acknowledged",
+          "empty_title": "Nothing on this day",
+          "empty_description": "Days worked or expected show here."
+        },
+        "bar": {
+          "title": "The day over 24 hours",
+          "expected": "Expected",
+          "excused": "Absence",
+          "overtime": "Overtime"
+        },
+        "states": {
+          "complete": "Complete",
+          "needs_review": "Needs review",
+          "unsupported": "Not calculated"
+        },
+        "sources": {
+          "original": "Original",
+          "included": "Included",
+          "declared": "Declared",
+          "pre_assigned": "Pre-assigned",
+          "exception": "Predefined (exception mode)",
+          "disregarded": "Disregarded"
+        },
+        "slice_kinds": {
+          "worked": "Worked",
+          "break": "Break",
+          "standby": "Standby",
+          "declared": "Declared time"
+        },
+        "severities": {
+          "blocks_closing": "Blocks closing",
+          "needs_treatment": "Needs treatment",
+          "warning": "Warning",
+          "info": "Information"
+        },
+        "attention": {
+          "blocking": "{count} blocks closing | {count} block closing",
+          "acknowledge": "Acknowledge",
+          "no_absence": "No absence",
+          "no_absence_recorded": "No marks: recorded that there was no absence",
+          "empty_title": "Nothing needs attention",
+          "empty_team": "Your team’s days that need a decision or an acknowledgement show here.",
+          "team_title": "Needs attention",
+          "team_description": "Days of your current team, most serious first.",
+          "empty_exceptions": "The findings of the people you look after show here.",
+          "exceptions_title": "Time findings",
+          "exceptions_description": "Days that need attention in the last two months, most serious first."
+        },
+        "statement": {
+          "provisional_title": "Provisional statement",
+          "provisional_description": "It changes until the period closes. The closed statement is the one you acknowledge or contest; acknowledging is not agreeing.",
+          "totals": "Totals of the month",
+          "days": "Days",
+          "title": "Time statement",
+          "previous": "Previous month",
+          "next": "Next month",
+          "empty_title": "No day in this month",
+          "empty_description": "The month’s days worked or expected show here.",
+          "worked_of": "{worked} of {expected}",
+          "days_count": "{count} day | {count} days"
+        },
+        "board": {
+          "title": "Team time",
+          "description": "Who is in today, by their marks. A missing mark is not an absence.",
+          "nobody_title": "You manage nobody today",
+          "nobody_description": "Your team shows here once someone reports to you.",
+          "in_now": "{count} in now | {count} in now",
+          "attention": "{count} day needs attention | {count} days need attention",
+          "unnamed": "No name",
+          "expected": "Expected from {from} to {to}",
+          "expected_unknown": "Expected day unknown",
+          "last_mark": "Last mark: {time}",
+          "late": "{minutes} min late",
+          "days_attention": "{count} day needs attention | {count} days need attention"
+        },
+        "presence": {
+          "in": "In",
+          "on_break": "On a break",
+          "out": "Out",
+          "not_expected": "Not expected",
+          "unknown": "Unknown"
+        },
+        "report": {
+          "title": "Report’s time"
+        },
+        "quantities": {
+          "regular": "Regular",
+          "overtime_band_1": "Overtime",
+          "overtime_band_2": "Overtime, second band",
+          "overtime_rest_day": "Rest-day work",
+          "overtime_holiday": "Holiday work",
+          "night_clock": "Night (clock)",
+          "night_converted_extra": "Reduced night hour",
+          "break_suppressed": "Suppressed break",
+          "standby": "Standby",
+          "on_premises_standby": "On-premises standby",
+          "expected": "Expected",
+          "excused": "Excused",
+          "deficit": "Shortfall",
+          "late": "Late",
+          "early_leave": "Early leave",
+          "break_taken": "Break taken",
+          "worked": "Worked",
+          "overtime_weekly": "Weekly overtime",
+          "deficit_weekly": "Weekly shortfall",
+          "weekly_rest_lost_days": "Paid weekly rest lost"
+        },
+        "today": {
+          "title": "Today",
+          "attention": "{count} of your days needs attention | {count} of your days need attention",
+          "open_day": "See today",
+          "open_statement": "Time statement"
+        },
+        "findings": {
+          "odd_marks": {
+            "title": "Mark without its pair",
+            "resolve": "Include the missing mark or say which mark it pairs with. A forgotten exit is never closed by itself."
+          },
+          "no_marks_expected_day": {
+            "title": "No marks on a working day",
+            "resolve": "Record the absence in Time off, declare the time worked or include the marks. If there was no absence, choose “No absence”."
+          },
+          "expectation_unknown": {
+            "title": "The expected day is unknown",
+            "resolve": "Publish the roster or set the working-time arrangement."
+          },
+          "unattributed_punch": {
+            "title": "Mark with no owner",
+            "resolve": "Attribute it in the attribution inbox."
+          },
+          "acquisition_gap": {
+            "title": "Marks may be missing",
+            "resolve": "Wait for the clock’s data or waive it with a reason."
+          },
+          "rule_needs_review": {
+            "title": "A rule needs review",
+            "resolve": "Review the rule or record how it was handled."
+          },
+          "rule_conflict": {
+            "title": "Two rules conflict",
+            "resolve": "Decide which rule applies."
+          },
+          "rule_unsupported": {
+            "title": "No rule for this calculation",
+            "resolve": "Set a company policy or record how it was handled."
+          },
+          "pending_treatment": {
+            "title": "Request awaiting a decision",
+            "resolve": "The approver decides in the Inbox."
+          },
+          "open_contest": {
+            "title": "Open contest",
+            "resolve": "Answer the contest."
+          },
+          "late": {
+            "title": "Late arrival",
+            "resolve": "Justify it, or it stays a shortfall at closing."
+          },
+          "early_leave": {
+            "title": "Early leave",
+            "resolve": "Justify it, or it stays a shortfall at closing."
+          },
+          "missing_hours": {
+            "title": "Missing hours",
+            "resolve": "Justify them, or they stay a shortfall at closing."
+          },
+          "probable_duplicate": {
+            "title": "Probable duplicate mark",
+            "resolve": "Disregard the second mark if it is a duplicate."
+          },
+          "worked_while_absent": {
+            "title": "Work on a day of absence",
+            "resolve": "Correct the absence or acknowledge it."
+          },
+          "status_not_active": {
+            "title": "Mark outside the relationship’s dates",
+            "resolve": "Correct the dates or acknowledge it."
+          },
+          "reservation_uncovered": {
+            "title": "Day off the bank does not cover",
+            "resolve": "Adjust the reservation or acknowledge it."
+          },
+          "bank_shortfall": {
+            "title": "Hour bank below its floor",
+            "resolve": "Review the balance or acknowledge it."
+          },
+          "unauthorised_overtime": {
+            "title": "Overtime without authorisation",
+            "resolve": "Acknowledge it; the time is still owed."
+          },
+          "over_daily_limit": {
+            "title": "Over the daily overtime limit",
+            "resolve": "Acknowledge it; the time is still owed."
+          },
+          "work_on_rest_day": {
+            "title": "Work on a rest day",
+            "resolve": "Acknowledge it."
+          },
+          "work_on_holiday": {
+            "title": "Work on a holiday",
+            "resolve": "Acknowledge it."
+          },
+          "short_break": {
+            "title": "Break shorter than owed",
+            "resolve": "Acknowledge it; the suppressed break is still owed."
+          },
+          "no_break": {
+            "title": "No break taken",
+            "resolve": "Acknowledge it; the suppressed break is still owed."
+          },
+          "rest_between_shifts_short": {
+            "title": "Rest between shifts below the minimum",
+            "resolve": "Acknowledge it; what is owed is still owed."
+          },
+          "weekly_rest_missing": {
+            "title": "No weekly rest",
+            "resolve": "Acknowledge it; what is owed is still owed."
+          },
+          "consecutive_days": {
+            "title": "Too many days in a row",
+            "resolve": "Acknowledge it."
+          },
+          "cross_relationship_rest": {
+            "title": "Short rest between two relationships",
+            "resolve": "Acknowledge it."
+          },
+          "late_roster_change": {
+            "title": "Late roster change",
+            "resolve": "Acknowledge it."
+          },
+          "unplanned_work": {
+            "title": "Work outside the expected hours",
+            "resolve": "Acknowledge or justify it."
+          },
+          "outside_core_hours": {
+            "title": "Away during the core hours",
+            "resolve": "Acknowledge it."
+          },
+          "outside_zone": {
+            "title": "Mark outside the zone",
+            "resolve": "Nothing to do."
+          },
+          "clock_untrusted": {
+            "title": "Device clock not trusted",
+            "resolve": "Nothing to do."
+          },
+          "offline_late": {
+            "title": "Offline marks arrived late",
+            "resolve": "Nothing to do."
+          },
+          "recorder_event": {
+            "title": "Recorder event",
+            "resolve": "Nothing to do."
+          },
+          "within_tolerance": {
+            "title": "Variations within the tolerance",
+            "resolve": "Nothing to do: they are neither deducted nor paid."
+          },
+          "call_out": {
+            "title": "Called out on standby",
+            "resolve": "Nothing to do."
+          },
+          "control_basis_missing": {
+            "title": "Exempt or exception mode without evidence",
+            "resolve": "Record the agreement or the legal basis."
+          },
+          "apprentice_overtime": {
+            "title": "Apprentice overtime",
+            "resolve": "An apprentice’s day cannot be extended (CLT art. 432)."
+          }
+        },
+        "overtime": {
+          "request_type": "Overtime authorisation",
+          "stages": {
+            "manager": "Line manager"
+          }
+        }
+      }
+    }
+  }
+}

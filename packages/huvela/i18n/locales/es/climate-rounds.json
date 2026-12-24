@@ -1,0 +1,212 @@
+{
+  "huvela": {
+    "climate": {
+      "breadcrumbs": {
+        "new_round": "Nueva ronda"
+      },
+      "privacy": {
+        "participation": "A quién se invitó en cada ronda de encuesta, cómo se le podía alcanzar y su invitación; nunca sus respuestas",
+        "round_design": "Quién programó cada ronda de encuesta y guardó cada serie"
+      },
+      "rounds": {
+        "new": "Nueva ronda",
+        "back": "Volver a las encuestas",
+        "not_found": {
+          "title": "Ronda no encontrada",
+          "description": "Puede haber sido eliminada, o el enlace es incorrecto."
+        },
+        "list": {
+          "title": "Rondas",
+          "description": "Cada ronda aplica la encuesta una vez, a un público, y publica sus resultados una sola vez, al cerrar.",
+          "empty_title": "Todavía no hay rondas",
+          "empty_description": "Publique la encuesta y programe una ronda para aplicarla."
+        },
+        "states": {
+          "scheduled": "Programada",
+          "open": "Recogiendo respuestas",
+          "closed": "Cerrada",
+          "released": "Resultados publicados",
+          "insufficient": "Respuestas insuficientes",
+          "cancelled": "Cancelada"
+        },
+        "steps": {
+          "scheduled": "Programada",
+          "open": "Recogiendo respuestas",
+          "closed": "Cerrada"
+        },
+        "progress_label": "En qué punto está la ronda",
+        "dates": "{from} a {to}",
+        "share_by": "resultados compartidos hasta el {date}",
+        "of_series": "Parte de una serie",
+        "coverage_short": "Se pudo invitar al {percent}% del público",
+        "coverage_title": "Cobertura de la encuesta",
+        "coverage_line": "Se pudo invitar a {reachable} de {inScope} personas del público ({percent}%).",
+        "not_representative": "No representativa: se pudo invitar a menos del 70% del público",
+        "collecting": "Recogida en curso. Nadie, sea cual sea su acceso, ve quién respondió o no.",
+        "answered_exact": "Respondieron {count} ({percent}% de los invitados).",
+        "answered_range": "Respondieron entre {from} y {below}.",
+        "answered_open": "Respondieron {from} o más.",
+        "answered_none": "No se publicó nada: respondieron demasiado pocas personas para que algún grupo alcanzara el mínimo.",
+        "groups_help": "Decididos por el número de invitados al abrir la ronda; los equipos pequeños se agruparon para que ningún grupo quede por debajo del mínimo.",
+        "cancelled_notice": "Esta ronda se canceló antes de abrir. No se invitó a nadie.",
+        "promise": {
+          "anonymous_title": "Lo que se promete a quien responde",
+          "anonymous": "Sus respuestas se guardan sin su nombre ni nada que las vincule a usted. Los resultados aparecen solo después del cierre y solo para grupos de al menos {minimum} respuestas, compartidos hasta el {date}. Ninguna pantalla muestra una respuesta como suya, ni a RR. HH. ni a los administradores.",
+          "identified_title": "Formulario identificado",
+          "identified": "El nombre de quien responde queda vinculado a sus respuestas. Se le informa de quién las lee y para qué."
+        },
+        "open": "Abrir ahora",
+        "open_title": "¿Abrir esta ronda ahora?",
+        "open_description": "El público se congela ahora: quién está en el alcance, a quién se puede invitar y los grupos de los resultados. Después no se puede añadir ni quitar a nadie.",
+        "opened": "La ronda está abierta",
+        "close": "Cerrar y publicar",
+        "close_title": "¿Cerrar esta ronda?",
+        "close_description": "Las respuestas se detienen. Los resultados se calculan una sola vez, para los grupos que alcanzan el mínimo, y las respuestas selladas se eliminan.",
+        "closes_on": "Cierra el {date}",
+        "closed": "La ronda se cerró",
+        "cancel": "Cancelar ronda",
+        "cancel_title": "¿Cancelar esta ronda?",
+        "cancel_description": "Todavía no se abrió, así que no se invitó a nadie.",
+        "cancelled": "La ronda se canceló",
+        "edit": "Cambiar",
+        "modes": {
+          "anonymous": "Anónima",
+          "anonymous_help": "No se guarda ningún nombre con las respuestas. Resultados solo después del cierre, para grupos que alcanzan el mínimo.",
+          "identified": "Formulario identificado",
+          "identified_help": "El nombre de quien responde queda vinculado a las respuestas. Solo para formularios personalizados."
+        },
+        "dimensions": {
+          "unit_top": "Unidad organizativa",
+          "unit_top_help": "La unidad en el nivel que elija abajo.",
+          "reporting_group": "Grupos de resultados",
+          "reporting_group_help": "Los equipos de cada unidad; los equipos pequeños se agrupan.",
+          "legal_entity": "Empresa",
+          "legal_entity_help": "La empresa empleadora.",
+          "establishment": "Establecimiento",
+          "establishment_help": "El lugar donde trabajan las personas.",
+          "relationship_kind": "Tipo de relación",
+          "relationship_kind_help": "Empleado, becario o administrador. Exige al menos 10 respuestas por grupo.",
+          "tenure_band": "Antigüedad",
+          "tenure_band_help": "Menos de un año, de 1 a 3, de 3 a 5, más de 5 años. Exige al menos 10 respuestas por grupo.",
+          "work_arrangement": "Modalidad de trabajo",
+          "work_arrangement_help": "Presencial, híbrida o remota. Exige al menos 10 respuestas por grupo."
+        },
+        "fields": {
+          "opens_at": "Abre",
+          "closes_at": "Cierra",
+          "share_on": "Resultados compartidos hasta",
+          "share_on_help": "La fecha en que la invitación promete compartir los resultados.",
+          "series": "Serie",
+          "comparison": "Comparar con",
+          "comparison_help": "Elija una ronda publicada que pueda consultar. Solo se comparan resultados equivalentes con al menos 10 respuestas en cada ronda."
+        },
+        "wizard": {
+          "of_survey": "Ronda de {survey}, revisión {number}.",
+          "who": "A quién se invita",
+          "who_help": "El público se congela al abrir la ronda. Las personas sin acceso a Huvela cuentan en el alcance, pero no se las puede invitar.",
+          "identity_mode": "Identificación",
+          "audience": "Público",
+          "audience_keep": "Mantener el público actual",
+          "audience_employees": "Todos los empleados",
+          "audience_custom": "Elegir por criterios",
+          "audience_change": "Cambiar el público",
+          "audience_empty": "El público no incluye a nadie.",
+          "breakdowns": "Desgloses",
+          "breakdowns_help": "Como máximo cuatro. Los resultados se muestran para todo el público, para cada desglose por separado y para las unidades con sus equipos, nunca cruzados de otra forma.",
+          "dimensions": "Desglosar los resultados por",
+          "unit_level": "Nivel de las unidades",
+          "no_comparison": "Sin comparación",
+          "comparison_option": "{survey} · {date}",
+          "share_reporting_group": "Compartir los temas del grupo de resultados con los participantes",
+          "share_reporting_group_help": "Al compartir los resultados con todos, cada participante también podrá ver los temas de su propio grupo si hay suficientes respuestas.",
+          "unit_level_help": "Cuántos niveles por debajo de la cima de la estructura se cuentan las unidades: 1 son las unidades justo debajo de la cima.",
+          "preview": "Cobertura y lo que se mostraría",
+          "preview_help": "Calculado con las personas que se invitarían hoy. Los resultados reales pueden ocultar más.",
+          "preview_waiting": "Elija un público para ver la vista previa.",
+          "when": "Cuándo",
+          "when_help": "Una ronda cierra a su hora de cierre, nunca antes.",
+          "dates_required": "Complete la apertura, el cierre y la fecha para compartir.",
+          "no_series": "Sin serie",
+          "schedule": "Programar ronda",
+          "save": "Guardar cambios"
+        },
+        "preview": {
+          "cannot_open": "Esta ronda no puede abrir",
+          "in_scope": "En el alcance",
+          "reachable": "Se puede invitar",
+          "minimum": "Mínimo de respuestas por grupo",
+          "group_minimum": "Grupos de resultados: {minimum}",
+          "no_user": "{count} persona del alcance no tiene acceso a Huvela y no se la puede invitar | {count} personas del alcance no tienen acceso a Huvela y no se las puede invitar",
+          "fatigue": "{count} persona ya recibió tres encuestas en 30 días y queda fuera | {count} personas ya recibieron tres encuestas en 30 días y quedan fuera",
+          "ambiguous": "{count} persona tiene más de una relación; se usa la principal | {count} personas tienen más de una relación; se usa la principal",
+          "total_only": "Se puede invitar a menos del doble de {minimum} personas: los resultados se mostrarán solo para todo el público.",
+          "participation": "Si responde esta proporción",
+          "participation_help": "Mueva para ver cuántos grupos quedarían ocultos por tener pocas respuestas.",
+          "forecast": "Con un {percent}% de participación, quedaría oculto {hidden} de {cells} grupo. | Con un {percent}% de participación, quedarían ocultos {hidden} de {cells} grupos.",
+          "forecast_nothing": "Con un {percent}% de participación, no se publicaría nada.",
+          "groups": "Grupos de resultados",
+          "group": "Grupo",
+          "admitted": "Invitados",
+          "admitted_count": "{count} invitado | {count} invitados",
+          "at_participation": "Con un {percent}%",
+          "shown": "Se muestra",
+          "hidden": "Oculto: pocas respuestas",
+          "residual": "Otros equipos ({unit})",
+          "direct": "{unit} (directo)",
+          "direct_short": "asignados directamente",
+          "unit_unnamed": "Unidad"
+        },
+        "series": {
+          "title": "Series de pulso",
+          "description": "La encuesta aplicada de nuevo con un intervalo fijo. Una serie más frecuente que cada 90 días exige grupos más grandes.",
+          "every": "Cada {count} día | Cada {count} días",
+          "states": {
+            "active": "Activa",
+            "paused": "En pausa"
+          },
+          "pause": "Pausar",
+          "resume": "Reanudar",
+          "cadence": "Intervalo en días",
+          "cadence_help": "Al menos 14 días.",
+          "create": "Crear serie"
+        },
+        "mine": {
+          "title": "Encuestas para usted",
+          "description": "Responda cuando le venga bien, antes del cierre. Cualquier pregunta se puede saltar.",
+          "empty_title": "No hay encuestas abiertas",
+          "empty_description": "Cuando haya una encuesta abierta para usted, aparecerá aquí.",
+          "until": "abierta hasta el {date}",
+          "anonymous": "Anónima: su nombre no se guarda con sus respuestas. Resultados solo para grupos de al menos {minimum}, compartidos hasta el {date}.",
+          "identified": "Identificada: su nombre queda vinculado a sus respuestas."
+        }
+      },
+      "errors": {
+        "too_many_dimensions": "Elija como máximo cuatro desgloses.",
+        "dimension_repeated": "Un desglose se eligió dos veces.",
+        "dimension_unknown": "Este desglose no existe.",
+        "reporting_group_needs_unit_top": "Los grupos de resultados exigen el desglose por unidad organizativa.",
+        "identified_no_dimensions": "Un formulario identificado no tiene desgloses.",
+        "identified_custom_only": "Solo un formulario personalizado puede ser identificado.",
+        "identity_mode_locked": "La identificación de una ronda no cambia una vez programada.",
+        "unit_level": "Elija un nivel de unidad de 0 a 10.",
+        "closes_after_opening": "La ronda debe cerrar después de abrir.",
+        "closes_in_future": "La hora de cierre ya pasó.",
+        "share_after_close": "Los resultados solo se pueden compartir después del cierre.",
+        "comparison_unavailable": "Elija una ronda publicada que pueda consultar para compararla con esta ronda anónima independiente.",
+        "share_reporting_group_requires_breakdown": "Elija el desglose por grupo de resultados en una ronda anónima para compartir sus temas.",
+        "survey_not_published": "Publique la encuesta antes de programar una ronda.",
+        "series_paused": "La serie está en pausa.",
+        "series_other_survey": "La serie es de otra encuesta.",
+        "round_other_survey": "La ronda es de otra encuesta.",
+        "round_not_scheduled": "La ronda ya no está programada.",
+        "round_closing_passed": "La hora de cierre de la ronda ya pasó.",
+        "round_not_open": "La ronda no está abierta: sus resultados ya se publicaron una vez.",
+        "round_not_due": "Una ronda cierra a su hora de cierre, nunca antes.",
+        "round_cancel_before_opening": "Una ronda solo se puede cancelar antes de abrir.",
+        "cadence_days": "Una serie se repite cada {minimum} días o más.",
+        "audience_too_small": "Se puede invitar a menos de {minimum} personas ({reachable}): una encuesta anónima no puede abrir para tan pocas.",
+        "differs_from_round": "El público o un grupo difiere de una ronda reciente en menos de {minimum} personas, lo que podría revelar sus respuestas."
+      }
+    }
+  }
+}

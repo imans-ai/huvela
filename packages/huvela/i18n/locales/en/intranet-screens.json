@@ -1,0 +1,47 @@
+{
+  "huvela": {
+    "intranet": {
+      "device_capabilities": {
+        "read_confirmation": "Confirm reading announcements",
+        "notice_screen": "Show notices in a common area"
+      },
+      "screens": {
+        "errors": {
+          "unknown_locale": "Choose a language for the screen: Portuguese, English or Spanish.",
+          "rotation_out_of_range": "Each notice stays on screen for 5 to 300 seconds."
+        },
+        "notice": {
+          "title": "Notice Screen",
+          "empty_title": "No notices right now",
+          "empty_description": "Announcements marked for common areas and addressed to the people of this site appear here.",
+          "important": "Important",
+          "meta": "{issuer} · published on {date}",
+          "position": "Notice {current} of {total}",
+          "previous": "Previous",
+          "next": "Next",
+          "all": "Notices on screen"
+        },
+        "kiosk": {
+          "title": "Confirm reading at the kiosk",
+          "description": "People who do not use Huvela on a phone or computer confirm here the announcements they need to read.",
+          "intro": "Type your registration number (matrícula) or scan your badge, then your PIN.",
+          "code": "Registration number",
+          "pin": "PIN",
+          "attempts_left": "{count} try left. | {count} tries left.",
+          "locked_until": "Try again after {time}.",
+          "continue": "Continue",
+          "list_title": "Announcements to confirm",
+          "confirmed": "Confirmed: {title}",
+          "pending": "{count} announcement needs your confirmation | {count} announcements need your confirmation",
+          "all_done": "You have no announcements to confirm.",
+          "due": "Confirm by {date}",
+          "finish": "Finish",
+          "fallback": "This announcement has no version in your language; you are reading the original.",
+          "policy_elsewhere": "The policy linked to this announcement is accepted in Huvela or with HR, not at this kiosk.",
+          "confirm": "I have read this and confirm",
+          "back": "Back to the list"
+        }
+      }
+    }
+  }
+}

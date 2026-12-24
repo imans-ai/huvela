@@ -1,0 +1,400 @@
+{
+  "huvela": {
+    "payroll": {
+      "board": {
+        "all_states": "Todas as situações",
+        "caption": "Folhas de pagamento",
+        "columns": {
+          "due": "Pagamento até",
+          "facts": "Demonstrativos e pagamento",
+          "findings": "Pendências",
+          "legal_entity": "Empresa",
+          "next": "Próximo passo",
+          "people": "Pessoas",
+          "period": "Competência",
+          "state": "Situação"
+        },
+        "description": "Cada folha por empresa e competência: em que etapa está, suas pendências, se os demonstrativos foram publicados e o pagamento comprovado, e o próximo passo. O Huvela prepara e governa a folha; quem a processa faz o cálculo.",
+        "due_on": "Pagamento até {date}",
+        "empty_description": "Abra uma folha para uma empresa e competência; os insumos vêm dos dados de remuneração e de pessoas.",
+        "empty_title": "Nenhuma folha ainda",
+        "findings_count": "{blocking} impeditivas · {warnings} alertas",
+        "individual_only": "Somente folhas individuais",
+        "next": {
+          "accept": "Conferir e aceitar o resultado",
+          "await_result": "Aguardando o processador",
+          "close": "Encerrar a folha",
+          "decide": "Aguardando aprovação",
+          "dispatch": "Enviar o pacote",
+          "match": "Conferir os arquivos devolvidos",
+          "payment": "Registrar comprovante de pagamento",
+          "publish": "Publicar demonstrativos",
+          "refresh": "Atualizar insumos",
+          "submit": "Conferir insumos e enviar"
+        },
+        "open": "Abrir folha",
+        "people_count": "nenhuma pessoa | 1 pessoa | {count} pessoas",
+        "state_filter": "Situação",
+        "title": "Folhas de pagamento",
+        "overdue": "Atrasada"
+      },
+      "engagements": {
+        "add": "Incluir processador",
+        "code_for": "Código do processador para {element}",
+        "codes": "Códigos do processador",
+        "codes_count": "nenhum código do processador | 1 código do processador | {count} códigos do processador",
+        "codes_title": "O código do processador para cada rubrica",
+        "create_title": "Incluir um processador",
+        "description": "Quem processa a folha de cada empresa e desde quando: um escritório contábil ou um sistema de folha. A folha registra o contrato vigente quando é aberta.",
+        "edit": "Editar",
+        "edit_title": "Editar o processador",
+        "empty_description": "Informe quem processa a folha de cada empresa.",
+        "empty_title": "Nenhum processador ainda",
+        "intro": "Um processador externo calcula a folha; o Huvela entrega os insumos aprovados e recebe o resultado.",
+        "open_ended": "sem data de término",
+        "processor": "Processador",
+        "processor_help": "O escritório contábil ou sistema de folha, como vocês o chamam.",
+        "save": "Salvar",
+        "save_codes": "Salvar códigos",
+        "title": "Processadores",
+        "valid": "De {from} até {until}"
+      },
+      "entries": {
+        "add": "Incluir lançamento",
+        "form": {
+          "intro": "Um lançamento só desta folha. O Huvela só calcula o valor a partir de um fato contratual ou parâmetro fixo; tributos e líquido são do processador.",
+          "mode": "Como a linha é informada",
+          "submit": "Incluir lançamento",
+          "title": "Incluir um lançamento"
+        },
+        "modes": {
+          "amount": "Um valor",
+          "fixed_amount": "Valor fixo",
+          "quantity": "Somente quantidade",
+          "quantity_times_unit": "Quantidade vezes valor unitário",
+          "rate_of_base": "Percentual do salário-base"
+        }
+      },
+      "errors": {
+        "amount": "Informe o valor como número.",
+        "answer_text": "Escreva uma resposta de até 4.000 caracteres.",
+        "approval_not_coverable": "Ninguém pode aprovar esta folha. Conceda o perfil de folha a outra pessoa.",
+        "approver_prepared": "Você preparou esta revisão e por isso não pode aprová-la.",
+        "base_pay_not_monthly": "Um percentual do salário-base exige salário mensal no último dia da competência.",
+        "blocking_findings": "{count} pendências impeditivas precisam ser resolvidas ou dispensadas antes.",
+        "calculation_not_allowed": "Esta rubrica não permite esse cálculo.",
+        "element_recurring_only": "Esta rubrica é só recorrente; não se lança por folha.",
+        "engagement_legal_entity": "O contrato do processador mantém a empresa.",
+        "engagement_overlap": "Outro processador está contratado para esta empresa nessas datas.",
+        "entry_empty": "Informe um valor ou uma quantidade.",
+        "entry_other_entity": "Esta pessoa não é empregada pela empresa da folha.",
+        "fact_type": "Tipo de fato desconhecido.",
+        "file_size": "Um arquivo está vazio ou tem mais de 5 MB.",
+        "file_type": "Somente arquivos PDF são aceitos.",
+        "files": "Envie de 1 a 500 arquivos.",
+        "finding_gone": "Esta pendência não se aplica mais. Atualize a página.",
+        "finding_not_waivable": "Esta pendência nunca pode ser dispensada.",
+        "individual_run_relationship": "Uma folha individual só aceita lançamentos da própria pessoa.",
+        "late_input_pending": "Algo mudou depois da aprovação. Resolva antes os insumos tardios.",
+        "match_decided": "Este arquivo já foi decidido.",
+        "matches_unconfirmed": "Alguns arquivos ainda precisam ser confirmados.",
+        "no_candidate": "Não há insumos enviados para aprovar.",
+        "nothing_to_confirm": "Não há proposta a confirmar; associe uma pessoa.",
+        "nothing_to_publish": "Não há demonstrativos prontos para publicar.",
+        "operand": "Um valor do cálculo não é um número válido.",
+        "pack_engine_unavailable": "Um motor de cálculo não está disponível.",
+        "package_rendering": "O pacote ainda está em preparação.",
+        "payment_unconfirmed": "Registre o comprovante de pagamento ou dispense-o com motivo.",
+        "period": "Nenhuma competência contém este dia.",
+        "processor_code": "Um código do processador tem no máximo 30 caracteres.",
+        "processor_name": "Informe o processador.",
+        "publication_incomplete": "Publique os demonstrativos ou dispense a publicação com motivo.",
+        "publication_waiver_permission": "Só quem pode publicar demonstrativos pode dispensar a publicação.",
+        "quantity": "Informe a quantidade como número.",
+        "quarantine_pending": "Ainda há arquivos em quarentena.",
+        "question_closed": "Esta dúvida está encerrada.",
+        "question_text": "Escreva uma dúvida de até 2.000 caracteres.",
+        "reason_required": "Informe o motivo.",
+        "recipient": "Informe o destinatário.",
+        "relationship_other_entity": "Esta pessoa não é empregada pela empresa da folha.",
+        "relationship_required": "Escolha a pessoa.",
+        "result_not_accepted": "Aceite o resultado antes.",
+        "result_not_open": "Esta versão do resultado não pode mais ser alterada.",
+        "run_empty": "Ninguém está nesta folha. Confira o calendário de pagamento do salário-base.",
+        "run_exists": "Já existe uma folha deste tipo para este calendário e competência.",
+        "run_kind": "Este tipo de folha não está disponível para esta empresa.",
+        "run_not_open": "A folha não está aberta para alterações.",
+        "run_state": "A folha não permite isto no estado atual ({state}).",
+        "schedule_other_entity": "Este calendário de pagamento pertence a outra empresa.",
+        "statement_already_matched": "Esta pessoa já tem um demonstrativo deste tipo no resultado.",
+        "statement_file_cleared": "O arquivo deste demonstrativo não está mais disponível.",
+        "statement_not_ready": "Só um demonstrativo pronto pode ser retido.",
+        "supersede_reason_required": "Informe por que o novo demonstrativo substitui o publicado.",
+        "valid_until": "A data de término deve ser posterior ao início.",
+        "variances_open": "Algumas divergências ainda precisam ser resolvidas.",
+        "variances_sent_back": "Divergências foram devolvidas ao processador; aguarde novo resultado.",
+        "waiver_by_preparer": "Você preparou esta revisão e por isso não pode dispensar suas pendências.",
+        "package_not_covered": "Este pacote lista pessoas fora do seu acesso: só quem alcança todas elas pode baixá-lo.",
+        "moved_since_approval": "Algo mudou desde a aprovação da folha ({sources}). Resolva antes de enviar o pacote."
+      },
+      "fact_types": {
+        "pay_base_segment": "Período de salário-base",
+        "people_employment": "Vínculo"
+      },
+      "fields": {
+        "amount": "Valor",
+        "element": "Rubrica",
+        "legal_entity": "Empresa",
+        "note": "Observação",
+        "paid_on": "Pago em",
+        "pay_schedule": "Calendário de pagamento",
+        "period_date": "Um dia da competência",
+        "period_date_help": "A folha cobre a competência que contém este dia.",
+        "person": "Pessoa",
+        "quantity": "Quantidade",
+        "rate": "Percentual do salário-base",
+        "rate_help": "Uma fração: 0,30 é 30% do salário-base mensal no último dia da competência.",
+        "reason": "Motivo",
+        "reason_short": "Escreva um pouco mais.",
+        "run_kind": "Tipo de folha",
+        "unit_value": "Valor unitário",
+        "valid_from": "A partir de",
+        "valid_until": "Até"
+      },
+      "findings": {
+        "blocking": "Impeditiva",
+        "checks": {
+          "after_cut_off": "Os insumos fecharam em {cutOff}: a entrega está atrasada para a data de pagamento.",
+          "base_pay_unknown": "Salário-base não registrado na competência.",
+          "changed_since_submission": "Os insumos mudaram depois do envio ({sources}).",
+          "classification_not_approved": "A rubrica {element} não tem classificação aprovada.",
+          "currency_mismatch": "Um valor não está na moeda da empresa.",
+          "duplicate_entries": "{count} lançamentos parecem iguais.",
+          "duplicate_source_fact": "Duas fontes enviaram o mesmo fato ({factType}: {sources}).",
+          "missing_processor_code": "O processador não tem código para {element}.",
+          "no_input": "Na folha sem nenhum insumo.",
+          "segments_incomplete": "Os períodos de salário-base não cobrem os dias trabalhados na competência.",
+          "source_not_ready": "Uma fonte não está pronta ({source}).",
+          "unmapped_fact": "Nenhuma rubrica mapeada para {factType}."
+        },
+        "counts": "{blocking} impeditivas, {warnings} alertas.",
+        "description": "Verificações dos insumos antes da entrega. Pendências impeditivas barram o envio e a aprovação até serem resolvidas ou, quando permitido, dispensadas com motivo por quem não preparou a revisão.",
+        "empty_description": "Atualize os insumos da folha; as pendências são calculadas a partir deles.",
+        "empty_title": "Ainda não há insumos a verificar",
+        "frozen": "Como estavam na aprovação.",
+        "live": "Calculadas agora a partir dos insumos mais recentes.",
+        "never_waivable": "Esta pendência nunca pode ser dispensada.",
+        "none": "Nada a revisar.",
+        "restricted": "Alguém fora do seu acesso",
+        "severity": {
+          "block": "Impeditiva",
+          "warn": "Alerta"
+        },
+        "title": "Pendências",
+        "waive": "Dispensar",
+        "waive_intro": "A dispensa fica registrada com os fatos a que se refere e perde efeito se eles mudarem. Quem dispensa não pode aprovar esta revisão.",
+        "waive_title": "Dispensar esta pendência",
+        "waived": "Dispensada",
+        "waived_on": "Dispensada em {date}",
+        "restricted_review": "Revisão restrita da folha necessária"
+      },
+      "handoff": {
+        "channel": "Canal",
+        "channels": {
+          "download": "download",
+          "outside": "fora do Huvela",
+          "read_link": "link no Huvela"
+        },
+        "description": "O retrato completo dos insumos aprovados, com o que mudou desde o último pacote, para quem processa a folha. Registre como foi enviado; o Huvela não envia e-mails.",
+        "dispatch_intro": "Baixar o pacote comprova a exportação, não o envio. Informe como e para quem foi enviado.",
+        "dispatch_title": "Registrar como o pacote foi enviado",
+        "dispatched": "Enviado por {channel} para {recipient} em {at}",
+        "empty_description": "O pacote é emitido quando a folha é aprovada.",
+        "empty_title": "Nenhum pacote ainda",
+        "hash": "Conteúdo {hash}",
+        "open": "Abrir pacote",
+        "recipient": "Destinatário",
+        "record_dispatch": "Registrar envio",
+        "record_refusal": "Registrar recusa",
+        "refusal_intro": "A folha reabre como próxima revisão para que os insumos sejam corrigidos e aprovados de novo.",
+        "refusal_line": "Revisão {revision} recusada em {at}",
+        "refusal_title": "Registrar a recusa do processador",
+        "refusals": "Recusas",
+        "refused": "Recusado pelo processador",
+        "states": {
+          "ready": "Pronto",
+          "rendering": "Em preparação"
+        },
+        "supersedes": "Substitui o pacote {hash}",
+        "title": "Pacote e envio",
+        "download": "Baixar pacote"
+      },
+      "inputs": {
+        "amounts_hidden": "Valores ocultos: seu acesso não cobre valores de folha.",
+        "description": "O que cada fonte enviou para a competência, mapeado para rubricas: períodos datados e contagem de dias, o valor contratual de referência e os lançamentos. O Huvela não envia valor proporcional nem líquido.",
+        "empty_description": "Atualize os insumos para coletá-los de todas as fontes.",
+        "empty_title": "Nenhum insumo coletado ainda",
+        "entry": "Lançamento",
+        "outside_access": "1 pessoa fora do seu acesso não aparece. | {count} pessoas fora do seu acesso não aparecem.",
+        "rate": "referência {amount} {unit}",
+        "readiness": {
+          "not_applicable": "não se aplica",
+          "not_ready": "não pronta",
+          "ready": "pronta"
+        },
+        "refresh": "Atualizar insumos",
+        "segment": "de {from} a {to}",
+        "title": "Insumos"
+      },
+      "mapping": {
+        "choose": "Escolha uma rubrica",
+        "description": "Em qual rubrica cada fato enviado por uma fonte se transforma, por empresa. Um fato sem mapeamento barra a folha.",
+        "empty_description": "As fontes registram seus tipos de fato; eles aparecem aqui.",
+        "empty_title": "Nenhum fato a mapear",
+        "origins": {
+          "default": "Padrão",
+          "none": "Sem mapeamento",
+          "organization": "Definido pela sua organização"
+        },
+        "title": "Mapeamento de insumos"
+      },
+      "person": {
+        "back": "Voltar para a folha",
+        "entries": "Lançamentos",
+        "facts": "Fatos enviados",
+        "lines": "Linhas de insumo",
+        "no_lines": "Nenhuma linha de insumo.",
+        "no_previous": "Sem competência anterior para comparar.",
+        "not_found": "Esta pessoa não está na folha ou está fora do seu acesso.",
+        "previous": "Competência anterior ({period})",
+        "record": "Abrir o cadastro da pessoa"
+      },
+      "ports": {
+        "calendar": "Tipos de folha e prazos de pagamento"
+      },
+      "privacy": {
+        "finding_waivers": "Dispensas de pendências da folha",
+        "handoff": "Compartilhamento de insumos da folha com o processador externo",
+        "inputs": "Insumos da folha: lançamentos, fatos e linhas de cada folha"
+      },
+      "run_kinds": {
+        "advance": "Adiantamento",
+        "profit_sharing": "PLR",
+        "regular": "Mensal",
+        "supplementary": "Complementar",
+        "termination": "Rescisão",
+        "thirteenth_first": "13º salário, 1ª parcela",
+        "thirteenth_second": "13º salário, 2ª parcela",
+        "vacation": "Férias"
+      },
+      "runs": {
+        "cancel": "Cancelar folha",
+        "cancel_intro": "Uma folha cancelada mantém o histórico. Informe o motivo.",
+        "cancel_title": "Cancelar esta folha",
+        "changed_description": "O que mudou: {sources}. A folha aguarda nova decisão sobre os insumos atualizados.",
+        "changed_title": "Insumos mudaram depois do envio",
+        "dates": "Insumos até {cutOff} · pagamento previsto para {payment}",
+        "deadline": "prazo legal {date}",
+        "in_review_description": "Quem não preparou esta revisão decide pela Caixa de entrada. A aprovação congela os insumos e trava a competência.",
+        "in_review_title": "Aguardando aprovação",
+        "no_processor": "Nenhum processador contratado para esta empresa nesta data.",
+        "not_found": "Esta folha não existe ou você não tem acesso a ela.",
+        "open": {
+          "intro": "Escolha a empresa, o calendário de pagamento, um dia da competência e o tipo de folha. O processador contratado nessa data fica registrado na folha.",
+          "submit": "Abrir folha",
+          "title": "Abrir uma folha"
+        },
+        "payment": {
+          "confirmed": "Pagamento comprovado",
+          "label": "Pagamento: {state}",
+          "partial": "Pagamento comprovado em parte",
+          "unknown": "Sem comprovante de pagamento",
+          "waived": "Comprovante de pagamento dispensado"
+        },
+        "processor": "Processada por {name}",
+        "publication": {
+          "complete": "Todos publicados",
+          "label": "Demonstrativos: {state}",
+          "not_started": "Não publicados",
+          "partial": "Publicados em parte",
+          "waived": "Publicação dispensada"
+        },
+        "request_type": "Aprovação da folha",
+        "revision": "revisão {revision}",
+        "sole_authority": "Aprovada por autoridade única registrada",
+        "stages": {
+          "approver": "Aprovador da folha"
+        },
+        "state_bar": {
+          "label": "Etapas da folha"
+        },
+        "states": {
+          "approved": "Aprovada",
+          "cancelled": "Cancelada",
+          "closed": "Encerrada",
+          "handed_off": "Entregue ao processador",
+          "in_review": "Em aprovação",
+          "open": "Aberta",
+          "result_accepted": "Resultado aceito",
+          "result_received": "Resultado recebido"
+        },
+        "submit": "Enviar para aprovação",
+        "tabs": {
+          "findings": "Pendências",
+          "inputs": "Insumos",
+          "package": "Pacote",
+          "result": "Resultado",
+          "statements": "Demonstrativos"
+        },
+        "deadline_unconfirmed": "prazo legal não confirmado",
+        "profiles": {
+          "payroll_approver": "Aprovador da folha"
+        },
+        "track": {
+          "title": "Etapas da folha",
+          "steps": {
+            "inputs": "Insumos",
+            "submit": "Enviada",
+            "approve": "Aprovada",
+            "lock": "Período travado",
+            "package": "Pacote",
+            "processor": "Com o processador",
+            "result": "Resultado",
+            "accepted": "Resultado aceito",
+            "publish": "Holerites publicados",
+            "pay": "Pagamento"
+          },
+          "facts": {
+            "prepared": "Preparada no Huvela",
+            "submitted": "Enviada para aprovação",
+            "approved": "Aprovada por quem não a preparou",
+            "sole_authority": "Aprovada por autoridade única",
+            "locked": "Insumos congelados e período travado",
+            "package_ready": "Pacote gerado",
+            "handed_off": "Entregue ao processador",
+            "result_received": "Resultado recebido",
+            "result_accepted": "Resultado conferido e aceito",
+            "not_yet": "Ainda não",
+            "not_recorded": "Não registrado no Huvela"
+          }
+        }
+      },
+      "sources": {
+        "pay": "Remuneração",
+        "people": "Pessoas"
+      },
+      "sources_short": {
+        "entries": "Lançamentos",
+        "pay": "Remuneração",
+        "people": "Pessoas"
+      },
+      "units": {
+        "amount": "valor",
+        "days": "dias",
+        "hours": "horas",
+        "rate": "percentual",
+        "units": "unidades"
+      }
+    }
+  }
+}

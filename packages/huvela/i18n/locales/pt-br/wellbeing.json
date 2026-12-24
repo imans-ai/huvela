@@ -1,0 +1,41 @@
+{
+  "huvela": {
+    "wellbeing": {
+      "permissions": { "view": "Ver programas e se inscrever", "manage": "Gerenciar programas", "roster": "Consultar inscrições no escopo concedido", "reports": "Consultar relatórios agregados de prestadores" },
+      "nav": { "group": "Bem-estar", "programmes": "Programas de bem-estar", "programmes_description": "Programas, serviços confidenciais e minhas inscrições.", "manage": "Gerenciar programas", "manage_description": "Programas, inscrições e relatórios de prestadores." },
+      "organiser": "Organização de bem-estar",
+      "empty": "Nada para mostrar por enquanto",
+      "confidential": "Procure diretamente o prestador. O Huvela não registra quem abre o link ou usa o serviço.",
+      "provider_link": "Abrir site do prestador",
+      "enrol": "Inscrever-me e compartilhar meu nome com a organização do programa",
+      "withdraw": "Retirar inscrição",
+      "my_enrolments": "Minhas inscrições",
+      "no_enrolments": "Você não tem inscrições",
+      "questionnaires": "Meus questionários",
+      "create": "Novo programa",
+      "edit": "Editar programa",
+      "save": "Salvar",
+      "change_audience": "Substituir o público do programa",
+      "audience_help": "Deixe os campos vazios para incluir todos os vínculos ativos. Os critérios selecionados devem ser atendidos pelo mesmo vínculo.",
+      "roster": "Lista de inscrições",
+      "interest": "Consulta anônima de interesse",
+      "open_interest": "Abrir consulta de interesse",
+      "close_interest": "Encerrar e divulgar resultados",
+      "reports": "Relatórios de prestadores",
+      "add_report": "Adicionar relatório",
+      "no_reports": "Ainda não há relatórios",
+      "quarter": "Trimestre {quarter} de {year}",
+      "under_five": "Menos de cinco",
+      "source_help": "Anexe um PDF com dados agregados. Remova nomes e valores exatos abaixo de cinco antes de enviar.",
+      "fields": { "title": "Título", "description": "Descrição", "category": "Categoria", "kind": "Tipo", "provider": "Prestador de assistência", "starts": "Data de início", "ends": "Data de término", "capacity": "Vagas", "link": "Site do prestador (HTTPS)", "audience": "Público", "year": "Ano", "quarter": "Trimestre", "participants": "Participantes", "sessions": "Sessões", "source": "PDF de origem" },
+      "dimensions": { "legal_entity": "Entidade legal", "establishment": "Estabelecimento", "unit": "Unidade", "relationship_kind": "Tipo de vínculo" },
+      "relationships": { "employee": "Empregado", "intern": "Estagiário", "officer": "Dirigente", "contractor": "Contratado", "external_worker": "Trabalhador externo" },
+      "kinds": { "information": "Informação", "enrolment": "Inscrição", "confidential_service": "Serviço confidencial" },
+      "states": { "enrolled": "Inscrição confirmada", "waiting": "Lista de espera", "withdrawn": "Inscrição retirada" },
+      "answers": { "yes": "Sim", "no": "Não" },
+      "release": { "pending": "Os resultados não ficam disponíveis antes do encerramento.", "insufficient": "Não houve respostas suficientes para divulgar resultados.", "released": "Não é possível mostrar a distribuição das respostas." },
+      "categories": { "physical_activity": "Atividade física", "financial_education": "Educação financeira", "social": "Atividades sociais", "general_talks": "Palestras gerais", "mental_health_support": "Apoio à saúde mental", "addiction": "Dependência", "smoking_cessation": "Cessação do tabagismo", "vaccination": "Vacinação", "screening": "Rastreamento", "chronic_conditions": "Condições crônicas", "weight": "Peso" },
+      "errors": { "category_kind": "A categoria não permite esse tipo de programa.", "dates": "A data de término não pode vir antes da data de início.", "capacity": "Somente programas com inscrição exigem vagas.", "contact": "Informe um link seguro para o serviço confidencial.", "fixed_kind": "A categoria e o tipo não podem mudar após a criação.", "fixed_roster": "As vagas e a data de término não podem mudar em um programa com inscrições.", "interest_opened": "Já foi aberta uma consulta de interesse para este programa.", "interest_not_open": "Não há consulta de interesse aberta.", "interest_kind": "Somente programas informativos de categorias sensíveis podem abrir uma consulta de interesse.", "provider": "Escolha um prestador de assistência ativo.", "audience": "Use apenas entidade legal, estabelecimento, unidade ou tipo de vínculo.", "not_enrolment": "Este programa não recebe inscrições.", "already_enrolled": "Você já está inscrito ou na lista de espera.", "report_source": "Use um documento agregado vinculado ao programa.", "report_exists": "Já há um relatório deste trimestre.", "file": "Escolha um PDF de até 5 MB." }
+    }
+  }
+}

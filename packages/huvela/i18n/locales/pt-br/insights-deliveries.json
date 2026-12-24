@@ -1,0 +1,14 @@
+{
+  "huvela": { "insights": { "deliveries": {
+    "title": "Entregas programadas", "create": "Programar entrega", "schedule": "Programação", "view": "Visão salva", "cadence": "Frequência",
+    "recipients": "IDs das contas destinatárias, separados por vírgulas", "last_run": "Último período: {date}", "pause": "Pausar entrega", "privacy": "Programações e destinatários de análises",
+    "cadences": { "week": "Semanal", "month": "Mensal" }, "states": { "active": "Ativa", "paused": "Pausada" },
+    "reasons": { "manual": "Pausada pelo responsável", "access_changed": "O acesso mudou ou não pôde ser verificado", "definition_changed": "A definição mudou" },
+    "notifications": {
+      "delivery": { "title": "A entrega programada foi processada", "body": "Abra Análises para ver os resultados disponíveis para você." },
+      "alert_firing": { "title": "Um alerta de análises foi disparado", "body": "Abra a regra para ver os detalhes disponíveis para você." },
+      "definition_changed": { "title": "Uma definição mudou", "body": "Revise a visão salva antes de programá-la novamente." },
+      "schedule_paused": { "title": "Uma programação de análises foi pausada", "body": "Confira o acesso atual antes de programá-la novamente." }
+    }
+  } } }
+}

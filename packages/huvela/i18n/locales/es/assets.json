@@ -1,0 +1,37 @@
+{
+  "huvela": {
+    "assets": {
+      "permissions": {
+        "assets_request": "Pedir equipos e informar lo que les ocurrió",
+        "work_access_review": "Revisar los accesos de trabajo del propio equipo",
+        "assets_view": "Ver equipos, custodia y la cola de responsables",
+        "assets_manage": "Entregar, reservar y recibir equipos",
+        "work_access_view": "Ver accesos de trabajo y revisiones de acceso",
+        "work_access_fulfil": "Registrar accesos de trabajo otorgados y retirados",
+        "assets_configure": "Configurar tipos de bien, kits y responsables",
+        "work_access_configure": "Configurar recursos de trabajo",
+        "assets_charge_refer": "Remitir un cargo por equipo a nómina"
+      },
+      "nav": {
+        "my_equipment": "Mis equipos",
+        "my_equipment_description": "Lo que tienes a tu cargo, términos y recibos, devoluciones pendientes y tus accesos.",
+        "group": "Bienes y accesos",
+        "queue": "Cola de responsables",
+        "queue_description": "Elementos por proveer, devoluciones, retiros, revisiones, pedidos e incidencias.",
+        "inventory": "Inventario",
+        "inventory_description": "Los bienes y quién los tiene.",
+        "work_access": "Accesos de trabajo",
+        "work_access_description": "Accesos a sistemas y lugares, revisiones y retiros fallidos.",
+        "settings": "Bienes y accesos",
+        "settings_description": "Tipos de bien, kits, recursos de trabajo, responsables y el plazo de gracia para devoluciones."
+      },
+      "breadcrumbs": {
+        "asset": "Bien"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página aún está en construcción. Los equipos y accesos de trabajo aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

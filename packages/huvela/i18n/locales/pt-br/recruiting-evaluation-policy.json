@@ -1,0 +1,39 @@
+{
+  "huvela": { "recruiting": {
+    "publication": {
+      "title": "Checklist de publicação",
+      "legal_entity": "Entidade legal cujo pacote se aplica",
+      "brazil_pending": "A validação do checklist brasileiro por especialistas está pendente. As verificações abaixo são provisórias e não constituem orientação específica para o Brasil.",
+      "job_related": "Todas as perguntas são pertinentes à vaga e se baseiam em evidências relacionadas ao trabalho.",
+      "necessary_data": "O material pede somente as informações necessárias para esta seleção.",
+      "confirm": "Verifiquei esta versão de acordo com os itens acima."
+    },
+    "evaluation_policy": {
+      "title": "Política de avaliação",
+      "right": "Quem decide",
+      "right_help": "Alterar esta política exige novas decisões. As decisões anteriores ficam no histórico.",
+      "hiring_manager": "Gestor da vaga",
+      "lead_recruiter": "Recrutador responsável",
+      "both": "Gestor da vaga e recrutador responsável devem concordar",
+      "save_right": "Salvar política de decisão",
+      "stage": "Etapa",
+      "binding_help": "Uma nova rodada usa a versão vinculada aqui. As rodadas já abertas mantêm seu roteiro e seus critérios.",
+      "kit_version": "Versão do roteiro de entrevista",
+      "criterion": "Critério de seleção para esta avaliação",
+      "bind": "Vincular versão do roteiro"
+    },
+    "openings": { "errors": {
+      "publication_checklist_required": "Confirme o checklist antes de publicar.",
+      "publication_checklist_changed": "O checklist mudou. Revise a versão atual e confirme novamente.",
+      "opening_not_live": "Esta vaga não está mais ativa.",
+      "decision_right_invalid": "Escolha uma política de decisão válida."
+    } },
+    "evaluation": { "errors": {
+      "kit_criteria_invalid": "Associe cada pergunta avaliada a um critério de seleção.",
+      "kit_criterion_not_active": "Selecione um critério ativo nesta vaga.",
+      "kit_checklist_not_for_opening": "Antes de vincular, publique este roteiro com o checklist do pacote de país da vaga.",
+      "stage_kit_not_bound": "Vincule uma versão do roteiro a esta etapa antes de solicitar avaliações.",
+      "opening_not_live": "Esta vaga não está mais ativa."
+    } }
+  } }
+}

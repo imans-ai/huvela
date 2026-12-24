@@ -1,0 +1,242 @@
+{
+  "huvela": {
+    "tasks": {
+      "permissions": {
+        "use": "Ver e concluir as tarefas atribuídas a você e os checklists de que participa",
+        "manage": "Ver os modelos de checklist e reatribuir tarefas"
+      },
+      "nav": {
+        "templates": "Modelos de checklist",
+        "templates_description": "Os checklists que as áreas iniciam, com o responsável, o prazo e a evidência de cada tarefa"
+      },
+      "privacy": {
+        "assigned_work": "Trabalho atribuído na relação de emprego (integração, desligamento, revisões), com o registro de quem fez o quê"
+      },
+      "notifications": {
+        "task_assigned": {
+          "label": "Uma tarefa atribuída a você",
+          "description": "Quando uma tarefa é atribuída a você ou a um papel que você exerce.",
+          "title": "Uma tarefa aguarda você",
+          "body": "Abra para ver o que foi pedido, o prazo e a evidência necessária."
+        },
+        "task_overdue": {
+          "label": "Uma tarefa sua está atrasada",
+          "description": "Quando uma tarefa sua passa da data prevista.",
+          "title": "Uma tarefa sua passou do prazo",
+          "body": "Outras pessoas podem estar esperando por ela: abra quando puder."
+        }
+      },
+      "builtin": {
+        "break_glass_review": {
+          "name": "Revisão de acesso emergencial",
+          "review": "Revisar o acesso emergencial"
+        }
+      },
+      "roles": {
+        "newcomer": "A pessoa recém-contratada",
+        "reviewers": "Quem revisa o acesso"
+      },
+      "owner_rules": {
+        "line_manager": "Gestor imediato (nível {level})",
+        "unit_head": "Responsável pela unidade",
+        "person": "Uma pessoa indicada",
+        "profile_holders": "Quem tem o perfil: {profile}",
+        "participant": "Um participante do processo"
+      },
+      "owners": {
+        "nobody": "Ninguém ainda: um gestor de tarefas precisa atribuí-la",
+        "fallback": "Os responsáveis substitutos do modelo"
+      },
+      "evidence": {
+        "none": "Nada: basta marcar como concluída",
+        "confirmation": "Uma confirmação de que foi feita",
+        "document": "Um documento do tipo: {type}",
+        "questionnaire": "Um questionário respondido",
+        "acceptance": "Um aceite de documento",
+        "record": "Um registro de outro módulo"
+      },
+      "due_rules": {
+        "none": "Sem prazo",
+        "calendar_rule": "Prazo por regra de calendário",
+        "on_anchor": "Prazo: na data de referência",
+        "calendar_days_before": "Prazo: {count} dia antes da data de referência | Prazo: {count} dias antes da data de referência",
+        "calendar_days_after": "Prazo: {count} dia depois da data de referência | Prazo: {count} dias depois da data de referência",
+        "business_days_before": "Prazo: {count} dia útil antes da data de referência | Prazo: {count} dias úteis antes da data de referência",
+        "business_days_after": "Prazo: {count} dia útil depois da data de referência | Prazo: {count} dias úteis depois da data de referência"
+      },
+      "list_states": {
+        "open": "Em andamento",
+        "done": "Concluído",
+        "cancelled": "Cancelado"
+      },
+      "badges": {
+        "overdue": "Atrasada",
+        "waiting": "Aguardando",
+        "open": "A fazer",
+        "done": "Concluída",
+        "cancelled": "Cancelada",
+        "waived": "Dispensada"
+      },
+      "checklist": {
+        "crumb": "Checklist",
+        "about": "Sobre: {person}",
+        "anchor": "Data de referência: {date}",
+        "progress_label": "Andamento do checklist",
+        "progress": "Concluídas: {done} de {total}",
+        "overdue": "{count} atrasada | {count} atrasadas",
+        "cancelled": "Cancelado: {reason}",
+        "tasks_label": "Tarefas do checklist",
+        "waiting_on": "Aguarda: {tasks}",
+        "due": "Prazo: {date}",
+        "done_on": "Concluída: {date}",
+        "not_found": {
+          "title": "Este checklist não está disponível",
+          "description": "Ele não existe ou não diz respeito a você.",
+          "back": "Voltar ao início"
+        }
+      },
+      "panel": {
+        "crumb": "Tarefa",
+        "not_found": {
+          "title": "Esta tarefa não está disponível",
+          "description": "Ela não existe ou não diz respeito a você.",
+          "back": "Voltar ao início"
+        },
+        "owners": "Quem faz",
+        "due": "Prazo",
+        "no_due": "Sem prazo",
+        "checklist": "Checklist",
+        "requirement": "Evidência exigida",
+        "complete": {
+          "title": "Concluir a tarefa",
+          "action": "Concluir tarefa"
+        },
+        "waiting": {
+          "title": "Ainda não",
+          "description": "Estas tarefas precisam ser concluídas antes: {tasks}"
+        },
+        "not_yours": "Esta tarefa está atribuída a outra pessoa. Você pode acompanhá-la aqui.",
+        "optional": "Opcional",
+        "linked": {
+          "title": "Evidência que esta tarefa aguarda",
+          "ready": "Ela já está disponível: você pode concluir a tarefa.",
+          "open": "Abrir",
+          "missing": "O processo desta tarefa ainda não indicou a evidência. Conclua quando ela estiver indicada."
+        },
+        "confirmation": {
+          "label": "Confirmo que isto foi feito",
+          "note": "Observação"
+        },
+        "document": {
+          "label": "Documento",
+          "placeholder": "Escolha o documento",
+          "none": "Ainda não há documento emitido deste tipo no cadastro da pessoa. Guarde-o nos documentos dela e volte aqui."
+        },
+        "completed": {
+          "title": "Concluída",
+          "by": "Por {name}, {date}",
+          "evidence": {
+            "document": "Um documento foi apresentado como evidência.",
+            "questionnaire": "O questionário foi respondido.",
+            "acceptance": "O documento foi aceito."
+          }
+        },
+        "someone": "alguém",
+        "done": {
+          "task": "Tarefa concluída",
+          "checklist": "Tarefa concluída: o checklist terminou"
+        },
+        "reassign": {
+          "title": "Reatribuir",
+          "person": "Nova pessoa responsável",
+          "person_help": "Digite duas letras do nome.",
+          "reason": "Motivo",
+          "action": "Reatribuir tarefa",
+          "done": "Tarefa reatribuída"
+        },
+        "on_behalf": "Concluída por {name} em nome de {person}: {note}"
+      },
+      "templates": {
+        "empty": {
+          "title": "Ainda não há modelos de checklist",
+          "description": "Os modelos aparecem aqui quando uma área publica um, como a integração."
+        },
+        "intro": "As áreas publicam estes modelos e iniciam checklists a partir deles. Uma versão publicada nunca muda: um checklist já iniciado mantém a versão com que começou.",
+        "version": "Versão {number}, publicada em {date}",
+        "code": "Código: {code}",
+        "versions": "{count} versão | {count} versões",
+        "items_label": "Tarefas do modelo",
+        "waits_for": "Aguarda: {tasks}",
+        "fallback": "Quando ninguém corresponde ao responsável de uma tarefa: {owner}"
+      },
+      "errors": {
+        "template_key": "O código do modelo deve ser como modulo.nome.",
+        "template_name_required": "Dê um nome ao modelo.",
+        "template": {
+          "items_required": "Um modelo precisa de pelo menos uma tarefa.",
+          "too_many_items": "Um modelo tem no máximo 100 tarefas.",
+          "circular_dependency": "As tarefas não podem aguardar umas às outras em círculo.",
+          "item": {
+            "key": "Cada tarefa precisa de um código em minúsculas.",
+            "duplicate_key": "Duas tarefas têm o mesmo código.",
+            "title_required": "Cada tarefa precisa de um título.",
+            "depends_on_itself": "Uma tarefa não pode aguardar a si mesma.",
+            "unknown_dependency": "Uma tarefa aguarda uma tarefa que o modelo não tem.",
+            "unknown_anchor": "Uma tarefa conta o prazo de uma data de referência que o checklist não tem.",
+            "due_after_itself": "Uma tarefa não pode vencer depois dela mesma.",
+            "unknown_due_item": "Uma tarefa vence depois de uma tarefa que o checklist não tem."
+          },
+          "owner": {
+            "level": "O nível do gestor vai de 1 a 5.",
+            "profile_required": "Escolha o perfil de acesso.",
+            "role": "O papel do participante deve ser um código em minúsculas."
+          },
+          "evidence": {
+            "kind": "Este tipo de evidência não existe.",
+            "document_type_required": "Escolha o tipo de documento.",
+            "record_kind": "O tipo de registro deve ser como módulo.nome."
+          }
+        },
+        "unknown_relationship": "Este vínculo não foi encontrado.",
+        "subject_mismatch": "A pessoa ou a empresa não corresponde ao vínculo.",
+        "not_an_owner": "Só quem tem esta tarefa atribuída pode concluí-la.",
+        "task_not_open": "Esta tarefa não está mais aberta.",
+        "list_not_open": "Este checklist não está mais aberto.",
+        "waiting_on": "Outras tarefas precisam ser concluídas antes.",
+        "evidence_required": "Esta tarefa precisa da evidência para ser concluída.",
+        "evidence_kind": "Esta não é a evidência que a tarefa exige.",
+        "confirmation_required": "Confirme que a tarefa foi feita.",
+        "evidence_reference_required": "Indique qual registro é a evidência.",
+        "evidence_not_linked": "Este registro não foi indicado como evidência desta tarefa.",
+        "evidence_not_found": "A evidência não foi encontrada, ou você não pode vê-la.",
+        "evidence_not_ready": "A evidência ainda não está pronta: ainda aguarda resposta, aceite, revisão ou emissão.",
+        "evidence_wrong_type": "Este documento não é do tipo que a tarefa exige.",
+        "evidence_other_person": "Esta evidência é sobre outra pessoa.",
+        "reason_required": "Informe um motivo.",
+        "unknown_person": "Esta pessoa não foi encontrada.",
+        "evidence_unsupported": "Nenhum módulo responde por este tipo de registro.",
+        "record_kind_unregistered": "Nenhum módulo responde por este tipo de registro ainda.",
+        "list_hidden": "Este checklist ainda não foi liberado.",
+        "list_not_hidden": "Este checklist já foi liberado.",
+        "anchor_name": "Uma data de referência precisa de um nome em minúsculas.",
+        "anchor_value": "Uma data de referência deve ser um dia ou um instante.",
+        "anchors_required": "Informe ao menos uma data de referência.",
+        "unknown_anchor": "Este checklist não tem essa data de referência.",
+        "origin": "Informe qual área e qual registro abriu o checklist.",
+        "items_required": "Informe ao menos uma tarefa.",
+        "waiver_reason_class": "Escolha por que a tarefa é dispensada.",
+        "note_required": "Escreva uma observação.",
+        "on_behalf_of_self": "Você não pode concluir uma tarefa em seu próprio nome.",
+        "owner_has_login": "Esta pessoa tem acesso ao sistema: ela conclui as próprias tarefas.",
+        "participant_role": "O papel deve ser um código em minúsculas.",
+        "own_checklist": "Você não pode dispensar uma tarefa do seu próprio checklist."
+      },
+      "waiver_reasons": {
+        "not_applicable": "Não se aplica",
+        "held_outside": "Feita fora do sistema",
+        "superseded": "Substituída por outra tarefa",
+        "exception": "Exceção concedida"
+      }
+    }
+  }
+}

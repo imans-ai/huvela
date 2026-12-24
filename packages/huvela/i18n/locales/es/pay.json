@@ -1,0 +1,45 @@
+{
+  "huvela": {
+    "pay": {
+      "classificationWorklist": {
+        "proposed": "Clasificaciones propuestas",
+        "approved": "Cambios aprobados",
+        "submitted": "Enviada para aprobación",
+        "draft": "No enviada",
+        "inactive": "Inactiva en esta versión",
+        "effective": "Vigente desde el {date}",
+        "previous": "Versión anterior aprobada, vigente desde el {date}",
+        "inbox": "Abrir bandeja de entrada",
+        "none": "No hay clasificaciones en este grupo.",
+        "empty": "No hay clasificaciones para revisar",
+        "emptyDescription": "Aquí se muestran las propuestas y los cambios aprobados de sus Entidades Legales."
+      },
+      "permissions": {
+        "view": "Ver datos de remuneración",
+        "manage": "Gestionar datos de remuneración",
+        "classify": "Aprobar la clasificación de conceptos",
+        "decide_account": "Decidir cambios de cuenta de pago",
+        "decide_floor_exception": "Decidir excepciones al salario mínimo",
+        "configure": "Configurar la remuneración"
+      },
+      "nav": {
+        "my_pay": "Mi remuneración",
+        "my_pay_description": "Tu salario base, tu cuenta de pago y tus declaraciones.",
+        "pay": "Remuneración",
+        "recurring": "Conceptos fijos",
+        "authorisations": "Autorizaciones de descuento",
+        "oppositions": "Oposiciones",
+        "classifications": "Clasificaciones",
+        "accounts": "Cuentas de pago",
+        "adjustments": "Ajustes colectivos",
+        "adjustment": "Ajuste colectivo",
+        "settings": "Configuración de remuneración",
+        "settings_description": "Calendarios de pago, conceptos, datos del empleador y asignaciones fiscales."
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. Los datos de remuneración aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

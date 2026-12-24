@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "learning_player": {
+      "online": "Cursos en línea",
+      "empty": "Todavía no hay cursos en línea",
+      "progress": "Actividades obligatorias completadas: {done} de {total}",
+      "pass_mark": "Nota mínima: {mark}%",
+      "attempt": "Intento {number} de {total}",
+      "passed_score": "Aprobado. Respuestas correctas: {correct} de {total}.",
+      "failed_score": "No aprobado. Respuestas correctas: {correct} de {total}.",
+      "correct": "Correcta",
+      "incorrect": "Incorrecta",
+      "start": "Iniciar evaluación",
+      "resume": "Retomar evaluación",
+      "retry": "Volver a intentar",
+      "submit": "Enviar respuestas",
+      "open": "Abrir actividad",
+      "open_link": "Abrir enlace en otra pestaña",
+      "read_document": "Leer y confirmar el documento",
+      "check_acceptance": "Comprobar la confirmación del documento",
+      "confirm": "Confirmar finalización",
+      "privacy": "Progreso de formación en línea, intentos de evaluación y acceso a actividades",
+      "states": {
+        "not_started": "Sin empezar",
+        "opened": "Abierta",
+        "retry": "Otro intento disponible",
+        "passed": "Aprobado",
+        "completed": "Completado",
+        "failed": "No aprobado",
+        "enrolled": "Inscripción confirmada",
+        "in_progress": "En curso",
+        "withdrawn": "Inscripción retirada",
+        "cancelled": "Cancelado",
+        "no_show": "No asistió",
+        "waitlisted": "En lista de espera"
+      }
+    }
+  }
+}

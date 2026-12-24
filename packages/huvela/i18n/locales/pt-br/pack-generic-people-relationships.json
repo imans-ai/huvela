@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "notes": {
+            "relationship_records_only": "Somente registro: categorias e tipos de contrato são genéricos e nada é conferido com as regras trabalhistas do país."
+          },
+          "categories": {
+            "employee": "Empregado",
+            "intern": "Estagiário",
+            "officer": "Diretor estatutário",
+            "contractor": "Prestador de serviços",
+            "external_worker": "Trabalhador terceirizado"
+          },
+          "contract_types": {
+            "indefinite": "Prazo indeterminado",
+            "fixed_term": "Prazo determinado"
+          }
+        }
+      }
+    }
+  }
+}

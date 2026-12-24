@@ -1,0 +1,89 @@
+{
+  "huvela": {
+    "timeclock": {
+      "recorders": {
+        "port": "Regras de registradores de ponto",
+        "nav": "Registradores de ponto",
+        "nav_description": "Registradores dos locais de trabalho, suas cadeias e a exportação das marcações brutas.",
+        "unknown_classification": "Classificação desconhecida",
+        "records_only": "Apenas registro",
+        "title": "Registradores",
+        "description": "Todos os registradores da organização com sua classificação e sua própria cadeia de hashes.",
+        "empty": {
+          "title": "Nenhum registrador ainda",
+          "description": "Um registrador é criado com a primeira marcação em cada local de trabalho."
+        },
+        "fields": {
+          "name": "Registrador",
+          "classification": "Classificação",
+          "state": "Situação",
+          "last_sequence": "Último número"
+        },
+        "kinds": {
+          "builtin": "Do próprio Huvela",
+          "external_device": "Relógio de ponto externo",
+          "external_program": "Programa externo"
+        },
+        "states": {
+          "active": "Ativo",
+          "suspended": "Suspenso",
+          "suspended_claim": "Registrando, declaração suspensa",
+          "closed": "Encerrado"
+        },
+        "chain": {
+          "verify": "Verificar cadeia",
+          "checking": "Verificando…",
+          "failed": "Não foi possível verificar",
+          "valid": "Cadeia íntegra ({count} registros)",
+          "problems": {
+            "gap": "Falta o número sequencial {sequence}",
+            "broken_link": "A cadeia se rompe no número {sequence}",
+            "altered": "O registro {sequence} não confere com seu hash"
+          }
+        },
+        "export": {
+          "button": "Marcações brutas",
+          "from": "De",
+          "to": "Até",
+          "not_afd": "O arquivo de marcações brutas usa o leiaute próprio do Huvela. Não é um AFD e não tem efeito legal.",
+          "withheld": "Nenhuma marcação ficou de fora | 1 marcação de alguém fora do seu acesso ficou de fora | {n} marcações de pessoas fora do seu acesso ficaram de fora"
+        },
+        "errors": {
+          "name_required": "Dê um nome de até 120 caracteres ao registrador.",
+          "legal_entity_required": "Escolha a entidade legal a que o registrador pertence.",
+          "kind_required": "Escolha se é um relógio de ponto externo ou um programa externo.",
+          "establishment_of_another_legal_entity": "Esse estabelecimento pertence a outra entidade legal.",
+          "no_classification_here": "Os registradores não têm classificação neste país.",
+          "classification_required": "Escolha uma das classificações que este país oferece.",
+          "classification_needs_backing": "Essa classificação exige um registro de programa completo ou uma cláusula de acordo coletivo confirmada, que o Huvela não traz.",
+          "recorder_closed": "Este registrador está encerrado.",
+          "backing_required": "Escolha a cláusula do instrumento coletivo que autoriza este sistema alternativo.",
+          "backing_not_confirmed": "Não foi possível confirmar a cláusula: ela precisa estar aprovada e vigente, num instrumento que abranja esta pessoa jurídica."
+        },
+        "form": {
+          "button": "Adicionar registrador externo",
+          "title": "Adicionar registrador externo",
+          "submit": "Adicionar",
+          "intro": "Um relógio de ponto ou programa cujos arquivos são importados no Huvela. O tipo e a classificação não mudam depois: outra classificação é um novo registrador.",
+          "legal_entity": "Pessoa jurídica",
+          "establishment": "Estabelecimento",
+          "no_establishment": "Sem estabelecimento definido",
+          "kind": "Tipo",
+          "name_help": "Como as pessoas o conhecem, por exemplo \"Relógio da portaria\".",
+          "classification_help": "O que a lei do país diz que este registrador é. Programa registrado não é oferecido: o Huvela não traz registro.",
+          "clause": "Cláusula do instrumento coletivo",
+          "clause_help": "Uma cláusula aprovada e vigente que autoriza o sistema alternativo aqui.",
+          "no_clause": "Nenhuma cláusula aprovada e vigente abrange esta pessoa jurídica. Registre o instrumento e aprove a cláusula antes.",
+          "maker": "Fabricante",
+          "model": "Modelo",
+          "serial": "Número de fabricação",
+          "serial_help": "Quando informado, um arquivo de outro relógio é recusado.",
+          "optional": "Opcional"
+        }
+      },
+      "profiles": {
+        "time_administrator": "Administrador de registradores de ponto"
+      }
+    }
+  }
+}

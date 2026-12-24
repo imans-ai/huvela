@@ -1,0 +1,19 @@
+{
+  "huvela": { "safetyActions": {
+    "create": { "actions": "Abrir acción", "inspections": "Registrar inspección", "notices": "Registrar notificación de la autoridad" },
+    "lifecycle": { "reschedule": "Reprogramar", "complete": "Completar acción", "verify": "Verificar eficacia", "cancel": "Cancelar acción" },
+    "verification": { "effective": "Eficaz", "partial": "Parcialmente eficaz", "ineffective": "Ineficaz" },
+    "verificationEffect": { "partial": "Considere abrir una acción de seguimiento.", "ineffective": "La verificación abre una acción sucesora. Indique su plazo abajo." },
+    "originalDueOn": "Plazo original: {date}", "verificationDueOn": "Plazo de verificación: {date}", "verificationResult": "Eficacia", "verificationRequired": "Verificación obligatoria", "verificationAfterDays": "Días tras completar la acción para verificarla",
+    "save": "Guardar", "remove": "Eliminar", "owner": "Persona responsable", "dueOn": "Fecha límite", "control": "Nivel de control", "origin": "Origen", "originRef": "Referencia del registro de origen",
+    "origins": { "occurrence": "Reporte", "investigation": "Investigación", "inspection": "Inspección", "committee_meeting": "Reunión de la comisión", "psychosocial_assessment": "Evaluación psicosocial", "technical_document_plan": "Plan del documento técnico", "authority_notice": "Notificación de la autoridad", "audit": "Auditoría" },
+    "reason": "Motivo", "evidence": "Referencias de documentos de evidencia (separe con espacios)", "establishment": "Establecimiento", "environmentRef": "Referencia del entorno de trabajo (opcional)", "performedOn": "Fecha de la inspección", "receivedOn": "Fecha de recepción",
+    "item": "Elemento de la lista de verificación", "inspectionResult": "Resultado", "photos": "Referencias de documentos con fotos (separe con espacios)", "addItem": "Añadir elemento", "authority": "Autoridad", "noticeKind": "Tipo de notificación", "addDeadline": "Añadir plazo", "addCorrection": "Añadir acción correctiva",
+    "createsCorrections": { "inspections": "Por cada elemento que requiera corrección se abrirá una acción correctiva.", "notices": "Al guardar la notificación se abren las acciones correctivas indicadas arriba." },
+    "title": "Acción de seguridad", "inspections": "Inspecciones de seguridad", "overdue": "Vencida", "deadlines": "Plazos: {dates}",
+    "controls": { "elimination": "Eliminar el peligro", "substitution": "Sustituir la fuente del peligro", "engineering": "Instalar un control de ingeniería", "administrative": "Aplicar un control administrativo", "protective_equipment": "Proporcionar equipo de protección" },
+    "states": { "open": "Abierta", "done": "Completada", "verified": "Verificada", "ineffective": "Ineficaz", "cancelled": "Cancelada" },
+    "results": { "ok": "Satisfactorio", "not_ok": "Requiere corrección", "not_applicable": "No se aplica" },
+    "notices": { "notice": "Notificación", "fine": "Multa", "embargo": "Suspensión de obra", "interdiction": "Clausura" }
+  } }
+}

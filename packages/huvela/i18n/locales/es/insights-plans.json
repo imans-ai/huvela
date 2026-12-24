@@ -1,0 +1,14 @@
+{
+  "huvela": { "insights": { "plans": {
+    "origin": "Hallazgo de métrica", "open": "Abrir plan de acción", "source": "Enlace o ID del resultado de referencia",
+    "sourceHelp": "En el Explorador, congela una métrica para todo el alcance con un solo total del período, sin dimensiones ni filtros. Pega aquí el enlace del resultado.",
+    "finding": "Hallazgo", "hypothesis": "Hipótesis", "target": "Valor esperado de la métrica", "reviewDate": "Fecha de revisión",
+    "baseline": "Referencia: {metric}, definición {version}", "followUp": "Valor en la revisión", "change": "Cambio observado: {value}",
+    "noCausality": "El cambio observado no demuestra causalidad.", "provisional": "Al menos un valor es provisional.",
+    "definitionChanged": "Hay una definición más reciente. Ambos valores usan la definición de referencia.", "populationChanged": "La plantilla cambió más de un 20 %.",
+    "recordReview": "Registrar revisión", "observation": "Observación", "judgement": "Evaluación",
+    "judgements": { "effective": "Eficaz", "insufficient": "Insuficiente", "unknown": "No concluyente" },
+    "privacy": "Hallazgos de métricas y revisiones de los planes de acción de Insights",
+    "errors": { "baseline": "Elige un resultado de referencia accesible con una sola celda de la métrica para todo el alcance.", "date": "Introduce una fecha de revisión posterior al período de referencia. No se puede registrar una revisión futura.", "text": "Introduce entre 1 y 2.000 caracteres.", "target": "Introduce un valor numérico finito para el objetivo.", "judgement": "Elige una evaluación.", "active": "Activa el plan antes de registrar una revisión.", "duplicate": "Ya existe una revisión en esta fecha." }
+  } } }
+}

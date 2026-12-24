@@ -1,0 +1,234 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_external": {
+        "title": "Entidades externas",
+        "description": "Agências, prestadoras de serviços, empresas de prestadores, escolas e entidades formadoras que participam de um contrato sem ser uma das suas empresas.",
+        "roles": {
+          "agency": "Agência de trabalho",
+          "provider": "Prestadora de serviços",
+          "contractor_company": "Empresa do prestador",
+          "school": "Instituição de ensino",
+          "training_entity": "Entidade formadora",
+          "training_provider": "Prestador de treinamento",
+          "occupational_clinic": "Clínica de saúde ocupacional",
+          "safety_consultancy": "Consultoria de segurança do trabalho",
+          "assistance_provider": "Prestador de assistência"
+        },
+        "types": {
+          "organization": "Organização",
+          "natural_person": "Pessoa física"
+        },
+        "parties": {
+          "new": "Nova entidade externa",
+          "edit": "Editar",
+          "edit_named": "Editar {name}",
+          "archive_named": "Arquivar {name}",
+          "restore_named": "Restaurar {name}",
+          "edit_title": "Editar entidade externa",
+          "archive": "Arquivar",
+          "restore": "Restaurar",
+          "archived": "Arquivada",
+          "search": "Buscar por nome ou documento",
+          "role_filter": "Papel",
+          "any_role": "Qualquer papel",
+          "include_archived": "Mostrar arquivadas",
+          "count": "Nenhuma entidade externa | Uma entidade externa | {count} entidades externas",
+          "empty_title": "Nenhuma entidade externa ainda",
+          "empty_description": "Cadastre as agências, prestadoras, escolas e empresas citadas nos seus contratos.",
+          "empty_search": "Nenhuma entidade externa corresponde à busca.",
+          "saved": "Entidade externa salva.",
+          "archived_notice": "Entidade externa arquivada. Os contratos que a citam continuam com ela.",
+          "restored_notice": "Entidade externa restaurada.",
+          "columns": {
+            "name": "Nome",
+            "type": "Tipo",
+            "roles": "Papéis",
+            "tax_id": "Documento",
+            "country": "País",
+            "actions": "Ações"
+          },
+          "form": {
+            "intro": "Uma entidade externa é citada nas condições do contrato: a agência ou prestadora de um terceirizado, a empresa de um prestador, a escola de um estagiário, a entidade formadora de um aprendiz.",
+            "type": "Tipo",
+            "name": "Nome",
+            "country": "País",
+            "country_help": "Código de duas letras, como BR ou PT. O documento é conferido pelas regras desse país.",
+            "tax_id_kind": "Tipo de documento",
+            "tax_id": "Documento",
+            "roles": "Papéis",
+            "roles_help": "Pelo menos um. Um papel em que um contrato se apoia não pode ser removido.",
+            "contact_email": "E-mail de contato",
+            "contact_phone": "Telefone de contato",
+            "optional": "Opcional",
+            "submit_new": "Salvar entidade externa",
+            "submit_edit": "Salvar alterações"
+          },
+          "picker": {
+            "placeholder": "Escolha uma entidade externa",
+            "none": "Nenhuma entidade externa com esse papel. Cadastre uma na página Entidades externas."
+          }
+        },
+        "engagement": {
+          "title": "Partes do contrato",
+          "description": "Quem participa deste contrato além da empresa.",
+          "external_party": "Entidade externa",
+          "supervisor": "Orientador na instituição de ensino",
+          "coordinator": "Responsável pelo contrato",
+          "coordinator_help": "O contato dentro da organização. Não é gestor: não aprova, não tem equipe nem acesso a registros.",
+          "service": "Descrição do serviço",
+          "none": "Não registrado",
+          "guardrails_title": "Como este tipo de contrato é tratado",
+          "guardrails": "Nunca entra na folha, não acumula férias, não participa de avaliação de desempenho nem de processo disciplinar, não gere ninguém, não recebe número da série e não tem gestor: o responsável pelo contrato é o contato. Nenhuma configuração muda isso."
+        },
+        "draft": {
+          "open": "Registrar prestação",
+          "title": "Registrar prestador ou terceirizado",
+          "intro": "Um rascunho ainda não registra nada como fato. Confirme-o na aba de vínculos para registrar o início. Não há número de referência nem gestor.",
+          "kind": "Tipo",
+          "kind_help": {
+            "contractor": "Pessoa contratada diretamente ou por meio da própria empresa.",
+            "external_worker": "Trabalhador de uma agência ou prestadora que atua na empresa."
+          },
+          "legal_entity": "Empresa contratante",
+          "start": "Início da prestação",
+          "external_party": "Entidade externa",
+          "external_party_help": {
+            "contractor": "A empresa do prestador, quando contratado por meio dela.",
+            "external_worker": "A agência ou prestadora a que o trabalhador está vinculado. Obrigatória."
+          },
+          "coordinator": "Responsável pelo contrato",
+          "coordinator_placeholder": "Busque uma pessoa desta empresa",
+          "coordinator_none": "Ninguém desta empresa corresponde.",
+          "contract_type": "Prazo",
+          "indefinite": "Sem data de término",
+          "fixed_term": "Até uma data",
+          "planned_end": "Último dia",
+          "service": "Descrição do serviço",
+          "service_help": "O que é entregue, como o contrato descreve.",
+          "submit": "Salvar rascunho",
+          "saved": "Rascunho salvo. Confirme-o na aba de vínculos."
+        },
+        "review": {
+          "title": "Revisão da natureza do vínculo",
+          "description": "Uma avaliação humana e confidencial de indícios de vínculo de emprego disfarçado. Visível só a quem tem a permissão; nunca ao responsável pelo contrato.",
+          "default_questions": "Estas perguntas são um padrão documentado aguardando validação por especialista. Não são orientação jurídica, e nada é concluído a partir das respostas: a conclusão é sua.",
+          "open": "Iniciar revisão",
+          "continue": "Continuar a revisão",
+          "save": "Salvar respostas",
+          "conclude": "Concluir revisão",
+          "saved": "Respostas salvas.",
+          "concluded_notice": "Revisão concluída. Ela não pode mais ser alterada.",
+          "due": "Há uma revisão pendente.",
+          "not_due": "Próxima revisão em {date}.",
+          "empty_title": "Nenhuma revisão ainda",
+          "empty_description": "Registre uma revisão no início da prestação e sempre que a forma de trabalho mudar.",
+          "indicators": "Nenhuma resposta sim | Uma resposta sim | {count} respostas sim",
+          "unanswered": "Todas as perguntas respondidas | Uma pergunta sem resposta | {count} perguntas sem resposta",
+          "reviewer": "Revisor(a): {name}",
+          "reviewed_on": "Revisada em {date}",
+          "history": "Revisões anteriores ({count})",
+          "note": "Fatos que embasam a resposta",
+          "conclusion": "Conclusão",
+          "conclusion_help": "Com suas palavras, incluindo o que foi verificado.",
+          "outcome": "Encaminhamento",
+          "next_review": "Próxima revisão",
+          "next_review_help": "Padrão: um ano a partir de hoje.",
+          "states": {
+            "open": "Em aberto",
+            "concluded": "Concluída"
+          },
+          "answers": {
+            "yes": "Sim",
+            "no": "Não",
+            "unknown": "Não se sabe"
+          },
+          "outcomes": {
+            "no_action": "Nenhuma ação necessária",
+            "adjust_engagement": "Ajustar a forma de trabalho",
+            "refer_to_specialist": "Encaminhar a especialista jurídico",
+            "end_or_reclassify": "Encerrar ou reclassificar o contrato"
+          },
+          "elements": {
+            "personal_service": "Pessoalidade",
+            "continuity": "Não eventualidade",
+            "pay": "Onerosidade",
+            "subordination": "Subordinação",
+            "integration": "Integração à organização"
+          },
+          "questions": {
+            "cannot_be_substituted": "O trabalho precisa ser feito por esta pessoa, sem que outra possa substituí-la?",
+            "works_continuously": "A pessoa trabalha para a empresa de forma contínua, e não só em serviços eventuais?",
+            "fixed_monthly_pay": "O pagamento é um valor mensal fixo, independentemente do que é entregue?",
+            "paid_for_time_not_deliverables": "A pessoa é paga pelo tempo dedicado e não por resultados?",
+            "takes_orders_on_how_and_when": "Alguém da empresa decide como e quando o trabalho é feito?",
+            "schedule_set_or_controlled": "O horário de trabalho é definido ou controlado pela empresa?",
+            "reports_to_a_manager": "A pessoa se reporta a um gestor como a equipe faz?",
+            "same_tasks_as_employees": "A pessoa executa as mesmas tarefas de quem tem contrato de trabalho?",
+            "core_activity_of_the_entity": "O trabalho faz parte da atividade principal da empresa?",
+            "uses_entity_tools_and_identity": "A pessoa usa ferramentas, uniforme, crachá ou e-mail da empresa como a equipe?",
+            "operational_exclusivity": "Na prática, a pessoa fica impedida de trabalhar para outros?"
+          }
+        },
+        "list": {
+          "reviews_due": "Revisões da natureza do vínculo pendentes",
+          "external_party_filter": "Entidade externa",
+          "any_party": "Qualquer entidade externa"
+        },
+        "privacy": {
+          "classification_review": "Avaliar, de forma confidencial, se prestadores e terceirizados apresentam indícios de vínculo de emprego disfarçado, e registrar a conclusão de quem revisou.",
+          "external_party": "Registrar as pessoas físicas que participam de um contrato sem ser uma das empresas, como o orientador de um estagiário na instituição de ensino."
+        },
+        "errors": {
+          "tax_id_format": "Este documento não está em um formato válido.",
+          "tax_id_check_digits": "Os dígitos verificadores deste documento não conferem.",
+          "tax_id_kind_required": "Escolha o tipo de documento.",
+          "tax_id_kind_unknown": "Este país não usa o tipo de documento {kind}.",
+          "tax_id_taken": "Outra entidade externa já tem este documento.",
+          "party_type": "Escolha organização ou pessoa física.",
+          "party_name": "Informe um nome com até 200 caracteres.",
+          "party_country": "Informe um código de país com duas letras.",
+          "party_roles": "Escolha pelo menos um papel.",
+          "contact_email": "Informe um e-mail válido.",
+          "contact_phone": "Informe um telefone válido.",
+          "party_exists": "Esta entidade externa já existe.",
+          "party_archived": "Esta entidade externa está arquivada.",
+          "party_not_archived": "Esta entidade externa não está arquivada.",
+          "party_type_in_use": "Há contratos que citam esta entidade externa, então o tipo não pode mudar.",
+          "party_role_in_use": "Há contratos que dependem destes papéis: {roles}.",
+          "external_party_required": "Este contrato precisa citar uma entidade externa.",
+          "external_party_required_external_worker": "Um terceirizado precisa da agência ou prestadora a que pertence.",
+          "external_party_unknown": "Esta entidade externa não existe.",
+          "external_party_archived": "Esta entidade externa está arquivada e não pode ser citada em um novo contrato.",
+          "external_party_not_organization": "Escolha uma organização, não uma pessoa física.",
+          "external_party_role_contractor": "Para um prestador, escolha uma empresa do prestador.",
+          "external_party_role_external_worker": "Para um terceirizado, escolha uma agência de trabalho ou uma prestadora de serviços.",
+          "external_party_role_intern": "Para um estagiário, escolha uma instituição de ensino ou um agente de integração.",
+          "external_party_role_employee": "Esta entidade externa não tem um papel adequado.",
+          "external_party_role_officer": "Esta entidade externa não tem um papel adequado.",
+          "supervisor_not_for_kind": "Só um estagiário tem orientador na instituição de ensino.",
+          "supervisor_not_natural_person": "O orientador precisa ser uma pessoa física.",
+          "coordinator_required": "Escolha o responsável pelo contrato.",
+          "coordinator_not_for_kind": "Só prestadores e terceirizados têm responsável pelo contrato.",
+          "coordinator_unknown": "Este responsável pelo contrato não existe.",
+          "coordinator_self": "Uma pessoa não pode ser responsável pelo próprio contrato.",
+          "coordinator_other_legal_entity": "O responsável pelo contrato precisa ser da mesma empresa.",
+          "coordinator_kind": "O responsável pelo contrato precisa ter vínculo de emprego, estágio ou mandato.",
+          "coordinator_not_in_force": "O vínculo do responsável pelo contrato não está vigente na data de início.",
+          "group_refused_for_kind": "Prestadores e terceirizados não têm linha de reporte; registre um responsável pelo contrato.",
+          "coordinator_no_review": "O responsável pelo contrato nunca vê a revisão da natureza do vínculo que coordena.",
+          "review_about_self": "Uma revisão da natureza do vínculo nunca é mostrada à própria pessoa.",
+          "review_only_non_employee": "Revisões da natureza do vínculo são só para prestadores e terceirizados.",
+          "review_relationship_cancelled": "Este contrato foi cancelado.",
+          "review_answer": "Esta resposta não é válida.",
+          "review_already_open": "Já há uma revisão deste contrato em aberto.",
+          "review_concluded": "Esta revisão está concluída e não pode mudar.",
+          "review_unanswered": "Responda todas as perguntas antes de concluir (faltam {count}).",
+          "review_conclusion_required": "Escreva a conclusão.",
+          "review_outcome_required": "Escolha o encaminhamento.",
+          "next_review_before_review": "A próxima revisão precisa ser depois de hoje."
+        }
+      }
+    }
+  }
+}

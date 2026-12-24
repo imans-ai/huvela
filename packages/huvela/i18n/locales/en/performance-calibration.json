@@ -1,0 +1,24 @@
+{
+  "huvela": { "performance": {
+    "calibration": {
+      "none": "None", "optional": "Optional", "required": "Required", "items": { "agility": "Learning agility", "scope": "Growth in scope taken on", "drive": "Drive" },
+      "title": "Calibration", "talent_partner": "Talent partner", "finished": "Calibration finished", "changed_count": "None of your reviews changed. | 1 of your reviews changed. | {count} of your reviews changed.",
+      "privacy": "Potential ratings, calibration decisions and Talent Placements", "stale": "Stale", "unplaced": "Unplaced", "no_placements": "No placements available",
+      "cycle": "Review cycle", "all_cycles": "All cycles", "new_session": "New calibration session", "no_sessions": "No calibration sessions available", "session_name": "Session name",
+      "open_session": "Open session", "conclude": "Conclude session", "notes": "Session notes", "notes_hint": "Keep these notes general. Do not name anyone.",
+      "own_hidden": "Your own review is not shown.", "distribution": "Rating distribution", "actual": "Actual share", "guideline": "Guideline", "guideline_advisory": "The guideline is a reference, never a quota.",
+      "reviews": "Reviews", "overall": "Overall rating", "potential": "Potential rating", "potential_value": "Potential: {value}", "potential_notice": "This template records potential. It is not included in your result.",
+      "suggested": "Suggested: {value}", "decided": "Decided: {value}", "current": "Calibrated: {value}", "change_overall": "Change overall rating", "change_potential": "Change potential",
+      "open_change": "Open calibration change", "confirm": "Confirm unchanged", "return": "Send back", "waive": "Waive calibration", "save": "Save", "new_rating": "New rating", "proposer": "Proposed by", "justification": "Justification",
+      "states": { "draft": "Draft", "open": "Open", "concluded": "Concluded" },
+      "actions": { "overall": "Overall rating changed", "potential": "Potential changed", "confirmed": "Confirmed unchanged", "sent_back": "Sent back", "waived": "Calibration waived", "return": "Send back", "notes": "Session notes" }
+    },
+    "errors": {
+      "potential_invalid": "Complete the potential ratings and justification, or check the template's potential settings.", "matrix_invalid": "The matrix must map every rating label to one axis and name every cell.",
+      "calibration_text_required": "Enter the required text.", "calibration_state": "The session is not in the required state.", "calibration_review_state": "This review is not eligible for this calibration action.",
+      "calibration_ids": "Select at least one eligible review.", "calibration_facilitator": "A facilitator must be linked to a person.", "calibration_conflict": "A person cannot participate in a session covering their own review.",
+      "calibration_guideline": "Enter a share for every rating. The shares must total 100%.", "calibration_already_covered": "This review already has a session or a recorded outcome.",
+      "calibration_rating": "Choose a different rating from the pinned scale.", "calibration_incomplete": "Resolve all covered reviews before concluding.", "calibration_not_opened": "The Reviewing Manager must open the calibration change before release."
+    }
+  } }
+}

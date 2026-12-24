@@ -1,0 +1,265 @@
+{
+  "huvela": {
+    "journeys": {
+      "onboarding": {
+        "nav": {
+          "trial_reviews": "Evaluaciones del periodo de prueba"
+        },
+        "hidden": "Oculto",
+        "ruler": "Hitos de la incorporación",
+        "start_date": "Primer día",
+        "starts_on": "Empieza el {date}",
+        "team_title": "Incorporación",
+        "team_description": "Elija al padrino o la madrina, prepare la guía del primer día, haga los check-ins y recomiende el resultado del periodo de prueba.",
+        "not_found_title": "Incorporación no encontrada",
+        "not_found_description": "Este recorrido no es una incorporación en la que usted participe, o todavía no está abierto.",
+        "as": {
+          "subject": "Su incorporación",
+          "manager": "Como responsable",
+          "buddy": "Como padrino o madrina",
+          "hr": "Como RR. HH."
+        },
+        "mine": {
+          "own": "Mi incorporación",
+          "buddy_description": "Usted es padrino o madrina en esta incorporación."
+        },
+        "brief": {
+          "title": "Guía del primer día",
+          "form_title": "Guía del primer día",
+          "form_intro": "Lo que la persona necesita para llegar bien. El borrador puede tener huecos; para publicarlo, indique la hora de llegada y un lugar o un enlace.",
+          "save": "Guardar la guía",
+          "arrival_time": "Hora de llegada",
+          "arrival_in_zone": "{time} ({zone})",
+          "time_zone": "Zona horaria",
+          "time_zone_help": "Una zona IANA, como America/Sao_Paulo.",
+          "place": "Lugar",
+          "place_help": "La dirección o la sala. Déjelo vacío para un primer día remoto con enlace.",
+          "link": "Enlace",
+          "contact": "A quién preguntar",
+          "contact_note": "Cómo encontrarle",
+          "what_to_bring": "Qué traer",
+          "agenda": "Agenda",
+          "support": "Canales de soporte",
+          "released_on": "Publicada para la persona el {date}.",
+          "draft_help": "Borrador: la persona la ve cuando se publique.",
+          "not_ready": "Su guía del primer día todavía no está lista. Se le avisará cuando lo esté.",
+          "none": "Todavía no hay guía del primer día.",
+          "empty": "Todavía no se ha rellenado nada.",
+          "edit": "Editar la guía",
+          "fill": "Rellenar la guía",
+          "release": "Publicar para la persona"
+        },
+        "buddy": {
+          "title": "Padrino o madrina",
+          "description": "Un compañero que acoge a la persona. Ve la tarjeta del recorrido, la guía y sus propias tareas, nunca los check-ins.",
+          "none": "Todavía no se ha elegido.",
+          "choose": "Elegir padrino o madrina",
+          "change": "Cambiar padrino o madrina",
+          "form_title": "Elegir padrino o madrina",
+          "form_intro": "El rol dura hasta el final del recorrido. Elegir a otra persona sustituye a la actual.",
+          "person": "Compañero",
+          "submit": "Elegir"
+        },
+        "check_ins": {
+          "title": "Check-ins",
+          "description": "Conversaciones en hitos después del primer día, con notas de ambas partes. No hay puntuación.",
+          "empty": "Esta incorporación no tiene check-ins.",
+          "milestone": "Check-in de {days} días",
+          "required": "Obligatorio",
+          "optional": "Opcional",
+          "due": "Previsto para el {date}",
+          "overdue": "Atrasado",
+          "held_on_date": "Realizado el {date}",
+          "skipped_because": "No tuvo lugar: {reason}",
+          "notes_hidden": "Notas ocultas: su acceso no incluye datos de desempeño.",
+          "manager_notes": "Notas del responsable",
+          "newcomer_notes": "Notas de la persona",
+          "skip_note": "Observación",
+          "follow_up_on": "seguimiento el {date}",
+          "hold": "Registrar el check-in",
+          "skip": "No tuvo lugar",
+          "write_own": "Escribir mis notas",
+          "edit_own": "Editar mis notas",
+          "hold_title": "Check-in de {days} días",
+          "own_title": "Mis notas del check-in de {days} días",
+          "save_own": "Guardar mis notas",
+          "hold_intro": "Registre que la conversación tuvo lugar, sus notas y los puntos de atención a seguir. La persona lee sus notas.",
+          "own_intro": "Lo que quiere decir sobre estos primeros días. Su responsable lee sus notas.",
+          "no_health": "No registre información de salud aquí.",
+          "held_on": "Realizado el",
+          "held_on_help": "Déjelo vacío para hoy.",
+          "points": "Puntos de atención",
+          "points_help": "Algo a seguir, con un tema y, si sirve, un día para volver a mirarlo.",
+          "topic": "Tema",
+          "point_note": "Qué seguir",
+          "follow_up": "Seguimiento el",
+          "add_point": "Añadir punto de atención",
+          "remove_point": "Quitar este punto",
+          "skip_title": "El check-in de {days} días no tuvo lugar",
+          "skip_intro": "Diga por qué. El elemento queda hecho y el motivo queda registrado.",
+          "skip_reason": "Motivo"
+        },
+        "check_in_states": {
+          "scheduled": "Programado",
+          "held": "Realizado",
+          "skipped": "No tuvo lugar"
+        },
+        "skip_reasons": {
+          "absent": "La persona estaba ausente",
+          "rescheduled_outside": "Hecho fuera de Huvela",
+          "not_needed": "No fue necesario",
+          "left": "La persona se marchó"
+        },
+        "attention_topics": {
+          "tools_and_access": "Herramientas y accesos",
+          "workload": "Carga de trabajo",
+          "team_integration": "Integración con el equipo",
+          "role_clarity": "Claridad sobre el puesto",
+          "training": "Formación",
+          "schedule": "Horarios y turnos"
+        },
+        "catalogs": {
+          "attention_topic": "Temas de puntos de atención"
+        },
+        "trial": {
+          "title": "Evaluación del periodo de prueba",
+          "description": "Se abre antes del final de cada periodo de prueba. El responsable recomienda y RR. HH. decide; el silencio no decide nada.",
+          "none": "Sin evaluación: el contrato no tiene fin de periodo de prueba.",
+          "term": "Periodo de prueba {sequence}, termina el {date}",
+          "term_end": "Fin del periodo de prueba {sequence}",
+          "decide_by": "Decisión antes del {date}",
+          "decided": "Decidido: {outcome}",
+          "lapsed": "El periodo terminó sin decisión. RR. HH. registra lo que pasó.",
+          "escalated": "RR. HH. avisado",
+          "recommended": "Recomendación: {outcome}",
+          "recommended_extend": "Recomendación: prorrogar el periodo de prueba hasta el {date}",
+          "recommend": "Recomendar",
+          "change": "Cambiar la recomendación",
+          "recommend_title": "Recomendar el resultado del periodo de prueba",
+          "cite_performance": "Citar como evidencia la evaluación inicial publicada",
+          "performance_contested": "El resultado de la evaluación inicial está impugnado y no se puede citar.",
+          "recommend_intro": "El periodo de prueba termina el {date}. RR. HH. decide a partir de su recomendación.",
+          "outcome": "Resultado",
+          "extend_to": "Nuevo fin del periodo de prueba",
+          "extend_to_help": "El paquete del país comprueba el límite (en Brasil, 90 días en total y una prórroga).",
+          "note": "Motivos",
+          "filter": "Mostrar",
+          "filters": {
+            "pending": "Pendientes de decisión",
+            "decided": "Decididas",
+            "lapsed": "Vencidas sin decisión"
+          },
+          "empty_title": "No hay evaluaciones aquí",
+          "empty_description": "Una evaluación se abre diez días antes del final del periodo de prueba.",
+          "page_title": "Evaluaciones del periodo de prueba",
+          "page_description": "Evaluaciones abiertas antes del final de cada periodo de prueba, las más próximas primero. Decídalas en el caso de aprobación, desde la bandeja de entrada."
+        },
+        "trial_outcomes": {
+          "extend": "Prorrogar el periodo de prueba",
+          "keep": "Mantener tras el periodo de prueba",
+          "end": "Terminar al final del periodo"
+        },
+        "trial_outcome_help": {
+          "extend": "Un cambio de contrato a un fin posterior del mismo periodo de prueba.",
+          "keep": "Un cambio de contrato a duración indefinida desde el día siguiente al final del periodo.",
+          "end": "Un caso de baja por fin del contrato."
+        },
+        "trial_states": {
+          "open": "Pendiente de recomendación",
+          "recommended": "Pendiente de RR. HH.",
+          "decided": "Decidida",
+          "lapsed": "Vencida sin decisión"
+        },
+        "request_types": {
+          "trial_decision": "Decisión de la evaluación del periodo de prueba"
+        },
+        "stages": {
+          "hr": "RR. HH."
+        },
+        "notifications": {
+          "brief_released": {
+            "label": "Guía del primer día publicada",
+            "description": "Cuando su guía del primer día está lista.",
+            "title": "Su guía del primer día está lista",
+            "body": "Vea cuándo y dónde llegar el {startOn}."
+          },
+          "trial_review_due": {
+            "label": "Evaluación del periodo de prueba abierta",
+            "description": "Cuando se abre la evaluación de alguien de su equipo.",
+            "title": "Una evaluación del periodo de prueba espera su recomendación",
+            "body": "El periodo de prueba termina el {termEndOn}."
+          },
+          "trial_review_escalated": {
+            "label": "Evaluación sin decisión",
+            "description": "Cuando no se ha decidido nada tres días antes del final de un periodo de prueba.",
+            "title": "Una evaluación del periodo de prueba todavía no tiene decisión",
+            "body": "El periodo de prueba termina el {termEndOn}. Nada se decide sin RR. HH."
+          }
+        },
+        "privacy": {
+          "briefs": "Guías del primer día de las incorporaciones",
+          "check_ins": "Check-ins de la incorporación y sus puntos de atención",
+          "trial_reviews": "Evaluaciones antes del final del periodo de prueba"
+        },
+        "template": {
+          "phases": {
+            "before_start": "Antes del inicio",
+            "first_week": "Primera semana",
+            "first_months": "Primeros meses"
+          },
+          "items": {
+            "verify_start": "Comprobar los datos del inicio",
+            "choose_buddy": "Elegir padrino o madrina",
+            "first_day_brief": "Rellenar la guía del primer día",
+            "equipment": "Preparar el equipo",
+            "work_access": "Preparar los accesos de trabajo",
+            "welcome_conversation": "Conversación de bienvenida",
+            "accept_policies": "Aceptar las políticas de la empresa",
+            "complete_profile": "Completar mi ficha",
+            "check_in_7": "Check-in de 7 días",
+            "check_in_30": "Check-in de 30 días",
+            "check_in_60": "Check-in de 60 días",
+            "check_in_90": "Check-in de 90 días"
+          }
+        },
+        "errors": {
+          "attention_by_manager": "Solo el responsable registra puntos de atención.",
+          "attention_follow_up": "El día de seguimiento no puede estar en el pasado.",
+          "attention_note": "Escriba qué seguir (como máximo 1.000 caracteres).",
+          "attention_too_many": "Como máximo 20 puntos de atención.",
+          "attention_topic": "Elija un tema de la lista.",
+          "brief_contact_unknown": "No se encuentra a esta persona.",
+          "brief_empty": "Rellene la guía antes de publicarla.",
+          "brief_released": "La guía ya se publicó.",
+          "brief_time_zone": "Zona horaria desconocida.",
+          "brief_link": "El enlace empieza por https://.",
+          "brief_place_required": "Indique un lugar o un enlace antes de publicar la guía.",
+          "brief_time": "Escriba la hora como HH:MM.",
+          "brief_time_required": "Indique la hora de llegada antes de publicar la guía.",
+          "brief_too_long": "Este campo es demasiado largo.",
+          "buddy_is_manager": "El responsable no puede ser padrino o madrina.",
+          "buddy_unknown": "No se encuentra a esta persona.",
+          "check_in_not_yours": "Solo la persona, el responsable y RR. HH. escriben en un check-in.",
+          "check_in_held": "Este check-in ya se realizó.",
+          "check_in_skipped": "Este check-in se registró como no realizado.",
+          "extend_to_after_end": "El nuevo fin debe ser posterior al fin actual del periodo de prueba.",
+          "extend_to_required": "Indique el nuevo fin del periodo de prueba.",
+          "extend_to_not_allowed": "Solo la prórroga tiene nuevo fin.",
+          "review_closed": "Esta evaluación ya se decidió.",
+          "review_lapsed": "El periodo de prueba terminó; la evaluación venció.",
+          "held_on": "El día de la conversación debe estar entre el primer día y hoy.",
+          "journey_not_open": "Esta incorporación no está abierta.",
+          "milestone": "El hito de un check-in es un número entero de días, de 1 a 365.",
+          "notes_too_long": "Las notas son demasiado largas.",
+          "note_too_long": "La observación es demasiado larga.",
+          "not_the_manager": "Solo el responsable o RR. HH. hace esto.",
+          "skip_by_manager": "Solo el responsable o RR. HH. registra que un check-in no tuvo lugar.",
+          "skip_reason": "Elija un motivo.",
+          "trial_movements_unavailable": "El cambio de contrato no se puede preparar en esta instalación.",
+          "trial_not_coverable": "Nadie puede decidir esta evaluación: revise la ruta de aprobación.",
+          "trial_outcome": "Elija un resultado."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "huvela": {
+    "recognition": {
+      "permissions": {
+        "use": "Dar e receber reconhecimentos e ver o mural",
+        "moderate": "Moderar reconhecimentos e tratar denúncias",
+        "configure": "Configurar reconhecimentos e celebrações"
+      },
+      "nav": {
+        "group": "Reconhecimento",
+        "wall": "Mural de reconhecimentos",
+        "wall_description": "Agradecimentos entre colegas pelos valores da empresa, e celebrações.",
+        "mine": "Meus reconhecimentos",
+        "mine_description": "O que dei e o que recebi.",
+        "moderation": "Moderação de reconhecimentos",
+        "moderation_description": "Reconhecimentos denunciados e ocultados."
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está em construção. Os reconhecimentos aparecerão aqui assim que estiverem prontos."
+      },
+      "wall": {
+        "description": "Agradecimentos entre colegas pelos valores da empresa. Aqui aparece só o que todas as pessoas reconhecidas permitiram. Sem pontos, sem rankings.",
+        "give": "Reconhecer alguém",
+        "settings": "Configurações",
+        "list": "Reconhecimentos",
+        "more": "Mostrar mais",
+        "filters": "Filtrar o mural",
+        "filter_value": "Valor da empresa",
+        "filter_period": "Período",
+        "filter_unit": "Unidade",
+        "filter_establishment": "Estabelecimento",
+        "filter_involving_me": "Só os que me envolvem",
+        "any": "Qualquer",
+        "clear_filters": "Limpar filtros",
+        "empty": {
+          "title": "Ainda não há reconhecimentos no mural",
+          "description": "Quando um colega agradece alguém e todas as pessoas reconhecidas permitem, o reconhecimento aparece aqui."
+        },
+        "off": {
+          "title": "O mural está desligado",
+          "description": "Sua organização mantém os reconhecimentos entre quem dá e quem recebe. Veja os seus em Meus reconhecimentos."
+        }
+      },
+      "card": {
+        "label": "{author} reconheceu {recipients}",
+        "thanked": "{author} reconheceu {recipients}",
+        "colleague": "um colega",
+        "menu": "Ações sobre o reconhecimento dado por {author}",
+        "message_removed": "A mensagem não está mais disponível.",
+        "question": "Este reconhecimento só vai para o mural se você permitir. Até lá, só quem deu e quem recebeu o veem.",
+        "allow": "Mostrar no mural",
+        "keep_private": "Manter entre nós",
+        "answered_public": "Agora ele pode ir para o mural.",
+        "answered_private": "Ele fica entre você e quem deu.",
+        "hide": "Ocultar",
+        "hide_title": "Ocultar este reconhecimento?",
+        "hide_description": "Ele será removido de todos os lugares, para todos. A pessoa que deu ({author}) não verá o motivo.",
+        "hidden": "O reconhecimento foi ocultado.",
+        "withdraw": "Retirar",
+        "withdraw_title": "Retirar este reconhecimento?",
+        "withdraw_description": "Ele será removido de todos os lugares, inclusive para quem recebeu: {recipients}.",
+        "withdrawn": "O reconhecimento foi retirado.",
+        "report": "Denunciar",
+        "failed": "Não deu certo. Tente de novo.",
+        "status": {
+          "public": "No mural",
+          "waiting": "Aguardando uma pessoa reconhecida",
+          "private": "Só entre vocês"
+        }
+      },
+      "give": {
+        "title": "Reconhecer alguém",
+        "intro": "Agradeça a um ou mais colegas por algo que fizeram, por um dos valores da empresa. Um reconhecimento não vale pontos nem prêmios.",
+        "recipients": "Quem",
+        "recipients_help": "Até {max} colegas, nunca você mesmo.",
+        "recipients_required": "Escolha pelo menos um colega.",
+        "remove": "Remover {name}",
+        "value": "Valor da empresa",
+        "message": "Mensagem",
+        "message_help": "Pelo menos {min} caracteres: conte o que a pessoa fez.",
+        "length": "{count}/{max}",
+        "on_wall": "Pedir para ir ao mural",
+        "on_wall_help": "Só vai para o mural se todas as pessoas reconhecidas permitirem. Desligue para manter entre você e quem recebe.",
+        "submit": "Enviar",
+        "done": "Seu reconhecimento foi enviado."
+      },
+      "report": {
+        "title": "Denunciar este reconhecimento",
+        "intro": "A moderação analisa em até 72 horas e não fica sabendo quem denunciou.",
+        "reason": "Motivo",
+        "note": "Algo mais que a moderação deva saber",
+        "submit": "Denunciar",
+        "done": "Obrigado. A moderação vai analisar.",
+        "reasons": {
+          "offensive": "É ofensivo ou desrespeitoso",
+          "private_information": "Revela algo privado sobre alguém",
+          "not_a_recognition": "Não é um reconhecimento",
+          "other": "Outro motivo"
+        }
+      },
+      "mine": {
+        "description": "O que você deu e o que recebeu, e como aparecem os reconhecimentos que você recebe.",
+        "questions": "Aguardando sua resposta",
+        "received": "Recebidos",
+        "given": "Dados",
+        "none_received": "Você ainda não recebeu nenhum reconhecimento.",
+        "none_given": "Você ainda não reconheceu ninguém.",
+        "unlinked": {
+          "title": "Seu usuário não está vinculado a uma pessoa",
+          "description": "Reconhecimentos são dados e recebidos por pessoas da organização. Peça ao administrador que vincule seu usuário à sua pessoa."
+        }
+      },
+      "preferences": {
+        "title": "Minhas preferências",
+        "description": "Sua escolha vale para os reconhecimentos que você receber a partir de agora. Um que já está no mural pode ser ocultado pelo menu dele.",
+        "wall_off": "O mural está desligado na sua organização; sua escolha vale quando ele for ligado.",
+        "show_label": "Reconhecimentos que recebo",
+        "default": "Como a organização definir ({choice})",
+        "anniversary_label": "Meu aniversário de empresa",
+        "anniversary_help": "Os colegas veem nas celebrações. Seu aniversário só aparece se você o publicar no Diretório.",
+        "save": "Salvar preferências",
+        "saved": "Suas preferências foram salvas.",
+        "show": {
+          "publicly": "Mostrar no mural",
+          "ask_me_first": "Perguntar antes",
+          "only_to_me": "Só para mim"
+        },
+        "anniversary": {
+          "shown": "Mostrar, com os anos",
+          "hidden_number": "Mostrar, sem os anos",
+          "off": "Não mostrar"
+        }
+      },
+      "celebrations": {
+        "title": "Celebrações da semana",
+        "birthday": "Aniversário: {name}",
+        "anniversary": "Aniversário de empresa: {name}",
+        "anniversary_years": "{name}: {years} ano de casa | {name}: {years} anos de casa",
+        "empty": {
+          "title": "Nenhuma celebração nesta semana",
+          "description": "Aqui aparecem os aniversários que os colegas publicaram no Diretório e os aniversários de empresa."
+        }
+      },
+      "home": {
+        "title": "Celebrações da semana",
+        "open": "Abrir o mural",
+        "none": "Nenhuma celebração nesta semana."
+      },
+      "moderation": {
+        "description": "Reconhecimentos denunciados, a decidir em até 72 horas. Ocultar um o remove de todos os lugares e avisa quem o deu; o motivo fica guardado.",
+        "reported": "Denunciados",
+        "none_reported": "Nenhuma denúncia aguardando.",
+        "due": "Decidir até {at}",
+        "overdue": "Atrasado desde {at}",
+        "hide": "Ocultar",
+        "keep": "Manter",
+        "hide_title": "Ocultar este reconhecimento",
+        "keep_title": "Manter este reconhecimento",
+        "hide_intro": "Quem deu é avisado de que a moderação o ocultou. Escreva o motivo; ele fica guardado com a decisão.",
+        "keep_intro": "As denúncias são encerradas e o reconhecimento continua onde está. Escreva o motivo; ele fica guardado com a decisão.",
+        "reason": "Motivo",
+        "hidden": "O reconhecimento foi ocultado.",
+        "kept": "O reconhecimento foi mantido.",
+        "recently_hidden": "Ocultados nos últimos 90 dias",
+        "recently_hidden_help": "A mensagem é descartada 90 dias depois de ocultada; o motivo permanece.",
+        "none_hidden": "Nada foi ocultado nos últimos 90 dias.",
+        "empty": {
+          "title": "Nada a moderar",
+          "description": "Os reconhecimentos denunciados aparecem aqui."
+        }
+      },
+      "settings": {
+        "title": "Configurações de reconhecimento",
+        "wall_on": "Mural ligado",
+        "wall_on_help": "Desligado: todo reconhecimento fica entre quem dá e quem recebe.",
+        "default_preference": "Padrão para quem não escolheu nada",
+        "default_preference_help": "A escolha de cada pessoa nunca é substituída.",
+        "allowance": "Reconhecimentos que cada pessoa pode dar por mês",
+        "allowance_help": "De 1 a 50, contando os privados. No máximo dois para a mesma pessoa por mês.",
+        "celebration_scope": "De quem cada pessoa vê as celebrações",
+        "celebration_scope_help": "Nunca mais amplo do que o Diretório mostra a ela.",
+        "save": "Salvar configurações",
+        "saved": "As configurações foram salvas.",
+        "totals_title": "Reconhecimentos dados, por mês",
+        "totals_help": "Da organização inteira. Não há contagem por pessoa, unidade ou gestor.",
+        "values_title": "Por valor da empresa, últimos doze meses",
+        "values_none": "Nenhum reconhecimento foi dado nos últimos doze meses.",
+        "no_value": "Sem valor da empresa",
+        "notes_title": "Base legal das celebrações",
+        "scopes": {
+          "unit": "Da própria unidade",
+          "establishment": "Do próprio estabelecimento",
+          "organization": "Da organização inteira"
+        }
+      },
+      "inbox": {
+        "question": "Um reconhecimento aguarda sua resposta antes de ir para o mural"
+      },
+      "notifications": {
+        "received": {
+          "label": "Reconhecimento recebido",
+          "title": "Você recebeu um reconhecimento",
+          "body": "Veja em Meus reconhecimentos."
+        },
+        "hidden": {
+          "label": "Reconhecimento ocultado pela moderação",
+          "title": "A moderação ocultou um dos seus reconhecimentos",
+          "body": "Ele não aparece mais em lugar nenhum. Veja o motivo em Meus reconhecimentos."
+        }
+      },
+      "privacy": {
+        "recognitions": "Reconhecimentos entre colegas: quem deu e quem recebeu, a mensagem, as escolhas de publicação e as denúncias.",
+        "preferences": "As escolhas de cada pessoa sobre os reconhecimentos que recebe e o seu aniversário de empresa."
+      },
+      "ports": {
+        "celebration_notes": "Base legal das celebrações"
+      },
+      "pack_br": {
+        "birthday_consent": "Aniversário: consentimento (LGPD, art. 7º, I), dado ao publicá-lo no Diretório e retirado ao despublicá-lo.",
+        "anniversary_legitimate_interest": "Aniversário de empresa: legítimo interesse (LGPD, art. 7º, IX), com opção de não mostrar em Meus reconhecimentos, após teste de balanceamento registrado pelo controlador.",
+        "awaiting_validation": "As duas notas aguardam validação de especialista em proteção de dados."
+      },
+      "errors": {
+        "message_length": "A mensagem tem de {min} a {max} caracteres.",
+        "recipient_count": "Escolha de um a {max} colegas.",
+        "self_recognition": "Você não pode reconhecer a si mesmo.",
+        "recipient_not_active": "Alguém que você escolheu não trabalha aqui hoje.",
+        "value_required": "Escolha um valor da empresa.",
+        "unknown_audience": "Escolha se pede para ir ao mural.",
+        "allowance_reached": "Você já deu {allowance} reconhecimentos neste mês, o máximo que sua organização permite.",
+        "same_person_cap": "Você já reconheceu duas vezes neste mês um desses colegas.",
+        "nothing_to_answer": "Este reconhecimento não aguarda mais sua resposta.",
+        "invalid_cursor": "Essa página não está mais disponível. Recarregue o mural.",
+        "invalid_period": "O período termina antes de começar.",
+        "invalid_window": "Peça no máximo {max} dias.",
+        "unknown_reason": "Escolha um motivo.",
+        "note_too_long": "A observação tem no máximo {max} caracteres.",
+        "already_reported": "Você já denunciou este reconhecimento.",
+        "reason_required": "Escreva o motivo, em até {max} caracteres.",
+        "unknown_decision": "Escolha entre ocultar e manter.",
+        "nothing_to_decide": "Nenhuma denúncia sobre este reconhecimento está aguardando.",
+        "already_removed": "Este reconhecimento já foi removido.",
+        "own_recognition": "Quem modera não decide sobre um reconhecimento que deu.",
+        "allowance_out_of_range": "O limite mensal vai de {min} a {max}.",
+        "unknown_preference": "Escolha uma preferência.",
+        "unknown_scope": "Escolha de quem cada pessoa vê as celebrações.",
+        "unknown_anniversary": "Escolha como seu aniversário de empresa aparece.",
+        "not_author": "Só quem deu pode retirá-lo.",
+        "not_recipient": "Só uma pessoa reconhecida pode fazer isso.",
+        "not_linked": "Seu usuário não está vinculado a uma pessoa da organização."
+      }
+    }
+  }
+}

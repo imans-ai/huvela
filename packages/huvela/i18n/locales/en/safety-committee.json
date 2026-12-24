@@ -1,0 +1,11 @@
+{
+  "huvela": { "safetyCommittee": {
+    "profile": "Safety committee member",
+    "election": "Election calendar",
+    "unavailable": "This record is not available.",
+    "acknowledgements": "Acknowledgements: {count}",
+    "kinds": { "committee": "Safety committee", "representative": "Designated representative" },
+    "steps": { "call": "Call the election", "nominationsOpen": "Open nominations", "nominationsClose": "Close nominations", "vote": "Vote outside Huvela", "takesOffice": "Take office" },
+    "topics": { "prevention": "Accident prevention", "harassment_prevention": "Harassment prevention", "emergency_drill": "Emergency drill" }
+  } }
+}

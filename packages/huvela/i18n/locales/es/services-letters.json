@@ -1,0 +1,32 @@
+{
+  "huvela": {
+    "services": {
+      "letters": {
+        "issued": "Se ha emitido el documento.",
+        "privacy_issuers": "Configurar los nombres de quienes firman documentos laborales",
+        "automatic_failed": "No se pudo emitir el documento automáticamente. El equipo de atención puede revisar la solicitud.",
+        "automatic_failed_fields": "No se pudo emitir el documento automáticamente. Revisa estos campos de combinación: {fields}.",
+        "errors": {
+          "attachment_limit": "Los archivos superan los límites de este servicio o el servicio no admite adjuntos.",
+          "automatic_issue_not_allowed": "Un servicio restringido o que requiera aprobación no puede emitir documentos automáticamente.",
+          "issue_mode": "Elige cómo emite documentos este servicio.",
+          "letter_fields_unsafe": "La plantilla utiliza campos que no se pueden incluir en un documento automático.",
+          "letter_issue_disabled": "No se puede emitir un documento para esta solicitud.",
+          "letter_issuer_invalid": "Introduce el nombre, el cargo y el idioma del documento.",
+          "letter_number_required": "Añade el campo de combinación del número de documento a la plantilla.",
+          "letter_template": "Elige una versión publicada de una plantilla de documento para este servicio."
+        },
+        "fields": {
+          "choice": "Respuesta de la solicitud (opción)",
+          "document_number": "Número de documento",
+          "issuer_name": "Entidad jurídica emisora",
+          "issuer_tax_id": "Identificación fiscal del emisor",
+          "protocol": "Número de protocolo de la solicitud",
+          "signatory_name": "Nombre impreso de la persona firmante",
+          "signatory_title": "Cargo de la persona firmante",
+          "submitted_on": "Fecha de envío de la solicitud"
+        }
+      }
+    }
+  }
+}

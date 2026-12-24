@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "succession": {
+      "settings": { "readinessDescription": "Retired levels remain on existing nominations and cannot be selected for new ones.", "inactive": "Inactive", "noLevels": "No readiness levels have been added.", "openCatalog": "Manage readiness in Catalogs", "periods": "Default review periods", "periodsDescription": "These periods are used when the planner does not specify a review date.", "plan": "Succession plan", "nomination": "Successor nomination", "exitRisk": "Exit risk judgement", "months": "{count} month | {count} months" },
+      "permissions": {
+        "propose": "Propose successors and succession plans",
+        "read": "View succession plans, pools and reviews",
+        "manage": "Manage succession plans, nominations and pools",
+        "export": "Export succession data",
+        "configure": "Configure succession settings"
+      },
+      "nav": {
+        "team_succession": "Succession proposals",
+        "team_succession_description": "My own proposals and their state.",
+        "group": "Succession",
+        "overview": "Succession overview",
+        "overview_description": "The bench by unit and the plans that need attention.",
+        "plans": "Succession Plans",
+        "plans_description": "Plans for critical posts and people, with their successors.",
+        "pools": "Succession Pools",
+        "pools_description": "Groups of people prepared for a family of roles.",
+        "reviews": "Succession Reviews",
+        "reviews_description": "Planned and closed reviews of the bench.",
+        "settings": "Succession",
+        "settings_description": "Readiness levels and review periods."
+      },
+      "breadcrumbs": {
+        "plan": "Succession Plan",
+        "talent_card": "Talent card"
+      },
+      "profile": "Succession planner",
+      "profile_description": "Plans for critical posts and reviews confidential succession records within a Grant.",
+      "privacy": { "planning": "Confidential succession planning and reviews", "risk": "Human Exit Risk Judgements" },
+      "errors": { "denied": "You do not have access to this succession record.", "missing": "This succession record was not found.", "refused": "This change is not allowed in the current state." },
+      "notice": "Do not record health, pregnancy, leave, age, family or protected characteristics.",
+      "empty": "No succession records to show",
+      "hidden": "Name not available to you",
+      "stale": "Needs review",
+      "incumbent": "Incumbents",
+      "vacant": "Vacant post",
+      "successors": "Successor bench",
+      "gap": "Open successor slot",
+      "submit": "Save",
+      "placement": "Released Talent Placement",
+      "reminder": "A confidential succession record is due for review.",
+      "intake": { "title": "Review manager proposals", "acceptProposal": "Accept proposal", "declineProposal": "Decline proposal", "soleAuthority": "Confirm as sole planner", "export": "Export plans", "print": "Print plans", "reason": "Reason for disclosure", "planId": "Existing plan ID", "poolId": "Existing pool ID" },
+      "bench": { "noConfirmed": "No confirmed successor", "nobodyReady": "Nobody ready now", "singleSuccessor": "One confirmed successor", "pastReview": "Past review date" },
+      "proposal": { "plan": "Plan", "successor": "Successor", "exit_risk": "Exit Risk Judgement", "membership": "Pool membership" },
+      "states": { "proposed": "Proposed", "accepted": "Accepted", "declined": "Declined", "confirmed": "Confirmed", "withdrawn": "Withdrawn", "lapsed": "Lapsed", "realised": "Appointed to post", "active": "Active", "ended": "Ended", "planned": "Planned", "held": "Held", "closed": "Closed", "retired": "Retired" },
+      "actions": { "declare": "Add plan", "successor": "Propose successor", "nominate": "Nominate successor", "confirm": "Confirm", "withdraw": "Withdraw", "retire": "Retire plan", "exitRisk": "Add Exit Risk Judgement", "membership": "Propose membership", "proposeMembership": "Propose membership", "pool": "Add pool", "review": "Plan review", "closeReview": "Close review" },
+      "fields": { "post": "Post type", "unitId": "Unit ID", "jobId": "Job ID", "positionId": "Position ID", "criteria": "Criticality codes", "rationale": "Rationale", "relationshipId": "Employment Relationship ID", "readiness": "Readiness", "justification": "Justification", "level": "Exit risk", "impact": "Impact of loss", "reasons": "Reason codes", "note": "Judgement", "poolName": "Pool name", "name": "Name", "ownerRelationshipId": "Owner's Relationship ID", "purpose": "Purpose", "reviewBy": "Review by", "date": "Date" },
+      "catalog": { "criticality": "Criticality criteria", "readiness": "Readiness", "reasons": "Exit risk reasons", "impact": "Impact", "hard_to_replace": "Hard to replace", "vacancy_risk": "Vacancy risk", "named_to_authority": "Named to an authority", "single_holder_of_knowledge": "Single holder of knowledge", "ready_now": "Ready now", "ready_1_2_years": "Ready in one to two years", "ready_3_plus_years": "Ready in three years or more", "growth": "Growth", "pay": "Pay", "manager_relationship": "Relationship with manager", "workload": "Workload", "external_offer": "External offer", "relocation": "Relocation", "other": "Other", "job_in_unit": "Job in unit", "position": "Position", "low": "Low", "medium": "Medium", "high": "High" },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Succession will appear here as soon as it is ready."
+      }
+    }
+  }
+}

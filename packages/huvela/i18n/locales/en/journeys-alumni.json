@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "alumni": {
+    "title": "Alumni memberships", "mine": "My alumni membership", "permission": "Manage my alumni membership",
+    "description": "Keep in touch after employment with your consent.", "terms": "Alumni terms",
+    "interest": "Interests", "all": "All interests", "email": "Email", "phone": "Phone", "reason": "Export reason",
+    "export": "Export memberships", "empty": "No matching memberships", "withdraw": "Withdraw membership", "enrol": "Join with {title}",
+    "instructions": "Ask HR for the alumni terms and accept them before joining.", "receipts": "Return receipts", "receipt": "Return receipt", "no_receipts": "No return receipts are available.",
+    "interests": { "news": "News", "openings": "Job openings", "rehire_contact": "Rehire contact" },
+    "errors": { "former_only": "This page is for linked former workers.", "former_expired": "The former-worker access period has ended.", "contact_required": "Provide a valid email or phone number and choose at least one interest.", "terms_required": "Accept the alumni terms before joining.", "fresh_terms_required": "Ask HR for a new copy of the terms to accept.", "membership_missing": "There is no membership to withdraw." }
+  } } }
+}

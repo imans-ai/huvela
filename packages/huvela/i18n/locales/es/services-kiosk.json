@@ -1,0 +1,35 @@
+{
+  "huvela": {
+    "services": {
+      "device_capabilities": { "self_service": "Autoservicio de Recursos Humanos" },
+      "requests": { "origins": { "kiosk": "En un quiosco" } },
+      "kiosk": {
+        "title": "Autoservicio de Recursos Humanos",
+        "description": "Busca un servicio o consulta una solicitud en este quiosco.",
+        "setting": "Disponible en el quiosco",
+        "setting_help": "Para solicitudes laborales no confidenciales que una persona presenta por su cuenta, sin adjuntos ni preguntas sobre terceros.",
+        "code": "Número de matrícula o credencial",
+        "pin": "PIN del trabajador",
+        "repeat_pin": "Vuelve a introducir tu PIN para enviar la solicitud",
+        "continue": "Continuar",
+        "finish": "Finalizar y limpiar la pantalla",
+        "back": "Volver a los servicios",
+        "submit": "Enviar solicitud",
+        "alternative": "Si no puedes usar un PIN, puedes acudir al mostrador de Recursos Humanos.",
+        "services": "Servicios disponibles",
+        "no_services": "No tienes servicios disponibles aquí en este momento.",
+        "requests": "Tus solicitudes recientes",
+        "no_requests": "No tienes solicitudes que puedas consultar aquí.",
+        "status": "Solicitud {protocol}: {state}",
+        "submitted": "Solicitud {protocol} recibida. Conserva este número para consultar con Recursos Humanos.",
+        "collect_letter": "Puedes recoger el documento emitido en Recursos Humanos.",
+        "errors": {
+          "kiosk_not_allowed": "Este servicio no puede publicarse para el quiosco. Revisa la clase de datos, la confidencialidad, quién puede solicitarlo y el formulario.",
+          "kiosk_answer": "Revisa las respuestas y completa los campos obligatorios.",
+          "kiosk_service_changed": "Este servicio ha cambiado. Finaliza la sesión y vuelve a entrar para ver el formulario actualizado.",
+          "kiosk_no_replay": "Las solicitudes del quiosco no aceptan cabeceras de repetición ni de versión."
+        }
+      }
+    }
+  }
+}

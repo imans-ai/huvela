@@ -1,0 +1,76 @@
+name: Bug report · Relatar um erro
+description: Something does not work as it should. · Algo não funciona como deveria.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English, Portuguese or Spanish. **Do not include real personal data**: no names, tax IDs, payslips or screenshots of real people.
+        *Escreva em português se preferir. **Não inclua dados pessoais reais.***
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: O que aconteceu e o que você esperava?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Passo a passo. With the demo data (Grupo Taruvel) if you can. Name the persona or role you were using.
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Not sure
+        - People and structure
+        - Time and leave
+        - Pay and benefits
+        - Hiring and journeys
+        - Development and performance
+        - Safety and health
+        - Employee experience
+        - Insight and reports
+        - Installation and configuration
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Huvela version
+      description: The release tag or commit, or "live demo".
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options:
+        - Embedded (NUXT_DATABASE_URL is empty)
+        - PostgreSQL
+        - Live demo
+        - I do not know
+  - type: textarea
+    id: extra
+    attributes:
+      label: Logs, screenshots, browser and system
+      description: Server log around the error, browser and device, anything else that helps. Check them for personal data and secrets.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: There is no real personal data here.
+          required: true

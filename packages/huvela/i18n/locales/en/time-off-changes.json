@@ -1,0 +1,224 @@
+{
+  "huvela": {
+    "time_off_changes": {
+      "request_types": {
+        "amendment": "Change to approved time off",
+        "cancellation": "Cancellation of approved time off",
+        "balance_adjustment": "Balance adjustment"
+      },
+      "stages": {
+        "leave_administrator": "Leave administrator"
+      },
+      "end_reasons": {
+        "amended": "Replaced by a change of dates",
+        "cancelled_by_request": "Cancelled by an approved cancellation",
+        "terminated": "Ended by the termination",
+        "termination_undone": "The termination no longer stands",
+        "restored": "Restored after the termination was undone"
+      },
+      "reasons": {
+        "absence_changed": "The absence changed"
+      },
+      "basis": {
+        "restored": "{quantity} restored from the lot earned from {from}"
+      },
+      "privacy": {
+        "balance_adjustments": "Corrections and restorations of time-off balances, with their reasons",
+        "termination_effects": "What a termination changed in a person's time off, so it can be restored"
+      },
+      "lot_states": {
+        "accruing": "Accruing",
+        "vested": "Available",
+        "forfeited": "Forfeited",
+        "expired": "Expired",
+        "closed": "Closed",
+        "needs_review": "Needs review"
+      },
+      "errors": {
+        "not_changeable": "Only approved time off can be changed this way.",
+        "already_started": "This time off has already started. HR can change the absence itself.",
+        "change_waiting": "A change to this time off is already waiting. Withdraw it first.",
+        "type_not_requestable": "This kind of time off cannot be asked for.",
+        "retroactive": "The new dates cannot be in the past.",
+        "nothing_changed": "The new dates are the same as the approved ones.",
+        "reason_required": "Give a reason.",
+        "no_approver": "Nobody can decide this yet. Ask HR.",
+        "not_a_change": "This is not a change to approved time off.",
+        "original_moved": "The approved time off changed meanwhile. Open it again.",
+        "quantity_invalid": "Write a number, such as 2 or -1.5.",
+        "quantity_zero": "The quantity cannot be zero.",
+        "quantity_positive": "The quantity must be more than zero.",
+        "lot_gone": "This balance no longer exists.",
+        "adjustment_closed": "This adjustment was already decided or withdrawn.",
+        "lot_not_expired": "Only an expired balance can be restored.",
+        "use_by_in_future": "The last day of use must be after today.",
+        "more_than_returned": "Only {available} can be restored from this balance.",
+        "request_not_restorable": "A withdrawn request is not restored. The person can ask again.",
+        "termination_still_stands": "The termination still stands.",
+        "effect_closed": "This item was already handled."
+      },
+      "amend": {
+        "title": "Change the dates",
+        "intro": "The approved dates stay in force until the change is decided. The days are counted and checked again when you send it.",
+        "submit": "Send the change",
+        "starts_on": "First day",
+        "ends_on": "Last day",
+        "comparison": "Dates now and dates asked",
+        "now": "Approved now",
+        "asked": "Asked",
+        "choose_dates": "Choose the new dates.",
+        "balance_note": "If the new dates take more days, only the extra days are held until the decision.",
+        "note": "Note",
+        "note_help": "Optional. Do not write health information here.",
+        "range": "{from} to {to}"
+      },
+      "cancel": {
+        "title": "Cancel this time off",
+        "intro": "If it is your own time off and nothing of it was completed yet, it is cancelled at once. Otherwise the cancellation goes for approval.",
+        "submit": "Cancel the time off",
+        "reason": "Reason",
+        "reason_help": "Do not write health information here."
+      },
+      "panel": {
+        "title": "Changes",
+        "amend": "Change dates",
+        "cancel": "Cancel",
+        "waiting": "A change is waiting for a decision.",
+        "kinds": {
+          "amendment": "Change of dates",
+          "cancellation": "Cancellation"
+        },
+        "from_to": "From {before} to {after}",
+        "withdraw": {
+          "title": "Withdraw this change?",
+          "description": "The approved time off stays as it is.",
+          "confirm": "Withdraw",
+          "action": "Withdraw"
+        },
+        "toasts": {
+          "amendment_sent": "Change sent for approval",
+          "cancellation_sent": "Cancellation sent for approval",
+          "cancelled": "Time off cancelled",
+          "withdrawn": "Change withdrawn"
+        }
+      },
+      "adjustments": {
+        "title": "Balance adjustments",
+        "intro": "Correct a balance with a reason. Another leave administrator approves each adjustment before it counts. Days returned to an expired balance can be restored with a new deadline.",
+        "list_title": "Adjustments asked",
+        "filter": "Show",
+        "states": {
+          "pending": "Waiting for approval",
+          "posted": "Counted",
+          "rejected": "Not approved",
+          "withdrawn": "Withdrawn",
+          "all": "All"
+        },
+        "columns": {
+          "person": "Person",
+          "what": "Adjustment",
+          "reason": "Reason",
+          "state": "State",
+          "actions": "Actions"
+        },
+        "kinds": {
+          "adjustment": "{quantity} from {on}",
+          "restoration": "{quantity} restored, usable until {until}"
+        },
+        "empty": {
+          "title": "No adjustments",
+          "description": "Adjustments and restorations asked appear here."
+        },
+        "withdraw": {
+          "title": "Withdraw this adjustment?",
+          "description": "The balance stays as it is and the approval is cancelled.",
+          "confirm": "Withdraw",
+          "action": "Withdraw",
+          "named": "Withdraw the adjustment for {name}"
+        },
+        "toasts": {
+          "requested": "Adjustment sent for approval",
+          "restored": "Days restored",
+          "withdrawn": "Adjustment withdrawn"
+        },
+        "lots": {
+          "title": "Balances of a person",
+          "person": "Person",
+          "line": "Earned from {from} to {to}: balance {balance}, available {available}",
+          "adjust": "Adjust",
+          "adjust_named": "Adjust the balance: {type}",
+          "restore": "Restore",
+          "restore_named": "Restore returned days: {type}",
+          "empty": {
+            "title": "No balances",
+            "description": "This person has no time-off balance to adjust."
+          }
+        },
+        "form": {
+          "lot": "{type}, earned from {from} to {to}: balance {balance}, available {available}.",
+          "quantity": "Quantity",
+          "effective_on": "Counts from",
+          "effective_on_help": "Leave empty to count from today.",
+          "use_by": "Usable until",
+          "reason": "Reason",
+          "adjustment": {
+            "title": "Adjust a balance",
+            "submit": "Send for approval",
+            "intro": "Another leave administrator approves the adjustment. It counts only after that.",
+            "quantity_help": "Positive to add, negative to remove, in the balance's unit."
+          },
+          "restoration": {
+            "title": "Restore returned days",
+            "submit": "Restore",
+            "intro": "The days returned to this expired balance move to a new balance, usable until the date you give.",
+            "quantity_help": "At most what this balance still holds."
+          }
+        }
+      },
+      "terminations": {
+        "title": "After terminations",
+        "intro": "What a termination changed in time off and no longer stands, or could not change. Cancelling a termination restores nothing by itself: restore each item here, or leave it as it is.",
+        "subjects": {
+          "request": "A request",
+          "absence": "An absence"
+        },
+        "actions": {
+          "cancelled": "{what} from {from} to {to}, after the last day ({last})",
+          "truncated": "{what} from {from} to {to}, running past the last day ({last})",
+          "withdrawn": "{what} from {from} to {to}, waiting past the last day ({last})"
+        },
+        "states": {
+          "applied": "Changed by the termination",
+          "blocked": "Not changed: it reaches a closed period",
+          "restorable": "Termination undone: can be restored",
+          "restored": "Restored",
+          "dismissed": "Left as it is"
+        },
+        "columns": {
+          "person": "Person",
+          "what": "What",
+          "state": "State",
+          "actions": "Actions"
+        },
+        "empty": {
+          "title": "Nothing to handle",
+          "description": "Items appear here when a termination is cancelled, or when a termination could not change an absence."
+        },
+        "restore": "Restore",
+        "restore_named": "Restore for {name}",
+        "leave": "Leave as it is",
+        "leave_named": "Leave as it is for {name}",
+        "toasts": {
+          "restored": "Restored",
+          "dismissed": "Left as it is"
+        },
+        "dismiss": {
+          "title": "Leave as it is: {name}",
+          "intro": "The item leaves the worklist. Say why, for the record.",
+          "submit": "Leave as it is",
+          "reason": "Reason"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+name: Feature request · Sugerir uma melhoria
+description: Something Huvela should do or do better. · Algo que o Huvela deveria fazer ou fazer melhor.
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation, who is in it and what gets in the way today. O que você está tentando fazer, e o que atrapalha hoje?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: Como você gostaria que fosse?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you solve it today?
+      description: A spreadsheet, another system, by hand? Como você resolve hoje?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Not sure
+        - People and structure
+        - Time and leave
+        - Pay and benefits
+        - Hiring and journeys
+        - Development and performance
+        - Safety and health
+        - Employee experience
+        - Insight and reports
+        - Installation and configuration
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to work on it?
+      options:
+        - 'No · Não'
+        - 'Yes, after we agree on the approach · Sim, depois de combinarmos como'

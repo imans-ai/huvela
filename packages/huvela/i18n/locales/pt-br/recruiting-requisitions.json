@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "recruiting": {
+      "requisitions": {
+        "request_type": "Requisição de pessoal",
+        "stages": {
+          "recruiting_lead": "Liderança de recrutamento"
+        },
+        "privacy": {
+          "requisitions": "Planejamento de contratações: quem pediu a contratação, quem a lidera e quem uma reposição substitui."
+        },
+        "states": {
+          "draft": "Rascunho",
+          "pending_approval": "Aguardando aprovação",
+          "returned": "Devolvida",
+          "authorised": "Autorizada",
+          "rejected": "Recusada",
+          "cancelled": "Cancelada"
+        },
+        "kinds": {
+          "new": "Aumento de quadro",
+          "replacement": "Reposição"
+        },
+        "pay_periods": {
+          "hour": "por hora",
+          "month": "por mês",
+          "year": "por ano"
+        },
+        "means": {
+          "approval": "Aprovada",
+          "direct": "Autorizada diretamente"
+        },
+        "slot_states": {
+          "pending": "Aguardando autorização",
+          "authorised": "Livre",
+          "reserved": "Reservada por uma proposta",
+          "consumed": "Preenchida",
+          "withdrawn": "Retirada"
+        },
+        "material": {
+          "slots_added": "mais vagas autorizadas",
+          "legal_entity": "outra empresa",
+          "establishment": "outro estabelecimento",
+          "unit": "outra unidade",
+          "job": "outro cargo",
+          "kind": "outro tipo",
+          "cost_centre": "outro centro de custo",
+          "budget_ceiling": "um teto de orçamento maior",
+          "validity": "uma validade mais longa",
+          "standing": "a mudança de requisição permanente"
+        },
+        "frozen": "Congelada",
+        "standing": "Requisição permanente",
+        "amendment_pending": "Alteração aguardando aprovação",
+        "fields": {
+          "number": "Número",
+          "title": "Título",
+          "state": "Situação",
+          "legal_entity": "Empresa",
+          "establishment": "Estabelecimento",
+          "unit": "Unidade",
+          "job": "Cargo",
+          "kind": "Tipo",
+          "cost_centre": "Centro de custo",
+          "slots": "Vagas autorizadas",
+          "budget": "Orçamento",
+          "budget_min": "Orçamento a partir de",
+          "budget_max": "Orçamento até",
+          "currency": "Moeda",
+          "pay_period": "Período",
+          "standing": "Requisição permanente",
+          "valid_until": "Válida até",
+          "justification": "Justificativa",
+          "amendment_reason": "Motivo da alteração",
+          "reason": "Motivo",
+          "requester": "Pedida por",
+          "hiring_manager": "Gestor(a) da vaga",
+          "authorisation": "Autorização",
+          "range": "Faixa salarial"
+        },
+        "list": {
+          "description": "As requisições das empresas e unidades que você atende: o que foi pedido, a aprovação e as vagas autorizadas.",
+          "search": "Buscar por número ou título",
+          "all_states": "Todas as situações",
+          "add": "Nova requisição",
+          "slots": "{free} livres de {live}",
+          "empty_title": "Nenhuma requisição ainda",
+          "empty_description": "As requisições que os gestores pedirem, ou que você redigir, aparecem aqui."
+        },
+        "form": {
+          "create_title": "Pedir uma contratação",
+          "edit_title": "Editar a requisição",
+          "amend_title": "Alterar a requisição",
+          "intro": "Diga onde e para qual cargo precisa de pessoas, quantas e o orçamento. Ela vai para aprovação quando você enviar.",
+          "amend_intro": "Mais vagas autorizadas, outro local, cargo, tipo ou centro de custo, um teto de orçamento maior ou uma validade mais longa voltam para aprovação; enquanto isso, valem as condições já autorizadas.",
+          "unit_help": "Só as unidades para as quais você pode pedir.",
+          "slots_help": "Cada vaga autorizada é uma pessoa contratada.",
+          "standing_help": "Para contratação contínua, válida até uma data.",
+          "material_help": "Quem aprova lê este motivo.",
+          "budget": "Orçamento",
+          "create": "Salvar o rascunho",
+          "save": "Salvar",
+          "amend": "Alterar"
+        },
+        "actions": {
+          "submit": "Enviar para aprovação",
+          "authorise": "Autorizar",
+          "open_opening": "Abrir uma vaga",
+          "edit": "Editar",
+          "amend": "Alterar",
+          "freeze": "Congelar",
+          "unfreeze": "Descongelar",
+          "cancel": "Cancelar a requisição"
+        },
+        "detail": {
+          "waiting_title": "Aguardando na Caixa de entrada de quem aprova",
+          "waiting_description": "A liderança de recrutamento decide; você é avisado quando for aprovada, devolvida ou recusada.",
+          "frozen_title": "Congelada: nenhuma proposta nova",
+          "amendment_title": "A revisão {revision} aguarda aprovação",
+          "amendment_description": "Ela traz {changes}. Pedido: {slots} vagas autorizadas, orçamento {budget}. As condições autorizadas valem até a aprovação.",
+          "budget": "{min} a {max} {currency} {period}",
+          "no_range": "Nenhuma faixa salarial se aplica",
+          "slots_title": "Vagas autorizadas",
+          "slots_summary": "{free} livres, {pending} aguardando autorização, {reserved} reservadas por proposta, {consumed} preenchidas",
+          "slot": "Vaga autorizada {ordinal}",
+          "replacement": "Reposição",
+          "replaces": "Repõe {name}",
+          "revisions_title": "Revisões",
+          "no_revisions": "Ainda não enviada.",
+          "revision": "Revisão {revision}",
+          "revision_terms": "{slots} vagas autorizadas · orçamento {budget}",
+          "cancel_intro": "Toda vaga autorizada livre é retirada. Uma proposta já enviada segura a sua: retire a proposta antes.",
+          "freeze_intro": "Nenhuma proposta nova é enviada enquanto a requisição está congelada; a seleção continua.",
+          "submitted": "Requisição enviada",
+          "authorised": "Requisição autorizada",
+          "unfrozen": "Requisição descongelada"
+        },
+        "hiring": {
+          "description": "O que você pediu, o que aguarda a sua decisão e as vagas de que você participa.",
+          "ask": "Pedir uma contratação",
+          "awaiting_title": "Aguardando a sua decisão",
+          "awaiting_description": "Decida na Caixa de entrada.",
+          "requested_title": "As suas requisições",
+          "requested_empty": "Você ainda não pediu uma contratação.",
+          "openings_title": "Vagas de que você participa",
+          "openings_empty_title": "Nenhuma vaga ainda",
+          "openings_empty_description": "Quando alguém do recrutamento incluir você na equipe de uma vaga, ela aparece aqui.",
+          "slots": "{count} vaga autorizada | {count} vagas autorizadas",
+          "nothing_title": "Nenhuma contratação para você ainda",
+          "nothing_description": "Esta página mostra as contratações que você pede como responsável por unidade ou gestor e as seleções de que você participa."
+        },
+        "errors": {
+          "outside_your_grants": "O seu acesso não cobre este local.",
+          "outside_your_units": "Você só pode pedir contratações para as unidades que chefia ou em que tem pessoas sob a sua gestão.",
+          "title_required": "Dê um título à requisição.",
+          "kind_invalid": "Escolha o tipo.",
+          "relationship_kind_invalid": "Escolha o tipo de vínculo.",
+          "slots_invalid": "As vagas autorizadas são um número inteiro de 1 a 200.",
+          "establishment_unknown": "Escolha um estabelecimento desta empresa.",
+          "establishment_inactive": "O estabelecimento está encerrado.",
+          "cost_centre_unknown": "Escolha um centro de custo.",
+          "cost_centre_inactive": "O centro de custo não está ativo.",
+          "cost_centre_of_another_legal_entity": "O centro de custo é de outra empresa.",
+          "budget_invalid": "O orçamento é um valor maior que zero.",
+          "budget_incomplete": "O orçamento precisa da moeda, do período e de pelo menos um valor.",
+          "budget_inverted": "O mínimo do orçamento está acima do máximo.",
+          "valid_until_required": "A requisição permanente tem uma data final de validade.",
+          "valid_until_past": "A data final de validade já passou.",
+          "hiring_manager_unknown": "O(a) gestor(a) da vaga não trabalha mais aqui.",
+          "replacement_only": "Só uma reposição indica quem é reposto.",
+          "more_replaced_than_slots": "Há mais pessoas repostas do que vagas autorizadas.",
+          "replaced_relationship_unknown": "O vínculo reposto não foi encontrado.",
+          "slots_in_use": "Vagas autorizadas reservadas por proposta ou preenchidas não podem ser retiradas.",
+          "not_a_draft": "Só um rascunho ou uma requisição devolvida é editado ou enviado.",
+          "no_decider": "Ninguém pode decidir esta requisição: peça a um administrador que indique a liderança de recrutamento.",
+          "reason_required": "Diga o motivo.",
+          "not_amendable": "Só uma requisição enviada ou autorizada é alterada.",
+          "approval_required": "Aqui as requisições precisam de aprovação: envie-a.",
+          "nothing_to_authorise": "Nada aguarda autorização.",
+          "requisition_closed": "A requisição está encerrada.",
+          "slot_reserved": "Uma proposta reserva uma vaga autorizada: retire a proposta antes.",
+          "cancel_needs_recruiting": "Peça ao recrutamento para cancelar uma requisição autorizada.",
+          "not_authorised": "A requisição não está autorizada.",
+          "already_frozen": "A requisição já está congelada.",
+          "not_frozen": "A requisição não está congelada.",
+          "requisition_frozen": "A requisição está congelada.",
+          "requisition_expired": "A requisição não está mais válida.",
+          "no_slot": "Nenhuma vaga autorizada está livre.",
+          "slot_not_reserved_by_offer": "Essa vaga autorizada não está reservada por esta proposta."
+        }
+      }
+    }
+  }
+}

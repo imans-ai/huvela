@@ -1,0 +1,8 @@
+{
+  "huvela": { "learningEffectiveness": {
+    "title": "Training effectiveness", "choose": "Choose a Learning Item", "empty": "No training data yet", "enrolled": "Enrolled", "completed": "Completed", "noShow": "Did not attend", "minutes": "Training minutes",
+    "reaction": "Anonymous reactions", "usefulness": "Usefulness", "close": "Close reaction collection", "confirmClose": "No more answers will be accepted for this version. Results are released only when there are enough answers.",
+    "application": "Application follow-up", "upcoming": "Upcoming", "due": "Due", "opened": "Opened", "result": "Intended outcome and owner’s note", "interpretation": "Training completion and reactions do not measure competence at work or prove an effect on business results.",
+    "state": { "hidden": "Only the programme owner and instructors can see reactions", "not_opened": "Not opened", "collecting": "Collecting", "suppressed": "Not enough answers to show results", "released": "Released" }
+  } }
+}

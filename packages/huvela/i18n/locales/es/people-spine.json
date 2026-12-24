@@ -1,0 +1,44 @@
+{
+  "huvela": {
+    "people": {
+      "spine": {
+        "privacy": {
+          "workforce_statistics": "Estadísticas de plantilla: las coordenadas codificadas de cada relación laboral a lo largo del tiempo (empresa, establecimiento, unidad, puesto, tipo, categoría, tipo de contrato, equivalente a tiempo completo, fechas, forma de salida), seudonimizadas y usadas solo en estadísticas agregadas"
+        },
+        "settings": {
+          "statistics": "Estadísticas de plantilla y cierre de los datos de personas"
+        },
+        "errors": {
+          "settings": "El plazo de gracia es un número entero de días, de 0 a 27."
+        },
+        "coverage": {
+          "history_truncated": "Historial interrumpido 180 días después de la salida: la organización desactivó las estadísticas de plantilla, y los antiguos trabajadores dejan de contar cuando su registro se restringe."
+        },
+        "ports": {
+          "separation_class": "Clase de salida de una extinción"
+        },
+        "dimensions": {
+          "kind": "Tipo de relación",
+          "worker_category": "Categoría del trabajador",
+          "contract_type": "Tipo de contrato",
+          "arrangement": "Modalidad de trabajo",
+          "counts_as_headcount": "Cuenta en la plantilla",
+          "tracks_time": "Registra jornada",
+          "succession_kind": "Sucesión",
+          "job": "Puesto",
+          "work_location": "Lugar de trabajo"
+        },
+        "separation_classes": {
+          "voluntary": "Voluntaria",
+          "involuntary": "Involuntaria",
+          "mutual": "Mutuo acuerdo",
+          "end_of_term": "Fin de contrato",
+          "retirement": "Jubilación",
+          "death": "Fallecimiento",
+          "other": "Otra",
+          "unknown": "Desconocida"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "huvela": {
+    "agenda": {
+      "permissions": {
+        "view": "Ver o calendário do DP",
+        "manage": "Gerenciar o calendário do DP"
+      },
+      "nav": {
+        "agenda": "Calendário do DP",
+        "agenda_description": "Prazos, eventos recorrentes e quem responde por cada um.",
+        "settings": "Calendário do DP",
+        "settings_description": "Quem responde por cada obrigação e os itens recorrentes da sua organização."
+      },
+      "errors": {
+        "window_reversed": "O fim do período vem antes do início.",
+        "window_too_long": "O calendário mostra no máximo treze meses de cada vez.",
+        "title_required": "Dê ao item um título de até 200 caracteres.",
+        "unknown_family": "Esta família não é uma das que o calendário conhece.",
+        "month_out_of_range": "Escolha um mês de janeiro a dezembro.",
+        "active_range_reversed": "O último dia vem antes do primeiro.",
+        "profile_required": "Escolha um perfil de acesso.",
+        "person_required": "Escolha uma pessoa.",
+        "external_name_required": "Informe o nome do terceiro.",
+        "establishment_of_other_entity": "Este estabelecimento pertence a outra empresa.",
+        "date_outside_active_range": "A data está fora do período em que o item está ativo.",
+        "date_required": "Escolha uma data.",
+        "item_removed": "Este item foi removido.",
+        "reason_required": "Informe o motivo.",
+        "evidence_required": "Inclua uma observação ou um link para o comprovante.",
+        "link_invalid": "O link deve começar com http:// ou https://.",
+        "already_marked": "Este item já está marcado. Reabra-o antes.",
+        "mark_removed": "Esta marcação já foi removida.",
+        "owner_completes": "Este item é concluído onde ele é gerido, não no calendário."
+      },
+      "families": {
+        "payroll": "Folha de pagamento",
+        "thirteenth": "13º salário",
+        "esocial": "eSocial",
+        "fgts": "FGTS",
+        "taxes": "Tributos e contribuições",
+        "annual_statements": "Declarações anuais",
+        "terminations": "Desligamentos",
+        "benefit_providers": "Operadoras de benefícios",
+        "collective_agreements": "Normas coletivas",
+        "time_off": "Férias e afastamentos",
+        "worktime": "Jornada e ponto",
+        "safety": "Segurança do trabalho",
+        "occupational_health": "Saúde ocupacional",
+        "learning": "Treinamentos",
+        "organization": "Itens da sua organização",
+        "unknown": "Outros"
+      },
+      "items": {
+        "organization_item": "{title}",
+        "restricted": "Item restrito"
+      },
+      "rules": {
+        "once": "Na data definida pela sua organização.",
+        "monthly": "Todo mês, pela regra da sua organização.",
+        "yearly": "Uma vez por ano, pela regra da sua organização."
+      },
+      "sources": {
+        "dataset_not_covered": "O calendário legal deste país ainda não cobre o período.",
+        "failed": "O calendário não conseguiu ler estes itens. Tente de novo; se persistir, avise o administrador.",
+        "superseded": "Substituído por {by}.",
+        "covered_until": "Os itens aparecem só até {until}.",
+        "status": {
+          "failed": "Uma fonte do calendário não respondeu ({source})",
+          "not_covered": "Uma fonte não cobre este período ({source})",
+          "partial": "Uma fonte cobre só parte deste período ({source})",
+          "superseded": "Uma fonte foi substituída ({source})"
+        }
+      },
+      "notifications": {
+        "digest": {
+          "label": "Resumo diário do calendário do DP",
+          "description": "Uma vez por dia, os itens atrasados do calendário do DP e os que vencem nos próximos sete dias.",
+          "title": "Calendário do DP em {legalEntity}",
+          "body": "Atrasados: {overdue}. A vencer nos próximos sete dias: {dueSoon}."
+        },
+        "statutory_overdue": {
+          "label": "Prazo legal atrasado",
+          "description": "Quando um prazo legal pelo qual você responde passa sem ser cumprido.",
+          "title": "Um prazo legal pelo qual você responde está atrasado",
+          "body": "{legalEntity}: venceu em {dueOn}."
+        }
+      },
+      "privacy": {
+        "records": "Calendário do DP: quem responde por cada obrigação, os itens da organização e as marcações feitas neles."
+      },
+      "timing": {
+        "upcoming": "Próximo",
+        "due_soon": "Vence em breve",
+        "overdue": "Atrasado",
+        "missed": "Perdido",
+        "closed": "Concluído",
+        "closed_marked": "Marcado como feito"
+      },
+      "kinds": {
+        "deadline": "Prazo",
+        "recurring_event": "Evento recorrente",
+        "closing_period": "Fechamento",
+        "task": "Tarefa",
+        "milestone": "Marco"
+      },
+      "item": {
+        "due": "Vence em {date}",
+        "statutory": "Legal",
+        "shifted": "(movido de {date}, que não é dia útil)",
+        "source": "Fonte: {source}",
+        "unconfirmed_title": "Não confirmado: confira com um especialista",
+        "evidence": "Comprovante:",
+        "history": "Antes de esta área assumir: {mark}",
+        "restricted_help": "Você não tem acesso aos detalhes deste item.",
+        "responsible": "Responsável: {who}",
+        "reference": "Referência, não oficial"
+      },
+      "responsible": {
+        "nobody": "ninguém no Huvela",
+        "external": "{name} (fora do Huvela)",
+        "person_unknown": "uma pessoa que você não pode ver",
+        "profile": "quem tem o perfil {profile}"
+      },
+      "marks": {
+        "done_note": "Concluído. {note}",
+        "waived_note": "Dispensado: {note}",
+        "action": "Marcar como concluído",
+        "reopen": "Reabrir",
+        "done": "Concluído",
+        "waived": "Não se aplica desta vez",
+        "form_title": "Marcar o item",
+        "save": "Salvar",
+        "completion": "O que aconteceu",
+        "reason": "Por que não se aplica",
+        "reason_help": "Obrigatório. Fica no histórico do item.",
+        "note": "Observação",
+        "note_help": "Diga como foi feito ou inclua abaixo um link para o comprovante.",
+        "link_url": "Link para o comprovante",
+        "link_help": "Opcional, como o recibo no seu sistema de documentos.",
+        "link_label": "Nome do link",
+        "link_default": "Comprovante",
+        "remove": {
+          "title": "Reabrir este item?",
+          "description": "A marcação fica no histórico e o item volta a ficar em aberto.",
+          "confirm": "Reabrir",
+          "reason": "Reaberto pelo calendário do DP.",
+          "done": "O item voltou a ficar em aberto."
+        }
+      },
+      "schedules": {
+        "once": "Em {date}",
+        "monthly": "Todo mês: {rule}",
+        "yearly": "Todo ano em {month}: {rule}"
+      },
+      "rules_text": {
+        "relative_business_days": "{count}º dia útil | {count}º dia útil",
+        "relative_calendar_days": "dia {count} | dia {count}",
+        "day_of_month": "dia {day}, antecipado se não for dia útil",
+        "last_business_day": "último dia útil"
+      },
+      "months": {
+        "1": "janeiro",
+        "2": "fevereiro",
+        "3": "março",
+        "4": "abril",
+        "5": "maio",
+        "6": "junho",
+        "7": "julho",
+        "8": "agosto",
+        "9": "setembro",
+        "10": "outubro",
+        "11": "novembro",
+        "12": "dezembro"
+      },
+      "weekdays": {
+        "1": "seg",
+        "2": "ter",
+        "3": "qua",
+        "4": "qui",
+        "5": "sex",
+        "6": "sáb",
+        "7": "dom"
+      },
+      "list": {
+        "week": "Semana de {date}",
+        "late": "Atrasados e perdidos"
+      },
+      "month": {
+        "caption": "Itens por dia de vencimento"
+      },
+      "home": {
+        "title": "Calendário do DP",
+        "description": "Prazos atrasados e a vencer nos próximos sete dias.",
+        "overdue": "{count} item atrasado | {count} itens atrasados",
+        "due_soon": "{count} item vence em sete dias | {count} itens vencem em sete dias",
+        "mine": "{count} deles é seu | {count} deles são seus",
+        "open": "Abrir o calendário"
+      },
+      "holder": {
+        "kind": "Quem responde",
+        "kinds": {
+          "profile": "Um perfil de acesso",
+          "person": "Uma pessoa",
+          "external": "Alguém fora do Huvela",
+          "nobody": "Ninguém por enquanto"
+        },
+        "profile": "Perfil de acesso",
+        "profile_help": "Todos que têm este perfil na empresa são avisados.",
+        "person_search": "Buscar uma pessoa pelo nome",
+        "person": "Pessoa",
+        "person_placeholder": "Digite ao menos duas letras acima",
+        "external": "Nome do terceiro",
+        "external_help": "Como o seu escritório de contabilidade. O Huvela nunca avisa terceiros; o calendário mostra \"ninguém no Huvela\"."
+      },
+      "settings": {
+        "save": "Salvar",
+        "create": "Criar",
+        "legal_entity": "Empresa",
+        "intro": "Defina quem responde por cada obrigação e inclua os prazos que a sua organização controla por conta própria. O calendário do DP os mostra junto com os prazos que cada área envia.",
+        "no_structure": {
+          "title": "Nenhuma empresa ainda",
+          "description": "Cadastre primeiro uma empresa em Configurações → Estrutura."
+        },
+        "matrix": {
+          "title": "Matriz de responsabilidades",
+          "description": "Quem responde por cada família de obrigações e a partir de quando. Uma linha vazia aparece como alerta no calendário.",
+          "columns": {
+            "family": "Família",
+            "holder": "Quem responde",
+            "from": "Desde"
+          },
+          "empty_cell": "Ninguém ainda",
+          "next": "A partir de {date}: {who}",
+          "change": "Alterar",
+          "since": "Desde {date}",
+          "form_title": "Quem responde",
+          "form_intro": "Família: {family}",
+          "from": "A partir de",
+          "from_help": "O dia em que esta definição começa. Os dias anteriores mantêm a anterior.",
+          "reason": "Motivo"
+        },
+        "items": {
+          "title": "Itens da sua organização",
+          "description": "Prazos e tarefas que nenhuma área controla, como enviar os insumos da folha ao contador.",
+          "add": "Incluir item",
+          "edit": "Editar",
+          "matrix_responsible": "Responsável: pela matriz",
+          "create_title": "Novo item",
+          "edit_title": "Editar item",
+          "form_intro": "O item aparece no calendário desta empresa nos dias definidos pela recorrência.",
+          "empty": {
+            "title": "Nenhum item próprio ainda",
+            "description": "Inclua os prazos que a sua equipe controla, uma vez ou todo mês ou ano."
+          },
+          "remove": {
+            "action": "Remover",
+            "title": "Remover {name}?",
+            "description": "Ele deixa de aparecer no calendário. O histórico e as marcações são mantidos.",
+            "confirm": "Remover",
+            "done": "{name} foi removido."
+          },
+          "schedule_kinds": {
+            "once": "Uma vez",
+            "monthly": "Todo mês",
+            "yearly": "Todo ano"
+          },
+          "rule_choices": {
+            "business_day": "O enésimo dia útil",
+            "day_of_month": "Um dia do mês",
+            "last_business_day": "O último dia útil"
+          },
+          "day_kinds": {
+            "labour": "Trabalhista (segunda a sábado)",
+            "banking": "Bancário (segunda a sexta)"
+          },
+          "responsible_kinds": {
+            "matrix": "Quem responde pela família",
+            "profile": "Um perfil de acesso",
+            "person": "Uma pessoa",
+            "external": "Alguém fora do Huvela"
+          },
+          "fields": {
+            "title": "Título",
+            "family": "Família",
+            "kind": "Tipo",
+            "schedule": "Quando",
+            "date": "Data",
+            "month": "Mês",
+            "rule": "Dia do mês",
+            "business_day": "Qual dia útil",
+            "day": "Dia",
+            "day_kind": "Dias úteis",
+            "day_kind_help": "Quais dias contam como úteis, pelo calendário da empresa.",
+            "responsible": "Quem responde",
+            "active_from": "Ativo a partir de",
+            "active_to": "Ativo até",
+            "active_to_help": "Deixe em branco enquanto não tiver fim.",
+            "note": "Observação"
+          }
+        }
+      },
+      "page": {
+        "intro": "Todos os prazos do departamento pessoal em um só lugar: datas legais, itens da sua organização e o que cada área precisa que seja feito. Os itens são calculados quando você abre a página.",
+        "settings": "Responsáveis e itens",
+        "views": {
+          "list": "Lista",
+          "month": "Mês"
+        },
+        "filters": {
+          "view": "Visão",
+          "legal_entity": "Empresa",
+          "family": "Família",
+          "responsible": "Responsável",
+          "timing": "Situação",
+          "all_entities": "Todas as empresas",
+          "all_families": "Todas as famílias",
+          "anyone": "Qualquer um",
+          "mine": "Meus",
+          "unassigned": "Ninguém no Huvela",
+          "external": "Fora do Huvela",
+          "open": "Em aberto",
+          "all_timings": "Todos"
+        },
+        "month": {
+          "previous": "Mês anterior",
+          "next": "Próximo mês",
+          "label": "{month} de {year}"
+        },
+        "unassigned": {
+          "title": "Ninguém no Huvela responde por {family} em {entity}",
+          "description": "Defina quem responde na matriz de responsabilidades; caso contrário, estes itens não chegam a ninguém."
+        },
+        "empty": {
+          "title": "Nada no calendário",
+          "description": "Os prazos aparecem aqui à medida que as áreas e a sua organização os incluem."
+        },
+        "no_results": {
+          "title": "Nada corresponde a estes filtros",
+          "description": "Todas as fontes responderam. Altere os filtros ou o período para ver mais."
+        },
+        "count": "{label}: {count}"
+      }
+    }
+  }
+}

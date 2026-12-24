@@ -1,0 +1,42 @@
+{
+  "huvela": { "services": { "levels": {
+    "title": "Service levels",
+    "enabled": "Show and track service targets",
+    "reopen_days": "Reopening window (business days)",
+    "desk_calendar": "Desk calendar",
+    "request_calendar": "Use the request’s legal entity",
+    "escalation_person": "Escalate to",
+    "escalation_days": "Escalate after (business days)",
+    "save": "Save settings",
+    "saved": "Settings saved",
+    "expected": "Our aim is to resolve this by {date}.",
+    "still_working": "We’re still working on this. Last updated {date}.",
+    "reopen_until": "You can reopen this request through {date}.",
+    "reopen_reason": "Why are you reopening the request?",
+    "reopen": "Reopen request",
+    "rate": "Did the answer help?",
+    "comment": "Comment (optional)",
+    "rating_hint": "HR may contact you about your answer.",
+    "satisfied": "Satisfied",
+    "not_satisfied": "Not satisfied",
+    "follow_up": "Start a follow-up",
+    "previous_request": "Open the previous request",
+    "first_response_days": "First response target (business days)",
+    "resolution_days": "Resolution target (business days)",
+    "optional_target": "Leave blank for no target. Enter 1 to 60 business days.",
+    "first_response": "First response by {date}",
+    "resolution": "Resolution by {date}",
+    "due_today": "Due today",
+    "overdue": "Overdue",
+    "priority": "Priority",
+    "priority_reason": "Reason for changing priority",
+    "set_priority": "Change priority",
+    "normal": "Normal",
+    "urgent": "Urgent",
+    "notices": {
+      "target_due": { "title": "Service target due today", "body": "A target for request {protocol} is due today." },
+      "target_missed": { "title": "Service target missed", "body": "A target for request {protocol} was missed." },
+      "target_escalated": { "title": "Overdue service request", "body": "A target for request {protocol} is still overdue." }
+    }
+  } } }
+}

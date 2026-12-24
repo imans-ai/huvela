@@ -1,0 +1,9 @@
+{
+  "huvela": { "safetyProgrammes": {
+    "title": "Programas de segurança", "duties": "Obrigações periódicas", "establishment": "Estabelecimento", "month": "Mês",
+    "occurrences": "Ocorrências: {count}", "affected": "Pessoas afetadas: {count}", "frequency": "Frequência", "severity": "Gravidade", "unavailable": "Indisponível", "multiplier": "Por {value} horas", "revision": "Revisão encerrada {value}",
+    "codes": { "harassment_prevention": "Prevenção do assédio", "prevention_week": "Semana de prevenção", "emergency_drill": "Simulado de emergência" },
+    "slots": { "acceptance": "Ciência da política", "channel": "Canal de ética", "meetings": "Reuniões da comissão", "training": "Treinamento" },
+    "states": { "met": "Atendido", "gap": "Pendente", "unknown": "Desconhecido", "open": "Em aberto", "done": "Concluída", "not_applicable": "Não se aplica" }
+  } }
+}

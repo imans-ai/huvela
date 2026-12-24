@@ -1,0 +1,560 @@
+{
+  "huvela": {
+    "approvals": {
+      "permissions": {
+        "decide": "Decidir aprovações, ver os casos em que você participa e indicar seus substitutos",
+        "manage": "Gerenciar rotas de aprovação, todos os casos e substitutos"
+      },
+      "nav": {
+        "routes": "Rotas de aprovação",
+        "routes_description": "Quem decide cada tipo de solicitação e as variantes da sua organização",
+        "cases": "Casos de aprovação",
+        "cases_description": "Toda solicitação aguardando decisão ou já decidida, e as bloqueadas",
+        "substitutes": "Substitutos",
+        "substitutes_description": "Quem decide aprovações por alguém que está ausente",
+        "away": "Enquanto estou fora",
+        "away_description": "Quem decide suas aprovações enquanto você está fora"
+      },
+      "privacy": {
+        "decisions": "Decidir as solicitações do vínculo de trabalho, com o registro de quem tinha autoridade e do que decidiu"
+      },
+      "request_types": {
+        "demo_expense": "Reembolso de despesa (demonstração)",
+        "demo_batch": "Adicional para um grupo (demonstração)",
+        "unknown": "Solicitação"
+      },
+      "demo": {
+        "stages": {
+          "manager": "Gestor imediato",
+          "hr": "RH da empresa"
+        }
+      },
+      "notifications": {
+        "step_assigned": {
+          "label": "Uma aprovação atribuída a você",
+          "description": "Quando uma solicitação chega a uma etapa que você decide.",
+          "title": "Uma solicitação aguarda sua decisão",
+          "body": "Abra para ver o que foi pedido e decidir."
+        },
+        "step_reminder": {
+          "label": "Lembrete de aprovação pendente",
+          "description": "Um lembrete enquanto uma solicitação ainda aguarda sua decisão.",
+          "title": "Uma solicitação ainda aguarda sua decisão",
+          "body": "Ninguém decide no seu lugar: abra quando puder."
+        },
+        "case_outcome": {
+          "label": "Sua solicitação foi decidida",
+          "description": "Quando uma solicitação sua é aprovada ou recusada.",
+          "title": "Há novidades sobre sua solicitação",
+          "body": "Abra para ver a decisão e o motivo."
+        },
+        "away_substitute": {
+          "label": "Você substitui alguém que está fora",
+          "description": "Quando alguém que estará ausente indica você para decidir as aprovações dele.",
+          "title": "Você decide aprovações no lugar de {approver}",
+          "body": "De {startsOn} a {endsOn}, as aprovações que esperam por {approver} também esperam por você na sua caixa de entrada."
+        },
+        "away_manager": {
+          "label": "Alguém da sua equipe indicou um substituto",
+          "description": "Quando alguém da sua equipe indica um substituto para as aprovações durante uma ausência.",
+          "title": "{approver} indicou um substituto enquanto estiver fora",
+          "body": "De {startsOn} a {endsOn}, {substitute} decide as aprovações que esperam por {approver}."
+        }
+      },
+      "states": {
+        "pending": "Aguardando decisão",
+        "returned": "Devolvida ao solicitante",
+        "approved": "Aprovada",
+        "rejected": "Rejeitada",
+        "withdrawn": "Retirada",
+        "expired": "Expirada",
+        "cancelled": "Cancelada"
+      },
+      "outcomes": {
+        "approved": "Aprovou",
+        "rejected": "Rejeitou",
+        "returned": "Devolveu"
+      },
+      "acted_as": {
+        "approver": "Como aprovador",
+        "substitute": "Como substituto",
+        "sole_authority": "Decisão por autoridade única, com declaração do solicitante"
+      },
+      "step_kinds": {
+        "approver": "Aprovador",
+        "fallback": "Responsável subsidiário",
+        "escalation": "Incluído por escalonamento",
+        "sole_authority": "Autoridade única",
+        "reassigned": "Reatribuído"
+      },
+      "step_states": {
+        "pending": "Pendente",
+        "approved": "Aprovou",
+        "rejected": "Rejeitou",
+        "returned": "Devolveu",
+        "not_needed": "Não necessário",
+        "superseded": "Substituído por nova rodada",
+        "removed": "Removido",
+        "withdrawn": "Encerrado"
+      },
+      "rules": {
+        "line_manager": "Gestor imediato, nível {level}",
+        "line_manager_of_fact": "Gestor imediato, nível {level}, da pessoa em {fact}",
+        "unit_head": "Responsável pela unidade",
+        "person": "Uma pessoa indicada",
+        "profile_holders": "Titulares do perfil {profile}",
+        "profile_holders_scoped": "Titulares do perfil {profile} para a empresa em {fact}",
+        "unit_head_of_fact": "Responsável pela unidade em {fact}"
+      },
+      "rule_kinds": {
+        "line_manager": "Gestor imediato",
+        "line_manager_of_fact": "Gestor de uma pessoa da solicitação",
+        "unit_head": "Responsável pela unidade",
+        "profile_holders": "Titulares de um perfil de acesso",
+        "person": "Uma pessoa indicada"
+      },
+      "quorum": {
+        "all": "Todos os assentos decidem",
+        "any": "Qualquer assento decide",
+        "n": "{count} assento decide | {count} assentos decidem"
+      },
+      "quorum_kinds": {
+        "all": "Todos",
+        "any": "Qualquer um",
+        "n": "Um número de assentos"
+      },
+      "operators": {
+        "eq": "é",
+        "ne": "não é",
+        "gt": "é maior que",
+        "gte": "é pelo menos",
+        "lt": "é menor que",
+        "lte": "é no máximo",
+        "in": "é um de (separados por vírgula)",
+        "present": "está preenchido",
+        "absent": "está vazio"
+      },
+      "panel": {
+        "crumb": "Aprovação",
+        "requester": "Solicitado por",
+        "persons_excluded": "Algumas pessoas estão impedidas de decidir esta solicitação.",
+        "someone": "Alguém",
+        "opened": "Aberto em",
+        "members": "Lote",
+        "member_count": "Vínculos no lote: {count}",
+        "expires": "Expira, se ainda aberto, em",
+        "returned_note": "A solicitação foi devolvida ao solicitante. Ela recomeça quando ele enviar uma nova versão.",
+        "open_request": "Abrir a solicitação",
+        "withdraw": {
+          "action": "Retirar",
+          "title": "Retirar esta solicitação?",
+          "description": "Ninguém poderá mais decidi-la. As decisões já tomadas continuam no histórico.",
+          "confirm": "Retirar a solicitação"
+        },
+        "decide": {
+          "title": "Sua decisão",
+          "description": "Aprove, devolva ao solicitante para ajustes ou rejeite. Devolver ou rejeitar exige um motivo.",
+          "as_substitute": "Você decide como substituto de {name}.",
+          "statement": "Sua declaração",
+          "statement_help": "Você é a única pessoa com autoridade para decidir isto. Declare isso com suas palavras: fica registrado com a decisão.",
+          "comment": "Motivo",
+          "comment_help": "Opcional para aprovar; obrigatório para devolver ou rejeitar.",
+          "approve": "Aprovar",
+          "return": "Devolver",
+          "reject": "Rejeitar"
+        },
+        "done": {
+          "approved": "Aprovado",
+          "rejected": "Rejeitado",
+          "returned": "Devolvido ao solicitante"
+        },
+        "stages": {
+          "title": "Etapas",
+          "description": "Quem é consultado em cada etapa da rodada atual.",
+          "required_by": "exigida pelo pacote de país {pack}",
+          "due": "prazo {date}"
+        },
+        "blocked": {
+          "title": "Ninguém pode decidir esta etapa",
+          "description": "Nenhum aprovador ou responsável subsidiário foi encontrado. A etapa aguarda até que um gestor de aprovações a atribua a alguém; ela nunca se aprova sozinha."
+        },
+        "reassign": {
+          "person": "Atribuir a etapa a",
+          "person_help": "Nunca o solicitante nem uma pessoa de quem a solicitação trata.",
+          "reason": "Motivo",
+          "action": "Atribuir"
+        },
+        "decisions": {
+          "title": "Decisões",
+          "description": "Quem decidiu, em que qualidade, sobre qual versão da solicitação e por quê.",
+          "none": "Ninguém decidiu ainda.",
+          "superseded": "Versão anterior",
+          "for": "por {name}",
+          "revision": "versão {revision}"
+        },
+        "not_found": {
+          "title": "Esta aprovação não está disponível",
+          "description": "Ela não existe ou não diz respeito a você.",
+          "back": "Voltar ao início"
+        }
+      },
+      "routes": {
+        "empty": {
+          "title": "Nenhum tipo de solicitação exige aprovação ainda",
+          "description": "Cada área inclui seus tipos de solicitação com uma rota padrão; eles aparecem aqui."
+        },
+        "single": "Uma solicitação por vez",
+        "batch": "Um lote de vínculos decidido de uma vez",
+        "default": "Rota padrão",
+        "fallback": "Responsável subsidiário: {rule}",
+        "new_variant": "Nova variante",
+        "new_version": "Nova versão",
+        "new_version_named": "Nova versão de {name}",
+        "version": "Versão {number}",
+        "priority": "Prioridade {priority}",
+        "retired": "Desativada",
+        "default_applies": "Vale quando nenhuma variante se aplica",
+        "track_of": "Etapas: {name}",
+        "history": "{count} versão | {count} versões"
+      },
+      "editor": {
+        "title_new": "Nova variante de rota",
+        "title_version": "Nova versão da variante",
+        "intro": "Cada versão fica como foi publicada; os casos já abertos mantêm a versão com que começaram.",
+        "submit": "Publicar",
+        "variant": "Variante",
+        "name": "Nome",
+        "priority": "Prioridade",
+        "priority_help": "Quando várias variantes se aplicam, vence o menor número.",
+        "applies_when": "Aplica-se quando",
+        "stage_applies_when": "Esta etapa se aplica quando",
+        "fact": "Dado",
+        "operator": "Comparação",
+        "value": "Valor",
+        "remove": "Remover",
+        "add_condition": "Incluir condição",
+        "retired": "Desativada",
+        "retired_help": "Uma variante desativada não se aplica mais a novas solicitações.",
+        "stage": "Etapa {number}",
+        "required": "Exigida pelo pacote de país {pack}: mantida como está",
+        "stage_key": "Código",
+        "stage_key_help": "Letras minúsculas, números e sublinhados.",
+        "stage_label": "Nome",
+        "seat": "Assento {number}",
+        "level": "Nível",
+        "relationship_fact": "Pessoa da solicitação",
+        "profile": "Perfil de acesso",
+        "scope": "Empresa a cobrir",
+        "scope_subject": "A da própria solicitação",
+        "add_seat": "Incluir assento",
+        "remove_stage": "Remover a etapa",
+        "add_stage": "Incluir etapa",
+        "quorum": "Quem precisa decidir",
+        "count": "Número de assentos",
+        "due": "Prazo (dias)",
+        "due_unit": "Contado em",
+        "business_days": "Dias úteis",
+        "calendar_days": "Dias corridos",
+        "reminder": "Lembrar após (dias)",
+        "escalate": "Escalonar quando atrasado",
+        "escalate_help": "Inclui pessoas que podem decidir; o escalonamento nunca decide sozinho.",
+        "escalation": "Escalonar para",
+        "fallback": "Responsável subsidiário",
+        "fallback_help": "Decide uma etapa que ninguém mais pode decidir. Uma etapa nunca se aprova sozinha.",
+        "expiry": "Expira após (dias corridos)",
+        "expiry_help": "Uma solicitação ainda aberta nesse prazo expira; ela nunca é aprovada por silêncio.",
+        "note": "Motivo desta versão",
+        "optional": "Opcional",
+        "unit_fact": "Qual unidade",
+        "unit_subject": "A unidade da própria pessoa",
+        "on_fact": "Responsável em qual dia",
+        "on_activation": "O dia em que a etapa começa"
+      },
+      "cases": {
+        "filters": {
+          "pending": "Aguardando decisão",
+          "blocked": "Bloqueadas",
+          "returned": "Devolvidas",
+          "approved": "Aprovadas",
+          "rejected": "Rejeitadas",
+          "withdrawn": "Retiradas",
+          "expired": "Expiradas",
+          "cancelled": "Canceladas",
+          "open": "Abertos, no prazo",
+          "overdue": "Atrasados",
+          "closed_this_month": "Encerrados neste mês"
+        },
+        "fields": {
+          "request": "Solicitação",
+          "requester": "Solicitado por",
+          "opened": "Aberto em",
+          "state": "Situação"
+        },
+        "at_stage": "Etapa: {stage}",
+        "blocked": "Bloqueada",
+        "open": "Abrir",
+        "open_named": "Abrir {request}",
+        "empty": {
+          "title": "Nenhum caso aqui",
+          "description": "Os casos aparecem quando uma área envia uma solicitação para aprovação."
+        },
+        "segments": {
+          "label": "Casos por situação",
+          "open": "Abertos",
+          "blocked": "Bloqueados",
+          "overdue": "Atrasados",
+          "closed_this_month": "Encerrados neste mês"
+        },
+        "search": "Buscar por solicitante ou pedido",
+        "filters_title": "Filtrar casos",
+        "clear_filters": "Limpar filtros",
+        "menu": "Ações de {request}"
+      },
+      "substitutes": {
+        "new": "Novo substituto",
+        "every_type": "Todo tipo de solicitação",
+        "states": {
+          "scheduled": "Agendado",
+          "in_force": "Em vigor",
+          "past": "Encerrado pelo prazo",
+          "ended": "Encerrado"
+        },
+        "fields": {
+          "approver": "Substitui",
+          "approver_help": "Deixe em branco para indicar o seu próprio substituto.",
+          "substitute": "Substituto",
+          "from": "De",
+          "to": "Até",
+          "period": "Período",
+          "request_types": "Tipos de solicitação",
+          "request_types_help": "Deixe em branco para todos os tipos.",
+          "reason": "Motivo",
+          "state": "Situação"
+        },
+        "form": {
+          "title": "Indicar substituto",
+          "intro": "Um substituto decide aprovações em seu lugar durante o período e não vê mais nada da sua equipe.",
+          "submit": "Salvar"
+        },
+        "end": {
+          "action": "Encerrar",
+          "title": "Encerrar o substituto {name}?",
+          "description": "A partir de agora deixa de decidir neste lugar. As decisões já tomadas continuam.",
+          "confirm": "Encerrar",
+          "done": "Substituto {name} encerrado"
+        },
+        "empty": {
+          "title": "Nenhum substituto indicado",
+          "description": "Indique um antes de se ausentar, para que as solicitações não esperem por você."
+        },
+        "search": "Buscar por nome ou motivo",
+        "filters_title": "Filtrar substitutos",
+        "clear_filters": "Limpar filtros",
+        "menu": "Ações do substituto {name}",
+        "details": "Detalhes",
+        "open_named": "Abrir o substituto {name}"
+      },
+      "errors": {
+        "unknown_request_type": "Este tipo de solicitação não existe.",
+        "subject_kind": "Este registro não pode ser enviado como este tipo de solicitação.",
+        "revision_required": "A solicitação não tem versão.",
+        "unknown_fact": "Este tipo de solicitação não tem esse dado.",
+        "fact_type": "Um dado tem valor do tipo errado.",
+        "fact_not_relationship": "Um dado que deveria indicar um vínculo de trabalho não indica nenhum.",
+        "fact_required": "A solicitação não diz de quem é o gestor que decide.",
+        "members_required": "Um lote precisa de pelo menos um vínculo.",
+        "members_not_batch": "Este tipo de solicitação não é um lote.",
+        "unknown_member": "Um vínculo do lote não existe.",
+        "case_not_open": "Esta solicitação não aguarda mais decisão.",
+        "stage_blocked": "Ninguém pode decidir esta etapa ainda.",
+        "not_an_approver": "Você não foi chamado a decidir isto, nem como substituto hoje.",
+        "statement_required": "Como única pessoa com autoridade, declare isso com suas palavras.",
+        "own_request": "Ninguém decide a própria solicitação.",
+        "excluded_person": "As regras desta solicitação impedem esta pessoa de decidi-la.",
+        "comment_required": "Informe um motivo para devolver ou rejeitar.",
+        "authority_lost": "Você não tem mais a autoridade de onde veio esta etapa.",
+        "reason_required": "Informe um motivo.",
+        "unknown_person": "Esta pessoa não foi encontrada.",
+        "step_not_pending": "Esta etapa não está mais pendente.",
+        "step_required": "Escolha a etapa a atribuir.",
+        "approver_required": "Escolha quem o substituto vai substituir.",
+        "own_substitute": "Ninguém é substituto de si mesmo.",
+        "period": "O fim vem antes do início.",
+        "period_past": "O período já terminou.",
+        "already_ended": "Este substituto já foi encerrado.",
+        "name_required": "Dê um nome à variante.",
+        "variant_key": "Este código de variante não é aceito.",
+        "unknown_variant": "Esta variante não existe.",
+        "route": {
+          "no_stage": "Uma rota precisa de pelo menos uma etapa.",
+          "too_many_stages": "Uma rota tem no máximo dez etapas.",
+          "stage_key": "O código da etapa usa letras minúsculas, números e sublinhados.",
+          "duplicate_stage": "Duas etapas têm o mesmo código.",
+          "empty_stage": "Toda etapa precisa de pelo menos um assento.",
+          "too_many_seats": "Uma etapa tem no máximo dez assentos.",
+          "unknown_approver_rule": "Este tipo de aprovador não existe.",
+          "manager_level": "O nível do gestor vai de 1 a 5.",
+          "profile_required": "Escolha um perfil de acesso.",
+          "scope_fact": "O escopo precisa ser um dado de empresa da solicitação.",
+          "relationship_fact": "O gestor deve vir de um dado de pessoa da solicitação.",
+          "person_required": "Escolha uma pessoa.",
+          "quorum_count": "O número de assentos precisa caber na etapa.",
+          "unknown_fact": "Uma condição usa um dado que este tipo de solicitação não tem.",
+          "unknown_operator": "Uma condição usa uma comparação desconhecida.",
+          "operator_type": "Esta comparação só funciona com números e datas.",
+          "value_list": "Esta comparação precisa de uma lista de valores.",
+          "value_required": "Uma condição precisa de um valor.",
+          "value_type": "O valor de uma condição tem o tipo errado.",
+          "due_rule": "Um prazo conta de 1 a 365 dias.",
+          "reminder_day": "Um lembrete vem de 1 a 365 dias após o início da etapa.",
+          "required_stage_missing": "Falta uma etapa exigida pelo pacote de país.",
+          "required_stage_changed": "Uma etapa exigida pelo pacote de país foi alterada.",
+          "unit_fact": "A unidade precisa vir de um dado de unidade da solicitação.",
+          "date_fact": "O dia precisa vir de um dado de data da solicitação."
+        },
+        "substitute_is_report": "Quem se reporta a você não pode ser seu substituto.",
+        "away_already_set": "Você já tem um período fora. Encerre-o antes de indicar outro.",
+        "not_linked": "Seu usuário não está vinculado a uma pessoa nesta organização."
+      },
+      "facts": {
+        "amount": "Valor",
+        "category": "Categoria",
+        "destinationUnit": "Unidade de destino",
+        "effectiveDate": "Data de vigência",
+        "factGroups": "Alterações",
+        "legalEntity": "Empresa",
+        "reasonClass": "Categoria do motivo",
+        "retroactive": "Retroativa",
+        "movementType": "Tipo de movimentação"
+      },
+      "fact_values": {
+        "yes": "Sim",
+        "no": "Não",
+        "safety_equipment": "Equipamento de segurança",
+        "training": "Treinamento",
+        "travel": "Viagem",
+        "meals": "Refeições",
+        "books": "Livros",
+        "software": "Software",
+        "equipment": "Equipamento",
+        "relocation": "Mudança de cidade"
+      },
+      "away": {
+        "statement": {
+          "title": "O que seu substituto faz",
+          "description": "Uma pessoa decide suas aprovações enquanto você está fora, para todos os tipos de solicitação.",
+          "covers_title": "Cobre",
+          "covers": {
+            "seats": "Decidir as etapas de aprovação que esperam por você",
+            "every_type": "Todos os tipos de solicitação",
+            "period": "Só do primeiro ao último dia que você escolher"
+          },
+          "excludes_title": "Não cobre",
+          "excludes": {
+            "team_data": "Ver os dados da sua equipe",
+            "starting": "Abrir solicitações por você ou pela sua equipe",
+            "own_requests": "Suas próprias solicitações: quem costuma aprová-las continua decidindo"
+          },
+          "rules": "O substituto não pode ser alguém que se reporta a você. A pessoa indicada e seu gestor são avisados."
+        },
+        "current": {
+          "title": "Seu período fora"
+        },
+        "empty": {
+          "title": "Nenhum período fora",
+          "description": "Indique um substituto antes de sair, para que as solicitações não fiquem esperando por você.",
+          "action": "Indicar substituto"
+        },
+        "states": {
+          "scheduled": "Agendado",
+          "in_force": "Em vigor"
+        },
+        "fields": {
+          "substitute": "Substituto",
+          "substitute_help": "Alguém que não se reporta a você.",
+          "from": "De",
+          "to": "Até",
+          "reason": "Observação"
+        },
+        "form": {
+          "title": "Enquanto estou fora",
+          "intro": "Seu substituto decide as aprovações que esperam por você durante o período e não vê mais nada da sua equipe.",
+          "submit": "Salvar",
+          "done": "Substituto indicado"
+        },
+        "end": {
+          "action": "Encerrar agora",
+          "title": "Encerrar seu período fora?",
+          "description": "A partir de agora, esta pessoa deixa de decidir suas aprovações: {name}. As decisões já tomadas continuam valendo.",
+          "confirm": "Encerrar",
+          "done": "Período fora encerrado"
+        },
+        "unknown_person": "Pessoa não encontrada"
+      },
+      "track": {
+        "title": "Percurso",
+        "description": "As etapas do pedido em ordem, onde ele está agora e quem já agiu. Selecione uma etapa para ver quem decide nela.",
+        "locked": "Exigida pelo pacote de país {pack}: nenhum percurso pode removê-la.",
+        "not_reached": "Não alcançada",
+        "escalation": "Se atrasar, escala para: {rule}",
+        "not_asked_yet": "Ninguém é chamado até o pedido chegar a esta etapa.",
+        "nobody_asked": "Ninguém foi chamado nesta etapa.",
+        "hidden": "O percurso desta aprovação não é mostrado para você.",
+        "open_case": "Abrir a aprovação"
+      },
+      "flow": {
+        "help": "Arraste uma etapa pela alça para reordená-la, ou use o menu dela. Nada é publicado antes de você revisar as mudanças.",
+        "cancel": "Cancelar",
+        "review": "Revisar e publicar",
+        "stages": "Etapas em ordem",
+        "unnamed": "Variante sem nome",
+        "edit": "Editar",
+        "edit_named": "Editar: {name}",
+        "edit_conditions": "Editar quando a variante se aplica",
+        "edit_fallback": "Editar o responsável subsidiário e o prazo de expiração",
+        "stage_menu": "Ações da etapa: {name}",
+        "move_left": "Mover para a esquerda",
+        "move_right": "Mover para a direita",
+        "always": "Toda solicitação deste tipo",
+        "no_due": "Sem prazo",
+        "due_business": "{count} dia útil | {count} dias úteis",
+        "due_calendar": "{count} dia corrido | {count} dias corridos",
+        "reminder": "Depois de {count} dia | Depois de {count} dias",
+        "expiry": "Expira depois de {count} dia corrido | Expira depois de {count} dias corridos",
+        "no_expiry": "Não expira",
+        "apply": "Aplicar",
+        "part_intro": "A mudança vai para o rascunho. Nada é publicado antes de você revisar e publicar a rota.",
+        "part_variant": "Quando a variante se aplica",
+        "part_stage": "Etapa",
+        "part_fallback": "Responsável subsidiário e expiração",
+        "locked_fields": "O código, os assentos, o quórum e as condições ficam como o pacote de país define; o nome, o prazo, o lembrete e o escalonamento podem mudar.",
+        "publish_title": "Publicar a nova versão",
+        "publish_intro": "Confira o que muda antes de publicar. Publicar cria uma nova versão, usada pelas novas solicitações; os casos já abertos mantêm a deles.",
+        "publish_changes": "O que muda",
+        "publish_count": "Nenhuma mudança | 1 mudança | {count} mudanças",
+        "diff": {
+          "variant": "Variante",
+          "name": "Nome",
+          "priority": "Prioridade",
+          "conditions": "Vale quando",
+          "retired": "Desativada",
+          "stage": "Etapa: {name}",
+          "added": "Nova etapa: {name}",
+          "removed": "Etapa removida: {name}",
+          "position": "Posição",
+          "position_value": "{position} de {total}",
+          "seats": "Quem é consultado",
+          "quorum": "Quem precisa decidir",
+          "due": "Prazo",
+          "reminder": "Lembrete",
+          "escalation": "Escalonamento",
+          "fallback_group": "Responsável subsidiário e expiração",
+          "fallback": "Responsável subsidiário",
+          "expiry": "Expiração",
+          "in_force": "Versão {number} (em vigor)",
+          "after": "Versão {number}"
+        }
+      }
+    }
+  }
+}

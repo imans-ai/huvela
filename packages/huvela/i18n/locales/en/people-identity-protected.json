@@ -1,0 +1,168 @@
+{
+  "huvela": {
+    "people": {
+      "identity_protected": {
+        "tab": "Statutory and quota",
+        "tab_notice": "Protected data. Managers never see it, and every reading is logged.",
+        "privacy": {
+          "statutory_declarations": "Keep the characteristics the law requires an employer to declare in its filings, such as race and disability, with who declared them and when.",
+          "quota_eligibility": "Keep whether a person counts towards a legal hiring quota, with its basis and validity, without medical details.",
+          "self_identification": "Keep what a person chooses to say about themself for diversity, by consent, readable only by them.",
+          "composition_releases": "Keep which people each diversity breakdown counted, and its suppressed figures, so that a later breakdown cannot reveal anyone by difference."
+        },
+        "form": {
+          "save": "Save"
+        },
+        "declarations": {
+          "title": "Statutory declarations — {entity}",
+          "description": "What the country's filings require, from the official tables.",
+          "no_fields": "This country asks for no statutory declarations here yet.",
+          "not_declared": "Not declared",
+          "answer": "Answer",
+          "answer_value": "Declared a value",
+          "answer_declined": "Prefers not to say",
+          "unknown_value": "Value no longer in the table",
+          "sources": {
+            "self": "Declared by the person",
+            "transcribed": "Transcribed from a document"
+          },
+          "maps_to": "sent as official code {code}",
+          "no_official_code": "no official code is sent",
+          "history": "Earlier declarations ({count}) | Earlier declaration ({count}) | Earlier declarations ({count})",
+          "change": "Change",
+          "record": "Record",
+          "record_named": "Record {field} — {entity}",
+          "form_title": "Declaration: {field}",
+          "form_intro": "For {entity}. A new declaration replaces the current one, which stays in the history.",
+          "source": "Source",
+          "declared_on": "Declared on",
+          "retired_field": "Field no longer required"
+        },
+        "quota": {
+          "title": "Quota eligibility",
+          "description": "Whether the person counts towards a legal hiring quota. No medical details are kept here.",
+          "record": "Record a determination",
+          "none": "No determination recorded.",
+          "kinds": {
+            "disability": "Disability quota"
+          },
+          "statuses": {
+            "pending": "Pending",
+            "eligible": "Eligible",
+            "not_eligible": "Not eligible",
+            "expired": "Expired"
+          },
+          "bases": {
+            "certified_disability": "Certified disability",
+            "rehabilitated": "Rehabilitated by social security"
+          },
+          "expiring": "Ends soon",
+          "period": "{from} to {to}",
+          "since": "Since {from}",
+          "evidence_held": "Evidence held in a health document",
+          "update": "New determination",
+          "update_named": "New determination — {entity}",
+          "form_title": "Quota eligibility",
+          "form_intro": "Record the outcome only. The clinical evidence stays in the health document.",
+          "legal_entity": "Company",
+          "status": "Status",
+          "basis": "Basis",
+          "assessor": "Assessed by",
+          "assessor_help": "The professional who assessed it.",
+          "assessed_on": "Assessed on",
+          "valid_until": "Valid until (optional)",
+          "evidence": "Supporting file",
+          "evidence_help": "Upload the external report or rehabilitation certificate. You won’t be able to open the file after sending it.",
+          "evidence_required": "Choose a supporting file within the upload limit.",
+          "council": "Professional council",
+          "registration": "Registration number",
+          "unverified": "Unverified",
+          "sources": {
+            "transcribed": "Transcribed from external evidence",
+            "quota_assessment": "Occupational health assessment"
+          }
+        },
+        "self": {
+          "title": "Voluntary self-identification",
+          "description": "For diversity only. Answering is optional, you can decline any question, and nobody else reads your individual answers: not your manager, not HR.",
+          "withdrawn": "You withdrew your consent and your answers were cleared. You can answer again at any time.",
+          "questions": {
+            "gender_identity": "Gender identity",
+            "sexual_orientation": "Sexual orientation",
+            "race": "Race or colour",
+            "disability": "Do you have a disability?"
+          },
+          "options": {
+            "gender_identity": {
+              "woman": "Woman",
+              "man": "Man",
+              "non_binary": "Non-binary",
+              "another": "Another identity"
+            },
+            "sexual_orientation": {
+              "heterosexual": "Heterosexual",
+              "lesbian_or_gay": "Lesbian or gay",
+              "bisexual": "Bisexual",
+              "another": "Another orientation"
+            },
+            "race": {
+              "white": "White",
+              "black": "Black",
+              "brown": "Brown or mixed",
+              "asian": "Asian",
+              "indigenous": "Indigenous",
+              "another": "Another"
+            },
+            "disability": {
+              "no": "No",
+              "yes": "Yes"
+            }
+          },
+          "declined": "Prefer not to say",
+          "not_answered": "Leave unanswered",
+          "save": "Save my answers",
+          "saved": "Your answers were saved.",
+          "withdraw": "Withdraw my consent",
+          "withdraw_confirm": "All your answers will be cleared now. Withdraw your consent?",
+          "withdraw_submit": "Withdraw and clear",
+          "keep": "Keep my answers"
+        },
+        "errors": {
+          "outside_population": "You cannot see this person.",
+          "class_not_covered": "Your access does not include protected data about this person.",
+          "no_relationship_in_entity": "The person has no relationship with that company.",
+          "declared_on_future": "The declaration date cannot be in the future.",
+          "unknown_source": "Choose a source.",
+          "unknown_field": "This country does not ask for that field.",
+          "unknown_value": "Choose a value from the official table.",
+          "unknown_status": "Choose a status.",
+          "unknown_basis": "Choose a basis.",
+          "basis_required": "A determination needs supporting evidence.",
+          "pending_has_basis": "A pending record cannot include a determination.",
+          "assessment_not_found": "No matching concluded assessment was found.",
+          "qualification_required": "Select the qualifying condition.",
+          "assessed_on_required": "Enter the assessment date.",
+          "assessor_credentials_required": "Enter the assessor’s name, council and registration.",
+          "assessed_on_future": "The assessment date cannot be in the future.",
+          "validity_order": "The end comes before the assessment.",
+          "assessor_too_long": "Too long.",
+          "assessor_required": "Say who assessed it.",
+          "evidence_not_found": "That document was not found among the person's documents.",
+          "evidence_not_health": "The evidence must be a health document.",
+          "not_linked": "Your user is not linked to a person yet.",
+          "unknown_question": "Unknown question.",
+          "question_twice": "A question was answered twice.",
+          "unknown_option": "Choose one of the options.",
+          "nothing_answered": "Answer at least one question.",
+          "unknown_dimension": "This protected characteristic cannot be broken down here.",
+          "unknown_open_dimension": "A breakdown can only be crossed with the company or the kind of relationship.",
+          "unknown_flow": "Choose hires or exits.",
+          "exits_statutory_only": "Exits are broken down only by statutory declarations, never by voluntary self-identification.",
+          "unknown_period": "Choose a quarter for the composition or a year for hires and exits.",
+          "period_not_closed": "The period has not closed yet.",
+          "aggregate_only": "Diversity breakdowns open only with a diversity access over the whole scope."
+        }
+      }
+    }
+  }
+}

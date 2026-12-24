@@ -1,0 +1,34 @@
+{
+  "huvela": {
+    "worktime": {
+      "handoff": {
+        "purposes": {
+          "handoff": "Handing time quantities to payroll"
+        },
+        "page": {
+          "revision": "Competence {competence} · revision {revision}",
+          "sheets": "No sheets | One sheet | {count} sheets",
+          "accepted_on": "Accepted on {date}",
+          "awaiting": "Waiting for payroll",
+          "accept": "Record acceptance",
+          "accepted": "Acceptance recorded",
+          "export": "Download CSV (not a statutory file)",
+          "failed": "It could not be done",
+          "empty": {
+            "title": "No hand-offs yet",
+            "description": "A revision is issued each time sheets of a period close."
+          }
+        },
+        "errors": {
+          "code_invalid": "Item codes use letters, digits, dots, dashes and underscores.",
+          "different_periods": "Compare two revisions of the same period.",
+          "export_required": "You may not export time to payroll.",
+          "handoff_not_found": "Hand-off not found.",
+          "name_required": "Give a name.",
+          "too_many_mappings": "Too many mappings.",
+          "text_too_long": "The text is too long."
+        }
+      }
+    }
+  }
+}

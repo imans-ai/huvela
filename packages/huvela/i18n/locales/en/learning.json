@@ -1,0 +1,97 @@
+{
+  "huvela": {
+    "learning": {
+      "worklists": { "clear": "No training work is pending", "description": "Sessions to seal, certificates to sign and waiting lists appear here when they need your attention.", "toSeal": "Sessions to seal", "signatures": "Pending signatures", "waiting": "Waiting lists", "none": "Nothing pending", "pendingSignatures": "{count} signature pending | {count} signatures pending", "waitingLearners": "{count} learner waiting | {count} learners waiting" },
+      "analytics": {
+        "initial": "Initial definition.",
+        "recordCoverage": "Effective sealed training records, attributed to the date recorded for completion.",
+        "recordExclusions": "Discreet and restricted records, and records replaced by corrections, are excluded.",
+        "complianceCoverage": "Requirements due by the last day of the selected period.",
+        "complianceExclusions": "Exempt requirements and requirements whose status is unknown or needs review are excluded.",
+        "costCoverage": "Currently approved requests grouped by submission date (UTC). Actual training expenditure is not available.",
+        "costExclusions": "Amounts outside approved requests and restricted records are excluded. Currencies are not combined.",
+        "currency": "Currency",
+        "training_hours": { "label": "Training hours", "formula": "Sum of in-person and distance learning hours on effective Training Records." },
+        "training_completion": { "label": "Training completions", "formula": "Count of effective Training Records with a completed or passed outcome." },
+        "mandatory_training_compliance": { "label": "Mandatory training compliance", "formula": "Due requirements met or nearing expiry divided by all due requirements with a known status, times 100." },
+        "approved_training_request_cost": { "label": "Approved training request amounts", "formula": "Sum of the requested amounts on approved training requests, in one currency." }
+      },
+      "compliance_view": {
+        "certification_names": { "integracao_fabrica": "Plant induction" },
+        "unnamed_certification": "Certification (code: {code})",
+        "as_of": "As of", "who_due": "Who is due", "unplaced": "No unit", "start": "Required training is not cleared", "reminder": "Training deadline",
+        "statutory": "Statutory Certifications", "needs_review": "Needs specialist review", "unknown": "Unknown", "met": "Met", "expiring": "Expiring",
+        "due": "Due", "overdue": "Overdue", "expired": "Expired", "eventual_due": "Retraining due", "suspended": "Suspended", "voided": "Voided",
+        "prerequisite_missing": "Prerequisite missing", "exempt": "Exempt", "pending": "Pending", "accepted": "Accepted", "needs_complement": "Complementary training needed", "rejected": "Rejected", "active": "Active"
+      },
+      "delivery": {
+        "relationship_since": "Employment relationship since {date}", "provider": "Training provider", "from": "Course start", "to": "Course end", "minutes": "Duration in minutes", "amount": "Cost", "currency": "Currency code", "working_hours": "During working hours",
+        "assignments": "Learning assignments", "assign": "Assign learning", "worker": "Worker", "course": "Course", "date": "Due date", "reason": "Reason",
+        "restricted": "Learning item", "request": "Learning request", "add_rule": "Add learning rule", "name": "Rule name", "effective": "Effective date", "sync": "Keep in sync",
+        "states": { "open": "Open", "fulfilled": "Fulfilled", "withdrawn": "Withdrawn", "lapsed": "Lapsed", "overdue": "Overdue", "draft": "Draft", "pending": "Pending approval", "approved": "Approved", "rejected": "Rejected", "cancelled": "Cancelled" }
+      },
+      "permissions": {
+        "team": "View and manage team learning",
+        "teach": "Record training in sessions I teach",
+        "my_records": "View my training records",
+        "request": "Ask for training",
+        "view": "View the catalogue, sessions and training records",
+        "manage": "Manage the catalogue, sessions, paths and assignments",
+        "record": "Record attendance and training records",
+        "compliance": "View training compliance and Certifications",
+        "recognise": "Recognise training done elsewhere",
+        "exempt": "Exempt a person from a training requirement",
+        "correct": "Correct a sealed training record",
+        "configure": "Configure learning rules, reminders and certificate templates"
+      },
+      "nav": {
+        "my_learning": "Learning",
+        "my_learning_description": "Training to do, my Certifications and certificates, the catalogue and my requests.",
+        "my_teaching": "Sessions I teach",
+        "my_teaching_description": "The roll-call and sealing of the sessions I teach.",
+        "team_learning": "Team learning",
+        "team_learning_description": "Compliance by report, assignments, requests and releases to decide.",
+        "group": "Learning",
+        "overview": "Learning overview",
+        "overview_description": "Sessions to seal, signatures pending and waiting lists.",
+        "catalogue": "Catalogue",
+        "catalogue_description": "The Learning Items on offer.",
+        "sessions": "Training Sessions",
+        "sessions_description": "Sessions, rosters and attendance.",
+        "paths": "Learning Paths",
+        "paths_description": "Sequences of Learning Items.",
+        "requests": "Learning Requests",
+        "requests_description": "Requests for training and their decisions.",
+        "records": "Training Records",
+        "records_description": "Records, the history import and batch printing of certificates.",
+        "effectiveness": "Effectiveness",
+        "effectiveness_description": "Reaction surveys and follow-ups.",
+        "mentoring": "Mentoring",
+        "mentoring_description": "Mentoring programmes and pairs.",
+        "compliance": "Training compliance",
+        "compliance_description": "The compliance matrix and its triggers.",
+        "certifications": "Certifications",
+        "certifications_description": "Certifications and who holds them.",
+        "recognitions": "Training Recognitions",
+        "recognitions_description": "Training done elsewhere, to decide.",
+        "settings": "Learning",
+        "settings_description": "Rules and thresholds, reminders, certificate templates and Catalogs."
+      },
+      "breadcrumbs": {
+        "enrolment": "Enrolment",
+        "session": "Training Session",
+        "item": "Learning Item"
+      },
+      "profiles": { "administrator": "Learning administrator" },
+      "privacy": { "instructors": "Instructor and session team administration", "training_records": "Training attendance, results and certificates" },
+      "history": { "label": "Training history", "legal_entity_tax_id": "Legal Entity tax ID", "registration_number": "Registration Number", "reference": "Source reference", "title": "Training title", "completed_on": "Completed on", "entity_unknown": "Legal Entity not found", "relationship_unknown": "Relationship not found", "reference_conflict": "This reference belongs to a different record" },
+      "certificate": { "learner": "Learner", "item": "Learning Item", "programme": "Training programme", "completed_on": "Completed on", "duration": "Training hours", "place": "Place", "instructors": "Instructors", "technical_responsible": "Technical responsible", "issuer": "Issuer", "verification_code": "Verification code", "worker": "Worker" },
+      "state": { "draft": "Draft", "published": "Published", "retired": "Retired", "planned": "Planned", "open": "Open", "closed": "Closed", "held": "Held", "sealed": "Sealed", "cancelled": "Cancelled", "present": "Present", "absent": "Absent", "excused": "Excused", "partial": "Partial", "completed": "Completed", "passed": "Passed", "failed": "Failed", "unknown": "Unknown", "pending": "Pending", "signed": "Signed", "refused": "Refused", "unable": "Unable to sign", "superseded": "Superseded", "withdrawn": "Withdrawn" },
+      "screen": { "empty": "No entries to show", "discreet": "Details withheld", "meeting": "Session date", "present_count": "{present} of {total} present", "save_roll_call": "Save roll-call", "seal": "Seal session and create records", "certificate": "Certificate", "issue": "Issue certificate", "signers_complete": "All required signatures recorded", "signers_pending": "Required signatures pending", "recorded_by": "Recorded by {name}", "incomplete_evidence": "Evidence is incomplete for inspection", "publish": "Publish version", "version": "Version {number}" },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Learning will appear here as soon as it is ready."
+      }
+    }
+  }
+}

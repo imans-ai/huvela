@@ -1,0 +1,177 @@
+{
+  "huvela": {
+    "action_plans": {
+      "states": {
+        "draft": "Draft",
+        "active": "Active",
+        "completed": "Completed",
+        "not_pursued": "Not pursued",
+        "cancelled": "Cancelled"
+      },
+      "privacy": {
+        "plans": "Following up what the Organization committed to do about a finding (survey results, a pay-equity analysis, an indicator): plans, actions with their owners and progress notes"
+      },
+      "unknown_person": "Someone",
+      "scopes": {
+        "organization": "Whole Organization",
+        "legal_entity": "One Legal Entity",
+        "unit": "One unit"
+      },
+      "badges": {
+        "overdue": "Overdue"
+      },
+      "statuses": {
+        "on_track": "On track",
+        "on_track_description": "Going as planned.",
+        "at_risk": "At risk",
+        "at_risk_description": "Something may delay it; say what.",
+        "off_track": "Off track",
+        "off_track_description": "It will not be done as planned without a change."
+      },
+      "outcomes": {
+        "completed": "Completed",
+        "completed_description": "What the plan set out to do was done. Every action must be closed.",
+        "not_pursued": "Not pursued",
+        "not_pursued_description": "It was decided not to act. The reason is shown with the plan.",
+        "cancelled": "Cancelled",
+        "cancelled_description": "The plan no longer applies."
+      },
+      "action_badges": {
+        "open": "Open",
+        "overdue": "Overdue",
+        "task_done": "Done by its owner, to confirm",
+        "done": "Done",
+        "dropped": "Dropped"
+      },
+      "fields": {
+        "owner": "Owner",
+        "scope": "Scope",
+        "dates": "Dates",
+        "progress": "Progress",
+        "title": "Plan",
+        "due_on": "Due date",
+        "state": "Status",
+        "origin": "Origin",
+        "status": "How it is going",
+        "note": "Note",
+        "no_individuals": "Do not paste comments or describe individuals.",
+        "action": "Action",
+        "action_owner": "Owner of the action",
+        "action_owner_help": "Type two letters of the name. The owner gets a task and sees only the plan summary and their own action.",
+        "reason": "Reason",
+        "optional": "Optional",
+        "outcome": "Outcome"
+      },
+      "view": {
+        "not_found_title": "Plan not found",
+        "not_found_description": "It does not exist or is not open to you.",
+        "dates_range": "{from} to {to}",
+        "dates_due": "Due {date}",
+        "no_dates": "No dates set",
+        "progress": "{done} of {total} actions done",
+        "overdue_count": "none overdue | 1 overdue | {count} overdue",
+        "summary_title": "You see this plan because you own one of its actions",
+        "summary_description": "Only its summary and your own actions are shown.",
+        "closed": {
+          "not_pursued": "Decided not to pursue",
+          "cancelled": "Cancelled"
+        }
+      },
+      "activate": {
+        "action": "Activate",
+        "title": "Activate \"{title}\"?",
+        "description": "The owner of each action gets a task with its due date.",
+        "confirm": "Activate",
+        "done": "The plan is active"
+      },
+      "update": {
+        "action": "Record an update",
+        "title": "Record an update",
+        "submit": "Record",
+        "intro": "Say how the plan is going. An update is kept as written and shown to everyone who sees the plan."
+      },
+      "close": {
+        "action": "Close the plan",
+        "title": "Close \"{title}\"",
+        "submit": "Close",
+        "intro": "Choose how the plan ends. A closed plan is no longer changed.",
+        "drops": "No open action is dropped | The open action is dropped, and its task cancelled | The {count} open actions are dropped, and their tasks cancelled",
+        "reason_shown": "Required. It is shown with the plan to everyone who sees it."
+      },
+      "actions": {
+        "title": "Actions",
+        "mine_only": "Only your own actions are shown.",
+        "add": "Add an action",
+        "add_submit": "Add",
+        "add_intro": "Its owner gets a task with the due date.",
+        "add_intro_draft": "Its owner gets a task with the due date when the plan is activated.",
+        "you": "You",
+        "complete": "Mark as done",
+        "complete_title": "Mark \"{title}\" as done?",
+        "complete_description_mine": "Your task for this action is completed too.",
+        "complete_description": "The task of {name} for this action is closed.",
+        "completed": "Action done",
+        "due": "due {date}",
+        "first_due": "first due {date}",
+        "menu": "Actions for {title}",
+        "none_mine": "You own no action of this plan any more.",
+        "empty": "No actions yet. Add what will be done, by whom and by when."
+      },
+      "updates": {
+        "title": "Updates",
+        "empty": "No update recorded yet.",
+        "by": "{name} · {date}"
+      },
+      "reschedule": {
+        "action": "Change the due date",
+        "title": "New due date for \"{title}\"",
+        "submit": "Change",
+        "intro": "It is due {date}. The plan keeps the first due date, and the owner's task moves with it."
+      },
+      "drop": {
+        "action": "Drop the action",
+        "title": "Drop \"{title}\"",
+        "submit": "Drop",
+        "intro": "The action stays on the plan as dropped, with the reason, and its owner's task is cancelled."
+      },
+      "list": {
+        "title": "Action plans",
+        "search": "Search by plan or owner",
+        "clear_filters": "Clear filters",
+        "empty_title": "No action plans for you yet",
+        "empty_description": "Plans made after a survey, a pay-equity analysis or an indicator appear here when you may see them, with the safety actions open to you.",
+        "filters_title": "Filter action plans",
+        "status_label": "Show",
+        "status": {
+          "open": "Open",
+          "closed": "Closed",
+          "all": "All"
+        }
+      },
+      "errors": {
+        "origin_kind_unregistered": "This kind of plan is not available here.",
+        "origin_ref_required": "Say what the plan is about.",
+        "title_required": "Give it a title.",
+        "too_long": "This text is too long.",
+        "date": "This is not a valid date.",
+        "due_before_start": "The due date is before the start.",
+        "unknown_person": "This person was not found.",
+        "unknown_legal_entity": "This Legal Entity was not found.",
+        "scope": "Choose what the plan is about: the Organization, a Legal Entity or a unit.",
+        "not_managed": "Only its owner, or someone who manages plans of this kind, may do this.",
+        "plan_closed": "This plan is closed.",
+        "not_draft": "This plan is already active.",
+        "not_active": "The plan must be active for this.",
+        "due_required": "Give a due date.",
+        "due_in_past": "The due date has passed.",
+        "due_unchanged": "This is the due date it already has.",
+        "action_closed": "This action is already closed.",
+        "reason_required": "Give the reason.",
+        "note_required": "Write a note.",
+        "status": "Choose how it is going.",
+        "outcome": "Choose how the plan ends.",
+        "open_actions": "Close its open actions first ({count} left)."
+      }
+    }
+  }
+}

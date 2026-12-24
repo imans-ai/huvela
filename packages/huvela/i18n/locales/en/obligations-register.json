@@ -1,0 +1,234 @@
+{
+  "huvela": {
+    "obligations": {
+      "register": {
+        "caption": "Obligations by due date",
+        "privacy": {
+          "register": "Keeping the register of obligations about each person (admissions, terminations, contract and personal data changes) with their deliveries and evidence, to prove the employer met them"
+        },
+        "agenda": {
+          "explanation": "Counted from {anchor} on the legal entity's calendar",
+          "organization_item": "{name}"
+        },
+        "kinds": {
+          "duty": "Duty",
+          "filing": "Filing"
+        },
+        "states": {
+          "open": "Open",
+          "delivered": "Delivered, evidence missing",
+          "fulfilled": "Fulfilled",
+          "returned": "Returned",
+          "not_applicable": "Not applicable",
+          "waived": "Waived",
+          "cancelled": "Cancelled"
+        },
+        "urgency": {
+          "upcoming": "Upcoming",
+          "due_soon": "Due soon",
+          "due_today": "Due today",
+          "overdue": "Overdue",
+          "closed": "Closed"
+        },
+        "progress": {
+          "open": "Not delivered",
+          "delivered_without_receipt": "Delivered without receipt",
+          "delivered_evidence_missing": "Delivered, evidence missing",
+          "evidence_received": "Evidence received",
+          "fulfilled": "Done",
+          "returned": "Returned",
+          "not_applicable": "Not applicable",
+          "waived": "Waived",
+          "cancelled": "Cancelled",
+          "decision_needed": "Decision needed"
+        },
+        "evidence": {
+          "claimed": "On the deliverer's word",
+          "document": "Document",
+          "receipt": "Receipt"
+        },
+        "completion": {
+          "none": "the delivery itself",
+          "document": "a document of what was delivered",
+          "receipt": "the counterparty's receipt",
+          "payment": "a document proving the payment"
+        },
+        "deliverers": {
+          "employer": "Your team",
+          "processor": "External processor"
+        },
+        "columns": {
+          "obligation": "Obligation",
+          "subject": "About",
+          "legal_entity": "Legal entity",
+          "due": "Due",
+          "progress": "Where it stands",
+          "deliverer": "Delivered by"
+        },
+        "row": {
+          "person_hidden": "Hidden person",
+          "period": "Period {period}",
+          "legal_entity": "Legal entity",
+          "due": "Due {date}",
+          "event_type": "Event {code}"
+        },
+        "actions": {
+          "deliver": "Record delivery",
+          "not_applicable": "Does not apply",
+          "waive": "Waive",
+          "keep": "Keep it",
+          "lapse": "It no longer applies"
+        },
+        "attempt": {
+          "title": "Record a delivery",
+          "save": "Record delivery",
+          "asks": "This obligation is fulfilled by {evidence}.",
+          "level": "Evidence",
+          "levels": {
+            "claimed": "On the deliverer's word",
+            "claimed_help": "Someone says it was delivered. It stays open if the obligation asks for more.",
+            "receipt": "Counterparty's receipt",
+            "receipt_help": "The authority or the other party returned a receipt or protocol number."
+          },
+          "receipt": "Receipt or protocol number",
+          "receipt_help": "As the counterparty gave it.",
+          "delivered_on": "Delivered on",
+          "on_behalf_of": "Delivered by",
+          "on_behalf_of_help": "The accounting office or payroll provider that delivered it.",
+          "note": "Note"
+        },
+        "closure": {
+          "reason": "Reason",
+          "not_applicable": {
+            "title": "Record that it does not apply",
+            "save": "Record",
+            "description": "Say why this obligation does not apply. It stays in the register, closed, with the reason."
+          },
+          "waive": {
+            "title": "Waive this obligation",
+            "save": "Waive",
+            "description": "Only obligations your organization defined can be waived. Say why."
+          },
+          "keep": {
+            "title": "Keep the obligation",
+            "save": "Keep",
+            "description": "What opened it was reversed after it was delivered. Keep it when it still stands, for example a filing that now has to be excluded."
+          },
+          "lapse": {
+            "title": "The obligation no longer applies",
+            "save": "Close",
+            "description": "What opened it was reversed after it was delivered. Close it when it no longer applies, and say what was done about the delivery."
+          }
+        },
+        "page": {
+          "intro": "Legal and contractual obligations of each legal entity by due date. An obligation is done only when its evidence arrives: a delivery on someone's word stays open while a receipt is missing.",
+          "calendar": "DP calendar",
+          "settings": "Settings",
+          "month": "{month} {year}",
+          "previous_month": "Previous month",
+          "next_month": "Next month",
+          "views": {
+            "list": "List",
+            "month": "Month"
+          },
+          "filters": {
+            "view": "View",
+            "legal_entity": "Legal entity",
+            "all_entities": "All legal entities",
+            "family": "Family",
+            "all_families": "All families",
+            "state": "State",
+            "live": "Still pending",
+            "all_states": "All, closed included",
+            "urgency": "Urgency",
+            "any_urgency": "Any urgency",
+            "kind": "Kind",
+            "all_kinds": "Duties and filings"
+          },
+          "summary": {
+            "overdue": "{count} overdue | {count} overdue",
+            "due_soon": "{count} due soon | {count} due soon",
+            "evidence_missing": "{count} waiting for evidence | {count} waiting for evidence",
+            "decisions": "{count} decision needed | {count} decisions needed"
+          },
+          "empty": {
+            "title": "No obligations yet",
+            "description": "Obligations appear here once the register is started in Settings and as people are hired, change contracts or leave."
+          },
+          "no_results": {
+            "title": "No obligations match these filters",
+            "description": "Change or clear the filters to see more."
+          },
+          "month_empty": {
+            "title": "Nothing due this month",
+            "description": "No obligation of the register falls due in this month with these filters."
+          }
+        },
+        "detail": {
+          "breadcrumb": "Obligation",
+          "owed_to": "Owed to {counterparty}",
+          "statutory": "Statutory",
+          "organization": "Your organization's",
+          "stale": "Due date not confirmed",
+          "legal_entity": "Legal entity",
+          "about": "About",
+          "fact_date": "Date of the fact",
+          "due": "Due",
+          "deliverer": "Delivered by",
+          "completion": "Fulfilled by",
+          "event_type": "Event type",
+          "delivered_on": "First delivered on",
+          "days_late": "{count} day late | {count} days late",
+          "closed_reason": "Reason",
+          "evidence_missing": "It stays open until {evidence} is recorded.",
+          "decision": {
+            "title": "What opened this obligation was reversed after it was delivered",
+            "description": "Decide whether it still stands or no longer applies."
+          },
+          "hidden": {
+            "title": "Part of this obligation is hidden from you",
+            "description": "Your access does not cover the employment data it reveals, such as the date of the fact.",
+            "value": "Hidden"
+          },
+          "explanation": {
+            "title": "Why this due date",
+            "description": "The rule as it was applied when the obligation opened, on the legal entity's calendar.",
+            "anchor": "Counted from {date}.",
+            "moved": "The rule landed on {from}; the due date moved to {to}.",
+            "skipped": "{date} was passed over: {reason}.",
+            "source": "Source: {source}",
+            "unconfirmed": "Not confirmed: {note}",
+            "stale": "The calendar or the definitions do not cover this date yet: the due date is the nominal one."
+          },
+          "attempts": {
+            "title": "Deliveries",
+            "description": "Every delivery recorded, with its evidence. Recorded deliveries never change.",
+            "none": "No delivery recorded yet.",
+            "delivered_on": "Delivered on {date}",
+            "receipt": "Receipt {receipt}",
+            "on_behalf_of": "By {name}",
+            "payment_proof": "Proves the payment",
+            "recorded_at": "Recorded {at}"
+          },
+          "not_found": {
+            "title": "Obligation not found",
+            "description": "It does not exist or is outside your access."
+          }
+        },
+        "errors": {
+          "obligation_closed": "This obligation is closed: nothing more can be recorded.",
+          "delivered_in_future": "The delivery date cannot be after today.",
+          "delivered_on": "Enter the delivery date.",
+          "receipt_required": "Enter the receipt or protocol number.",
+          "evidence_required": "Attach the document that proves the delivery.",
+          "payment_needs_document": "A proof of payment needs its document.",
+          "reason_required": "Say why.",
+          "cannot_mark_not_applicable": "Something was already delivered: it can no longer be marked as not applicable.",
+          "not_waivable": "A statutory obligation cannot be waived.",
+          "no_decision_needed": "This obligation has no decision pending.",
+          "no_legal_entity": "Register a legal entity before starting the register."
+        }
+      }
+    }
+  }
+}

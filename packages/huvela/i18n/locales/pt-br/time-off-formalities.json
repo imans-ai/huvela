@@ -1,0 +1,113 @@
+{
+  "huvela": {
+    "time_off": {
+      "formalities": {
+        "title": "Formalidades",
+        "restricted": "Uma etapa",
+        "no_deadline": "Sem prazo",
+        "due_on": "Prazo {date}",
+        "filter": "Mostrar",
+        "summary": "{overdue} atrasadas, {dueSoon} vencendo em breve",
+        "record_locally": "Registrar como feita",
+        "waive": "Dispensar",
+        "filters": {
+          "open": "A fazer",
+          "overdue": "Atrasadas",
+          "due_soon": "Vencendo em breve"
+        },
+        "columns": {
+          "step": "Etapa",
+          "due": "Prazo",
+          "timing": "Quando"
+        },
+        "timings": {
+          "no_deadline": "Sem prazo",
+          "upcoming": "Próxima",
+          "due_soon": "Vence em breve",
+          "overdue": "Atrasada",
+          "closed": "Encerrada"
+        },
+        "states": {
+          "open": "Aberta",
+          "done": "Feita",
+          "waived": "Dispensada",
+          "not_applicable": "Não se aplica",
+          "needs_rework": "Precisa refazer"
+        },
+        "responsible": {
+          "hr": "RH",
+          "payroll": "Folha",
+          "obligations": "Obrigações legais",
+          "occupational_health": "Saúde ocupacional",
+          "worker": "A pessoa",
+          "manager": "A liderança"
+        },
+        "completion": {
+          "authoritative": "Feita no Huvela",
+          "recorded_locally": "Registrada fora do Huvela"
+        },
+        "empty": {
+          "title": "Nenhuma formalidade",
+          "description": "As etapas que esta ausência exige aparecem aqui, com os prazos."
+        },
+        "worklist_empty": {
+          "title": "Nada a fazer",
+          "description": "As etapas exigidas por ausências que ainda estão em aberto aparecem aqui, as atrasadas primeiro."
+        },
+        "codes": {
+          "certificate_received": "Atestado médico recebido",
+          "accident_report": "Comunicação de acidente de trabalho (CAT)",
+          "benefit_request": "Requerimento do benefício no INSS",
+          "benefit_decision": "Decisão do INSS",
+          "parental_evidence": "Comprovante do evento",
+          "vacation_notice": "Aviso de férias",
+          "vacation_payment": "Pagamento das férias",
+          "vacation_receipt": "Recibo de férias",
+          "suspension_notice": "Comunicação escrita da suspensão",
+          "return_exam": "Exame de retorno ao trabalho",
+          "leave_filing": "Envio do afastamento (eSocial S-2230)",
+          "collective_authority_notice": "Comunicação ao órgão do Ministério do Trabalho",
+          "collective_union_notice": "Comunicação aos sindicatos",
+          "collective_posting": "Aviso afixado no local de trabalho"
+        },
+        "due_rules": {
+          "none": "Sem prazo legal",
+          "start": "Contado do primeiro dia",
+          "end": "Contado do último dia",
+          "return": "Contado do retorno",
+          "benefit_from": "Contado do 16º dia",
+          "recorded": "Contado do registro"
+        },
+        "agenda": {
+          "family": "Formalidades de ausências"
+        },
+        "ports": {
+          "formalities": "Formalidades de ausências"
+        },
+        "purposes": {
+          "formalities": "Acompanhar as etapas que a lei exige depois de uma ausência"
+        },
+        "form": {
+          "complete_title": "Registrar como feita: {step}",
+          "waive_title": "Dispensar: {step}",
+          "complete_intro": "Registre uma etapa feita fora do Huvela. Informe uma referência ou um arquivo como comprovante; ela aparece como registrada fora do Huvela.",
+          "waive_intro": "Dispense uma etapa que não se aplica, com o motivo.",
+          "reference": "Referência",
+          "reference_help": "Um protocolo, um número de recibo, o nome de quem fez.",
+          "file": "Arquivo de comprovação",
+          "note": "Observação",
+          "reason": "Motivo",
+          "complete": "Registrar como feita",
+          "waive": "Dispensar"
+        },
+        "errors": {
+          "manage_required": "Você não pode alterar esta etapa.",
+          "not_open": "Esta etapa não está mais em aberto.",
+          "evidence_required": "Informe uma referência ou um arquivo como comprovante.",
+          "reason_required": "Informe um motivo.",
+          "no_completer": "Nenhuma área do Huvela conclui esta etapa."
+        }
+      }
+    }
+  }
+}

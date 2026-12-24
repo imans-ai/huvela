@@ -1,0 +1,345 @@
+{
+  "huvela": {
+    "agenda": {
+      "permissions": {
+        "view": "View the DP calendar",
+        "manage": "Manage the DP calendar"
+      },
+      "nav": {
+        "agenda": "DP calendar",
+        "agenda_description": "Deadlines, recurring events and who answers for each.",
+        "settings": "DP calendar",
+        "settings_description": "Who answers for each obligation, and your own recurring items."
+      },
+      "errors": {
+        "window_reversed": "The end of the period comes before its start.",
+        "window_too_long": "The calendar shows at most thirteen months at a time.",
+        "title_required": "Give the item a title of up to 200 characters.",
+        "unknown_family": "This family is not one the calendar knows.",
+        "month_out_of_range": "Choose a month from January to December.",
+        "active_range_reversed": "The last day comes before the first.",
+        "profile_required": "Choose an access profile.",
+        "person_required": "Choose a person.",
+        "external_name_required": "Name the external party.",
+        "establishment_of_other_entity": "This establishment belongs to another legal entity.",
+        "date_outside_active_range": "The date is outside the period the item is active.",
+        "date_required": "Choose a date.",
+        "item_removed": "This item was removed.",
+        "reason_required": "Say why.",
+        "evidence_required": "Add a note or a link to the proof.",
+        "link_invalid": "The link must start with http:// or https://.",
+        "already_marked": "This item is already marked. Reopen it first.",
+        "mark_removed": "This mark was already removed.",
+        "owner_completes": "This item is completed where it is managed, not in the calendar."
+      },
+      "families": {
+        "payroll": "Payroll",
+        "thirteenth": "13th salary",
+        "esocial": "eSocial",
+        "fgts": "FGTS",
+        "taxes": "Taxes and contributions",
+        "annual_statements": "Annual statements",
+        "terminations": "Terminations",
+        "benefit_providers": "Benefit providers",
+        "collective_agreements": "Collective agreements",
+        "time_off": "Time off and leaves",
+        "worktime": "Working time",
+        "safety": "Workplace safety",
+        "occupational_health": "Occupational health",
+        "learning": "Training",
+        "organization": "Your organization's items",
+        "unknown": "Other"
+      },
+      "items": {
+        "organization_item": "{title}",
+        "restricted": "Restricted item"
+      },
+      "rules": {
+        "once": "On the date set by your organization.",
+        "monthly": "Every month, by your organization's rule.",
+        "yearly": "Once a year, by your organization's rule."
+      },
+      "sources": {
+        "dataset_not_covered": "The statutory calendar of this country does not cover the period yet.",
+        "failed": "The calendar could not read these items. Try again; if it persists, tell your administrator.",
+        "superseded": "Replaced by {by}.",
+        "covered_until": "Items are shown only up to {until}.",
+        "status": {
+          "failed": "A source of the calendar did not answer ({source})",
+          "not_covered": "A source does not cover this period ({source})",
+          "partial": "A source covers only part of this period ({source})",
+          "superseded": "A source was replaced ({source})"
+        }
+      },
+      "notifications": {
+        "digest": {
+          "label": "DP calendar daily summary",
+          "description": "Once a day, the overdue items of the DP calendar and those due in the next seven days.",
+          "title": "DP calendar at {legalEntity}",
+          "body": "Overdue: {overdue}. Due in the next seven days: {dueSoon}."
+        },
+        "statutory_overdue": {
+          "label": "Statutory deadline overdue",
+          "description": "When a statutory deadline you answer for passes without being done.",
+          "title": "A statutory deadline you answer for is overdue",
+          "body": "{legalEntity}: it was due on {dueOn}."
+        }
+      },
+      "privacy": {
+        "records": "DP calendar: who answers for each obligation, the organization's own items and the marks made on them."
+      },
+      "timing": {
+        "upcoming": "Upcoming",
+        "due_soon": "Due soon",
+        "overdue": "Overdue",
+        "missed": "Missed",
+        "closed": "Done",
+        "closed_marked": "Marked done"
+      },
+      "kinds": {
+        "deadline": "Deadline",
+        "recurring_event": "Recurring event",
+        "closing_period": "Closing period",
+        "task": "Task",
+        "milestone": "Milestone"
+      },
+      "item": {
+        "due": "Due {date}",
+        "statutory": "Statutory",
+        "shifted": "(moved from {date}, which is not a business day)",
+        "source": "Source: {source}",
+        "unconfirmed_title": "Not confirmed: check with a specialist",
+        "evidence": "Proof:",
+        "history": "Before this area took it over: {mark}",
+        "restricted_help": "You do not have access to the details of this item.",
+        "responsible": "Responsible: {who}",
+        "reference": "Reference, not official"
+      },
+      "responsible": {
+        "nobody": "nobody in Huvela",
+        "external": "{name} (outside Huvela)",
+        "person_unknown": "a person you cannot see",
+        "profile": "whoever holds {profile}"
+      },
+      "marks": {
+        "done_note": "Done. {note}",
+        "waived_note": "Waived: {note}",
+        "action": "Mark as done",
+        "reopen": "Reopen",
+        "done": "Done",
+        "waived": "Does not apply this time",
+        "form_title": "Mark the item",
+        "save": "Save",
+        "completion": "What happened",
+        "reason": "Why it does not apply",
+        "reason_help": "Required. It stays in the item's history.",
+        "note": "Note",
+        "note_help": "Say how it was done, or add a link to the proof below.",
+        "link_url": "Link to the proof",
+        "link_help": "Optional, such as the receipt in your document system.",
+        "link_label": "Name of the link",
+        "link_default": "Proof",
+        "remove": {
+          "title": "Reopen this item?",
+          "description": "The mark is kept in the history and the item is open again.",
+          "confirm": "Reopen",
+          "reason": "Reopened from the DP calendar.",
+          "done": "The item is open again."
+        }
+      },
+      "schedules": {
+        "once": "On {date}",
+        "monthly": "Every month: {rule}",
+        "yearly": "Every {month}: {rule}"
+      },
+      "rules_text": {
+        "relative_business_days": "business day {count} | business day {count}",
+        "relative_calendar_days": "day {count} | day {count}",
+        "day_of_month": "day {day}, earlier when not a business day",
+        "last_business_day": "last business day"
+      },
+      "months": {
+        "1": "January",
+        "2": "February",
+        "3": "March",
+        "4": "April",
+        "5": "May",
+        "6": "June",
+        "7": "July",
+        "8": "August",
+        "9": "September",
+        "10": "October",
+        "11": "November",
+        "12": "December"
+      },
+      "weekdays": {
+        "1": "Mon",
+        "2": "Tue",
+        "3": "Wed",
+        "4": "Thu",
+        "5": "Fri",
+        "6": "Sat",
+        "7": "Sun"
+      },
+      "list": {
+        "week": "Week of {date}",
+        "late": "Overdue and missed"
+      },
+      "month": {
+        "caption": "Items by due day"
+      },
+      "home": {
+        "title": "DP calendar",
+        "description": "Deadlines overdue and due in the next seven days.",
+        "overdue": "{count} item overdue | {count} items overdue",
+        "due_soon": "{count} item due in seven days | {count} items due in seven days",
+        "mine": "{count} of them is yours | {count} of them are yours",
+        "open": "Open the calendar"
+      },
+      "holder": {
+        "kind": "Who answers",
+        "kinds": {
+          "profile": "An access profile",
+          "person": "A person",
+          "external": "Someone outside Huvela",
+          "nobody": "Nobody for now"
+        },
+        "profile": "Access profile",
+        "profile_help": "Everyone holding this profile for the legal entity is told.",
+        "person_search": "Find a person by name",
+        "person": "Person",
+        "person_placeholder": "Type at least two letters above",
+        "external": "Name of the external party",
+        "external_help": "Such as your accounting office. Huvela never notifies them; the calendar shows \"nobody in Huvela\"."
+      },
+      "settings": {
+        "save": "Save",
+        "create": "Create",
+        "legal_entity": "Legal entity",
+        "intro": "Say who answers for each obligation and add the deadlines your organization keeps on its own. The DP calendar shows them with the deadlines every area feeds it.",
+        "no_structure": {
+          "title": "No legal entity yet",
+          "description": "Create a legal entity in Settings → Structure first."
+        },
+        "matrix": {
+          "title": "Responsibility matrix",
+          "description": "Who answers for each family of obligations from which date. An empty row shows as a warning on the calendar.",
+          "columns": {
+            "family": "Family",
+            "holder": "Who answers",
+            "from": "Since"
+          },
+          "empty_cell": "Nobody yet",
+          "next": "From {date}: {who}",
+          "change": "Change",
+          "since": "Since {date}",
+          "form_title": "Who answers",
+          "form_intro": "Family: {family}",
+          "from": "From",
+          "from_help": "The day this answer starts. Earlier days keep the previous one.",
+          "reason": "Reason"
+        },
+        "items": {
+          "title": "Your organization's items",
+          "description": "Deadlines and tasks no area manages, such as sending the payroll inputs to your accountant.",
+          "add": "Add item",
+          "edit": "Edit",
+          "matrix_responsible": "Responsible: from the matrix",
+          "create_title": "New item",
+          "edit_title": "Edit item",
+          "form_intro": "The item appears on the calendar of this legal entity on the days its schedule gives.",
+          "empty": {
+            "title": "No items of your own yet",
+            "description": "Add the deadlines your team keeps, once or every month or year."
+          },
+          "remove": {
+            "action": "Remove",
+            "title": "Remove {name}?",
+            "description": "It stops appearing on the calendar. Its history and marks are kept.",
+            "confirm": "Remove",
+            "done": "{name} was removed."
+          },
+          "schedule_kinds": {
+            "once": "Once",
+            "monthly": "Every month",
+            "yearly": "Every year"
+          },
+          "rule_choices": {
+            "business_day": "The Nth business day",
+            "day_of_month": "A day of the month",
+            "last_business_day": "The last business day"
+          },
+          "day_kinds": {
+            "labour": "Labour (Monday to Saturday)",
+            "banking": "Banking (Monday to Friday)"
+          },
+          "responsible_kinds": {
+            "matrix": "Whoever answers for the family",
+            "profile": "An access profile",
+            "person": "A person",
+            "external": "Someone outside Huvela"
+          },
+          "fields": {
+            "title": "Title",
+            "family": "Family",
+            "kind": "Kind",
+            "schedule": "When",
+            "date": "Date",
+            "month": "Month",
+            "rule": "Day of the month",
+            "business_day": "Which business day",
+            "day": "Day",
+            "day_kind": "Business days",
+            "day_kind_help": "Which days count as business days, by the legal entity's calendar.",
+            "responsible": "Who answers",
+            "active_from": "Active from",
+            "active_to": "Active until",
+            "active_to_help": "Leave empty while it has no end.",
+            "note": "Note"
+          }
+        }
+      },
+      "page": {
+        "intro": "Every deadline of the personnel department in one place: statutory dates, your organization's items and what each area needs done. Items are computed when you open the page.",
+        "settings": "Responsibility and items",
+        "views": {
+          "list": "List",
+          "month": "Month"
+        },
+        "filters": {
+          "view": "View",
+          "legal_entity": "Legal entity",
+          "family": "Family",
+          "responsible": "Responsible",
+          "timing": "Situation",
+          "all_entities": "All legal entities",
+          "all_families": "All families",
+          "anyone": "Anyone",
+          "mine": "Mine",
+          "unassigned": "Nobody in Huvela",
+          "external": "Outside Huvela",
+          "open": "Still open",
+          "all_timings": "All"
+        },
+        "month": {
+          "previous": "Previous month",
+          "next": "Next month",
+          "label": "{month} {year}"
+        },
+        "unassigned": {
+          "title": "Nobody in Huvela answers for {family} at {entity}",
+          "description": "Set who answers in the responsibility matrix, or these items will reach no one."
+        },
+        "empty": {
+          "title": "Nothing on the calendar",
+          "description": "Deadlines appear here as areas and your organization add them."
+        },
+        "no_results": {
+          "title": "Nothing matches these filters",
+          "description": "Every source answered. Change the filters or the period to see more."
+        },
+        "count": "{label}: {count}"
+      }
+    }
+  }
+}

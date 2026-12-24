@@ -1,0 +1,579 @@
+{
+  "huvela": {
+    "compensation": {
+      "ports": {
+        "pay_basis": "Base de pagamento e divisor mensal"
+      },
+      "overview": {
+        "no_ranges": {
+          "title": "As faixas não estão configuradas",
+          "description": "Ciclos, pisos, remuneração variável e custo continuam funcionando. Crie graus, enquadre os cargos e publique uma estrutura salarial para comparar salários com faixas."
+        },
+        "pay_unsupported": {
+          "title": "O salário ainda não é registrado aqui",
+          "description": "O salário-base vem da folha. Enquanto não estiver registrado no Huvela, a posição na faixa e as listas de trabalho não podem ser calculadas."
+        },
+        "setup": {
+          "title": "Arquitetura de cargos e referências salariais",
+          "description": "Cada etapa é opcional; os recursos de faixa aparecem quando existirem graus, enquadramentos e uma estrutura."
+        },
+        "steps": {
+          "families": "Nenhuma família de cargos | 1 família de cargos | {count} famílias de cargos",
+          "levels": "Nenhum nível de cargo | 1 nível de cargo | {count} níveis de cargo",
+          "grades": "Nenhum grau salarial | 1 grau salarial | {count} graus salariais",
+          "mappings": "{mapped} de {jobs} cargos enquadrados em um grau",
+          "structures": "Nenhuma estrutura vigente | 1 estrutura vigente | {count} estruturas vigentes"
+        }
+      },
+      "structures": {
+        "privacy": {
+          "history": "Histórico de enquadramentos e estruturas salariais",
+          "placement": "Enquadramento salarial de cada vínculo (step e grau excepcional)",
+          "off_cycle": "Propostas de alteração salarial fora de ciclo, com justificativa e revisão"
+        },
+        "form": {
+          "create": "Criar",
+          "save": "Salvar"
+        },
+        "fields": {
+          "code": "Código",
+          "name": "Nome",
+          "active_from": "Ativo desde",
+          "active_until": "Deixa de estar ativo em",
+          "optional": "Opcional",
+          "status": "Situação",
+          "reason": "Motivo"
+        },
+        "active": "Ativo",
+        "inactive": "Inativo",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "open": "Abrir",
+        "open_named": "Abrir {name}",
+        "code_line": "Código: {code}",
+        "not_set": "Não definido",
+        "as_of": "Na data",
+        "range": {
+          "aria": "Faixa de {min} a {max}, ponto médio {midpoint}"
+        },
+        "ranges": {
+          "title": "Faixas",
+          "none_on": "Nenhuma versão está vigente em {date}.",
+          "grade": "Grau",
+          "min": "Mínimo",
+          "midpoint": "Ponto médio",
+          "max": "Máximo",
+          "steps": "Steps",
+          "steps_placeholder": "Um por linha: S1=2500.00",
+          "add": "Adicionar faixa",
+          "remove": "Remover a faixa"
+        },
+        "bases": {
+          "monthly": "Mensal",
+          "hourly": "Por hora",
+          "annual": "Anual"
+        },
+        "measures": {
+          "base_only": "Só o salário-base",
+          "base_plus_fixed": "Salário-base e parcelas fixas"
+        },
+        "enforcements": {
+          "exact": "O salário é igual ao step",
+          "envelope": "Salário dentro da faixa, step como referência"
+        },
+        "kinds": {
+          "employee": "Empregados",
+          "intern": "Estagiários",
+          "officer": "Diretores estatutários"
+        },
+        "audiences": {
+          "title": "Quem vê as faixas de {name}",
+          "intro": "Os especialistas de remuneração sempre veem. Inclua quem mais deve ver.",
+          "legend": "Públicos",
+          "edit": "Quem vê as faixas",
+          "specialists": "Especialistas de remuneração",
+          "specialists_help": "Sempre.",
+          "managers_for_reports": "Gestores, para seus liderados",
+          "managers_for_reports_help": "O gestor vê a faixa de cada liderado direto, não o salário.",
+          "own_range": "Cada pessoa, a própria faixa",
+          "own_range_help": "Aparece em Minha remuneração. Proposto para entidades na União Europeia.",
+          "candidates": "Candidatos, na proposta",
+          "candidates_help": "A faixa do cargo oferecido, para o recrutamento.",
+          "everyone": "Todos",
+          "everyone_help": "Todo empregado pode ver todas as faixas desta estrutura."
+        },
+        "versions": {
+          "change": "Alteração",
+          "change_help": "A realidade mudou a partir desta data.",
+          "correction": "Correção",
+          "correction_help": "O que foi registrado estava errado; substitui o registro.",
+          "kind": "Tipo de mudança",
+          "valid_from": "Vale a partir de",
+          "title": "Versões",
+          "description": "Versões publicadas nunca são editadas; uma correção substitui uma delas, com motivo.",
+          "between": "De {from} a {to}",
+          "since": "Desde {from}",
+          "scheduled": "Agendada",
+          "grade_count": "Nenhuma faixa | 1 faixa | {count} faixas"
+        },
+        "grades": {
+          "title": "Graus salariais",
+          "description": "Os graus agrupam cargos de valor semelhante; as faixas ficam nos graus dentro de uma estrutura.",
+          "new": "Novo grau",
+          "create_title": "Novo grau salarial",
+          "edit_title": "Editar {name}",
+          "intro": "Um grau é o mesmo em toda a organização. A ordem vai do grau mais baixo ao mais alto.",
+          "sort": "Ordem",
+          "sort_help": "Do menor para o maior; única.",
+          "jobs": "Cargos",
+          "job_count": "Nenhum cargo | 1 cargo | {count} cargos",
+          "empty": {
+            "title": "Nenhum grau salarial ainda",
+            "description": "Crie graus ou use um atalho abaixo para criar um grau por nível ou por cargo."
+          }
+        },
+        "mappings": {
+          "title": "Cargos e seus graus",
+          "description": "Um cargo sem grau não tem faixa. A linha de uma entidade legal prevalece sobre a da organização nessa entidade.",
+          "job": "Cargo",
+          "level": "Nível",
+          "whole_organization": "Toda a organização",
+          "by_entity": "Por entidade legal",
+          "legal_entity": "Vale para",
+          "grade": "Grau",
+          "no_grade": "Sem grau",
+          "unmapped": "Não enquadrado",
+          "entity_count": "Nenhuma linha por entidade | 1 linha por entidade | {count} linhas por entidade",
+          "map": "Enquadrar",
+          "map_named": "Enquadrar {job}",
+          "form_title": "Grau do cargo: {job}",
+          "intro": "Mudar um enquadramento muda comparações e listas de trabalho a partir da data, nunca o salário de alguém.",
+          "evidence": "Avaliação do cargo",
+          "method": "Método",
+          "methods": {
+            "none": "Não avaliado",
+            "ranking": "Escalonamento",
+            "classification": "Classificação",
+            "point_factor": "Pontos por fatores",
+            "market_pricing": "Pesquisa de mercado"
+          },
+          "result": "Resultado",
+          "result_help": "Pontos ou classe, conforme o método.",
+          "evaluated_on": "Avaliado em",
+          "note": "Observação",
+          "shortcut_per_level": "Um grau por nível",
+          "shortcut_per_job": "Um grau por cargo",
+          "empty": {
+            "title": "Nenhum cargo ainda",
+            "description": "Os cargos são criados em Estrutura › Cargos."
+          }
+        },
+        "pay_plans": {
+          "title": "Planos de cargos e salários",
+          "description": "O registro do plano de cargos e salários adotado pela organização. É evidência, nunca uma proteção para diferenças salariais.",
+          "new": "Registrar um plano",
+          "create_title": "Novo registro de plano",
+          "edit_title": "Editar {name}",
+          "intro": "Registre como o plano foi adotado, o que ele cobre e como as pessoas são promovidas.",
+          "instrument": "Adotado por",
+          "instruments": {
+            "internal_rule": "Regulamento interno",
+            "collective_agreement": "Cláusula de norma coletiva"
+          },
+          "clause": "Cláusula",
+          "clause_help": "A cláusula da norma coletiva que adota o plano.",
+          "adopted_on": "Adotado em",
+          "adopted_line": "adotado em {date}",
+          "promotion_criteria": "Critérios de promoção",
+          "criteria": {
+            "merit": "Merecimento",
+            "seniority": "Antiguidade",
+            "both": "Merecimento e antiguidade",
+            "either": "Merecimento ou antiguidade"
+          },
+          "structures": "Estruturas cobertas",
+          "visible": "Os empregados podem ler",
+          "visible_help": "Aparece em Minha remuneração para as pessoas cobertas.",
+          "visible_badge": "Visível aos empregados",
+          "note": "Observação",
+          "evidence_note": "Evidência de um plano; por si só não resolve nenhuma questão de equiparação salarial.",
+          "empty": {
+            "title": "Nenhum plano registrado",
+            "description": "Registre aqui o seu plano de cargos e salários, se houver. É opcional."
+          }
+        },
+        "structures": {
+          "new": "Nova estrutura",
+          "create_title": "Nova estrutura salarial",
+          "edit_title": "Editar {name}",
+          "intro": "Uma estrutura reúne as faixas de uma moeda para um escopo. Onde duas puderem valer, vale a mais específica.",
+          "currency": "Moeda",
+          "currency_help": "Fixa depois que a estrutura existe.",
+          "scope": "Escopo",
+          "legal_entities": "Entidades legais",
+          "establishments": "Estabelecimentos",
+          "work_locations": "Locais de trabalho",
+          "any_when_empty": "Deixe vazio para todos.",
+          "kinds": "Quem ela cobre",
+          "kinds_help": "Empregados, se vazio. Prestadores e terceiros nunca têm faixa.",
+          "basis_section": "Base",
+          "basis": "Base de pagamento",
+          "weekly_hours": "Horas semanais em tempo integral",
+          "monthly_divisor": "Divisor mensal",
+          "monthly_divisor_help": "Horas no mês. Se vazio, o pacote do país propõe um quando puder.",
+          "payments_per_year": "Pagamentos por ano",
+          "payments_per_year_help": "Se vazio, o número do pacote do país.",
+          "measure": "Comparar o salário como",
+          "measure_help": "O que é comparado com a faixa, em tempo integral equivalente.",
+          "step_enforcement": "Steps",
+          "step_enforcement_help": "Só importa para faixas com steps.",
+          "show_retired": "Mostrar desativadas",
+          "version": "Versão vigente",
+          "audiences": "Quem vê as faixas",
+          "in_force_since": "Desde {date}, nenhuma faixa | Desde {date}, 1 faixa | Desde {date}, {count} faixas",
+          "no_version": "Nenhuma versão vigente",
+          "next_from": "Próxima versão a partir de {date}",
+          "retire": "Desativar",
+          "empty": {
+            "title": "Nenhuma estrutura salarial ainda",
+            "description": "Uma estrutura reúne as faixas salariais de uma moeda para um local e tipo de trabalho. Ciclos, pisos e custo funcionam sem ela."
+          },
+          "not_found": {
+            "title": "Estrutura não encontrada",
+            "description": "Ela pode ter sido removida, ou o link está errado."
+          },
+          "retire_confirm": {
+            "title": "Encerrar {name}?",
+            "description": "A partir de hoje a estrutura não se aplica a ninguém. As versões continuam no histórico."
+          }
+        },
+        "drafts": {
+          "new": "Novo rascunho",
+          "new_title": "Novo rascunho: {name}",
+          "new_intro": "Um rascunho é um cenário: nada vale até ser publicado.",
+          "mode": "Começar de",
+          "mode_copy": "A versão vigente",
+          "mode_copy_help": "Uma cópia das faixas vigentes na data do rascunho.",
+          "mode_derive": "Outra estrutura × um fator",
+          "mode_derive_help": "Os valores são copiados, então mudanças posteriores na origem não os alteram.",
+          "valid_from": "Vale a partir de",
+          "valid_from_help": "A data em que a versão começa, quando publicada.",
+          "choose_source": "Escolha uma estrutura",
+          "source": "Estrutura de origem",
+          "source_on": "Versão em",
+          "factor": "Fator",
+          "factor_help": "Por exemplo 0,88 para 12% abaixo.",
+          "title": "Rascunhos abertos",
+          "empty": {
+            "title": "Nenhum rascunho aberto",
+            "description": "Comece um rascunho para revisar as faixas."
+          },
+          "takes_effect": "Valeria a partir de {date}",
+          "not_found": {
+            "title": "Rascunho não encontrado",
+            "description": "Ele pode ter sido descartado, ou o link está errado."
+          },
+          "header": "{structure} · a partir de {date}",
+          "save": "Salvar rascunho",
+          "simulate": "Simular",
+          "publish": "Publicar",
+          "discard": "Descartar",
+          "closed_published": "Este rascunho foi publicado.",
+          "closed_discarded": "Este rascunho foi descartado.",
+          "publish_note": "Publicar não muda o salário de ninguém. Muda comparações e listas de trabalho a partir da data.",
+          "settings": "Rascunho",
+          "ranges_help": "Mínimo, ponto médio e máximo por grau; steps são opcionais, o primeiro igual ao mínimo e o último ao máximo.",
+          "choose_grade": "Escolha um grau",
+          "uplift_title": "Reajustar todas as faixas",
+          "uplift_help": "Por um percentual, com outro por grau se precisar; os valores são arredondados uma vez no final.",
+          "percent": "Percentual",
+          "places": "Arredondamento",
+          "places_cents": "Para centavos",
+          "places_units": "Para unidades inteiras",
+          "multiple": "Arredondar para múltiplo de",
+          "apply_uplift": "Aplicar",
+          "overrides": "Percentual diferente por grau",
+          "comparison": "Comparado com a versão vigente antes",
+          "delta": "Mínimo {min} · ponto médio {midpoint} · máximo {max}",
+          "change_changed": "Alterada",
+          "change_unchanged": "Sem alteração",
+          "change_added": "Faixa nova",
+          "change_removed": "Faixa removida",
+          "minimum_falls": "Mínimo diminui",
+          "discard_confirm": {
+            "title": "Descartar {name}?",
+            "description": "O rascunho fica no histórico e não pode mais ser publicado."
+          }
+        },
+        "simulation": {
+          "title": "Simulação de impacto",
+          "unsupported": "O salário ainda não é registrado no Huvela: as pessoas a que a estrutura se aplicaria são contadas, mas ninguém pôde ser comparado com as faixas.",
+          "no_establishment": "Sem estabelecimento",
+          "people": "Nenhuma pessoa | 1 pessoa | {count} pessoas",
+          "below": "ninguém abaixo do mínimo | 1 abaixo do mínimo | {count} abaixo do mínimo",
+          "above": "ninguém acima do máximo | 1 acima do máximo | {count} acima do máximo",
+          "missing": "nenhum dado faltando | 1 sem grau, faixa ou salário | {count} sem grau, faixa ou salário",
+          "cost": "{monthly} por mês para levar todos ao mínimo ({annual} por ano)"
+        },
+        "errors": {
+          "required": "Preencha este campo.",
+          "code_format": "Só letras, dígitos, ponto, hífen e sublinhado, até 32.",
+          "active_dates": "O fim deve ser depois do início.",
+          "grade_sort": "A ordem é um número inteiro de 1 a 999.",
+          "duplicate_grade_code": "Outro grau já usa o código {code}.",
+          "duplicate_grade_sort": "Outro grau já tem esta ordem.",
+          "grade_in_use": "1 cargo ainda está associado a este grau nesse dia. | {count} cargos ainda estão associados a este grau nesse dia.",
+          "grade_unknown": "Este grau não existe.",
+          "grade_inactive": "Este grau não está ativo em {on}.",
+          "evaluation_method": "Escolha um método.",
+          "reason_required": "Uma correção exige um motivo.",
+          "instrument_unknown": "Escolha como o plano foi adotado.",
+          "criteria_unknown": "Escolha os critérios de promoção.",
+          "clause_required": "Indique a cláusula da norma coletiva.",
+          "structure_unknown": "Uma das estruturas não existe.",
+          "scope_needs_legal_entity": "Escolha pelo menos uma entidade legal.",
+          "scope_kind": "Prestadores e terceiros nunca têm faixa.",
+          "scope_currency": "{entity} paga em {currency}: uma estrutura tem uma só moeda.",
+          "scope_establishment_entity": "Um estabelecimento pertence a outra entidade legal.",
+          "scope_work_location_establishment": "Um local de trabalho pertence a outro estabelecimento.",
+          "amount_positive": "Um valor acima de zero.",
+          "currency_unknown": "Não é um código de moeda.",
+          "currency_immutable": "A moeda de uma estrutura nunca muda.",
+          "basis_unknown": "Escolha uma base de pagamento.",
+          "measure_unknown": "Escolha como o salário é comparado.",
+          "step_enforcement_unknown": "Escolha como os steps se aplicam.",
+          "divisor_required": "Uma estrutura por hora precisa do divisor mensal.",
+          "payments_per_year": "Pagamentos por ano: de 1 a 16.",
+          "duplicate_structure_code": "Outra estrutura já usa o código {code}.",
+          "scope_ambiguous": "Este escopo se sobrepõe a \"{other}\" e nenhum contém o outro: alguém teria duas faixas.",
+          "audience_unknown": "Público desconhecido.",
+          "structure_retired": "Esta estrutura está desativada.",
+          "draft_closed": "Este rascunho já foi publicado ou descartado.",
+          "draft_structure": "Este rascunho pertence a outra estrutura.",
+          "rounding_places": "Arredonde de 0 a 4 casas.",
+          "rounding_multiple": "O múltiplo é um valor acima de zero.",
+          "percent_format": "Um percentual como 4.5.",
+          "derive_currency": "A estrutura de origem tem outra moeda.",
+          "factor_format": "Um fator acima de zero, como 0.88.",
+          "source_has_no_version": "A estrutura de origem não tem versão em {on}.",
+          "no_version_from": "Nenhuma versão começa em {on}.",
+          "grade_twice": "Um grau tem duas faixas.",
+          "range_order": "O ponto médio deve ficar entre o mínimo e o máximo.",
+          "steps_at_least_two": "Uma faixa com steps tem pelo menos dois.",
+          "step_code": "O código de um step tem até 16 letras ou dígitos.",
+          "step_code_twice": "Dois steps têm o mesmo código.",
+          "steps_ascending": "Cada step é maior que o anterior.",
+          "first_step_minimum": "O primeiro step é igual ao mínimo.",
+          "last_step_maximum": "O último step é igual ao máximo.",
+          "shortcut_nothing_to_do": "Todos os cargos já têm grau: o atalho não tem o que fazer.",
+          "amount_required": "Informe o novo salário-base como um valor.",
+          "off_cycle_not_draft": "Esta alteração salarial não é mais um rascunho.",
+          "off_cycle_other_relationship": "Um rascunho não pode passar para outro vínculo.",
+          "justification_required": "Informe uma justificativa.",
+          "justification_long": "A justificativa é longa demais (no máximo 2.000 caracteres).",
+          "off_cycle_not_coverable": "Ninguém pode aprovar esta alteração salarial: a rota de aprovação não tem aprovador para ela.",
+          "off_cycle_closed": "Esta alteração salarial já foi decidida ou retirada.",
+          "step_without_range": "Nenhuma faixa se aplica, então não há step para escolher.",
+          "step_unknown": "O step {step} não é um step do grau {grade}.",
+          "placement_shape": "O enquadramento salarial não é válido.",
+          "step_code_format": "Use letras, algarismos, pontos ou hífens no step (no máximo 16).",
+          "override_reason_required": "Diga por que a pessoa está em um grau excepcional.",
+          "override_reason_long": "O motivo é longo demais (no máximo 500 caracteres)."
+        },
+        "nav": {
+          "pay_changes": "Alterações salariais fora de ciclo",
+          "pay_changes_description": "Alterações salariais propostas fora de uma revisão salarial, com rota de aprovação própria"
+        },
+        "profiles": {
+          "compensation_specialist": "Especialista de remuneração"
+        },
+        "placement": {
+          "group": "Enquadramento salarial",
+          "intro": "Deixe em branco para usar o grau do cargo, sem step.",
+          "step": "Step",
+          "step_help": "O código de um step da faixa que se aplica, como A ou 3.",
+          "grade": "Grau excepcional",
+          "grade_help": "Só quando a pessoa é paga em outro grau que não o do cargo.",
+          "grade_from_job": "O grau do cargo",
+          "reason": "Motivo do grau excepcional"
+        },
+        "review": {
+          "title": "Salário em relação à faixa",
+          "hidden": "Os valores estão ocultos: seu acesso não cobre a remuneração desta pessoa.",
+          "unavailable": "Não foi possível ler a revisão salarial.",
+          "loading": "Lendo a faixa…",
+          "no_value": "Nenhum salário para posicionar",
+          "value_step": "{pay}, step {step}",
+          "position_line": "{pay} · posição {position} · compa-ratio {compa}",
+          "bar_label": "Faixa do grau {grade}",
+          "range": "Faixa",
+          "range_line": "{grade}, {structure}, {basis}",
+          "grade_overridden": "(grau excepcional)",
+          "before": "Hoje",
+          "after": "Proposto",
+          "increase": "Aumento",
+          "range_changed": "A faixa muda: a pessoa estava no grau {grade}.",
+          "range_new": "Nenhuma faixa se aplicava antes desta alteração.",
+          "fte_note": "Valores em tempo integral equivalente, na moeda e na base da estrutura.",
+          "warnings_label": "Alertas da revisão salarial",
+          "no_warnings": "Dentro da faixa e das políticas salariais.",
+          "never_blocks": "Estes alertas nunca impedem a alteração; os aprovadores os veem.",
+          "status": {
+            "no_range": "Nenhuma faixa se aplica a esta proposta.",
+            "no_pay": "Nenhum salário-base proposto ou registrado.",
+            "pay_unsupported": "O salário ainda não é registrado, então não há o que posicionar na faixa.",
+            "commission_only": "Remuneração só variável não tem posição na faixa.",
+            "not_comparable": "Esta unidade de pagamento não pode ser comparada com a faixa."
+          },
+          "warnings": {
+            "below_minimum": "O salário proposto ({currency} {pay} em tempo integral) está abaixo do mínimo do grau {grade} ({currency} {min}).",
+            "above_maximum": "O salário proposto ({currency} {pay} em tempo integral) está acima do máximo do grau {grade} ({currency} {max}).",
+            "step_not_in_range": "O step {step} não é um dos steps do grau {grade}.",
+            "step_value_mismatch": "O salário proposto ({currency} {pay}) difere do valor do step {step} ({currency} {value}).",
+            "pay_not_on_step": "O grau {grade} paga por steps e o salário proposto ({currency} {pay}) não corresponde a nenhum deles.",
+            "hire_above_policy": "A admissão fica em {position}% da faixa, acima do limite da política, de {limit}%.",
+            "promotion_increase_below_policy": "O aumento da promoção, de {increase}%, está abaixo do mínimo da política, de {limit}%.",
+            "promotion_increase_above_policy": "O aumento da promoção, de {increase}%, está acima do máximo da política, de {limit}%.",
+            "promotion_below_new_minimum": "A promoção fica abaixo do mínimo do novo grau ({currency} {min}); a política pede pelo menos o mínimo.",
+            "increase_above_threshold": "O aumento de {increase}% está acima do limite de exceção, de {limit}%; a alçada de orçamento também decide.",
+            "grade_changed_without_pay": "O grau muda de {before} para {grade} e a proposta não altera o salário-base."
+          },
+          "no_range": {
+            "not_configured": "Nenhuma faixa salarial se aplica.",
+            "no_mapping": "O cargo não tem grau, então nenhuma faixa se aplica.",
+            "currency_mismatch": "O salário e a faixa estão em moedas diferentes.",
+            "kind_not_covered": "As faixas não cobrem este tipo de contrato."
+          }
+        },
+        "off_cycle": {
+          "request_type": "Alteração salarial fora de ciclo",
+          "stages": {
+            "specialist": "Especialista de remuneração",
+            "budget_authority": "Alçada de orçamento"
+          },
+          "no_reason": "Sem motivo",
+          "create_title": "Propor alteração salarial: {name}",
+          "edit_title": "Alteração salarial: {name}",
+          "save_draft": "Salvar rascunho",
+          "intro": "Uma alteração salarial fora de uma revisão salarial. O rascunho é comparado com a faixa; envie-o para aprovação pela lista.",
+          "amount": "Novo salário-base",
+          "amount_help": "O valor novo completo, na unidade de pagamento da pessoa, não o aumento.",
+          "effective_date": "Data de vigência",
+          "reason": "Motivo",
+          "justification": "Justificativa",
+          "justification_help": "Por que esta alteração, para os aprovadores. Não registre dados de saúde nem outros dados sensíveis.",
+          "withdraw_title": "Retirar alteração salarial: {name}",
+          "withdraw": "Retirar",
+          "withdraw_intro": "Uma alteração pendente sai da rota de aprovação; nada é aplicado.",
+          "withdraw_reason": "Motivo da retirada",
+          "filter_open": "Em aberto",
+          "filter_all": "Todas",
+          "hidden": "Oculto",
+          "no_warnings": "Sem alertas",
+          "warnings": "Sem alertas | 1 alerta | {count} alertas",
+          "state": "Situação",
+          "review": "Revisão",
+          "detail_label": "Alteração salarial: {name}",
+          "states": {
+            "draft": "Rascunho",
+            "pending": "Aguardando aprovação",
+            "approved": "Aprovada e aplicada",
+            "rejected": "Rejeitada",
+            "withdrawn": "Retirada"
+          },
+          "open_record": "Abrir a ficha da pessoa",
+          "submit": "Enviar para aprovação",
+          "empty": {
+            "title": "Nenhuma alteração salarial fora de ciclo",
+            "description": "Proponha uma a partir das listas de trabalho da visão geral de Remuneração."
+          }
+        },
+        "worklists": {
+          "title": "Salários fora das faixas",
+          "description": "Calculado hoje a partir do salário registrado em tempo integral equivalente. Só aparecem pessoas cuja remuneração você pode ver.",
+          "below_minimum": {
+            "title": "Abaixo do mínimo",
+            "empty": {
+              "title": "Ninguém abaixo do mínimo",
+              "description": "Todas as pessoas que você pode ver recebem pelo menos o mínimo da faixa."
+            }
+          },
+          "outside_range": {
+            "title": "Fora da faixa",
+            "empty": {
+              "title": "Ninguém fora da faixa",
+              "description": "Todas as pessoas que você pode ver recebem dentro da faixa."
+            }
+          },
+          "side": {
+            "below": "abaixo do mínimo",
+            "above": "acima do máximo"
+          },
+          "person": "Pessoa",
+          "grade": "Grau",
+          "range": "Faixa",
+          "pay": "Salário em tempo integral",
+          "position": "Posição",
+          "gap": "Até o mínimo",
+          "propose": "Propor alteração salarial",
+          "propose_named": "Propor alteração salarial: {name}",
+          "card_line": "{pay} · posição {position}, {side}"
+        }
+      },
+      "policies": {
+        "parameters": {
+          "hire_max_range_position": "Posição máxima na faixa na contratação",
+          "promotion_min_increase": "Aumento mínimo na promoção",
+          "promotion_max_increase": "Aumento máximo na promoção sem exceção",
+          "promotion_lands_at_range_minimum": "A promoção chega pelo menos ao novo mínimo",
+          "red_circle_treatment": "Salário acima do máximo",
+          "exception_increase_threshold": "Aumento que exige a alçada de orçamento"
+        },
+        "help": {
+          "hire_max_range_position": "0% é o mínimo, 50% o ponto médio, 100% o máximo.",
+          "promotion_min_increase": "Uma promoção abaixo dele é sinalizada, não bloqueada.",
+          "promotion_max_increase": "Acima dele a mudança precisa de uma etapa de exceção.",
+          "promotion_lands_at_range_minimum": "Quando ligado, o salário proposto sobe até o mínimo da nova faixa.",
+          "red_circle_treatment": "O que um ciclo propõe para quem está acima do máximo.",
+          "exception_increase_threshold": "Uma mudança fora de ciclo acima dele inclui a alçada de orçamento no fluxo."
+        },
+        "not_set": "Não definido: não se aplica",
+        "yes": "Sim",
+        "no": "Não",
+        "red_circle": {
+          "allow": "Aumentos permitidos",
+          "freeze": "Congelado até a faixa alcançar",
+          "lump_sum": "Pago como abono único"
+        },
+        "where_set": "Estes valores são políticas da empresa definidas por entidade legal em Configurações › Políticas, onde ficam o histórico e a origem. Uma cláusula de norma coletiva também pode defini-los.",
+        "open_settings": "Abrir políticas",
+        "since": "desde {date}"
+      },
+      "me": {
+        "range_line": "Grau {grade} · {structure}",
+        "not_shared": "A sua organização não compartilha as faixas salariais com os empregados.",
+        "no_range": {
+          "not_configured": "Nenhuma faixa salarial se aplica a você.",
+          "no_mapping": "O seu cargo não tem grau, então nenhuma faixa se aplica.",
+          "currency_mismatch": "O seu salário e a faixa estão em moedas diferentes.",
+          "kind_not_covered": "As faixas não cobrem o seu tipo de contrato."
+        },
+        "empty": {
+          "title": "Nenhum contrato vigente",
+          "description": "A sua remuneração aparece aqui enquanto você tiver um contrato com a organização."
+        },
+        "no_job": "Nenhum cargo registrado",
+        "title": "Minha faixa salarial",
+        "description": "A faixa do seu grau, quando a organização a compartilha com você."
+      },
+      "team": {
+        "nothing": {
+          "title": "Ninguém se reporta a você",
+          "description": "As faixas dos seus liderados aparecem aqui quando houver pessoas que se reportam a você."
+        },
+        "pay_needs_grant": "O salário só aparece para gestores quando a organização concede esse acesso.",
+        "pay_not_recorded": "O salário ainda não é registrado no Huvela; as faixas aparecem onde a organização as compartilha com os gestores."
+      }
+    }
+  }
+}

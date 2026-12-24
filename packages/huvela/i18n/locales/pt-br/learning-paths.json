@@ -1,0 +1,9 @@
+{
+  "huvela": { "learningPaths": {
+    "title": "Trilhas de aprendizagem", "name": "Nome", "code": "Código", "newPath": "Nova trilha", "edit": "Editar rascunho", "save": "Salvar rascunho", "publish": "Publicar versão", "draft": "Rascunho", "version": "Versão {number}",
+    "order": "Ordem das etapas", "ordered": "Em sequência", "free": "Ordem livre", "steps": "Etapas", "required": "Obrigatória", "optional": "Opcional", "unavailable": "Treinamento não exibido", "select": "Escolher treinamento", "add": "Adicionar etapa", "up": "Mover para cima", "down": "Mover para baixo", "remove": "Remover", "empty": "Ainda não há trilhas de aprendizagem",
+    "item": "Treinamento", "path": "Trilha de aprendizagem", "course": "Treinamento ou trilha", "certification": "Certificação", "suggestions": "Sugestões de aprendizagem", "noSuggestions": "Ainda não há sugestões", "suggestionsDescription": "As sugestões consideram seu cargo, suas necessidades de desenvolvimento e seus interesses de carreira. Elas não atribuem treinamentos.",
+    "reason": { "gap": "Seu cargo exige um nível de {name} que ainda não foi atingido.", "job": "Relevante para seu cargo atual.", "level": "Relevante para o nível do seu cargo atual.", "interest": "Relevante para um interesse de carreira." },
+    "state": { "satisfied": "Atendida", "available": "Disponível", "blocked": "Aguardando uma etapa anterior", "optional": "Opcional", "enrolled": "Inscrição ativa", "in_progress": "Em andamento", "completed": "Concluída", "withdrawn": "Cancelada" }
+  } }
+}

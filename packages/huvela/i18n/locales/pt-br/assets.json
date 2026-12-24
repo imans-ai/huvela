@@ -1,0 +1,37 @@
+{
+  "huvela": {
+    "assets": {
+      "permissions": {
+        "assets_request": "Pedir equipamentos e relatar o que aconteceu com eles",
+        "work_access_review": "Revisar os acessos de trabalho da própria equipe",
+        "assets_view": "Ver equipamentos, guarda e a fila de responsáveis",
+        "assets_manage": "Entregar, reservar e receber equipamentos",
+        "work_access_view": "Ver acessos de trabalho e revisões de acesso",
+        "work_access_fulfil": "Registrar acessos de trabalho concedidos e removidos",
+        "assets_configure": "Configurar tipos de bem, kits e responsáveis",
+        "work_access_configure": "Configurar recursos de trabalho",
+        "assets_charge_refer": "Encaminhar uma cobrança de equipamento à folha"
+      },
+      "nav": {
+        "my_equipment": "Meus equipamentos",
+        "my_equipment_description": "O que está com você, termos e recibos, devoluções pendentes e seus acessos.",
+        "group": "Bens e acessos",
+        "queue": "Fila de responsáveis",
+        "queue_description": "Itens a providenciar, devoluções, remoções, revisões, pedidos e ocorrências.",
+        "inventory": "Inventário",
+        "inventory_description": "Os bens e com quem estão.",
+        "work_access": "Acessos de trabalho",
+        "work_access_description": "Acessos a sistemas e locais, revisões e remoções que falharam.",
+        "settings": "Bens e acessos",
+        "settings_description": "Tipos de bem, kits, recursos de trabalho, responsáveis e o prazo de tolerância para devolução."
+      },
+      "breadcrumbs": {
+        "asset": "Bem"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está em construção. Os equipamentos e acessos de trabalho aparecem aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "huvela": {
+    "intranet": {
+      "spaces": {
+        "company_name": "Espaço da empresa",
+        "company_description": "Comunicados oficiais do grupo e das empresas.",
+        "owned_by": "Responsável: {names}",
+        "mine": {
+          "description": "Os espaços dos quais você faz parte hoje. Espaços ligados à sua unidade ou estabelecimento acompanham você quando muda.",
+          "empty_title": "Nenhum espaço para você ainda",
+          "empty_description": "Os espaços aparecem quando a sua empresa publicar para você."
+        },
+        "admin": {
+          "description": "Todos os espaços, com responsáveis e situação. Nunca o conteúdo ou os membros."
+        },
+        "kinds": {
+          "company": "Espaço da empresa",
+          "rule_bound": "Automático",
+          "community": "Comunidade",
+          "representatives_board": "Mural dos representantes",
+          "welcome": "Espaço de boas-vindas"
+        },
+        "states": {
+          "active": "Ativo",
+          "orphaned": "Sem responsável",
+          "archived": "Arquivado"
+        },
+        "fields": {
+          "name": "Nome",
+          "description": "Para que serve",
+          "unit": "Responsável: chefe de",
+          "kind": "Tipo",
+          "owners": "Responsáveis",
+          "state": "Situação"
+        },
+        "form": {
+          "create_title": "Novo espaço",
+          "edit_title": "Editar",
+          "create": "Criar",
+          "save": "Salvar",
+          "intro": "Quem participa é calculado a cada acesso: ninguém entra nem sai por conta própria.",
+          "unit_help": "A chefia da unidade é responsável pelo espaço e pode publicar em nome dela.",
+          "by_criteria": "Escolher quem participa por critérios (senão: a unidade e as de baixo dela)",
+          "change_audience": "Mudar quem participa",
+          "audience_help": "Um espaço de estabelecimento pode incluir pessoal de agência ou terceiros."
+        }
+      }
+    }
+  }
+}

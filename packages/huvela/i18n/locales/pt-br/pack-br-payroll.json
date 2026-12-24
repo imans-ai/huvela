@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "payroll": {
+          "datasets": {
+            "payment_deadlines": "Prazos legais de pagamento da folha (salário, 13º salário, férias, rescisão)",
+            "payment_deadlines_incomplete": "Não está confirmado se os prazos do 13º salário, das férias e da rescisão mudam quando caem em dia não útil: esses prazos aparecem como não confirmados e nenhuma data é calculada para eles."
+          },
+          "run_kinds": {
+            "advance": "Adiantamento",
+            "profit_sharing": "PLR",
+            "regular": "Mensal",
+            "supplementary": "Complementar",
+            "termination": "Rescisão",
+            "thirteenth_first": "13º salário, 1ª parcela",
+            "thirteenth_second": "13º salário, 2ª parcela",
+            "vacation": "Férias"
+          }
+        }
+      }
+    }
+  }
+}

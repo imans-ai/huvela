@@ -1,0 +1,52 @@
+{
+  "huvela": {
+    "wellbeing": {
+      "permissions": {
+        "view": "See wellbeing programmes and enrol",
+        "manage": "Manage wellbeing programmes",
+        "roster": "Read wellbeing rosters within the organiser’s grant",
+        "reports": "Read aggregate wellbeing provider reports"
+      },
+      "nav": {
+        "group": "Wellbeing",
+        "programmes": "Wellbeing programmes",
+        "programmes_description": "Programmes, how to reach confidential services and my enrolments.",
+        "manage": "Manage programmes",
+        "manage_description": "Programmes, rosters and provider reports."
+      },
+      "organiser": "Wellbeing organiser",
+      "empty": "Nothing to show yet",
+      "confidential": "Contact the provider directly. Huvela does not record who opens this link or uses the service.",
+      "provider_link": "Open provider website",
+      "enrol": "Enrol and share my name with the organiser",
+      "withdraw": "Withdraw",
+      "my_enrolments": "My enrolments",
+      "no_enrolments": "You have no enrolments",
+      "questionnaires": "My questionnaires",
+      "create": "New programme",
+      "edit": "Edit programme",
+      "save": "Save",
+      "change_audience": "Replace the programme audience",
+      "audience_help": "Leave all fields empty to address everyone with an active relationship. Otherwise all selected criteria must match the same relationship.",
+      "roster": "Programme roster",
+      "interest": "Anonymous interest count",
+      "open_interest": "Open interest count",
+      "close_interest": "Close and release results",
+      "reports": "Provider reports",
+      "add_report": "Add provider report",
+      "no_reports": "No provider reports yet",
+      "quarter": "Quarter {quarter}, {year}",
+      "under_five": "Fewer than five",
+      "source_help": "Attach an aggregate-only PDF. Remove names and exact figures below five before uploading.",
+      "fields": { "title": "Title", "description": "Description", "category": "Category", "kind": "Kind", "provider": "Assistance provider", "starts": "Start date", "ends": "End date", "capacity": "Places", "link": "Provider website (HTTPS)", "audience": "Audience", "year": "Year", "quarter": "Quarter", "participants": "Participants", "sessions": "Sessions", "source": "Source PDF" },
+      "dimensions": { "legal_entity": "Legal entity", "establishment": "Establishment", "unit": "Unit", "relationship_kind": "Relationship kind" },
+      "relationships": { "employee": "Employee", "intern": "Intern", "officer": "Officer", "contractor": "Contractor", "external_worker": "External worker" },
+      "kinds": { "information": "Information", "enrolment": "Enrolment", "confidential_service": "Confidential service" },
+      "states": { "enrolled": "Enrolled", "waiting": "Waiting", "withdrawn": "Withdrawn" },
+      "answers": { "yes": "Yes", "no": "No" },
+      "release": { "pending": "Results are not available before closing.", "insufficient": "Too few responses to release results.", "released": "No answer breakdown can be shown." },
+      "categories": { "physical_activity": "Physical activity", "financial_education": "Financial education", "social": "Social activities", "general_talks": "General talks", "mental_health_support": "Mental health support", "addiction": "Addiction", "smoking_cessation": "Smoking cessation", "vaccination": "Vaccination", "screening": "Screening", "chronic_conditions": "Chronic conditions", "weight": "Weight" },
+      "errors": { "category_kind": "This category does not allow that programme kind.", "dates": "The end date cannot precede the start date.", "capacity": "Only enrolment programmes require a capacity.", "contact": "Provide a secure link to the confidential service.", "fixed_kind": "The category and kind cannot be changed after creation.", "fixed_roster": "The capacity and end date cannot change for an enrolment programme.", "interest_opened": "An interest count has already been opened for this programme.", "interest_not_open": "There is no open interest count.", "interest_kind": "Only information programmes in sensitive categories can run an interest count.", "provider": "Choose an active assistance provider.", "audience": "Use legal entity, establishment, unit or relationship kind only.", "not_enrolment": "This programme does not take enrolments.", "already_enrolled": "You have already joined this programme or its waiting list.", "report_source": "Use an aggregate source document attached to this programme.", "report_exists": "A report already exists for this quarter.", "file": "Choose a PDF no larger than 5 MB." }
+    }
+  }
+}

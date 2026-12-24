@@ -1,0 +1,42 @@
+{
+  "huvela": { "services": { "levels": {
+    "title": "Metas de atendimento",
+    "enabled": "Mostrar e acompanhar metas de atendimento",
+    "reopen_days": "Prazo para reabrir (dias úteis)",
+    "desk_calendar": "Calendário da central",
+    "request_calendar": "Usar a empresa do chamado",
+    "escalation_person": "Encaminhar alerta para",
+    "escalation_days": "Alertar após (dias úteis)",
+    "save": "Salvar configurações",
+    "saved": "Configurações salvas",
+    "expected": "Nossa previsão é resolver até {date}.",
+    "still_working": "Ainda estamos cuidando do seu chamado. Última atualização: {date}.",
+    "reopen_until": "Você pode reabrir este chamado até {date}.",
+    "reopen_reason": "Por que você quer reabrir o chamado?",
+    "reopen": "Reabrir chamado",
+    "rate": "A resposta ajudou?",
+    "comment": "Comentário (opcional)",
+    "rating_hint": "O RH pode entrar em contato sobre a sua resposta.",
+    "satisfied": "Satisfeito",
+    "not_satisfied": "Insatisfeito",
+    "follow_up": "Abrir continuação",
+    "previous_request": "Abrir chamado anterior",
+    "first_response_days": "Meta para a primeira resposta (dias úteis)",
+    "resolution_days": "Meta para a resolução (dias úteis)",
+    "optional_target": "Deixe em branco para não definir meta. Informe de 1 a 60 dias úteis.",
+    "first_response": "Primeira resposta até {date}",
+    "resolution": "Resolução até {date}",
+    "due_today": "Vence hoje",
+    "overdue": "Em atraso",
+    "priority": "Prioridade",
+    "priority_reason": "Motivo para alterar a prioridade",
+    "set_priority": "Alterar prioridade",
+    "normal": "Normal",
+    "urgent": "Urgente",
+    "notices": {
+      "target_due": { "title": "Meta vence hoje", "body": "Uma meta do chamado {protocol} vence hoje." },
+      "target_missed": { "title": "Meta não cumprida", "body": "Uma meta do chamado {protocol} não foi cumprida." },
+      "target_escalated": { "title": "Chamado em atraso", "body": "Uma meta do chamado {protocol} continua em atraso." }
+    }
+  } } }
+}

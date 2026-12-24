@@ -1,0 +1,90 @@
+{
+  "huvela": {
+    "people": {
+      "requirements_completeness": {
+        "section": {
+          "title": "Lo que falta para confirmar",
+          "description": "Las mismas reglas que comprueba la confirmación.",
+          "blocking": "Un elemento impide la confirmación. | {count} elementos impiden la confirmación."
+        },
+        "list": {
+          "complete": "No falta nada.",
+          "worklist": "Registros incompletos"
+        },
+        "badge": "Registro incompleto | Registro incompleto: {count} elementos",
+        "team": {
+          "blocking": "1 elemento falta | Faltan {count} elementos",
+          "warnings": "1 aviso | {count} avisos"
+        },
+        "statuses": {
+          "missing": "Falta",
+          "invalid": "No válido",
+          "unverified": "Sin verificar",
+          "expiring": "Por vencer"
+        },
+        "severities": {
+          "block": "Impide",
+          "warn": "Aviso"
+        },
+        "sources": {
+          "pack": "Reglas del país",
+          "organization": "Regla de la organización",
+          "area": "Huvela"
+        },
+        "fixes": {
+          "request_document": "Pedir el documento a la persona",
+          "review_document": "Revisar el envío",
+          "renew_document": "Pedir un documento nuevo",
+          "edit_record": "Completarlo en el registro",
+          "configure_pack": "Depende de las reglas del país",
+          "field_unsupported": "Huvela todavía no comprueba este campo",
+          "records_only": "Reglas del país no disponibles: solo registro",
+          "purpose_unsupported": "Ningún área responde todavía a este propósito"
+        },
+        "capability": {
+          "records_only": "Reglas de documentos del país",
+          "purpose_unsupported": "Propósito no disponible"
+        },
+        "tasks": {
+          "manager_missing": "Elegir una jefatura directa",
+          "choose_manager": "Elegir la jefatura directa de esta relación",
+          "exemption_follow_up": "Revisar una exención de requisito",
+          "review_exemption": "Revisar la exención: mantenerla, o levantarla y pedir lo que falta"
+        },
+        "errors": {
+          "relationship_cancelled": "Este vínculo está cancelado.",
+          "reason_required": "Indique un motivo.",
+          "unknown_purpose": "Elija para qué sirve la exención.",
+          "follow_up_not_ahead": "Elija una fecha de seguimiento posterior a hoy.",
+          "nothing_to_exempt": "No falta nada en este requisito ahora.",
+          "never_exempted": "Este requisito nunca puede eximirse.",
+          "already_exempted": "Este requisito ya está eximido.",
+          "already_lifted": "Esta exención ya se levantó."
+        },
+        "privacy": {
+          "requirement_exemptions": "Excepciones a la completitud del registro: de qué requisito está eximido un vínculo, por qué y hasta cuándo se hace seguimiento"
+        },
+        "exemptions": {
+          "title": "Exenciones",
+          "badge": "Eximido",
+          "exempt_open": "Eximir un requisito",
+          "lift_open": "Levantar",
+          "follow_up_on": "Seguimiento hasta el {date}",
+          "no_longer_missing": "Ya no falta",
+          "exempt_title": "Eximir un requisito",
+          "exempt_intro": "El requisito deja de contar solo para la confirmación de este vínculo. En la fecha de seguimiento RR. HH. recibe una tarea para revisarlo.",
+          "exempt_submit": "Eximir",
+          "lift_title": "Levantar la exención",
+          "lift_intro": "El requisito vuelve a contar para la confirmación.",
+          "lift_submit": "Levantar exención",
+          "requirement": "Requisito",
+          "follow_up_by": "Seguimiento hasta",
+          "follow_up_by_help": "Una fecha posterior a hoy. La exención no termina sola.",
+          "reason": "Motivo",
+          "reason_required": "Indique un motivo.",
+          "fields_required": "Elija el requisito y la fecha de seguimiento."
+        }
+      }
+    }
+  }
+}

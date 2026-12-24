@@ -1,0 +1,26 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "agreements": {
+          "instruments": {
+            "cct": "Collective labour convention (CCT)",
+            "act": "Collective labour agreement (ACT)"
+          },
+          "errors": {
+            "unknown_instrument": "In Brazil an agreement is a convention (CCT) or an agreement (ACT).",
+            "term_required": "A collective instrument states its term (prazo de vigência, CLT art. 613).",
+            "term_too_long": "A collective instrument lasts at most two years (CLT art. 614, §3º): the last day allowed is {lastDay}."
+          },
+          "reasons": {
+            "establishment_in_scope": "The establishment is in the instrument's scope (abrangência). Confirm that its employees belong to the category it covers.",
+            "category_needs_evidence": "The instrument declares a professional category; a differentiated category (categoria diferenciada, CLT art. 511, §3º) needs evidence before it applies."
+          },
+          "notes": {
+            "first_proposer": "Proposals read the establishment and the declared category only; economic activity, union base and differentiated categories await specialist validation."
+          }
+        }
+      }
+    }
+  }
+}

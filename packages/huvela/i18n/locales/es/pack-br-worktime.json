@@ -1,0 +1,19 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "worktime": {
+          "datasets": {
+            "limits": "Límites de jornada de Brasil (CLT, Lei 605, TST)"
+          },
+          "reasons": {
+            "fixed_by_law": "La ley fija este valor; otro valor requiere la decisión de una persona."
+          },
+          "notes": {
+            "classification": "Clasificación brasileña de la jornada: tolerancia, hora nocturna reducida, pausas, horas extra y descansos (CLT, TST). No es asesoramiento jurídico."
+          }
+        }
+      }
+    }
+  }
+}

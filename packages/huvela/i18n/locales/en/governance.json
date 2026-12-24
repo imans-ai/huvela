@@ -1,0 +1,714 @@
+{
+  "huvela": {
+    "governance": {
+      "permissions": {
+        "view": "View Governance: data-subject requests, consents and incidents",
+        "requests_manage": "Register, export and close data-subject requests; record and withdraw consents",
+        "incidents_manage": "Record, assess and close incident records",
+        "audit_view": "Read the audit trail and the access log, verify the Evidence Chain",
+        "ethics_handle": "Handle the Ethics channel: configure it, read the referrals other areas make and take them up"
+      },
+      "nav": {
+        "overview": "Governance overview",
+        "overview_description": "What needs attention: deadlines, holds and disposal awaiting approval.",
+        "requests": "Data-subject requests",
+        "requests_description": "Requests under privacy rights, with their protocol, deadline and answer.",
+        "incidents": "Incident records",
+        "incidents_description": "Security incidents that affected personal data, and the communications they owe.",
+        "ethics": "Ethics channel",
+        "ethics_description": "Matters other areas referred to the channel, and where people report.",
+        "consents": "Consents",
+        "consents_description": "Consent to optional processing, proved by an Acceptance, until withdrawn.",
+        "registry": "Record of processing operations",
+        "registry_description": "What personal data each area holds, why, on which legal basis and for how long.",
+        "holds": "Legal Holds",
+        "holds_description": "Records kept from disposal while a dispute or inspection lasts.",
+        "disposal": "Disposal",
+        "disposal_description": "Records whose retention ended, proposed in batches for approval.",
+        "audit": "Audit trail",
+        "audit_description": "Who did what to which record, when and why.",
+        "access_log": "Access log",
+        "access_log_description": "Who read whose sensitive data, allowed by what, and why.",
+        "health": "Integrity and health",
+        "health_description": "The Evidence Chain and the internal deliveries that failed.",
+        "break_glass": "Break-glass access",
+        "break_glass_description": "Emergency access episodes and their review."
+      },
+      "nothing": {
+        "title": "Nothing in Governance for you yet",
+        "description": "Governance shows privacy requests, incidents, retention and the audit trail to the people responsible for them. Ask an owner for the permission you need."
+      },
+      "overview": {
+        "intro": "Privacy and audit in one place: requests and incidents against their deadlines, Legal Holds, disposal and the integrity of the records.",
+        "attention": "What needs attention",
+        "requests": "Open data-subject requests",
+        "incidents": "Open incidents",
+        "holds": "Legal Holds in force",
+        "disposal": "Disposal batches awaiting approval",
+        "deliveries": "Failed internal deliveries",
+        "overdue": "{count} past its deadline | {count} past their deadline"
+      },
+      "privacy": {
+        "data_subject_requests": "Data-subject requests: answering a person who exercises a privacy right, and proving the answer.",
+        "consents": "Consent records: proof of consent to optional processing and of its withdrawal.",
+        "incident_records": "Incident records: security incidents that affected personal data, kept as the law requires.",
+        "ethics_referrals": "Ethics channel: referrals of misconduct from other areas, and the reporter only when they consented, kept apart."
+      },
+      "rights": {
+        "confirmation": "Confirmation that data is processed",
+        "access": "Access to the data",
+        "correction": "Correction",
+        "anonymisation": "Anonymisation, blocking or erasure of unnecessary data",
+        "portability": "Portability",
+        "erasure": "Erasure of data processed with consent",
+        "sharing_information": "Information on sharing",
+        "consent_information": "Information on refusing consent",
+        "consent_revocation": "Revocation of consent",
+        "opposition": "Objection",
+        "automated_review": "Review of an automated decision"
+      },
+      "channels": {
+        "in_person": "In person",
+        "email": "E-mail",
+        "letter": "Letter",
+        "phone": "Phone",
+        "app": "In the app",
+        "other": "Other"
+      },
+      "outcomes": {
+        "fulfilled": "Fulfilled",
+        "partially_fulfilled": "Partly fulfilled",
+        "refused": "Refused",
+        "withdrawn": "Withdrawn by the person"
+      },
+      "request_states": {
+        "open": "Open",
+        "in_progress": "In progress",
+        "closed": "Closed"
+      },
+      "standings": {
+        "closed": "Closed",
+        "overdue": "Past its deadline",
+        "due_soon": "Due soon",
+        "on_time": "On time",
+        "no_deadline": "No legal deadline"
+      },
+      "incident_states": {
+        "open": "Awaiting assessment",
+        "assessed": "Assessed",
+        "closed": "Closed"
+      },
+      "duties": {
+        "authority": "Data-protection authority",
+        "subjects": "People affected"
+      },
+      "duty_standings": {
+        "done": "Communicated",
+        "overdue": "Past its deadline",
+        "due": "Owed",
+        "awaiting_assessment": "Awaiting assessment"
+      },
+      "consent_states": {
+        "given": "Given",
+        "withdrawn": "Withdrawn",
+        "expired": "Expired"
+      },
+      "access_kinds": {
+        "read": "Read",
+        "download": "Download",
+        "export": "Export",
+        "link_issued": "Download link",
+        "aggregate": "Aggregate"
+      },
+      "fields": {
+        "person": "Person",
+        "person_help": "Type a name to search.",
+        "right": "Right",
+        "channel": "Channel",
+        "received_on": "Received on",
+        "legal_entity": "Legal Entity",
+        "legal_entity_help": "The employer that received the request answers it.",
+        "legal_entities": "Legal Entities",
+        "other_legal_entities": "Other Legal Entities it concerns",
+        "details": "What the person asked",
+        "optional": "Optional",
+        "protocol": "Protocol",
+        "due_on": "Due on",
+        "standing": "Deadline",
+        "state": "State",
+        "outcome": "Outcome",
+        "answer": "Answer given",
+        "answer_help": "What was answered and, when something is kept, under which obligation.",
+        "purpose": "Purpose",
+        "purpose_help": "Only optional processing: what the law requires never rests on consent.",
+        "proof": "Proof",
+        "proof_help": "The Acceptance the person gave of the consent text.",
+        "title": "Title",
+        "description": "What happened",
+        "description_help": "Describe the incident without naming the people affected.",
+        "detected_at": "Detected at",
+        "aware_on": "Controller learned of it on",
+        "aware_on_help": "The communication deadlines count from this day.",
+        "data_classes": "Data affected",
+        "subjects_affected": "People affected (approximately)",
+        "relevant_risk": "Risk to the people affected",
+        "assessment": "Assessment and measures",
+        "assessment_help": "Why the risk is or is not relevant, and what was done to contain it.",
+        "communicated_on": "Communicated on",
+        "activity": "Processing activity",
+        "reason": "Reason",
+        "effective_from": "In effect from",
+        "controller": "Controller",
+        "controller_help": "Leave blank when the Legal Entity itself decides on the processing.",
+        "privacy_officer": "Privacy officer (encarregado) contact",
+        "recipients": "Recipients",
+        "recipients_help": "One per line: payroll bureau, benefits provider and so on.",
+        "legal_basis_notes": "Notes on the legal basis",
+        "legal_basis": "Legal basis",
+        "retention_months": "Retention in months"
+      },
+      "unknown_person": "Unnamed person",
+      "hidden": "Hidden by your access",
+      "deadline": {
+        "source": "Legal deadline: {source} ({entity}).",
+        "awaiting_validation": "This rule awaits a specialist's validation."
+      },
+      "requests": {
+        "intro": "Requests under data-subject rights, with their protocol and legal deadline. Open requests come first, the nearest deadline at the top.",
+        "new": "Register a request",
+        "no_deadline": "No legal deadline",
+        "protocol_line": "Protocol {protocol}",
+        "empty": {
+          "title": "No requests",
+          "description": "Requests people make under their privacy rights appear here, with their deadlines. Register one when it arrives by any channel."
+        },
+        "form": {
+          "title": "Register a data-subject request",
+          "submit": "Register",
+          "intro": "Record the request as received. It gets a protocol number and, where the law sets one, its deadline."
+        },
+        "close": {
+          "title": "Close request {protocol}",
+          "submit": "Close request",
+          "intro": "Record the outcome and the answer given to the person. A closed request cannot be reopened; a new request gets a new protocol."
+        },
+        "detail": {
+          "breadcrumb": "Request",
+          "title": "Request {protocol}",
+          "request": "Request",
+          "deadline": "Deadline",
+          "no_deadline": "The law sets no deadline for this right here; follow the Organization's policy.",
+          "answer": "Answer",
+          "export": "Gather and download the data",
+          "exported": "The data was gathered and downloaded. The export is in the access log.",
+          "exported_at": "Data gathered on {at}.",
+          "not_exported": "The person's data has not been gathered yet.",
+          "close": "Close",
+          "closed_by": "Closed on {at} by {name}.",
+          "not_found": {
+            "title": "Request not found",
+            "description": "It does not exist or concerns someone you may not see."
+          }
+        },
+        "search": "Search by protocol or person",
+        "menu": "Actions for request {protocol}"
+      },
+      "consents": {
+        "intro": "Consent to optional processing only, each proved by an Acceptance the person gave. A withdrawal is never undone; a new consent is a new record.",
+        "new": "Record a consent",
+        "purpose_kind": "Optional processing purposes",
+        "purposes": {
+          "internal_communication_image": "Use of the person's image in internal communication",
+          "internal_community": "Participation in the internal community",
+          "partner_offers": "Offers from partner companies",
+          "talent_pool": "Keeping the CV in the talent pool"
+        },
+        "columns": {
+          "given_at": "Given on"
+        },
+        "empty": {
+          "title": "No consents",
+          "description": "Consents to optional processing appear here. Record one with the Acceptance that proves it."
+        },
+        "form": {
+          "title": "Record a consent",
+          "submit": "Record",
+          "intro": "Consent is recorded only for optional processing, and only with the Acceptance the person gave of the consent text.",
+          "proof": "{title}, accepted on {date}",
+          "untitled": "Document",
+          "no_proof": "This person has not accepted a document that could prove a consent. Ask for their Acceptance first."
+        },
+        "withdraw": {
+          "action": "Withdraw",
+          "named": "Withdraw the consent of {name}",
+          "title": "Withdraw the consent of {name}",
+          "intro": "Withdrawal is free and takes effect now. Record how the person asked for it.",
+          "submit": "Withdraw",
+          "done": "Consent withdrawn."
+        },
+        "search": "Search by person or purpose",
+        "menu": "Actions for the consent of {name}",
+        "open_named": "Open the consent of {name}: {purpose}",
+        "detail": {
+          "by_guardian": "Given by the guardian {name}",
+          "means": "How it was given",
+          "expires_on": "Expires on",
+          "withdrawn_at": "Withdrawn on"
+        },
+        "means": {
+          "acceptance": "Acceptance of the consent text",
+          "recorded_by_staff": "Recorded by staff",
+          "guest_link": "Guest link",
+          "public_form": "Public form"
+        }
+      },
+      "incidents": {
+        "intro": "Every security incident that affected personal data, communicated or not, with the assessment of its risk and the communications it owes.",
+        "new": "Record an incident",
+        "none_owed": "No communication owed",
+        "columns": {
+          "communications": "Communications",
+          "nearest": "Nearest deadline"
+        },
+        "empty": {
+          "title": "No incidents",
+          "description": "Record every incident that affects personal data, even one that needs no communication."
+        },
+        "form": {
+          "title": "Record an incident",
+          "submit": "Record",
+          "intro": "Record what is known now; the assessment follows. The communication deadlines count from the day the controller learned of it."
+        },
+        "assess": {
+          "action": "Assess",
+          "again": "Assess again",
+          "title": "Assess incident {protocol}",
+          "submit": "Save assessment",
+          "intro": "With relevant risk or damage to the people affected, the authority and the people must be told by the deadline. Without it, the record keeps why.",
+          "relevant": "May cause relevant risk or damage",
+          "not_relevant": "No relevant risk or damage"
+        },
+        "communication": {
+          "title_authority": "Communication to the authority",
+          "title_subjects": "Communication to the people affected",
+          "action_authority": "Note the communication to the authority",
+          "action_subjects": "Note the communication to the people affected",
+          "submit": "Save",
+          "intro": "The day the communication was made."
+        },
+        "close": {
+          "action": "Close incident",
+          "title": "Close incident {protocol}?",
+          "description": "The record is kept for the period the law requires. A closed incident cannot be changed.",
+          "confirm": "Close",
+          "done": "Incident closed."
+        },
+        "detail": {
+          "breadcrumb": "Incident",
+          "subtitle": "{protocol} · {state}",
+          "what": "What happened",
+          "assessment": "Assessment",
+          "not_assessed": "Not assessed yet. The communication deadlines are already running.",
+          "assessed_by": "Assessed on {at} by {name}.",
+          "communications": "Communications",
+          "notified_on": "Communicated on {date}.",
+          "due_on": "Due by {date}.",
+          "no_deadline": "No legal deadline is known for this Legal Entity.",
+          "not_found": {
+            "title": "Incident not found",
+            "description": "It does not exist in this Organization."
+          }
+        },
+        "search": "Search by protocol, title or description",
+        "menu": "Actions for incident {protocol}"
+      },
+      "ethics": {
+        "intro": "Where misconduct, harassment and discrimination are reported. Other areas refer matters here; only the channel's handlers read them.",
+        "channel": {
+          "heading": "The channel",
+          "title": "Configure the Ethics channel",
+          "submit": "Save the channel",
+          "form_intro": "One channel serves every company of the Organization. Every area that sends a person to the channel shows this address.",
+          "address": "Where people report",
+          "address_help": "A link, an e-mail or a phone number, as people should read it.",
+          "receiving": "Receiving referrals from other areas",
+          "receiving_help": "Turned off, the areas show the address instead of referring the matter here.",
+          "configure": "Configure",
+          "change": "Change",
+          "not_configured": "The channel is not configured yet. Until it is, no area can refer a matter here.",
+          "state": "Referrals",
+          "receiving_on": "Receiving",
+          "receiving_off": "Not receiving",
+          "updated": "Last changed on {date} by {name}"
+        },
+        "worklist": {
+          "heading": "Referrals",
+          "description": "Referrals not yet taken up come first. The text opens on each referral's page; a reporter who agreed to share their identity is kept apart and never shown here."
+        },
+        "fields": {
+          "received_at": "Received",
+          "source": "Referred by",
+          "carries": "Carries",
+          "record": "Referring record",
+          "reporter": "Reporter",
+          "text": "What was reported",
+          "taken_up": "Taken up"
+        },
+        "carries": {
+          "record": "Record",
+          "text": "Text",
+          "reporter_shared": "Reporter shared",
+          "reporter_not_shared": "Reporter not shared"
+        },
+        "sources": {
+          "services": "HR desk",
+          "intranet": "Intranet moderation",
+          "climate": "Survey comment review",
+          "safety": "Safety occurrences"
+        },
+        "states": {
+          "received": "Received",
+          "taken_up": "Taken up"
+        },
+        "empty": {
+          "title": "No referrals yet",
+          "description": "When the HR desk, the intranet's moderators, the survey comment reviewers or safety refer a matter to the channel, it appears here."
+        },
+        "take_up": {
+          "action": "Take up",
+          "title": "Take up referral {protocol}?",
+          "description": "It leaves the list of referrals waiting and is followed up by the channel's own procedure. This cannot be undone.",
+          "confirm": "Take up",
+          "done": "Referral taken up."
+        },
+        "detail": {
+          "breadcrumb": "Referral",
+          "title": "Referral {protocol}",
+          "subtitle": "{source} · {state}",
+          "where": "Where it came from",
+          "record_kept": "The referring area keeps the record.",
+          "no_record": "No record: the text was referred alone.",
+          "reporter_shared": "Agreed to share their identity. It is kept apart and revealed only through the channel's own procedure.",
+          "reporter_not_shared": "Did not share their identity.",
+          "taken_up_by": "On {date}, by {name}",
+          "no_text": "No text was referred. Read the referring record in its area.",
+          "not_found": {
+            "title": "Referral not found",
+            "description": "It does not exist in this Organization."
+          }
+        }
+      },
+      "registry": {
+        "intro": "Every processing activity the system declares, with its purpose, data, legal basis and retention, and what each Legal Entity recorded about it.",
+        "code": "Code: {code}",
+        "handlers": "Data-subject tools",
+        "exportable": "Exported for access requests",
+        "not_exportable": "Not exportable per person",
+        "erasable": "Disposed of when due",
+        "not_erasable": "Never disposed of",
+        "no_article": "No article in this country's pack",
+        "minimum": "Legal minimum: {count} month | Legal minimum: {count} months",
+        "organization_retention": "Kept {count} month | Kept {count} months",
+        "no_minimum": "No legal minimum: kept",
+        "default_retention": "Kept {count} month (pack default) | Kept {count} months (pack default)",
+        "awaiting_confirmation": "The default retention period has not been confirmed for this Legal Entity.",
+        "overlay_line": "Controller: {controller} · Privacy officer: {officer} · Recipients: {recipients}",
+        "edit": "Edit",
+        "edit_named": "Edit what {entity} records",
+        "empty": {
+          "title": "No processing activities",
+          "description": "The record lists what each module declares; nothing is declared."
+        },
+        "form": {
+          "title": "{activity} at {entity}",
+          "submit": "Save",
+          "intro": "What this Legal Entity records about the activity from a date. The retention cannot be shorter than the legal minimum."
+        },
+        "search": "Search by purpose, code, module or legal basis",
+        "columns": {
+          "entities": "Legal Entities"
+        },
+        "entity_count": "{count} Legal Entity | {count} Legal Entities",
+        "awaiting_short": "Awaits validation or confirmation",
+        "open_named": "Open {purpose}",
+        "filters": {
+          "module": "Module",
+          "awaiting": "Only what awaits validation or confirmation"
+        }
+      },
+      "holds": {
+        "intro": "A Legal Hold stops the disposal of what it covers while a dispute or an inspection lasts. It is lifted with a reason, never edited or deleted.",
+        "new": "Place a Legal Hold",
+        "everything": "Every record of the Organization",
+        "in_force": "In force",
+        "lifted": "Lifted",
+        "columns": {
+          "scope": "Covers",
+          "placed": "Placed"
+        },
+        "empty": {
+          "title": "No Legal Holds in force",
+          "description": "Place one when a dispute or an inspection requires keeping records past their retention."
+        },
+        "form": {
+          "title": "Place a Legal Hold",
+          "submit": "Place hold",
+          "intro": "Name a Person, a Legal Entity, a processing activity, or any of them together. Naming none holds every record of the Organization.",
+          "reason_help": "The dispute or inspection, with its reference."
+        },
+        "lift": {
+          "action": "Lift",
+          "named": "Lift the hold over {scope}",
+          "title": "Lift a Legal Hold",
+          "intro": "What it covered may be disposed of once its retention ends. Say why it no longer applies.",
+          "submit": "Lift hold",
+          "done": "Legal Hold lifted.",
+          "title_named": "Lift the hold over {scope}"
+        },
+        "search": "Search by person, Legal Entity or reason",
+        "menu": "Actions for the hold over {scope}",
+        "open_named": "Open the hold over {scope}",
+        "filters": {
+          "legal_entity": "Legal Entity"
+        }
+      },
+      "disposal": {
+        "intro": "Records whose retention ended and that no Legal Hold covers, proposed in batches. An approved batch is executed at once; holds and due dates are checked again for each record.",
+        "propose": "Propose what is due now",
+        "proposed": "A batch was proposed.",
+        "nothing_due": "Nothing is due for disposal now.",
+        "batch_title": "Batch of {date}",
+        "by_sweep": "Proposed by the daily check",
+        "by_person": "Proposed by {name}",
+        "awaiting_validation": "Some records rely on a legal minimum that awaits a specialist's validation.",
+        "approved_by": "Approved on {at} by {name}. Reason: {reason}",
+        "due_since": "Due since {date}",
+        "empty": {
+          "title": "No disposal batches",
+          "description": "When records reach the end of their retention, the system proposes them here for approval."
+        },
+        "approve": {
+          "action": "Approve",
+          "title": "Approve the disposal",
+          "intro": "{count} record will be deleted for good. | {count} records will be deleted for good.",
+          "submit": "Approve and dispose",
+          "done": "Batch approved; disposal is under way."
+        },
+        "search": "Search by person or Legal Entity",
+        "columns": {
+          "proposed": "Proposed",
+          "records": "Records"
+        },
+        "open_named": "Open {title}",
+        "menu": "Actions for {title}",
+        "record_count": "{count} record | {count} records",
+        "awaiting_short": "Awaits validation"
+      },
+      "audit": {
+        "intro": "Who did what to which record, when and why. Changed fields are named; values of sensitive data were never stored.",
+        "machine": "System",
+        "no_person": "No person",
+        "reason": "Reason: {reason}",
+        "subject_kind": "Record: {kind}",
+        "columns": {
+          "when": "When",
+          "actor": "Who",
+          "action": "Action",
+          "subject": "About",
+          "changes": "Changed fields"
+        },
+        "filters": {
+          "person": "About the person",
+          "actor": "By",
+          "action": "Action",
+          "action_help": "Tick a module for all its actions."
+        },
+        "empty": {
+          "title": "No events",
+          "description": "No audit event matches these filters."
+        },
+        "search": "Search actions and reasons",
+        "open_named": "Open {action}, {when}",
+        "field_count": "No field | {count} field | {count} fields",
+        "detail": {
+          "acting_as": "Acting as another user",
+          "technical": "For support",
+          "operation": "Operation: {operation}",
+          "correlation": "Correlation id: {id}"
+        }
+      },
+      "access_log": {
+        "intro": "Who read, downloaded or exported whose sensitive data, allowed by which Grant or rule, and why. Reading this log is itself recorded in it.",
+        "reason": "Why are you reading the access log?",
+        "reason_help": "Required. It is kept in the access log with your reading.",
+        "reader": "By the reader",
+        "read": "Read the log",
+        "ask": {
+          "title": "State your reason first",
+          "description": "The access log shows who looked at whose data. Give your reason to read it."
+        },
+        "columns": {
+          "when": "When",
+          "reader": "Who read",
+          "persons": "About",
+          "data": "What",
+          "allowed_by": "Allowed by",
+          "reason": "Reason"
+        },
+        "subjects": "{count} record | {count} records",
+        "by_grant": "A Grant",
+        "by_rule": "Rule {rule}",
+        "entry_point": "Through {entry}",
+        "empty": {
+          "title": "No accesses",
+          "description": "No access matches these filters."
+        },
+        "search": "Search entry points, rules and reasons",
+        "change_reason": "Change the reason",
+        "reading_because": "Reading because: {reason}",
+        "open_named": "Open the reading by {name}, {when}",
+        "filters": {
+          "access": "Kind of access"
+        }
+      },
+      "health": {
+        "intro": "Whether the records are intact, and the internal deliveries the system gave up on.",
+        "attempts": "{count} attempt | {count} attempts",
+        "chain": {
+          "title": "Evidence Chain",
+          "verify": "Verify again",
+          "valid": "The Evidence Chain is intact.",
+          "valid_detail": "{count} link verified; head {head}. | {count} links verified; head {head}.",
+          "broken": "The Evidence Chain is broken.",
+          "problems": {
+            "entry_missing": "A link is missing at position {sequence}.",
+            "link_broken": "The link at position {sequence} does not follow the one before.",
+            "head_mismatch": "The head does not match the last link ({sequence}).",
+            "content_changed": "The audit event chained at position {sequence} was changed."
+          }
+        },
+        "deliveries": {
+          "title": "Failed internal deliveries",
+          "description": "Events a module could not process after every retry. Their effects did not happen.",
+          "empty": {
+            "title": "No failed deliveries",
+            "description": "Every internal event was delivered."
+          }
+        },
+        "columns": {
+          "event": "Event",
+          "subscriber": "Receiver",
+          "attempts": "Attempts",
+          "failed_at": "Gave up on",
+          "error": "Last error"
+        }
+      },
+      "errors": {
+        "received_in_future": "The day the request was received cannot be in the future.",
+        "unknown_person": "Choose a person known to the system.",
+        "answer_required": "Write the answer given to the person.",
+        "export_required": "Gather the person's data before answering this request with it.",
+        "request_closed": "This request is closed.",
+        "reason_required": "Give a reason.",
+        "purpose_required": "Choose a purpose.",
+        "consent_not_the_basis": "This processing rests on another legal basis; consent cannot be recorded for it.",
+        "unknown_purpose": "Choose a purpose of the Organization's list.",
+        "acceptance_not_of_person": "The proof must be an Acceptance this person gave.",
+        "consent_already_given": "This person already consented to this purpose at this Legal Entity.",
+        "consent_already_withdrawn": "This consent was already withdrawn.",
+        "title_required": "Give the incident a title.",
+        "legal_entity_required": "Choose at least one Legal Entity.",
+        "detected_in_future": "The detection cannot be in the future.",
+        "aware_in_future": "The day the controller learned of it cannot be in the future.",
+        "aware_before_detection": "The controller cannot have learned of it before it was detected.",
+        "subjects_affected_invalid": "Give a whole number of people.",
+        "incident_closed": "This incident is closed.",
+        "assessment_required": "Assess the incident first.",
+        "communication_in_future": "The communication cannot be in the future.",
+        "communication_before_awareness": "The communication cannot come before the controller learned of the incident.",
+        "communication_already_noted": "This communication was already noted.",
+        "communications_pending": "Note the communications owed before closing.",
+        "no_communication_owed": "No communication is owed: the incident was assessed without relevant risk.",
+        "means_not_available": "This way of giving consent is not available yet.",
+        "acceptance_required": "Choose the Acceptance that proves the consent.",
+        "evidence_required": "Attach the document that shows the consent was given.",
+        "text_version_required": "Choose the version of the text the person agreed to.",
+        "acceptance_given_by_subject": "An Acceptance is always given by the person themselves, never by a guardian.",
+        "guardian_required": "Give the name of the guardian who consented.",
+        "expiry_not_in_future": "The expiry must be after today.",
+        "text_version_not_accepted": "The text version must be the one the person accepted.",
+        "evidence_not_of_person": "The evidence must be a document about this person.",
+        "evidence_not_issued": "Issue the evidence document before recording the consent.",
+        "given_in_future": "The consent cannot have been given in the future.",
+        "consent_expired": "This consent has expired.",
+        "contact_required": "Give an e-mail address or a phone number.",
+        "ethics_unknown_source": "This area cannot refer matters to the Ethics channel.",
+        "ethics_source_record_invalid": "The referring record is not a valid reference.",
+        "ethics_text_too_long": "The text is too long for a referral.",
+        "ethics_record_or_text_required": "A referral needs the record it comes from or a text.",
+        "ethics_reporter_required": "Name the reporter who agreed to share their identity.",
+        "ethics_reporter_without_consent": "The reporter can be passed on only with their consent.",
+        "ethics_channel_not_receiving": "The Ethics channel is not receiving referrals. Point the person to its address instead.",
+        "ethics_already_taken_up": "This referral was already taken up.",
+        "ethics_address_required": "Write where people report: a link, an e-mail or a phone number.",
+        "ethics_address_too_long": "The address is too long."
+      },
+      "list": {
+        "clear_filters": "Clear filters",
+        "filters_title": "Filters",
+        "period": "Period",
+        "open": "Open",
+        "details": "Details"
+      },
+      "countdown": {
+        "left": "{count} day left | {count} days left",
+        "due_soon": "Due soon · {count} day left | Due soon · {count} days left",
+        "today": "Due today",
+        "overdue": "Overdue · {count} day late | Overdue · {count} days late",
+        "on": "Due {date}"
+      },
+      "chain_status": {
+        "intact": "Evidence Chain intact",
+        "broken": "Evidence Chain broken",
+        "verified_at": "Last verified {at}.",
+        "see": "See the verification"
+      },
+      "timeline": {
+        "count": "{count} event | {count} events",
+        "view_label": "View",
+        "table": "Table",
+        "timeline": "Timeline",
+        "audit": "Audit trail by day",
+        "access_log": "Access log by day"
+      },
+      "track": {
+        "request_title": "Where the request stands",
+        "incident_title": "Where the incident stands",
+        "request": {
+          "received": "Received",
+          "in_progress": "In progress",
+          "answered": "Answered",
+          "closed": "Closed",
+          "gathered": "Data gathered",
+          "not_gathered": "Closed without gathering the data"
+        },
+        "incident": {
+          "recorded": "Recorded",
+          "assessed": "Assessed",
+          "communicated": "Communicated",
+          "closed": "Closed",
+          "made": "{made} of {of} made"
+        },
+        "help": {
+          "received": "The request is registered with its protocol. The legal deadline runs from the day it was received.",
+          "in_progress": "What Huvela holds about the person is gathered and handed over. The gathering is written to the access log.",
+          "answered": "The request is closed with its outcome and the answer given to the person. A closed request is never reopened.",
+          "recorded": "The incident is recorded with what is known. The communication deadlines run from the day the controller became aware of it.",
+          "assessed": "Whether the incident may cause relevant risk or damage to the people affected, and why.",
+          "communicated": "With relevant risk, the authority and the people affected are told by their deadlines.",
+          "closed": "Closed once every communication owed was made. The record is kept for the period the law requires."
+        }
+      }
+    }
+  }
+}

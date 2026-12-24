@@ -1,0 +1,38 @@
+{
+  "huvela": { "payroll": {
+    "result_sheet": {
+      "title": "Linhas do resultado da folha",
+      "import_help": "Use o modelo de linhas do resultado da folha em Importações. Selecione Alterações e informe o ID do pacote enviado.",
+      "open_imports": "Abrir Importações",
+      "package_id": "ID do pacote",
+      "row_number": "Número da linha",
+      "legal_entity_id": "ID da entidade legal",
+      "registration_number": "Matrícula",
+      "processor_code": "Código do processador",
+      "quantity": "Quantidade",
+      "unit": "Unidade",
+      "amount": "Valor",
+      "currency": "Moeda",
+      "from": "Início do segmento",
+      "to": "Fim do segmento",
+      "origin_period": "Competência de origem",
+      "gross": "Total bruto de controle",
+      "deductions": "Total de descontos de controle",
+      "net": "Total líquido de controle",
+      "sent": "Enviado ao processador",
+      "returned": "Devolvido pelo processador",
+      "line_comparison": "Comparação de linhas",
+      "non_authoritative": "Comparação entre os dados enviados e as linhas importadas. Os documentos do processador são oficiais.",
+      "deduction_without_authorisation": "Não foi encontrada autorização nos dados congelados. Solicite um novo resultado.",
+      "control_totals": "Os totais de controle importados não conferem com as linhas devolvidas. Solicite um novo resultado."
+    },
+    "errors": {
+      "result_package": "Use o ID do pacote enviado vigente. Todas as linhas devem corresponder ao mesmo pacote.",
+      "result_values": "Confira as quantidades, os valores, as moedas e as datas do resultado.",
+      "result_entity": "A entidade legal não corresponde ao pacote enviado.",
+      "result_registration": "A matrícula não identifica um único vínculo no pacote enviado.",
+      "result_code_mapping": "Associe o código do processador nas configurações da folha e valide a importação novamente.",
+      "result_replacement_required": "Esta diferença exige um novo resultado do processador."
+    }
+  } }
+}

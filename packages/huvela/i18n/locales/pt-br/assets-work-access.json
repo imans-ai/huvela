@@ -1,0 +1,132 @@
+{
+  "huvela": {
+    "assets": {
+      "work_access": {
+        "profiles": { "access_custodian": "Responsável pelos acessos" },
+        "resources": { "title": "Recursos de trabalho", "empty": "Nenhum recurso de trabalho" },
+        "catalogs": {
+          "resource_kind": "Tipo de recurso de trabalho"
+        },
+        "resource_kinds": {
+          "email": "E-mail",
+          "application": "Sistema",
+          "vpn": "VPN",
+          "drive": "Pasta compartilhada",
+          "door_group": "Grupo de portas",
+          "card": "Cartão",
+          "other": "Outro"
+        },
+        "approvals": {
+          "none": "Sem aprovação",
+          "line_manager": "Gestor aprova",
+          "resource_owner": "Responsável pelo recurso aprova",
+          "both": "Gestor e responsável pelo recurso"
+        },
+        "states": {
+          "requested": "Pedido",
+          "approved": "Aprovado, a conceder",
+          "active": "Ativo",
+          "removal_requested": "Remoção pedida",
+          "removed": "Remoção confirmada",
+          "removal_failed": "Remoção falhou",
+          "rejected": "Não aprovado",
+          "cancelled": "Cancelado"
+        },
+        "request_type": "Pedido de acesso",
+        "stages": {
+          "manager": "Gestor direto"
+        },
+        "privacy": {
+          "work_access": "Registrar a quais sistemas e locais cada pessoa teve acesso e quando foi removido. Nenhuma senha é guardada."
+        },
+        "notifications": {
+          "queue_item": {
+            "label": "Fila de acessos",
+            "title": "Novidade na sua fila de acessos",
+            "body": "Abra a fila para conceder, remover ou acompanhar."
+          },
+          "review_due": {
+            "label": "Revisões de acesso",
+            "title": "Uma revisão de acesso aguarda você (prazo {dueOn})"
+          },
+          "owner_approval": {
+            "label": "Aprovações de acesso",
+            "title": "Um pedido de acesso aguarda sua aprovação"
+          },
+          "active": {
+            "label": "Acesso concedido",
+            "title": "Um de seus acessos está ativo"
+          }
+        },
+        "fields": {
+          "owner": "Responsável pelo recurso",
+          "custodian": "Responsável designado pelos acessos",
+          "account_identifier": "Identificador da conta",
+          "approval": "Quem aprova",
+          "kind": "Tipo",
+          "level": "Nível",
+          "levels": "Níveis",
+          "remove_at": "Remover em",
+          "resource": "Recurso",
+          "review_interval": "Revisar a cada (dias)"
+        },
+        "form": {
+          "hourly_precision": "Remoções são acompanhadas de hora em hora; a fila mostra o que atrasar.",
+          "no_credentials": "Só um login ou endereço. Nunca digite senha, token ou número de cartão.",
+          "standard_level": "Padrão"
+        },
+        "list": {
+          "level": "Nível: {level}",
+          "account": "Conta: {account}",
+          "remove_at": "Remoção pedida para {at}",
+          "shared_account": "Esta conta também atende outro vínculo; só este direito é removido."
+        },
+        "empty": {
+          "title": "Nenhum acesso registrado",
+          "description": "Acessos a sistemas e locais aparecem aqui quando concedidos."
+        },
+        "queue": {
+          "description": "Acessos a conceder, remoções a confirmar ou acompanhar e revisões atrasadas. Nada é removido até alguém confirmar.",
+          "empty_title": "Nada aguardando",
+          "empty_description": "Pedidos e remoções aparecem aqui.",
+          "confirm_removal": "Confirmar remoção",
+          "toGrant": "A conceder | A conceder (1) | A conceder ({count})",
+          "awaitingApproval": "Aguardando aprovação | Aguardando aprovação (1) | Aguardando aprovação ({count})",
+          "removalsDue": "Remoções devidas | Remoções devidas (1) | Remoções devidas ({count})",
+          "removalsScheduled": "Remoções agendadas | Remoções agendadas (1) | Remoções agendadas ({count})",
+          "removalsFailed": "Remoções que falharam | Remoções que falharam (1) | Remoções que falharam ({count})",
+          "reviewsOverdue": "Revisões atrasadas | Revisões atrasadas (1) | Revisões atrasadas ({count})"
+        },
+        "reviews": {
+          "empty": "Não há decisões pendentes no momento.",
+          "approve": "Aprovar",
+          "reject": "Rejeitar",
+          "title": "Revisões de acesso aguardando você",
+          "keep": "Manter",
+          "remove": "Remover",
+          "overdue_since": "Pendente desde {date}"
+        },
+        "resource_form": {
+          "create_title": "Novo recurso de trabalho",
+          "edit_title": "Editar recurso de trabalho",
+          "intro": "Um sistema ou local a que a pessoa pode ter acesso. O Huvela registra; não concede.",
+          "levels_help": "Um por linha, do menor ao maior."
+        },
+        "actions": {
+          "request_title": "Pedir acesso",
+          "request_submit": "Enviar pedido",
+          "request_intro": "Alguns recursos precisam antes de aprovação.",
+          "activate_title": "Confirmar concessão",
+          "activate_submit": "Confirmar",
+          "activate_intro": "Confirme que o acesso existe. Não pode ser ativado antes de a pessoa estar liberada para começar.",
+          "remove_title": "Pedir remoção",
+          "remove_submit": "Pedir remoção",
+          "remove_intro": "O acesso continua até alguém confirmar a remoção.",
+          "failed_title": "Remoção falhou",
+          "failed_submit": "Registrar falha",
+          "failed_intro": "A linha continua aberta e visível até ser resolvida."
+        }
+      }
+    }
+  }
+}

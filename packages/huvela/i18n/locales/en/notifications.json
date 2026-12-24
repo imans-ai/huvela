@@ -1,0 +1,221 @@
+{
+  "huvela": {
+    "notifications": {
+      "permissions": {
+        "manage": "Manage notification settings"
+      },
+      "nav": {
+        "mine": "Notifications",
+        "mine_description": "What happened in your work and about access to your data",
+        "settings": "Notifications",
+        "settings_description": "Which notifications your organization sends, and through which channels"
+      },
+      "channels": {
+        "in_app": "In the app",
+        "email": "By e-mail"
+      },
+      "delivery_states": {
+        "pending": "Waiting to be sent",
+        "delivered": "Sent",
+        "not_available": "Not available",
+        "refused_demo": "Not sent (demo organization)"
+      },
+      "channel": {
+        "notice": "You have a new notification in Huvela. Open it to see what happened."
+      },
+      "withdrawn": {
+        "label": "Notification",
+        "title": "This notification is no longer available to you",
+        "body": "You no longer have access to what it was about."
+      },
+      "types": {
+        "break_glass_review": {
+          "label": "Break-glass access to review",
+          "description": "When someone opens break-glass access, the people who review it are told at once.",
+          "title": "{holder} opened break-glass access",
+          "body": "It ends on {endsAt}. Review why it was needed."
+        },
+        "break_glass_opened": {
+          "label": "Your break-glass access",
+          "description": "Confirms that your break-glass access is open, until when, and that it will be reviewed.",
+          "title": "Your break-glass access is open",
+          "body": "It ends on {endsAt}, and reviewers have been told."
+        },
+        "grant_given": {
+          "label": "Access given to you",
+          "description": "When you are given new access, such as a profile over a team or a company.",
+          "title": "You were given new access",
+          "body": "See what you can now access in For me."
+        },
+        "grant_ended": {
+          "label": "Access ended",
+          "description": "When one of your accesses is ended before its planned end.",
+          "title": "One of your accesses was ended",
+          "body": "See what you can still access in For me."
+        }
+      },
+      "list": {
+        "intro": "What happened in your work. Pending work, such as approvals and tasks, waits in your Inbox.",
+        "unread_only": "Unread only",
+        "mark_all_read": "Mark all as read",
+        "preferences": "Preferences",
+        "unread": "Unread",
+        "unread_count": "No unread notifications | 1 unread notification | {count} unread notifications",
+        "mandatory": "Mandatory",
+        "empty": {
+          "title": "No notifications yet",
+          "description": "When something happens in your work or to access to your data, you will see it here."
+        },
+        "no_unread": {
+          "title": "All caught up",
+          "description": "You have read every notification."
+        },
+        "count": "Once | {count} times"
+      },
+      "detail": {
+        "crumb": "Notification",
+        "open": "Open",
+        "back": "All notifications",
+        "not_work": "Reading a notification completes nothing. Pending work waits in your Inbox.",
+        "not_found": {
+          "title": "Notification not found",
+          "description": "It does not exist, or it is not yours."
+        },
+        "contact": {
+          "held": "E-mail waits for working hours: it may go from {from}.",
+          "withheld": "E-mail waits until the working hours of this person are known.",
+          "urgent": "Urgent: e-mail goes at once, even outside working hours.",
+          "relaxed": "Your organization does not hold e-mail for working hours."
+        }
+      },
+      "preferences": {
+        "crumb": "Preferences",
+        "intro": "Choose how you hear about each kind of notification. Mandatory ones cannot be muted.",
+        "mandatory_help": "You always receive this notification in the app.",
+        "off_by_organization": "Your organization does not send this notification.",
+        "empty": {
+          "title": "No kinds of notification yet",
+          "description": "Kinds of notification appear here as the parts of Huvela that send them are set up."
+        },
+        "saved": "Preference saved",
+        "failed": "The preference could not be saved.",
+        "reset": "Reset",
+        "reset_type": "Reset to the organization's default",
+        "reset_done": "Back to the organization's default",
+        "off": "Muted: it no longer reaches you.",
+        "receive": "Receive: {name}",
+        "panel_intro": "Choose the channels that reach you. You can only choose among the channels your organization uses for this notification."
+      },
+      "settings": {
+        "intro": "Choose which notifications your organization sends and through which channels. Mandatory notifications always reach the app.",
+        "mandatory_help": "Mandatory: it is always sent in the app and nobody can mute it.",
+        "sensitive": "Sensitive",
+        "empty": {
+          "title": "No kinds of notification yet",
+          "description": "Kinds of notification appear here as the parts of Huvela that send them are set up."
+        },
+        "saved": "Setting saved",
+        "failed": "The setting could not be saved.",
+        "reset": "Reset",
+        "reset_type": "Reset to Huvela's defaults",
+        "reset_done": "Back to Huvela's defaults",
+        "off": "Not sent by your organization.",
+        "send": "Send: {name}",
+        "panel_intro": "Choose the channels this notification uses for everyone. Each person can still mute an optional notification for themselves."
+      },
+      "errors": {
+        "mandatory_type": "This notification is mandatory: it cannot be switched off or muted.",
+        "mandatory_in_app": "A mandatory notification always reaches the app.",
+        "no_channel": "Choose at least one channel, or switch the notification off.",
+        "unknown_channel": "This channel does not exist.",
+        "window_empty": "Choose at least one working day.",
+        "window_too_long": "A working window has at most 21 periods.",
+        "window_span": "Each working period must end after it starts, on the same day.",
+        "batch_key": "This notification could not be grouped.",
+        "reset_scope": "Reset one kind of notification or one category."
+      },
+      "privacy": {
+        "notices": "Telling people what happened in their work and about access to their data, and keeping their notification preferences."
+      },
+      "ports": {
+        "contact_window": "Contact Window (when notifications may reach people outside the app)",
+        "br_contact_window": "On and configurable by the organization (TST Súmula 428, CLT art. 4). Default window: weekdays from 08:00 to 18:00.",
+        "generic_contact_window": "On and configurable by the organization. Default window: weekdays from 08:00 to 18:00."
+      },
+      "contact_window": {
+        "title": "Contact Window",
+        "intro": "Notifications appear in the app at once. E-mail and other channels outside the app wait for each person's working hours: from their work schedule when it is known, otherwise from the hours set here, otherwise from the country's default. Only urgent notifications, such as a safety alert, go at once.",
+        "relaxed": "Send outside working hours",
+        "relaxed_help": "Relaxes the Contact Window for everyone. Urgent notifications always go at once.",
+        "relaxed_help_partial": "Relaxes the Contact Window where the country's law allows it; elsewhere it stays on.",
+        "not_relaxable": "Stays on: the country's law requires it",
+        "no_establishments": "No active establishment yet. The country's default applies until you add one.",
+        "edit": "Change hours",
+        "span": "{day}: {from} to {to}",
+        "days": {
+          "1": "Monday",
+          "2": "Tuesday",
+          "3": "Wednesday",
+          "4": "Thursday",
+          "5": "Friday",
+          "6": "Saturday",
+          "7": "Sunday"
+        },
+        "settings": {
+          "default": "Country default",
+          "default_help": "The default working hours of the country's rules.",
+          "window": "Own working hours",
+          "window_help": "The hours people of this establishment usually work, in its time zone.",
+          "no_single_window": "No single window",
+          "no_single_window_help": "This establishment works in shifts: messages outside the app wait until each person's schedule is known."
+        },
+        "form": {
+          "title": "Contact Window: {name}",
+          "intro": "Hours are read in the establishment's time zone ({zone}).",
+          "setting": "Working hours",
+          "days": "Days and hours",
+          "days_help": "Choose the days worked and their hours. A night shift crosses midnight: use \"No single window\" instead.",
+          "from": "{day}: start",
+          "to": "{day}: end",
+          "save": "Save",
+          "invalid_days": "Choose at least one day, and make each day end after it starts."
+        }
+      },
+      "categories": {
+        "access": "Access",
+        "agenda": "DP calendar",
+        "approvals": "Approvals",
+        "assets": "Equipment",
+        "documents": "Documents and acceptances",
+        "people": "People and teams",
+        "tasks": "Tasks",
+        "time-off": "Time off",
+        "other": "Other"
+      },
+      "required": {
+        "mandatory": "Mandatory: approvals, deadlines you answer for and access to your data always reach you.",
+        "mandatory_in_app": "A mandatory notification always reaches the app."
+      },
+      "source": {
+        "default": "Default",
+        "custom": "Custom"
+      },
+      "categories_page": {
+        "locked": "Includes mandatory",
+        "count": "No types | 1 type | {count} types"
+      },
+      "delivery": {
+        "channels": "Channels",
+        "summary": "Reaches through",
+        "edit": "Edit delivery",
+        "edit_defaults": "Edit default delivery",
+        "none_chosen": "No channel chosen: this notification will not be sent.",
+        "unavailable_hint": "not available in this installation yet.",
+        "not_offered_hint": "your organization does not use this channel for this notification.",
+        "unavailable_title": "Some channels are not available here",
+        "unavailable_description": "This installation cannot send through these channels yet: {channels}. Notifications still reach you in the app.",
+        "unavailable_description_organization": "This installation cannot send through these channels yet: {channels}. You can still choose them; they are recorded as not available until the installation can send them."
+      }
+    }
+  }
+}

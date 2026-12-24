@@ -1,0 +1,36 @@
+{
+  "huvela": {
+    "intranet": {
+      "feed": {
+        "description": "Comunicados oficiales y las novedades de tus espacios, de los más recientes a los más antiguos.",
+        "tabs": {
+          "all": "Novedades",
+          "official": "Oficiales",
+          "spaces": "Mis espacios"
+        },
+        "all_spaces": "Todos los espacios",
+        "space_filter": "Espacio",
+        "new_announcement": "Nuevo comunicado",
+        "pins": "Fijados",
+        "latest": "Más recientes",
+        "more": "Mostrar más",
+        "nothing_else": "Nada más por ahora.",
+        "empty": {
+          "title": "Nada por aquí aún",
+          "description": "Los comunicados dirigidos a ti aparecen aquí cuando se publiquen."
+        },
+        "badges": {
+          "pinned": "Fijado",
+          "important": "Importante",
+          "archived": "Caducado"
+        },
+        "home": {
+          "important": "Importante",
+          "latest_official": "Últimos oficiales",
+          "open": "Abrir",
+          "none": "Ningún comunicado oficial aún."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "huvela": {
+    "worktime": {
+      "bank": {
+        "purposes": {
+          "hour_bank": "Conservación del banco de horas, reservas y asientos manuales"
+        },
+        "request_types": {
+          "manual_entry": "Asiento manual en el banco de horas"
+        },
+        "stages": {
+          "second_holder": "Un segundo responsable"
+        },
+        "notifications": {
+          "lot_expiring": {
+            "label": "Horas del banco por vencer",
+            "title": "{minutes} minutos de su banco de horas vencen el {expiresOn}",
+            "body": "Lo que no se compense para entonces se paga como horas extra."
+          },
+          "manual_decided": {
+            "label": "Asiento manual decidido",
+            "title": "Un asiento manual fue {outcome}",
+            "body": "Abra el banco de horas para verlo."
+          }
+        },
+        "entry_kinds": {
+          "credit": "Crédito",
+          "debit": "Compensación",
+          "expiry_payout": "Pagado al vencer",
+          "settlement": "Liquidado en la baja",
+          "manual_entry": "Asiento manual",
+          "opening_balance": "Saldo inicial",
+          "reversal": "Reversión"
+        },
+        "manual_kinds": {
+          "credit": "Crédito",
+          "debit": "Débito",
+          "opening_balance": "Saldo inicial",
+          "reversal": "Reversión"
+        },
+        "modalities": {
+          "same_period": "Mismo período",
+          "individual_agreement": "Acuerdo individual escrito",
+          "collective_agreement": "Convenio colectivo (CCT/ACT)"
+        },
+        "position": {
+          "burn_down": "Saldo provisional tras cada vencimiento",
+          "burn_down_excludes": "No incluye nuevas horas ni compensaciones.",
+          "expiry": "Vencimiento",
+          "balance": "Saldo asentado",
+          "projection": "Proyección del período abierto",
+          "reserved": "Reservado para libranzas",
+          "available": "Disponible",
+          "not_enrolled": "No está en un plan de banco de horas: las horas extra se pagan.",
+          "lots": "Horas por vencimiento",
+          "lot_line": "Generado el {earned}, vence el {expires}",
+          "history": "Movimientos"
+        },
+        "mine": {
+          "empty": {
+            "title": "Aún sin banco de horas",
+            "description": "Las horas se asientan en su banco cuando se cierra el período."
+          },
+          "unlinked": {
+            "title": "Su usuario no está vinculado a una persona",
+            "description": "Pida a RR. HH. que vincule su usuario para ver su banco de horas."
+          }
+        },
+        "page": {
+          "caption": "Saldos del banco de horas",
+          "person": "Persona",
+          "balance": "Saldo",
+          "expiring": "Vence en 30 días",
+          "next_expiry": "Próximo vencimiento",
+          "plans": "Planes",
+          "plan_version": "Versión {number} desde {from}: {modality}, {months} meses",
+          "manual": "Asiento manual",
+          "fields": {
+            "document": "ID del documento justificativo",
+            "relationship": "Contrato",
+            "kind": "Tipo",
+            "hours": "Horas",
+            "earned_on": "Generado el",
+            "expires_on": "Vence el",
+            "reason": "Motivo"
+          },
+          "send_manual": "Enviar para decisión de un segundo responsable",
+          "manual_sent": "Asiento enviado",
+          "failed": "No se pudo completar",
+          "empty": {
+            "title": "Sin saldos de banco de horas",
+            "description": "Los saldos aparecen al cerrarse períodos de personas en un plan de banco de horas."
+          }
+        },
+        "errors": {
+          "already_reversed": "Ese asiento ya fue revertido.",
+          "code_invalid": "Use minúsculas, dígitos y guion bajo.",
+          "configure_required": "No puede configurar la jornada.",
+          "discount_basis_required": "Indique la cláusula que permite el descuento.",
+          "document_required": "Adjunte un documento justificativo.",
+          "document_invalid": "Elija un documento emitido para este contrato.",
+          "source_already_used": "Esta ausencia ya tiene otra reserva.",
+          "earned_on_required": "Indique la fecha en que se generaron las horas.",
+          "entry_required": "Elija el asiento a revertir.",
+          "expires_on_invalid": "El vencimiento va después de la fecha de generación.",
+          "factor_invalid": "El factor es un decimal como 1 o 1,5.",
+          "feeds_incomplete": "Indique para cada tipo de hora extra si va al banco o al pago.",
+          "interval_reversed": "El fin va después del inicio.",
+          "limit_out_of_range": "El límite no es válido.",
+          "name_required": "Indique un nombre.",
+          "not_enough_balance": "No hay horas suficientes en el banco.",
+          "not_in_population": "Esta persona está fuera de su acceso.",
+          "plan_not_found": "Plan no encontrado.",
+          "reason_required": "Indique un motivo.",
+          "route_not_coverable": "Nadie puede decidir este asiento; revise los flujos de aprobación.",
+          "seconds_out_of_range": "La cantidad de tiempo no es válida.",
+          "source_required": "La reserva necesita su origen.",
+          "version_not_after_previous": "La nueva versión empieza después de la anterior.",
+          "warnings_out_of_range": "Hasta cuatro avisos, de 1 a 120 días antes.",
+          "window_out_of_range": "La ventana va de 1 a 24 meses.",
+          "text_too_long": "El texto es demasiado largo.",
+          "demo_only": "Solo en una organización de demostración."
+        }
+      }
+    }
+  }
+}

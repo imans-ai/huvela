@@ -1,0 +1,12 @@
+{
+  "huvela": { "insights": { "workforce": {
+    "intro": "Compara la plantilla aprobada para el cierre del mes con los ETC reales y la capacidad disponible para contratar.",
+    "month": "Mes", "key": "Grupo del plan", "unassigned": "Sin asignar", "fte": "ETC", "headcount": "Número de personas",
+    "empty": "No hay datos de plantilla para este mes y ámbito", "noPlan": "No hay un plan aprobado comparable para este grupo.",
+    "card": "Plan frente a realidad", "open": "Abrir la conciliación de plantilla", "explanation": "Cómo funciona la conciliación",
+    "formula": "Los ETC planificados menos los reales, las incorporaciones netas y las plazas comprometidas dan la capacidad para contratar. Las altas, las bajas y los traslados netos ya están reflejados en los ETC reales. Un saldo negativo supera el plan.",
+    "excluded": "Se excluyen las vacantes confidenciales, las decisiones no comunicadas y los registros restringidos. Las incorporaciones netas reflejan las altas confirmadas y las salidas aplicadas previstas hasta el cierre del mes.",
+    "positionLines": "Líneas presupuestarias para puestos planificados", "line": "{key} · Línea {n} · {fte} ETC", "create": "Crear puestos planificados", "created": "No se crearon puestos nuevos | Se creó un puesto planificado | Se crearon {count} puestos planificados",
+    "buckets": { "plan": "Plan", "actual": "Real", "arriving": "Incorporaciones netas", "committed": "Plazas comprometidas", "openToHire": "Disponible para contratar", "hires": "Altas", "exits": "Bajas", "transfers": "Traslados netos" }
+  } } }
+}

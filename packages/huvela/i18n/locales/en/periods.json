@@ -1,0 +1,15 @@
+{
+  "huvela": {
+    "periods": {
+      "errors": {
+        "reason_required": "Say why the period is reopened.",
+        "not_locked": "This period is not closed.",
+        "already_resolved": "This impact has already been resolved.",
+        "unknown_stream": "This is not a declared stream of writes that a closed period can watch."
+      },
+      "privacy": {
+        "locks": "Closed periods and their impacts: who closed or reopened a period and who resolved a later change to it, so that closed results can be explained."
+      }
+    }
+  }
+}

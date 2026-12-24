@@ -1,0 +1,312 @@
+{
+  "huvela": {
+    "performance": {
+      "permissions": {
+        "adverse_impact_read": "Consultar a análise de impacto adverso das avaliações",
+        "participate": "Participar das próprias avaliações e das que conduz"
+      },
+      "request_types": {
+        "conclusion": "Conclusão de avaliação de desempenho"
+      },
+      "stages": {
+        "second_level": "Aprovação do gestor de segundo nível"
+      },
+      "document_types": {
+        "performance_result": "Resultado de avaliação de desempenho"
+      },
+      "privacy": {
+        "reviews": "Avaliações de desempenho e seus resultados: respostas identificadas, conclusões, versões de resultado com a explicação do cálculo, documentos de resultado, ciências e réplicas"
+      },
+      "relations": {
+        "self": "Autoavaliação",
+        "manager": "Gestor",
+        "peer": "Pares",
+        "report": "Liderados diretos",
+        "other": "Outros avaliadores"
+      },
+      "anonymous": {
+        "noticeTitle": "Antes de responder",
+        "noticeBody": "O gestor avaliador e o RH podem ver se você respondeu, mas seu nome não é guardado com as respostas. Os resultados só aparecem após o encerramento, por grupo ou em conjunto se algum grupo for pequeno demais. Se o total for insuficiente, nada será mostrado. Os comentários são misturados, mas seu jeito de escrever pode identificar você. Evite nomes e dados sensíveis. Depois do envio não é possível alterar nem apagar suas respostas individualmente. Respostas não enviadas ficam nesta tela.",
+        "verbatim": "A pessoa avaliada poderá ler suas palavras exatas após a divulgação.",
+        "manager_summary": "A pessoa avaliada recebe o resumo do gestor, não suas palavras exatas.",
+        "understood": "Entendi",
+        "declineReason": "Motivo da recusa (visível ao gestor avaliador e ao RH)",
+        "decline": "Recusar convite",
+        "reasons": { "not_enough_exposure": "Pouco contato para avaliar", "conflict_of_interest": "Conflito de interesses", "workload": "Carga de trabalho", "other": "Outro motivo" },
+        "nominations": "Avaliadores anônimos",
+        "answered": "Nenhuma resposta | Uma resposta | {count} respostas",
+        "added": "Nenhum outro avaliador incluído | Mais um avaliador incluído | Mais {count} avaliadores incluídos",
+        "remove": "Remover avaliador",
+        "search": "Buscar por nome",
+        "person": "Pessoa",
+        "relation": "Relação",
+        "acceptWarnings": "Aceitar a participação entre pessoas jurídicas ou superar o limite de carga quando permitido",
+        "add": "Incluir e confirmar",
+        "propose": "Indicar avaliador",
+        "confirm": "Confirmar lista e abrir formulários",
+        "input": "Contribuições anônimas",
+        "insufficient": "As contribuições anônimas não são exibidas porque não houve o mínimo de {minimum} respostas.",
+        "hidden": "Poucas respostas para exibir este item",
+        "pooled": "Avaliadores agrupados",
+        "redact": "Ocultar comentário",
+        "redactReason": "Motivo da ocultação (não cite o comentário)",
+        "reminder_title": "Lembrete de avaliação",
+        "reminder_body": "Você tem um formulário de avaliação pendente. Abra Desempenho para ver suas tarefas."
+      },
+      "review_states": {
+        "pending": "Aguardando início",
+        "nominating": "Indicação de avaliadores",
+        "collecting": "Respondendo",
+        "concluding": "Em conclusão",
+        "calibrating": "Em calibração",
+        "ready": "Pronta para divulgar",
+        "released": "Divulgada",
+        "interrupted": "Interrompida",
+        "cancelled": "Cancelada"
+      },
+      "rater_states": {
+        "proposed": "Proposto",
+        "confirmed": "Confirmado",
+        "invited": "A responder",
+        "in_progress": "Em andamento",
+        "submitted": "Enviado",
+        "not_included": "Não incluído",
+        "declined": "Recusou",
+        "withdrawn": "Retirado",
+        "not_answered": "Não respondeu",
+        "not_available": "Sem acesso ao Huvela"
+      },
+      "conclusion_states": {
+        "none": "Sem conclusão",
+        "awaiting_approval": "Aguardando aprovação",
+        "approved": "Aprovada",
+        "returned": "Devolvida"
+      },
+      "acknowledgements": {
+        "pending": "Ciência pendente",
+        "acknowledged": "Ciência registrada",
+        "declined": "Ciência recusada",
+        "elapsed": "Prazo de ciência encerrado",
+        "unavailable": "Ciência não disponível (sem acesso ao Huvela)"
+      },
+      "flags": {
+        "no_reviewing_manager": "Sem gestor avaliador",
+        "manager_changed": "Gestor mudou",
+        "insufficient_input": "Respostas insuficientes",
+        "insufficient_nominees": "Poucos avaliadores indicados",
+        "manager_answer_missing": "Falta a resposta do gestor",
+        "away": "Afastado",
+        "context_changed": "Contexto mudou",
+        "anchor_moved": "Data de referência mudou"
+      },
+      "stage": {
+        "collecting": "Respostas",
+        "concluding": "Conclusão",
+        "ready": "Divulgação",
+        "released": "Divulgada",
+        "until": "até {date}",
+        "status": {
+          "done": "concluída",
+          "current": "etapa atual",
+          "upcoming": "próxima",
+          "stopped": "encerrada"
+        }
+      },
+      "goals": {
+        "title": "Metas nesta avaliação",
+        "empty": "Não há metas individuais no período avaliado.",
+        "unmeasured": "Sem medição",
+        "provisional": "Provisório",
+        "context": "Metas de contexto (não avaliadas)"
+      },
+      "form": {
+        "progress": "{done} de {total} respondidas",
+        "recognitions": "Reconhecimentos para anexar",
+        "saving": {
+          "idle": "As respostas são salvas automaticamente",
+          "saving": "Salvando…",
+          "saved": "Salvo",
+          "failed": "Não salvo"
+        },
+        "section_of": "Seção {index} de {count}",
+        "not_applicable": "Não se aplica",
+        "expected_level": "Nível esperado: {level}",
+        "comment": "Comentário",
+        "comment_required": "(obrigatório para esta resposta)",
+        "comment_missing": "Escreva um comentário para esta resposta.",
+        "optional": "(opcional)",
+        "required": "Responda esta pergunta.",
+        "section_missing": "Nada falta nesta seção | Falta 1 resposta nesta seção | Faltam {count} respostas nesta seção",
+        "missing": "Nada falta | Falta 1 resposta | Faltam {count} respostas",
+        "previous": "Anterior",
+        "next": "Próxima",
+        "send": "Enviar respostas",
+        "self_title": "Minha autoavaliação",
+        "about_title": "Avaliação de {name}",
+        "returned_title": "O RH devolveu este formulário",
+        "sent_title": "Respostas enviadas",
+        "sent_description": "Enquanto a avaliação está na etapa de respostas, você pode retomar o envio para corrigir algo.",
+        "reopen": "Retomar para editar",
+        "closed_title": "Este formulário não aceita mais respostas",
+        "closed_description": "O prazo final foi {date}, ou a avaliação já passou da etapa de respostas.",
+        "not_found": {
+          "title": "Formulário não encontrado",
+          "description": "Este formulário não existe ou não é seu."
+        }
+      },
+      "me": {
+        "work_heading": "Para responder",
+        "nothing_to_answer": "Nada para responder agora.",
+        "self_form": "Autoavaliação · {cycle}",
+        "form_about": "Avaliação de {name}",
+        "due": "prazo {date}",
+        "returned": "Devolvido pelo RH: {reason}",
+        "reviews_heading": "Minhas avaliações",
+        "empty": {
+          "title": "Nenhuma avaliação ainda",
+          "description": "Quando um ciclo de avaliação incluir você, ele aparece aqui com a etapa em que está e, depois da divulgação, o resultado."
+        }
+      },
+      "team": {
+        "nothing": {
+          "title": "Nenhuma avaliação para conduzir",
+          "description": "As avaliações em que você é o gestor avaliador aparecem aqui quando um ciclo é lançado."
+        },
+        "todo_heading": "Nada a fazer | 1 coisa a fazer | {count} coisas a fazer",
+        "reviews_heading": "Nenhuma avaliação conduzida | 1 avaliação que conduzo | {count} avaliações que conduzo",
+        "work": {
+          "form": "Responder a avaliação de {name}",
+          "conclusion": "Escrever a conclusão de {name}",
+          "release": "Divulgar o resultado de {name}"
+        },
+        "forms": "Autoavaliação: {self} · Gestor: {manager}"
+      },
+      "review": {
+        "conducted_by": "conduzida por {name}",
+        "progress_only": "Você vê apenas a etapa desta avaliação.",
+        "not_released": "Os resultados estão sendo finalizados.",
+        "not_found": {
+          "title": "Avaliação não encontrada",
+          "description": "Esta avaliação não existe ou você não tem acesso a ela."
+        }
+      },
+      "own_form": {
+        "self": "Sua autoavaliação",
+        "manager": "Sua avaliação como gestor",
+        "open": "Abrir formulário"
+      },
+      "answers": {
+        "self": "Autoavaliação",
+        "manager": "Avaliação do gestor",
+        "none": "Sem resposta",
+        "not_available": "Esta pessoa não tem acesso ao Huvela; a autoavaliação não estava disponível."
+      },
+      "computed": {
+        "heading": "Sugestão calculada",
+        "suggested": "Sugestão: {label}",
+        "none": "Não há sugestão: as respostas não cobrem o suficiente do formulário.",
+        "value": "Valor calculado: {value} de 100",
+        "help": "A sugestão vem das suas notas como gestor. A pessoa avaliada não vê este valor."
+      },
+      "raters": {
+        "heading": "Quem respondeu"
+      },
+      "conclusion": {
+        "title": "Conclusão da avaliação",
+        "intro": "Resuma a avaliação de {name} e escolha a nota final. Nada vem pré-selecionado.",
+        "submit": "Enviar conclusão",
+        "summary": "Resumo",
+        "summary_help": "O que a pessoa vai ler no documento de resultado.",
+        "suggested": "Sugestão calculada: {label}",
+        "no_suggestion": "Não há sugestão calculada; justifique a nota escolhida.",
+        "decided": "Nota final",
+        "choose": "Escolha",
+        "justification": "Justificativa",
+        "justification_help": "Obrigatória quando a nota é diferente da sugestão.",
+        "sensitive": "Não escreva sobre saúde, religião, atividade sindical ou outros assuntos sensíveis. Uma nota não é, por si só, motivo para desligamento.",
+        "heading": "Conclusão (revisão {revision})",
+        "decided_is": "Nota final: {label}",
+        "write": "Escrever conclusão",
+        "returned": "A conclusão foi devolvida na aprovação; escreva uma nova revisão."
+      },
+      "release": {
+        "heading": "Divulgação do resultado",
+        "help": "Divulgue depois da conversa de devolutiva, até {until}. A pessoa recebe o documento de resultado e pode dar ciência.",
+        "conversation": "Data da conversa de devolutiva",
+        "action": "Divulgar resultado",
+        "confirm_title": "Divulgar o resultado de {name}?",
+        "confirm_description": "O documento de resultado é guardado e não muda mais. Os níveis de competência avaliados passam a valer.",
+        "done": "Resultado de {name} divulgado"
+      },
+      "result": {
+        "period": "período de {from} a {to}",
+        "final_rating": "Nota final",
+        "final_rating_is": "Nota final: {label}",
+        "conclusion": "Conclusão",
+        "reviewing_manager": "Gestor avaliador",
+        "self_not_available": "A autoavaliação não estava disponível (sem acesso ao Huvela).",
+        "section_label": "Resultado da seção: {label}",
+        "summary_heading": "Resumo do resultado"
+      },
+      "acknowledgement": {
+        "heading": "Ciência",
+        "conversation": "Conversa de devolutiva em {date}",
+        "reply": "Sua réplica",
+        "action": "Li o resultado (não significa que concordo)",
+        "decline": "Não dar ciência",
+        "decline_title": "Não dar ciência deste resultado?",
+        "decline_description": "O resultado continua valendo; sua réplica, se escrita, fica registrada.",
+        "done": "Ciência registrada"
+      },
+      "return": {
+        "action": "Devolver ao autor",
+        "title": "Devolver o formulário de {name}",
+        "intro": "O autor vê o motivo e pode corrigir e enviar de novo. Uma conclusão já escrita é descartada.",
+        "reason": "Motivo",
+        "done": "Formulário de {name} devolvido"
+      },
+      "errors": {
+        "goals_unavailable": "Conecte a área de metas antes de publicar um modelo com metas.",
+        "one_goals_section": "O modelo pode ter apenas uma seção de metas.",
+        "goals_scale_required": "Escolha uma escala de avaliação para a seção de metas.",
+        "goals_refresh_closed": "Já não é possível atualizar o registro de metas.",
+        "goals_section_missing": "Esta avaliação não tem seção de metas.",
+        "goals_form_started": "O preenchimento de um formulário afetado pelo registro de metas já começou.",
+        "invalid_comment_handle": "A referência do comentário é inválida.",
+        "anonymous_answer_final": "Uma resposta anônima é definitiva.",
+        "no_anonymous_drafts": "Rascunhos anônimos não podem ser salvos no servidor.",
+        "notice_required": "Confirme a leitura do aviso primeiro.",
+        "invalid_nominee": "Essa pessoa não pode ser indicada nesse papel.",
+        "nomination_limit": "Esse grupo já atingiu o limite de avaliadores.",
+        "nomination_closed": "A indicação de avaliadores foi encerrada.",
+        "rater_load_limit": "Essa pessoa já tem vários formulários pendentes. O gestor avaliador ou o RH pode autorizar uma exceção.",
+        "rater_cross_entity": "Essa pessoa trabalha em outra pessoa jurídica. Confirme o aviso para continuar.",
+        "invalid_decline_reason": "Selecione um motivo para a recusa.",
+        "results_after_close": "As contribuições anônimas só aparecem após o encerramento das respostas.",
+        "acknowledgement_closed": "A ciência desta avaliação já foi registrada ou recusada.",
+        "approval_not_coverable": "Não há quem aprove esta conclusão; peça ao RH para revisar a rota.",
+        "conclusion_awaiting_approval": "A conclusão está aguardando aprovação.",
+        "cutoff_passed": "O prazo final para respostas foi {cutoff}.",
+        "form_not_open": "Este formulário não aceita respostas agora.",
+        "manager_answer_missing": "A conclusão precisa das respostas do gestor.",
+        "not_reviewing_manager": "Só o gestor avaliador escreve a conclusão.",
+        "nothing_submitted": "Não há envio para retomar.",
+        "purpose_required": "Diga para que o resultado é usado.",
+        "rating_not_taken": "Este modelo não tem nota.",
+        "rating_required": "Escolha a nota final na escala do modelo.",
+        "reason_required": "Escreva o motivo.",
+        "released_by_hr": "Neste ciclo o RH divulga todos os resultados de uma vez.",
+        "release_window_closed": "A janela de divulgação deste ciclo já fechou.",
+        "release_window_not_open": "A divulgação abre em {from}.",
+        "review_not_collecting": "A avaliação não está mais na etapa de respostas.",
+        "review_not_concluding": "A avaliação ainda não está pronta para a conclusão.",
+        "review_not_ready": "A avaliação ainda não está pronta para divulgar.",
+        "review_not_released": "O resultado ainda não foi divulgado.",
+        "review_released": "O resultado já foi divulgado.",
+        "text_too_long": "O texto é longo demais.",
+        "summary_required": "Escreva o resumo.",
+        "justification_required": "Justifique a nota: ela é diferente da sugestão, ou não há sugestão."
+      }
+    }
+  }
+}

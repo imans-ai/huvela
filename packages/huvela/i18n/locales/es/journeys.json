@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "journeys": {
+      "permissions": {
+        "offboarding_request": "Solicitar la desvinculación de un colaborador",
+        "journeys_view": "Ver trayectorias",
+        "journeys_manage": "Gestionar trayectorias",
+        "hiring_view": "Ver procesos de contratación",
+        "hiring_manage": "Revisar y formalizar procesos de contratación",
+        "offboarding_view": "Ver procesos de desvinculación",
+        "offboarding_manage": "Planificar y cerrar procesos de desvinculación",
+        "alumni_manage": "Gestionar la red de antiguos colaboradores",
+        "journeys_configure": "Configurar plantillas de trayectoria",
+        "journeys_waive": "Eximir un elemento de trayectoria",
+        "offboarding_undisclosed": "Ver desvinculaciones aún no comunicadas",
+        "offboarding_legal_review": "Hacer la revisión jurídica de una desvinculación",
+        "exit_interviews_read": "Leer entrevistas de salida",
+        "rehire_notes_read": "Leer notas de recontratación",
+        "rehire_notes_manage": "Escribir y confirmar notas de recontratación",
+        "offboarding_early_revocation": "Revocar accesos antes de comunicar una desvinculación"
+      },
+      "nav": {
+        "my_hiring": "Mi contratación",
+        "my_hiring_description": "Lo que aún falta antes de mi primer día.",
+        "my_journey": "Mi trayectoria",
+        "my_journey_description": "Mi plan de incorporación o de salida, mis tareas y conversaciones de seguimiento.",
+        "team_journeys": "Trayectorias del equipo",
+        "team_journeys_description": "Incorporaciones, salidas y movimientos de mis colaboradores.",
+        "group": "Contrataciones y trayectorias",
+        "board": "Trayectorias",
+        "board_description": "Trayectorias por tipo y fase, lo atrasado y las listas de trabajo.",
+        "hiring": "Contrataciones",
+        "hiring_description": "Registro asistido y revisión, el kit, la habilitación y la formalización.",
+        "offboarding": "Desvinculaciones",
+        "offboarding_description": "Planes, evaluaciones, comunicación, pendientes y cierre.",
+        "alumni": "Antiguos colaboradores",
+        "alumni_description": "La red de antiguos colaboradores y la exportación.",
+        "settings": "Trayectorias",
+        "settings_description": "Plantillas de trayectoria, hitos, antelaciones y firmantes del empleador."
+      },
+      "breadcrumbs": {
+        "journey": "Trayectoria",
+        "new_offboarding": "Solicitar desvinculación",
+        "hiring_case": "Proceso de contratación",
+        "offboarding_case": "Proceso de desvinculación",
+        "template": "Plantilla de trayectoria"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía se está construyendo. Las contrataciones y trayectorias aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

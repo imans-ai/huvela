@@ -1,0 +1,95 @@
+{
+  "huvela": {
+    "occupational_health": {
+      "analytics": {
+        "board": "Conformidade dos exames ocupacionais",
+        "fixed_scope": "A conformidade dos exames está disponível apenas para estabelecimentos inteiros.",
+        "exam_compliance": "Conformidade dos exames ocupacionais (%)",
+        "exams_due": "Pessoas com exames registrados que vencem no mês",
+        "exams_compliant": "Pessoas que cumpriram todos os requisitos de exame registrados",
+        "rule": "Entre as pessoas com exames registrados que vencem no mês, são contadas as que fizeram todos os exames no prazo ou tinham dispensa documentada. Grupos pequenos e números que permitiriam deduzi-los são ocultados."
+      },
+      "permissions": {
+        "view": "Ver necessidades de exame, exames e agendamentos",
+        "exams_manage": "Registrar exames e o que seus atestados dizem",
+        "determine": "Registrar conclusões de aptidão",
+        "adaptation_manage": "Gerir restrições e planos de adaptação",
+        "attestation_transcribe": "Transcrever atestados de acidente",
+        "quota_assess": "Fazer avaliações para a cota",
+        "override": "Registrar uma exceção a um requisito de exame",
+        "export": "Exportar registros de saúde ocupacional",
+        "configure": "Configurar a saúde ocupacional"
+      },
+      "nav": {
+        "group": "Saúde ocupacional",
+        "exams": "Exames ocupacionais",
+        "exams_description": "Necessidades de exame, exames, agendamentos, encaminhamentos e importações.",
+        "determinations": "Conclusões de aptidão",
+        "determinations_description": "Exames a concluir e restrições.",
+        "adaptation": "Adaptação",
+        "adaptation_description": "Planos de adaptação, solicitações e acompanhamento.",
+        "quota": "Avaliações para a cota",
+        "quota_description": "Avaliações para a cota a fazer ou verificar."
+      },
+      "adaptation": {
+        "empty_team": "Nenhuma pessoa da equipe para mostrar",
+        "team_member": "Pessoa da equipe",
+        "empty_member": "Sem restrições vigentes ou medidas atribuídas",
+        "from": "Vigente desde {date}", "until": "Termina em {date}", "due": "Prazo: {date}", "review_overdue": "Revisão atrasada; a restrição continua vigente",
+        "restrictions": { "lifting_limit": "Não levantar mais de {value} kg", "no_work_at_height": "Não realizar trabalho em altura", "no_night_work": "Não realizar trabalho noturno", "no_driving": "Não dirigir", "posture": "Postura no trabalho: {value}", "reduced_hours": "Trabalhar no máximo {value} segundos por dia", "other": "{value}" },
+        "postures": { "alternate": "alternar posições", "seated": "sentada", "standing": "em pé" },
+        "measure_types": { "task": "Tarefa adaptada", "equipment": "Equipamento adaptado", "schedule": "Horário adaptado", "place": "Local de trabalho adaptado", "temporary_reassignment": "Realocação temporária" },
+        "measure_states": { "proposed": "Proposta", "agreed": "Acordada", "in_place": "Em vigor", "ineffective": "Ineficaz", "declined": "Recusada", "ended": "Encerrada" }
+      },
+      "worklist": {
+        "download_referral": "Baixar encaminhamento",
+        "open_exam": "Abrir exame", "confirm_exam": "Abrir um registro de exame para {worker}? Nenhum horário será agendado.",
+        "to_conclude": "Exames a concluir", "restrictions": "Restrições de trabalho", "empty_determinations": "Exames realizados que aguardam conclusão e restrições de trabalho registradas aparecem aqui.",
+        "active": "Em vigor", "future": "Ainda não vigente", "ended": "Encerrada", "review_overdue": "Revisão vencida; continua em vigor",
+        "plans": "Planos", "requests": "Pedidos de revisão", "follow_up": "Acompanhamento", "empty_adaptation": "Planos de adaptação, pedidos de revisão e acompanhamentos em aberto aparecem aqui.",
+        "fitness": "Conclusão de aptidão", "return": "Retorno ao trabalho", "accident": "Acidente", "worker_request": "Pedido de adaptação", "protected_condition": "Condição protegida",
+        "open": "Aberto", "agreed": "Acordado", "monitoring": "Em acompanhamento", "closed": "Encerrado", "answered": "Respondido", "unanswered": "Aguardando resposta", "review": "Pedido de revisão",
+        "quota": "Avaliações de cota", "empty_quota": "Declarações pendentes e transcrições não verificadas ao seu alcance aparecem aqui.",
+        "pending": "Aguardando avaliação", "unverified": "Aguardando verificação", "declaration": "Declaração", "transcribed": "Conclusão externa", "action": "Ação",
+        "needs": "Exames devidos", "exams": "Exames registrados", "appointments": "Agendamentos", "referrals": "Encaminhamentos", "imports": "Exames importados",
+        "view": "Lista de exames", "name": "Pessoa trabalhadora", "purpose": "Finalidade", "state": "Situação", "date": "Data", "detail": "Detalhes",
+        "empty": "Nenhum registro nesta lista", "empty_exams": "Exames devidos e registros ao seu alcance aparecerão aqui.",
+        "restricted": "Nome restrito", "unknown": "Desconhecido", "cancelled": "Cancelado", "satisfied": "Cumprido", "attended": "Compareceu", "no_show": "Não compareceu"
+      },
+      "results_sheet": { "title": "Importar resultados de exames ocupacionais", "help": "Em Importações, escolha a planilha de exames ocupacionais e informe o documento e a versão de cada certificado emitido. Inclua apenas conclusões administrativas, sem diagnósticos ou resultados clínicos.", "relationship": "ID do vínculo de trabalho", "purpose": "Finalidade do exame", "provider_reference": "Referência do prestador", "official": "Conclusão oficial", "function": "Código da função", "physician": "Médico", "council": "Conselho profissional", "registration": "Registro", "jurisdiction": "Jurisdição", "certificate_document": "ID do documento do certificado", "certificate_version": "ID da versão do certificado", "performed_on": "Data do exame", "determined_on": "Data da conclusão", "procedures": "Códigos e datas dos procedimentos (JSON)" },
+      "custody": { "title": "Custódia de prontuários médicos", "help": "Registre quem guarda os prontuários e seu contato profissional. Não informe identificadores de prontuários nem informações clínicas.", "empty": "Nenhum período de custódia registrado", "edit": "Editar período de custódia", "add": "Adicionar período de custódia", "custodian": "Custodiante", "physician": "Médico coordenador", "clinic": "Clínica ocupacional", "contact": "Contato profissional", "from": "Início em", "to": "Termina antes de", "successor": "Sucessor", "handover": "Referência do documento de transferência" },
+      "plan_action": { "details": "Abrir detalhes", "choice": "Registrar atualização", "compatible": "Foram acordadas atividades compatíveis", "agreed": "Acordar o plano", "monitoring": "Iniciar acompanhamento", "completed": "Encerrar como concluído", "reassigned": "Encerrar após realocação", "cancelled": "Encerrar como cancelado", "upheld": "Manter a decisão", "reconsider": "Reconsiderar a decisão", "exam_requested": "Registrar que foi solicitado um exame", "accommodations": "Adaptações", "no_accommodations": "Nenhuma adaptação registrada", "edit_accommodation": "Editar adaptação", "measure_type": "Medida", "measure_state": "Situação", "due_on": "Prazo", "check_on": "Data de verificação de eficácia" },
+      "exam_action": {
+        "title": "Atualizar exame", "action": "Atualização a registrar", "schedule": "Registrar agendamento", "performed": "Registrar exame realizado", "exempt": "Confirmar dispensa do demissional",
+        "date": "Data", "time": "Hora (UTC)", "place": "Local", "outcome": "Situação do agendamento", "scheduled": "Agendado", "no_show": "Não compareceu", "cancelled": "Cancelado",
+        "procedure": "Código do procedimento", "add_procedure": "Adicionar procedimento", "remove_procedure": "Remover procedimento", "exemption_help": "As regras do país verificam as datas do exame anterior antes de confirmar a dispensa."
+      },
+      "evidence": {
+        "verify": "Verificar conclusão externa", "verify_help": "Confirme que você conferiu a documentação externa de {worker} e que ela sustenta a conclusão registrada.",
+        "assess": "Registrar avaliação", "conclude": "Transcrever conclusão", "quota_help": "Registre a conclusão do profissional e anexe o laudo clínico.", "fitness_help": "Transcreva o Atestado de Saúde Ocupacional (ASO) emitido. Não inclua motivos clínicos.",
+        "date": "Data da conclusão", "conclusion": "Conclusão", "conclusion_code": "Código da conclusão oficial", "function_code": "Código da função", "jurisdiction": "Jurisdição do registro", "name": "Nome do profissional", "council": "Conselho profissional", "registration": "Número de registro",
+        "eligible": "Elegível", "not_eligible": "Não elegível", "qualification": "Qualificação", "certified_disability": "Deficiência certificada", "rehabilitated": "Reabilitação previdenciária", "valid_until": "Válido até", "permanent_help": "Deixe em branco se a qualificação for permanente.",
+        "pdf": "Comprovante (PDF)", "invalid_pdf": "Escolha um PDF de até 5 MB.", "clinical": "O atestado contém informações clínicas e deve ter acesso restrito"
+      },
+      "mine": {
+        "empty": "Nenhum exame ocupacional para mostrar",
+        "exams": "Exames ocupacionais",
+        "certificate": "Abrir atestado",
+        "download": "Baixar atestado",
+        "unavailable": "Não foi possível abrir o atestado. Consulte a equipe de saúde ocupacional.",
+        "purpose": { "admission": "Exame admissional", "periodic": "Exame periódico", "return": "Exame de retorno ao trabalho", "risk_change": "Exame de mudança de risco", "termination": "Exame demissional", "point_monitoring": "Monitoramento específico" },
+        "state": { "required": "A realizar", "scheduled": "Agendado", "performed": "Aguardando conclusão", "concluded": "Concluído", "exempt": "Dispensado", "overdue": "Em atraso", "pending": "Pendente" },
+        "fitness": { "fit": "Aptidão para o trabalho", "restricted": "Aptidão com restrições", "unfit": "Inaptidão para o trabalho", "pending": "Aptidão pendente", "unknown": "Sem conclusão de aptidão registrada" },
+        "restriction": { "no_night_work": "Sem trabalho noturno", "no_lifting": "Sem levantamento de cargas", "no_activity": "Atividade restrita" }
+      },
+      "breadcrumbs": {
+        "exam": "Exame ocupacional",
+        "plan": "Plano de adaptação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Os registros de saúde ocupacional aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

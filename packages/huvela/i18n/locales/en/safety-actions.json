@@ -1,0 +1,19 @@
+{
+  "huvela": { "safetyActions": {
+    "create": { "actions": "Open Action", "inspections": "Record inspection", "notices": "Record authority notice" },
+    "lifecycle": { "reschedule": "Reschedule", "complete": "Complete Action", "verify": "Verify effectiveness", "cancel": "Cancel Action" },
+    "verification": { "effective": "Effective", "partial": "Partly effective", "ineffective": "Ineffective" },
+    "verificationEffect": { "partial": "Consider opening a follow-up Action.", "ineffective": "Verification opens a successor Action. Set its due date below." },
+    "originalDueOn": "Original due date: {date}", "verificationDueOn": "Verification due: {date}", "verificationResult": "Effectiveness", "verificationRequired": "Verification required", "verificationAfterDays": "Days after completion before verification",
+    "save": "Save", "remove": "Remove", "owner": "Action owner", "dueOn": "Due date", "control": "Control level", "origin": "Origin", "originRef": "Origin record reference",
+    "origins": { "occurrence": "Occurrence", "investigation": "Investigation", "inspection": "Inspection", "committee_meeting": "Committee meeting", "psychosocial_assessment": "Psychosocial assessment", "technical_document_plan": "Technical document plan", "authority_notice": "Authority notice", "audit": "Audit" },
+    "reason": "Reason", "evidence": "Evidence document references (separate with spaces)", "establishment": "Establishment", "environmentRef": "Work environment reference (optional)", "performedOn": "Inspection date", "receivedOn": "Date received",
+    "item": "Checklist item", "inspectionResult": "Result", "photos": "Photo document references (separate with spaces)", "addItem": "Add checklist item", "authority": "Authority", "noticeKind": "Type of notice", "addDeadline": "Add deadline", "addCorrection": "Add corrective Action",
+    "createsCorrections": { "inspections": "Each item that needs correction opens a corrective Action.", "notices": "Saving the notice opens the corrective Actions listed above." },
+    "title": "Safety Action", "inspections": "Safety inspections", "overdue": "Overdue", "deadlines": "Deadlines: {dates}",
+    "controls": { "elimination": "Eliminate the hazard", "substitution": "Replace the hazard", "engineering": "Install an engineering control", "administrative": "Apply an administrative control", "protective_equipment": "Provide protective equipment" },
+    "states": { "open": "Open", "done": "Done", "verified": "Verified", "ineffective": "Ineffective", "cancelled": "Cancelled" },
+    "results": { "ok": "Satisfactory", "not_ok": "Needs correction", "not_applicable": "Not applicable" },
+    "notices": { "notice": "Notice", "fine": "Fine", "embargo": "Embargo", "interdiction": "Interdiction" }
+  } }
+}

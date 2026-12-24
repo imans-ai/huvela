@@ -1,0 +1,23 @@
+{
+  "huvela": { "services": { "knowledge": {
+    "title": "Artigos de ajuda", "article": "Artigo", "editor": "Editar artigo", "new": "Novo artigo",
+    "review": "Revisão de artigos", "review_count": "Nenhum item para revisão | Um item para revisão | {count} itens para revisão", "open_review": "Abrir itens para revisão", "no_review": "Nenhum artigo para revisar",
+    "empty": "Nenhum artigo para mostrar", "unavailable": "Artigo indisponível", "suggested": "Artigos que podem ajudar", "first_page": "Primeira página", "next_page": "Próxima página",
+    "reviewed_on": "Versão {version} · Última revisão em {date}", "fallback": "Este artigo está em {locale}.", "policy_changed": "A política que este artigo explica mudou em {date}.", "policy": "Ler a política",
+    "answered": "Isso respondeu à minha pergunta", "helpful": "Este artigo foi útil?", "comment": "Comentário (opcional)", "yes": "Sim", "no": "Não", "thanks": "Agradecemos seu retorno.",
+    "key": "Chave do artigo", "desk": "Chave da central responsável", "language": "Idioma", "heading": "Título", "summary": "Resumo", "body": "Texto do artigo", "body_hint": "Use títulos, listas e links descritivos em Markdown. Não inclua dados pessoais nem copie o texto da política.",
+    "keywords": "Palavras-chave (separadas por vírgula)", "change_note": "Nota da alteração", "review_by": "Revisar até", "valid_until": "Válido até (opcional)", "save": "Salvar rascunho", "submit": "Enviar para revisão", "publish": "Publicar edição",
+    "settings": "Configurações do artigo", "save_settings": "Salvar configurações", "retire": "Retirar artigo", "retire_confirm": "Retirar este artigo e remover todas as edições da biblioteca?", "cancel": "Cancelar",
+    "category": "Categoria de artigo", "service_keys": "Chaves de serviços (separadas por vírgula)", "policy_ids": "Referências de políticas (separadas por vírgula)", "audience": "Público", "audience_hint": "Use uma definição de público em JSON. Deixe em branco para manter ou digite null para remover.", "featured": "Em destaque",
+    "email_warning": "O artigo contém um endereço de e-mail. Confirme que é um endereço público da equipe, não pessoal.",
+    "readers": { "label": "Leitores", "everyone": "Todas as pessoas", "managers": "Gestores", "desk": "Somente a central responsável" },
+    "stages": { "label": "Etapas do vínculo", "worker": "Vínculo ativo", "pre_hire": "Antes do início", "former": "Vínculo encerrado" },
+    "states": { "draft": "Rascunho", "in_review": "Em revisão", "published": "Publicado", "expired": "Vencido", "retired": "Retirado" },
+    "reasons": { "review_due": "Revisão atrasada", "policy_changed": "Política alterada", "feedback": "Retorno de leitor" },
+    "categories": { "general": "Geral", "pay": "Pagamento", "time_off": "Férias e ausências" },
+    "privacy": { "guidance": "Criação e revisão de orientações oficiais", "feedback": "Retorno sobre orientações oficiais" },
+    "errors": {
+      "key": "Use uma chave de artigo válida.", "key_taken": "Já existe um artigo com essa chave.", "desk": "Escolha uma central existente.", "locale": "Escolha um código de idioma válido.", "length": "Confira os limites de título e texto.", "personal_data": "Remova identificadores pessoais do artigo.", "link": "Use um link permitido com texto descritivo.", "image": "Este editor não aceita imagens.", "markup": "Remova o HTML.", "heading": "Use títulos de nível dois antes dos de nível três.", "retired": "Este artigo foi retirado.", "draft_required": "Salve um rascunho com conteúdo primeiro.", "review_required": "Envie o rascunho para revisão primeiro.", "second_person": "Outra pessoa da central deve publicar esta edição.", "validity": "O vencimento deve ser igual ou posterior à revisão.", "readers": "Escolha quem pode ler este artigo.", "stages": "Selecione pelo menos uma etapa do vínculo.", "services": "Confira as chaves dos serviços.", "policies": "Confira as referências das políticas.", "category": "Confira a categoria.", "steward": "Escolha uma pessoa responsável cadastrada.", "comment": "Encurte seu comentário.", "feedback_exists": "Você já avaliou esta versão.", "audience": "Informe uma definição de público válida."
+    }
+  } } }
+}

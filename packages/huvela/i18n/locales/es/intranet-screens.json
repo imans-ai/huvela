@@ -1,0 +1,47 @@
+{
+  "huvela": {
+    "intranet": {
+      "device_capabilities": {
+        "read_confirmation": "Confirmar la lectura de comunicados",
+        "notice_screen": "Mostrar avisos en un área común"
+      },
+      "screens": {
+        "errors": {
+          "unknown_locale": "Elija un idioma para la pantalla: portugués, inglés o español.",
+          "rotation_out_of_range": "Cada aviso permanece en pantalla entre 5 y 300 segundos."
+        },
+        "notice": {
+          "title": "Pantalla de avisos",
+          "empty_title": "No hay avisos ahora",
+          "empty_description": "Aquí aparecen los comunicados marcados para áreas comunes y dirigidos a las personas de este lugar.",
+          "important": "Importante",
+          "meta": "{issuer} · publicado el {date}",
+          "position": "Aviso {current} de {total}",
+          "previous": "Anterior",
+          "next": "Siguiente",
+          "all": "Avisos en pantalla"
+        },
+        "kiosk": {
+          "title": "Confirmar la lectura en el quiosco",
+          "description": "Quien no usa Huvela en el móvil o el ordenador confirma aquí los comunicados que debe leer.",
+          "intro": "Escriba su número de registro (matrícula) o pase su tarjeta, y después su PIN.",
+          "code": "Número de registro",
+          "pin": "PIN",
+          "attempts_left": "Queda {count} intento. | Quedan {count} intentos.",
+          "locked_until": "Vuelva a intentarlo a partir de {time}.",
+          "continue": "Continuar",
+          "list_title": "Comunicados para confirmar",
+          "confirmed": "Confirmado: {title}",
+          "pending": "{count} comunicado necesita su confirmación | {count} comunicados necesitan su confirmación",
+          "all_done": "No tiene comunicados para confirmar.",
+          "due": "Confirmar antes del {date}",
+          "finish": "Terminar",
+          "fallback": "Este comunicado no tiene versión en su idioma; está leyendo la versión original.",
+          "policy_elsewhere": "La política vinculada a este comunicado se acepta en Huvela o con RR. HH., no en este quiosco.",
+          "confirm": "He leído y confirmo",
+          "back": "Volver a la lista"
+        }
+      }
+    }
+  }
+}

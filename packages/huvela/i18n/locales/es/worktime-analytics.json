@@ -1,0 +1,44 @@
+{
+  "huvela": { "worktime": { "analytics": {
+    "initial": "Definición inicial",
+    "origin": "Origen del resultado",
+    "scheduleKnown": "Cobertura de la jornada prevista",
+    "onlyClosed": "Incluye hojas de tiempo cerradas y resultados cerrados importados. Excluye las hojas abiertas y reabiertas.",
+    "unknownSchedule": "El tiempo previsto excluye las hojas antiguas y los días sin jornada prevista registrada.",
+    "includesImported": "Este período incluye resultados históricos importados de otro sistema.",
+    "postedBank": "Incluye solo movimientos contabilizados del banco de horas. Excluye las proyecciones de hojas abiertas.",
+    "scheduled_seconds": { "label": "Segundos previstos antes de las ausencias" },
+    "worked_seconds": { "label": "Segundos trabajados" },
+    "deficit_seconds": { "label": "Segundos de déficit" },
+    "late_seconds": { "label": "Segundos de retraso" },
+    "overtime_band_1": { "label": "Segundos extra del tramo 1" },
+    "overtime_band_2": { "label": "Segundos extra del tramo 2" },
+    "overtime_rest_day": { "label": "Segundos extra en días de descanso" },
+    "overtime_holiday": { "label": "Segundos extra en festivos" },
+    "scheduled_hours": { "label": "Horas previstas", "formula": "Tiempo previsto antes de descontar las ausencias, en horas." },
+    "worked_hours": { "label": "Horas trabajadas", "formula": "Tiempo trabajado en resultados cerrados, en horas." },
+    "deficit_hours": { "label": "Déficit de horas", "formula": "Déficits de tiempo en resultados cerrados, en horas." },
+    "late_hours": { "label": "Horas de retraso", "formula": "Retrasos en resultados cerrados, en horas." },
+    "overtime_band_1_hours": { "label": "Horas extra del tramo 1", "formula": "Tiempo extra del primer tramo en resultados cerrados, en horas." },
+    "overtime_band_2_hours": { "label": "Horas extra del tramo 2", "formula": "Tiempo extra del segundo tramo en resultados cerrados, en horas." },
+    "overtime_rest_day_hours": { "label": "Horas extra en días de descanso", "formula": "Tiempo extra en días de descanso en resultados cerrados, en horas." },
+    "overtime_holiday_hours": { "label": "Horas extra en festivos", "formula": "Tiempo extra en festivos en resultados cerrados, en horas." },
+    "bank_balance": { "label": "Saldo del banco de horas", "formula": "Saldo neto contabilizado en horas en la fecha de referencia." },
+    "bank_lots_expiring": { "label": "Lotes del banco de horas por vencer", "formula": "Lotes con saldo que vencen en los próximos 30 días, incluida la fecha de referencia." },
+    "import": {
+      "label": "Resultados históricos cerrados",
+      "legal_entity_country": "País de la Entidad Legal",
+      "legal_entity_tax_id": "Identificación fiscal de la Entidad Legal",
+      "registration_number": "Número de registro de la Relación Laboral",
+      "month": "Primer día del mes cerrado",
+      "issues": {
+        "before_cutover": "Indica el primer día de un mes que terminó antes de la fecha de corte y de hoy.",
+        "unknown_relationship": "No hay ninguna Relación Laboral elegible para esta Entidad Legal, número de registro y mes.",
+        "native_sheet": "Una hoja de tiempo de Huvela ya cubre parte o todo este mes.",
+        "already_imported": "Ya se importaron resultados distintos para este mes. Revierte esa importación antes de sustituirlos.",
+        "duplicate": "Varias filas indican la misma Relación Laboral y mes.",
+        "seconds": "Introduce un número entero no negativo de segundos, de hasta 31 días."
+      }
+    }
+  } } }
+}

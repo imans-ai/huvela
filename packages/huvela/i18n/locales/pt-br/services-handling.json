@@ -1,0 +1,9 @@
+{
+  "huvela": { "services": { "handling": {
+    "duplicate": "Um chamado duplicado foi encerrado. Este chamado continua em atendimento.",
+    "opinion": "Pedido de parecer",
+    "opinion_completed": "A pessoa concluiu o pedido de parecer sem deixar uma nota.",
+    "referred": "Encaminhamos este chamado ao canal de ética.",
+    "waiting": "O chamado {protocol} aguarda sua resposta"
+  } } }
+}

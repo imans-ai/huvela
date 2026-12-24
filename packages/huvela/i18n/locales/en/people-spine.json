@@ -1,0 +1,44 @@
+{
+  "huvela": {
+    "people": {
+      "spine": {
+        "privacy": {
+          "workforce_statistics": "Workforce statistics: the coded employment coordinates of each relationship over time (Legal Entity, Establishment, unit, Job, kind, category, contract type, full-time equivalent, dates, how it ended), pseudonymised, counted in aggregate statistics only"
+        },
+        "settings": {
+          "statistics": "Workforce statistics and the closing of people's facts"
+        },
+        "errors": {
+          "settings": "The grace period is a whole number of days from 0 to 27."
+        },
+        "coverage": {
+          "history_truncated": "History truncated 180 days after exit: the Organization switched workforce statistics off, so former workers stop counting once their record is restricted."
+        },
+        "ports": {
+          "separation_class": "Separation class of a termination"
+        },
+        "dimensions": {
+          "kind": "Relationship kind",
+          "worker_category": "Worker category",
+          "contract_type": "Contract type",
+          "arrangement": "Work arrangement",
+          "counts_as_headcount": "Counts as headcount",
+          "tracks_time": "Tracks time",
+          "succession_kind": "Succession",
+          "job": "Job",
+          "work_location": "Work location"
+        },
+        "separation_classes": {
+          "voluntary": "Voluntary",
+          "involuntary": "Involuntary",
+          "mutual": "Mutual agreement",
+          "end_of_term": "End of term",
+          "retirement": "Retirement",
+          "death": "Death",
+          "other": "Other",
+          "unknown": "Unknown"
+        }
+      }
+    }
+  }
+}

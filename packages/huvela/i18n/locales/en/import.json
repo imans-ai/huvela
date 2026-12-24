@@ -1,0 +1,306 @@
+{
+  "huvela": {
+    "import": {
+      "permissions": {
+        "prepare": "Prepare imports (upload, map, validate, preview)",
+        "commit": "Commit and revert imports"
+      },
+      "nav": {
+        "imports": "Imports"
+      },
+      "breadcrumbs": {
+        "run": "Import"
+      },
+      "privacy": {
+        "staged_rows": "Preparing the records an organisation brings into Huvela: uploaded import files and their staged rows, kept 30 days after the import"
+      },
+      "states": {
+        "draft": "Mapping",
+        "validating": "Validating",
+        "validated": "Validated",
+        "committing": "Committing",
+        "committed": "Committed",
+        "failed": "Failed",
+        "reverted": "Reverted"
+      },
+      "modes": {
+        "initial_load": "Initial load",
+        "initial_load_help": "Before go-live: the same file may create and update records.",
+        "changes": "Changes",
+        "changes_help": "After go-live: the file prepares changes as drafts to be decided."
+      },
+      "actions": {
+        "create": "Create",
+        "update": "Update",
+        "unchanged": "Unchanged"
+      },
+      "counts": {
+        "rows": "Rows",
+        "create": "To create",
+        "update": "To update",
+        "unchanged": "Unchanged",
+        "errors": "With errors",
+        "warnings": "{count} with a warning | {count} with warnings"
+      },
+      "list": {
+        "intro": "Bring existing records into Huvela from spreadsheets. Each import is checked row by row and applied all at once, or not at all.",
+        "new": "New import",
+        "templates": "Templates",
+        "template_downloaded": "Template {name} downloaded.",
+        "started": "Started",
+        "files": "Files",
+        "state": "State",
+        "rows": "Rows",
+        "disposal": "File kept until",
+        "count_rows": "{count} row | {count} rows",
+        "count_create": "{count} new | {count} new",
+        "count_update": "{count} changed | {count} changed",
+        "count_errors": "{count} with an error | {count} with errors",
+        "cutover": "cutover {date}",
+        "disposal_due": "{date}",
+        "disposal_overdue": "Due for disposal",
+        "disposed_on": "Disposed {date}",
+        "open": "Open",
+        "open_named": "Open the import started {date}",
+        "empty": {
+          "title": "No imports yet",
+          "description": "Download a template, fill it in and start an import. Every row is checked before anything is written."
+        },
+        "search": "Search by file name",
+        "filters_title": "Filter imports",
+        "clear_filters": "Clear filters",
+        "menu": "Actions for the import started {date}",
+        "mode": "Mode",
+        "sheet": "Sheet"
+      },
+      "start": {
+        "title": "New import",
+        "intro": "Upload one CSV file per sheet. Nothing is written until you review the rows and commit.",
+        "files": "Files",
+        "files_help": "CSV, up to 5 MB each. Semicolon-separated files with comma decimals are read too.",
+        "drop": "Drop CSV files here",
+        "drop_help": "or choose them from your computer",
+        "mode": "Kind of import",
+        "cutover": "Cutover date",
+        "cutover_help": "The date the imported facts are true from. Usually the first day of the first period Huvela processes.",
+        "submit": "Upload",
+        "no_files": "Choose at least one file.",
+        "too_large": "{file} is larger than 5 MB.",
+        "template_title": "Start from the template",
+        "template_help": "Download the template of the sheet, fill it in, and upload it below. Its headers carry the codes that connect each column by itself.",
+        "template_sheet": "Sheet",
+        "template_download": "Download the template"
+      },
+      "run": {
+        "title": "Import of {date}",
+        "validate": "Validate",
+        "commit": "Commit",
+        "revert": "Revert",
+        "download_results": "Download rows with issues",
+        "validation_requested": "Validation started.",
+        "commit_requested": "Commit started.",
+        "reverted": "The import was reverted.",
+        "commit_needs_permission": "This import is ready. Someone allowed to commit imports can apply it.",
+        "failure_row": "{file}, line {line}: {reason}",
+        "disposal": "The uploaded file and the staged rows are kept until {date}.",
+        "disposed": "The uploaded file and the staged rows were disposed {date}. The counts remain.",
+        "back": "Back to imports",
+        "working": {
+          "validating": "Validating every row. This page updates by itself.",
+          "committing": "Applying the import. This page updates by itself."
+        },
+        "failed": {
+          "validation": "The validation could not finish",
+          "commit": "Nothing was applied"
+        },
+        "commit_confirm": {
+          "title": "Commit this import?",
+          "description": "{created} and {changed}, all at once. If any row fails, nothing is applied.",
+          "created": "{count} record will be created | {count} records will be created",
+          "changed": "{count} changed | {count} changed"
+        },
+        "revert_confirm": {
+          "title": "Revert this import?",
+          "description": "The record it created will be removed. This is refused if anything changed it since. | The {count} records it created will be removed. This is refused if anything changed them since."
+        },
+        "not_found": {
+          "title": "Import not found",
+          "description": "It may belong to another organisation, or the link is wrong."
+        }
+      },
+      "mapping": {
+        "title": "Columns",
+        "intro": "Which sheet each file feeds, and which column each of its headers fills. Changing it means validating again.",
+        "sheet": "Sheet",
+        "no_sheet": "Choose a sheet",
+        "header": "Header in the file",
+        "column": "Column",
+        "ignored": "Not imported",
+        "column_for": "Column for the header {header}",
+        "caption": "Columns of {file}",
+        "file_summary": "{count} row · {encoding} | {count} rows · {encoding}",
+        "problems": {
+          "no_sheet": "Choose the sheet this file feeds.",
+          "mode_not_accepted": "This sheet cannot be used in this kind of import.",
+          "required_unmapped": "Required column not mapped: {column}.",
+          "mapped_twice": "Column mapped twice: {column}.",
+          "unknown_column": "Unknown column: {column}."
+        },
+        "sheet_help": "Choosing a sheet connects the headers whose name matches a column.",
+        "blocked": "This file cannot be validated yet",
+        "saved": "Mapping saved.",
+        "unsaved": "Unsaved changes",
+        "discard": "Discard changes",
+        "save": "Save mapping",
+        "save_first": "Save the mapping before validating.",
+        "blocked_validate": "Connect every required column of every file, then save, to validate.",
+        "required_item": "{column} (required)",
+        "connected": "Connected",
+        "no_values": "No values in the file",
+        "samples_withheld": "Values shown only to the person who uploaded the file",
+        "headers_caption": "Headers in the file",
+        "columns_caption": "Columns of the sheet",
+        "required": "Required",
+        "fed_by": "From the header {header}",
+        "missing_here": "Missing: drag a header here or choose this column in a header's list",
+        "not_connected": "Not connected",
+        "drag_hint": "Drag a header onto a column, or choose the column in the header's list."
+      },
+      "preview": {
+        "title": "Rows",
+        "intro": "What committing would do to each row, and what is wrong with it.",
+        "sheet": "Sheet",
+        "filter": "Show",
+        "filters": {
+          "all": "All rows",
+          "issues": "Rows with issues",
+          "create": "To create",
+          "update": "To update",
+          "unchanged": "Unchanged"
+        },
+        "line": "Line",
+        "action": "Result",
+        "issues": "Issues",
+        "change": "{from} → {to}",
+        "withheld": "Withheld",
+        "caption": "Staged rows",
+        "previous": "Previous",
+        "next": "Next",
+        "disposed": "The staged rows were disposed.",
+        "empty": {
+          "title": "No rows to show",
+          "description": "No row of this sheet matches what is shown.",
+          "create": "No row would create a record.",
+          "update": "No row would change a record.",
+          "unchanged": "Every row changes or creates something."
+        },
+        "tabs": {
+          "create": "To create",
+          "update": "To update",
+          "unchanged": "Unchanged"
+        },
+        "row_label": "Line {line} · {file}",
+        "before": "Now",
+        "after": "After the import",
+        "to_commit": "Continue to commit"
+      },
+      "issues": {
+        "required": "Required.",
+        "too_long": "Longer than {max} characters.",
+        "invalid_integer": "Not a whole number.",
+        "invalid_decimal": "Not a number.",
+        "invalid_date": "Not a date (use 2026-11-14 or 14/11/2026).",
+        "invalid_boolean": "Not yes or no.",
+        "unknown_option": "Not one of the accepted values.",
+        "duplicate_key": "Repeats the record of line {line}."
+      },
+      "errors": {
+        "no_files": "Choose at least one file.",
+        "too_many_files": "Upload at most {max} files at once.",
+        "file_too_large": "{file} is too large.",
+        "file_unreadable": "{file} could not be read as CSV.",
+        "too_many_rows": "An import holds at most {max} rows.",
+        "file_missing": "The uploaded file is no longer available.",
+        "mapping_mismatch": "The mapping does not match the uploaded files.",
+        "unknown_sheet": "There is no sheet {sheet}.",
+        "unknown_column": "There is no column {column}.",
+        "mapped_twice": "The column {column} is mapped twice.",
+        "not_mappable": "This import can no longer be changed.",
+        "mapping_incomplete": "Map every file to a sheet and every required column first.",
+        "sheet_cycle": "These sheets depend on each other: {cycle}.",
+        "run_disposed": "The uploaded file of this import was disposed.",
+        "already_committed": "This import was already committed.",
+        "not_validated": "Validate the import before committing it.",
+        "has_errors": "{count} row still has errors. | {count} rows still have errors.",
+        "no_rows": "The import has no rows.",
+        "revert_not_committed": "Only a committed import can be reverted.",
+        "revert_updated_records": "This import changed existing records, so it cannot be reverted. Correct them one by one.",
+        "revert_not_revertible": "Records of this import cannot be removed automatically.",
+        "touched_since_import": "A record this import created was changed since, so the import can no longer be reverted.",
+        "plan_changed": "The data changed after the validation, so this row would no longer do what the preview showed. Validate again.",
+        "row_refused": "This row was refused.",
+        "command_failed": "This row could not be applied.",
+        "validation_failed": "The validation stopped unexpectedly. Try again.",
+        "commit_failed": "The commit stopped unexpectedly. Nothing was applied.",
+        "history_after_cutover": "The day history is complete from cannot be after the cutover ({cutover}).",
+        "history_not_initial_load": "Only an initial load declares from when its history is complete."
+      },
+      "demo_sheet": {
+        "label": "Remote work locations (demonstration)",
+        "columns": {
+          "name": "Name",
+          "country": "Country",
+          "time_zone": "Time zone"
+        },
+        "issues": {
+          "country": "Use a two-letter country code, such as PT.",
+          "time_zone": "Use a time zone such as Europe/Lisbon."
+        }
+      },
+      "steps": {
+        "upload": "Upload",
+        "map": "Map",
+        "validate": "Validate",
+        "preview": "Preview",
+        "commit": "Commit"
+      },
+      "upload": {
+        "title": "Uploaded files",
+        "intro": "The files of this import, as they were uploaded. To import a different file, start a new import.",
+        "size": "{size} KB"
+      },
+      "validation": {
+        "title": "Validation",
+        "intro": "The rows with issues, with the cell at fault marked. Rows with errors are not imported; fix the file and upload it again.",
+        "problems_intro": "Rows by problem. Choose one to show only its rows.",
+        "problems": "Rows by problem",
+        "filtered": "Showing rows with: {problem}",
+        "all_problems": "Showing every row with an issue",
+        "next_error": "Next error",
+        "caption": "Rows with issues",
+        "row_issues": "Row issues",
+        "line": "Line {line}",
+        "clean": "The row has no issues. | All {count} rows have no issues.",
+        "to_preview": "Continue to preview",
+        "empty": {
+          "title": "No rows with issues",
+          "description": "No row matches the problem chosen."
+        }
+      },
+      "commit": {
+        "title": "Commit",
+        "intro": {
+          "draft": "Map and validate the import first.",
+          "validating": "Validate the import first.",
+          "validated": "Committing applies every row at once. If any row fails, nothing is applied.",
+          "committing": "The import is being applied.",
+          "committed": "The import was applied.",
+          "failed": "Nothing was applied. Correct the file or the mapping and validate again.",
+          "reverted": "The import was applied and then reverted."
+        },
+        "done": "Applied. It created {count} record. | Applied. It created {count} records.",
+        "fix_mapping": "Review the mapping"
+      }
+    }
+  }
+}

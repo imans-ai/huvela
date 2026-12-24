@@ -1,0 +1,217 @@
+{
+  "huvela": {
+    "people": {
+      "movements_batches": {
+        "request_type": "Movement batch",
+        "stages": {
+          "hr": "HR"
+        },
+        "privacy": {
+          "batches": "Movement batches: many employment relationships changed by one decision"
+        },
+        "types": {
+          "job_change": "Job change",
+          "transfer": "Transfer",
+          "reporting_change": "Reporting change",
+          "contract_change": "Contract change",
+          "pay_change": "Pay change",
+          "hire": "Hire",
+          "termination": "Termination",
+          "reinstatement": "Reinstatement"
+        },
+        "states": {
+          "draft": "Draft",
+          "pending": "Waiting for approval",
+          "applied": "Applied",
+          "rejected": "Rejected",
+          "withdrawn": "Withdrawn",
+          "split": "Split"
+        },
+        "sources": {
+          "filter": "From a filter",
+          "sheet": "From a spreadsheet",
+          "reorganization": "From a reorganization"
+        },
+        "reasons": {
+          "none": "No reason"
+        },
+        "fields": {
+          "type": "Type of change",
+          "effective_date": "Effective date",
+          "reason": "Reason",
+          "worklist": "Worklist",
+          "withdraw_reason": "Why withdraw this batch?"
+        },
+        "form": {
+          "title": "New movement batch",
+          "intro": "Choose who changes and what changes for all of them. The batch is saved as a draft, with a preview of every row, before anyone approves it.",
+          "submit": "Create draft",
+          "what": "What changes",
+          "who": "Who is in the batch",
+          "who_help": "Everyone the filters match on the effective date, inside your access. Later matches never join the batch.",
+          "picked": "No people picked on the list | One person picked on the list | {count} people picked on the list",
+          "everyone": "Everyone",
+          "values": "New values",
+          "values_help": "Fields left empty keep each person’s current value.",
+          "no_steps": "Nothing this type changes can be edited here yet.",
+          "date_help": "A past date raises period impacts where a period is already closed.",
+          "date_required": "Choose the effective date."
+        },
+        "list": {
+          "new": "New batch",
+          "change_these": "Change these people",
+          "state_filter": "State",
+          "all_states": "All states",
+          "open": "Open",
+          "open_named": "Open the batch “{type}” of {date}",
+          "people": "No people | One person | {count} people",
+          "excluded": "No one was left out | One person the filters matched was left out: you cannot change your own record or someone outside your access | {count} people the filters matched were left out: you cannot change your own record or someone outside your access",
+          "no_results": "No batch in this state.",
+          "columns": {
+            "type": "Change",
+            "date": "Effective date",
+            "size": "People",
+            "state": "State"
+          },
+          "empty": {
+            "title": "No movement batches yet",
+            "description": "Change many people at once: pick them with the people list’s filters, or upload a spreadsheet of changes in Imports. Every batch is previewed and approved as one."
+          },
+          "choose": {
+            "title": "Choose a batch",
+            "description": "Its preview shows every row before and after, what blocks it and who approves it."
+          }
+        },
+        "preview": {
+          "title": "Batch: {type}",
+          "summary": "Effective {date} · no people | Effective {date} · one person | Effective {date} · {count} people",
+          "submit": "Submit for approval",
+          "submitted": "Submitted for approval.",
+          "split_done": "No approver covers everyone, so the batch was split | No approver covers everyone, so the batch was split into one part | No approver covers everyone, so the batch was split into {count} parts, each with its own approval",
+          "withdraw": "Withdraw",
+          "withdraw_confirm": "Withdraw the batch",
+          "keep": "Keep it",
+          "open_case": "Open the approval",
+          "open_part": "Open a part",
+          "open_movement": "Open the movement",
+          "remove": "Remove",
+          "remove_named": "Remove {name} from the batch",
+          "errors": "No errors | One error blocks submission | {count} errors block submission",
+          "errors_help": "Fix the values or remove the rows with errors, then submit.",
+          "stale": "No rows changed | One row changed since the batch was drafted | {count} rows changed since the batch was drafted",
+          "stale_help": "Someone changed these people’s records meanwhile. The batch went back to draft; check the rows and submit again.",
+          "retroactive": "The effective date is in the past",
+          "retroactive_help": "Applying it raises period impacts where a period is already closed.",
+          "approvers": "Who approves",
+          "approvers_help": "One person whose access covers every row approves the whole batch. If nobody covers them all, the batch is split when submitted.",
+          "access": "Who gains or loses access",
+          "access_hidden": "Only someone who can see access grants sees this.",
+          "access_none": "Nobody gains or loses access to these people.",
+          "access_change": "{user} · newly in view: {gained} · no longer in view: {lost}",
+          "someone": "Someone",
+          "hidden_rows": "No rows hidden | One row is outside your access and is not shown | {count} rows are outside your access and are not shown",
+          "rows": "Rows of the batch",
+          "row_stale": "Changed since drafted",
+          "records_only": "Records only: the country rules are not checked",
+          "unit_unknown": "A unit",
+          "columns": {
+            "person": "Person",
+            "legal_entity": "Employer",
+            "changes": "Before → after",
+            "findings": "Findings"
+          }
+        },
+        "sheet": {
+          "label": "Changes to employment relationships",
+          "columns": {
+            "legal_entity": "Employer (tax id or name)",
+            "registration_number": "Registration number",
+            "movement_type": "Type of change",
+            "effective_date": "Effective date",
+            "reason": "Reason",
+            "unit": "Unit",
+            "job_code": "Job code",
+            "cost_centre_code": "Cost centre code",
+            "manager_registration_number": "Manager’s registration number",
+            "arrangement": "Work arrangement"
+          },
+          "issues": {
+            "rows_disagree": "Every row of a file must have the same type of change, effective date and reason.",
+            "unknown_legal_entity": "No employer has this tax id or name.",
+            "unknown_registration_number": "No confirmed relationship of this employer has this registration number.",
+            "unknown_unit": "No open unit has this name on the effective date.",
+            "ambiguous_unit": "More than one unit has this name; rename one of them first.",
+            "unknown_job": "No job has this code.",
+            "unknown_cost_centre": "No cost centre has this code.",
+            "unknown_manager": "No relationship of this employer has the manager’s registration number.",
+            "no_change": "The row changes nothing: fill at least one of unit, job, cost centre, manager or work arrangement."
+          }
+        },
+        "errors": {
+          "type_not_batchable": "This type of change cannot be made in a batch.",
+          "filter_or_rows": "Give either a filter with new values or rows, not both.",
+          "common_required": "Set at least one new value.",
+          "outside_population": "Some of these people are outside your access.",
+          "unknown_relationship": "One of the rows names a relationship that does not exist.",
+          "relationship_not_confirmed": "Only confirmed relationships can be changed in a batch.",
+          "unknown_worklist": "This worklist no longer exists.",
+          "unknown_filter": "One of the filters no longer exists.",
+          "unknown_reason": "This reason is not offered.",
+          "group_not_allowed": "This type of change cannot change this.",
+          "batch_empty": "The batch has no rows.",
+          "batch_too_large": "A batch holds at most {max} people; narrow the filters.",
+          "duplicate_row": "The same relationship appears twice.",
+          "batch_not_editable": "Rows can no longer be added or removed.",
+          "batch_not_draft": "Only a draft batch can be submitted.",
+          "batch_not_withdrawable": "This batch can no longer be withdrawn.",
+          "batch_of_reorganization": "This batch belongs to a reorganization; change the plan instead.",
+          "batch_has_errors": "Rows with errors block submission.",
+          "batch_stale": "Some rows changed since the batch was drafted.",
+          "batch_would_be_empty": "A batch cannot lose all its rows; withdraw it instead.",
+          "batch_not_coverable_after_change": "After this change no approver covers the whole batch; withdraw it and start again.",
+          "nothing_to_remove": "None of these people is in the batch.",
+          "nothing_to_add": "These people are already in the batch.",
+          "row_changes_required": "Give the new values of each row added.",
+          "reason_required": "Say why.",
+          "sheet_rows_disagree": "Every row of a file must have the same type of change and effective date.",
+          "unknown_movement": "This movement is not part of the import."
+        },
+        "grid": {
+          "bar": "Rows by status: none | Rows by status: one row | Rows by status: {count} rows",
+          "status": {
+            "error": "With errors",
+            "warning": "With warnings",
+            "ok": "Ready"
+          },
+          "error": "Error",
+          "warning": "Warning",
+          "jump": "Next row with an error",
+          "none_with_status": "No row has this status.",
+          "actions": "Actions",
+          "reference": "Set",
+          "changed": "{field} changes from {before} to {after}",
+          "unchanged": "Unchanged",
+          "fields": {
+            "unitId": "Unit",
+            "jobId": "Job",
+            "functionJobId": "Function",
+            "establishmentId": "Establishment",
+            "workLocationId": "Work location",
+            "arrangement": "Work arrangement",
+            "shares": "Cost allocation",
+            "mode": "Reporting mode",
+            "managerRelationshipId": "Manager",
+            "dottedLineIds": "Dotted lines",
+            "status": "Status",
+            "workerCategory": "Worker category",
+            "contractType": "Contract type",
+            "contractSubtype": "Contract subtype",
+            "plannedEnd": "Planned end",
+            "weeklyHours": "Weekly hours",
+            "fullTimeEquivalent": "Full-time equivalent"
+          }
+        }
+      }
+    }
+  }
+}

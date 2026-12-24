@@ -1,0 +1,192 @@
+{
+  "huvela": {
+    "climate": {
+      "profiles": {
+        "listening_owner": "Listening owner"
+      },
+      "privacy": {
+        "survey_design": "Who designed each survey, its revisions and the Question Bank"
+      },
+      "bank": {
+        "add": "Add question",
+        "view": "View question",
+        "correct": "Correct question",
+        "empty": "No questions yet",
+        "help": "Correct wording only if the meaning stays the same. Add a new question if the meaning, scale, options or reference period changes.",
+        "revision": "Revision {number}",
+        "shipped": "Shipped with Huvela",
+        "organization": "Organization",
+        "inactive": "Inactive",
+        "active": "Available for new surveys",
+        "new_theme": "Create a theme",
+        "theme": "Theme",
+        "scale": "Agreement scale",
+        "nps": "Recommendation (eNPS)",
+        "single_choice": "Single choice",
+        "multi_choice": "Multiple choice",
+        "negative": "Negative wording",
+        "question_in": "Question ({language})",
+        "option": "Option {number}",
+        "add_option": "Add option"
+      },
+      "surveys": {
+        "new": "New survey",
+        "new_intro": "Start from a template and change it before publishing. Questions taken from the Question Bank can be compared across rounds.",
+        "start_from": "Start from",
+        "create": "Create",
+        "empty": {
+          "title": "No surveys yet",
+          "description": "Create a survey from a template: a general climate survey, a pulse or an eNPS survey."
+        },
+        "not_found": {
+          "title": "Survey not found",
+          "description": "It may have been removed, or the link is wrong."
+        },
+        "back": "Back to surveys",
+        "fields": {
+          "title": "Title",
+          "kind": "Kind",
+          "state": "State",
+          "revision": "Revision",
+          "minutes": "Time to answer",
+          "locales": "Languages",
+          "title_in": "Title ({language})",
+          "purpose_in": "Purpose ({language})"
+        },
+        "kinds": {
+          "climate": "Climate",
+          "pulse": "Pulse",
+          "enps": "eNPS",
+          "journey": "Journey",
+          "custom": "Custom form"
+        },
+        "states": {
+          "draft": "Draft",
+          "published": "Published",
+          "archived": "Archived"
+        },
+        "locales": {
+          "pt-br": "Portuguese (Brazil)",
+          "en": "English",
+          "es": "Spanish"
+        },
+        "elements": {
+          "bank": "Question Bank",
+          "enps": "eNPS",
+          "heading": "Heading",
+          "open": "Open question",
+          "own": "Statement of this survey"
+        },
+        "themes": {
+          "role_clarity": "Role clarity",
+          "enablement": "Tools and autonomy",
+          "workload": "Workload and rest",
+          "manager": "Manager",
+          "teamwork": "Teamwork",
+          "communication": "Communication",
+          "voice_respect": "Voice and respect",
+          "recognition": "Recognition",
+          "growth": "Growth",
+          "fairness_inclusion": "Fairness and inclusion",
+          "leadership_direction": "Leadership and direction",
+          "purpose_pride": "Purpose and pride",
+          "enps": "Recommendation (eNPS)"
+        },
+        "templates": {
+          "general_climate": {
+            "name": "General climate survey",
+            "description": "36 questions, three for each of twelve themes, the eNPS question and two open questions."
+          },
+          "pulse": {
+            "name": "Pulse",
+            "description": "The eNPS question, two anchor questions, four from other themes and one open question."
+          },
+          "enps": {
+            "name": "eNPS",
+            "description": "The recommendation question and one open question about the reason."
+          },
+          "custom": {
+            "name": "Custom form",
+            "description": "An empty form: it may be anonymous or, if you choose so when scheduling it, identified."
+          },
+          "not_psychosocial": "A climate survey is not a psychosocial risk assessment and does not replace one."
+        },
+        "minutes": "{count} minute | {count} minutes",
+        "unpublished_changes": "Unpublished changes",
+        "latest": "Revision {number}, published on {date}",
+        "issues_title": "Before publishing",
+        "editor": {
+          "about": "About the survey",
+          "about_help": "Name, purpose and languages. The promise shown to respondents is fixed: you write the purpose around it.",
+          "locales_help": "Every text must be written in each language you choose.",
+          "questions": "Questions",
+          "questions_help": "Every question may be skipped. Use headings to split a long survey on a phone. Up to three open questions."
+        },
+        "promise": {
+          "anonymous_title": "Anonymous",
+          "anonymous": "Answers are stored without the respondent's name or anything that links them to them. Results appear only after the survey closes, and only for groups that reach the minimum number of answers.",
+          "custom_title": "Anonymous or identified form",
+          "custom": "A custom form is anonymous unless you schedule it as identified; an identified form says so on every screen."
+        },
+        "add_from_bank": "Add a question from the Question Bank",
+        "choose_question": "Choose a question",
+        "add": "Add",
+        "add_heading": "Add a heading",
+        "add_open": "Add an open question (up to {max})",
+        "add_statement": "Add a statement of this survey",
+        "move_up": "Move up",
+        "move_down": "Move down",
+        "remove": "Remove",
+        "save": "Save",
+        "saved": "Survey saved",
+        "publish": "Publish",
+        "published": "Revision {number} published",
+        "archive": "Archive",
+        "archive_title": "Archive {name}?",
+        "archive_description": "No new round can be scheduled for an archived survey. Past rounds and their results stay.",
+        "ports": {
+          "survey_notes": "Survey notes"
+        },
+        "pack_br": {
+          "ethics_channel": "This survey is not a reporting channel. To report harassment, discrimination or violence, use the company's ethics channel; companies with an internal accident prevention committee (CIPA) must keep one.",
+          "cvv": "If you need emotional support now, call CVV on 188: free, any hour of the day.",
+          "not_nr1": "In Brazil, a climate survey is not the psychosocial risk assessment of the risk management programme (NR-1) and does not replace it.",
+          "awaiting_validation": "These texts await validation by a labour specialist."
+        }
+      },
+      "errors": {
+        "survey_invalid": "Some questions of the survey cannot be saved.",
+        "survey_not_publishable": "The survey cannot be published yet.",
+        "survey_archived": "The survey is archived.",
+        "survey_has_active_round": "A round of this survey is scheduled or open.",
+        "nothing_to_publish": "Nothing changed since the last revision.",
+        "kind_fixed": "The kind of a survey cannot change.",
+        "kind_required": "Choose the kind of survey.",
+        "content_required": "The survey has no content.",
+        "template_unknown": "This template does not exist.",
+        "bank_item_unknown": "A question is no longer in the Question Bank.",
+        "bank_item_inactive": "A question of the Question Bank was deactivated.",
+        "element_id_invalid": "A question has an invalid code.",
+        "element_repeated": "A question appears twice.",
+        "locales_required": "Choose at least one language.",
+        "text_every_locale": "Some texts are missing in one of the chosen languages.",
+        "text_too_long": "An open question is longer than 1,000 characters.",
+        "no_question": "Add at least one question.",
+        "too_many_items": "A survey has at most 60 questions.",
+        "too_many_open_questions": "A survey has at most three open questions.",
+        "one_enps_item": "A survey has at most one eNPS question.",
+        "comment_for_earlier_item": "A comment question must come after the question it comments.",
+        "own_choice_custom_only": "Only a custom form writes its own choice questions; anonymous surveys take them from the Question Bank.",
+        "two_options": "A choice question needs at least two options.",
+        "option_ids": "Each option needs its own code.",
+        "options_choice_only": "Only a choice question has options.",
+        "nps_positive": "The eNPS question cannot be worded negatively.",
+        "theme_code": "A theme code is lower case, with letters, digits and underscores.",
+        "theme_name_required": "Name the new theme.",
+        "text_required": "Write the question.",
+        "shipped_item": "A question shipped with Huvela cannot be changed.",
+        "meaning_change_new_key": "Changing the type, the wording direction, the theme or the options changes the meaning: add a new question instead."
+      }
+    }
+  }
+}

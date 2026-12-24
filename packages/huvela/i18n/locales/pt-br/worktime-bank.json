@@ -1,0 +1,127 @@
+{
+  "huvela": {
+    "worktime": {
+      "bank": {
+        "purposes": {
+          "hour_bank": "Guarda do banco de horas, reservas e lançamentos manuais"
+        },
+        "request_types": {
+          "manual_entry": "Lançamento manual no banco de horas"
+        },
+        "stages": {
+          "second_holder": "Um segundo responsável"
+        },
+        "notifications": {
+          "lot_expiring": {
+            "label": "Horas do banco vencendo",
+            "title": "{minutes} minutos do seu banco de horas vencem em {expiresOn}",
+            "body": "O que não for compensado até lá é pago como hora extra."
+          },
+          "manual_decided": {
+            "label": "Lançamento manual decidido",
+            "title": "Um lançamento manual foi {outcome}",
+            "body": "Abra o banco de horas para ver."
+          }
+        },
+        "entry_kinds": {
+          "credit": "Crédito",
+          "debit": "Compensação",
+          "expiry_payout": "Pago no vencimento",
+          "settlement": "Quitado na rescisão",
+          "manual_entry": "Lançamento manual",
+          "opening_balance": "Saldo inicial",
+          "reversal": "Estorno"
+        },
+        "manual_kinds": {
+          "credit": "Crédito",
+          "debit": "Débito",
+          "opening_balance": "Saldo inicial",
+          "reversal": "Estorno"
+        },
+        "modalities": {
+          "same_period": "Mesmo período",
+          "individual_agreement": "Acordo individual escrito",
+          "collective_agreement": "Convenção ou acordo coletivo"
+        },
+        "position": {
+          "burn_down": "Saldo provisório após cada vencimento",
+          "burn_down_excludes": "Não inclui novas horas nem compensações.",
+          "expiry": "Vencimento",
+          "balance": "Saldo lançado",
+          "projection": "Projeção do período aberto",
+          "reserved": "Reservado para folgas",
+          "available": "Disponível",
+          "not_enrolled": "Você não está em um plano de banco de horas: as horas extras são pagas.",
+          "lots": "Horas por vencimento",
+          "lot_line": "Gerado em {earned}, vence em {expires}",
+          "history": "Movimentos"
+        },
+        "mine": {
+          "empty": {
+            "title": "Ainda sem banco de horas",
+            "description": "As horas entram no seu banco quando o período fecha."
+          },
+          "unlinked": {
+            "title": "Seu usuário não está ligado a uma pessoa",
+            "description": "Peça ao RH para ligar seu usuário para ver seu banco de horas."
+          }
+        },
+        "page": {
+          "caption": "Saldos do banco de horas",
+          "person": "Pessoa",
+          "balance": "Saldo",
+          "expiring": "Vencendo em 30 dias",
+          "next_expiry": "Próximo vencimento",
+          "plans": "Planos",
+          "plan_version": "Versão {number} desde {from}: {modality}, {months} meses",
+          "manual": "Lançamento manual",
+          "fields": {
+            "document": "ID do documento comprobatório",
+            "relationship": "Vínculo",
+            "kind": "Tipo",
+            "hours": "Horas",
+            "earned_on": "Gerado em",
+            "expires_on": "Vence em",
+            "reason": "Motivo"
+          },
+          "send_manual": "Enviar para decisão de um segundo responsável",
+          "manual_sent": "Lançamento enviado",
+          "failed": "Não foi possível concluir",
+          "empty": {
+            "title": "Nenhum saldo de banco de horas",
+            "description": "Os saldos aparecem quando fecham períodos de pessoas em plano de banco de horas."
+          }
+        },
+        "errors": {
+          "already_reversed": "Esse lançamento já foi estornado.",
+          "code_invalid": "Use letras minúsculas, dígitos e sublinhado.",
+          "configure_required": "Você não pode configurar o ponto.",
+          "discount_basis_required": "Indique a cláusula que permite o desconto.",
+          "document_required": "Anexe um documento comprobatório.",
+          "document_invalid": "Escolha um documento emitido para este vínculo.",
+          "source_already_used": "Este afastamento já tem outra reserva.",
+          "earned_on_required": "Informe a data em que as horas foram geradas.",
+          "entry_required": "Escolha o lançamento a estornar.",
+          "expires_on_invalid": "O vencimento vem depois da data de geração.",
+          "factor_invalid": "O fator é um decimal como 1 ou 1,5.",
+          "feeds_incomplete": "Diga para cada tipo de hora extra se vai ao banco ou ao pagamento.",
+          "interval_reversed": "O fim vem depois do início.",
+          "limit_out_of_range": "O limite não é válido.",
+          "name_required": "Informe um nome.",
+          "not_enough_balance": "Não há horas suficientes no banco.",
+          "not_in_population": "Esta pessoa está fora do seu acesso.",
+          "plan_not_found": "Plano não encontrado.",
+          "reason_required": "Informe um motivo.",
+          "route_not_coverable": "Ninguém pode decidir este lançamento; confira os fluxos de aprovação.",
+          "seconds_out_of_range": "A quantidade de horas não é válida.",
+          "source_required": "A reserva precisa da origem.",
+          "version_not_after_previous": "A nova versão começa depois da anterior.",
+          "warnings_out_of_range": "Até quatro avisos, de 1 a 120 dias antes.",
+          "window_out_of_range": "A janela vai de 1 a 24 meses.",
+          "text_too_long": "O texto é longo demais.",
+          "demo_only": "Somente em uma organização de demonstração."
+        }
+      }
+    }
+  }
+}

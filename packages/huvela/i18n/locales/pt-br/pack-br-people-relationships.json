@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "categories": {
+            "category_101": "Empregado - Geral, inclusive o empregado público da administração direta ou indireta contratado pela CLT",
+            "category_102": "Empregado - Trabalhador rural por pequeno prazo da Lei 11.718/2008",
+            "category_103": "Empregado - Aprendiz",
+            "category_104": "Empregado - Doméstico",
+            "category_105": "Empregado - Contrato a termo firmado nos termos da Lei 9.601/1998",
+            "category_106": "Trabalhador temporário - Contrato nos termos da Lei 6.019/1974",
+            "category_107": "Empregado - Contrato de trabalho Verde e Amarelo - sem acordo para antecipação mensal da multa rescisória do FGTS",
+            "category_108": "Empregado - Contrato de trabalho Verde e Amarelo - com acordo para antecipação mensal da multa rescisória do FGTS",
+            "category_111": "Empregado - Contrato de trabalho intermitente",
+            "category_201": "Trabalhador avulso portuário",
+            "category_202": "Trabalhador avulso não portuário",
+            "category_301": "Servidor público titular de cargo efetivo, magistrado, ministro de Tribunal de Contas, conselheiro de Tribunal de Contas e membro do Ministério Público",
+            "category_302": "Servidor público ocupante de cargo exclusivo em comissão",
+            "category_303": "Exercente de mandato eletivo",
+            "category_304": "Servidor público exercente de mandato eletivo, inclusive com exercício de cargo em comissão",
+            "category_305": "Servidor público indicado para conselho ou órgão deliberativo, na condição de representante do governo, órgão ou entidade da administração pública",
+            "category_306": "Servidor público contratado por tempo determinado, sujeito a regime administrativo especial definido em lei própria",
+            "category_307": "Militar dos Estados e Distrito Federal",
+            "category_308": "Conscrito",
+            "category_309": "Agente público - Outros",
+            "category_310": "Servidor público eventual",
+            "category_311": "Ministros, juízes, procuradores, promotores ou oficiais de justiça à disposição da Justiça Eleitoral",
+            "category_312": "Auxiliar local",
+            "category_313": "Servidor público exercente de atividade de instrutoria, curso ou concurso, convocado para pareceres técnicos, depoimentos, aditância no exterior ou demais atividades vinculadas ao regime próprio",
+            "category_314": "Militar das Forças Armadas",
+            "category_401": "Dirigente sindical - Informação prestada pelo sindicato",
+            "category_410": "Trabalhador cedido/exercício em outro órgão/juiz auxiliar - Informação prestada pelo cessionário/destino",
+            "category_501": "Dirigente sindical - Segurado especial",
+            "category_701": "Contribuinte individual - Autônomo em geral, exceto se enquadrado em uma das demais categorias de contribuinte individual",
+            "category_711": "Contribuinte individual - Transportador autônomo de passageiros",
+            "category_712": "Contribuinte individual - Transportador autônomo de carga",
+            "category_721": "Contribuinte individual - Diretor não empregado, com FGTS",
+            "category_722": "Contribuinte individual - Diretor não empregado, sem FGTS",
+            "category_723": "Contribuinte individual - Empresário, sócio e membro de conselho de administração ou fiscal",
+            "category_731": "Contribuinte individual - Cooperado que presta serviços por intermédio de cooperativa de trabalho",
+            "category_734": "Contribuinte individual - Transportador cooperado que presta serviços por intermédio de cooperativa de trabalho",
+            "category_738": "Contribuinte individual - Cooperado filiado a cooperativa de produção",
+            "category_741": "Contribuinte individual - Microempreendedor individual",
+            "category_751": "Contribuinte individual - Magistrado classista temporário da Justiça do Trabalho ou da Justiça Eleitoral que seja aposentado de qualquer regime previdenciário",
+            "category_761": "Contribuinte individual - Associado eleito para direção de cooperativa, associação ou entidade de classe de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração",
+            "category_771": "Contribuinte individual - Membro de conselho tutelar, nos termos da Lei 8.069/1990",
+            "category_781": "Ministro de confissão religiosa ou membro de vida consagrada, de congregação ou de ordem religiosa",
+            "category_901": "Estagiário",
+            "category_902": "Médico residente, residente em área profissional de saúde ou médico em curso de formação",
+            "category_903": "Bolsista",
+            "category_904": "Participante de curso de formação, como etapa de concurso público, sem vínculo de emprego/estatutário",
+            "category_906": "Beneficiário do Programa Nacional de Prestação de Serviço Civil Voluntário"
+          },
+          "contract_types": {
+            "indefinite": "Por prazo indeterminado",
+            "fixed_term": "Por prazo determinado",
+            "trial": "Contrato de experiência",
+            "apprenticeship": "Contrato de aprendizagem",
+            "temporary": "Trabalho temporário (Lei 6.019/1974)",
+            "internship": "Termo de compromisso de estágio",
+            "mandate": "Mandato ou prazo determinado"
+          },
+          "datasets": {
+            "worker_categories": "eSocial, Tabela 01 — Categorias de Trabalhadores",
+            "termination_motives": "eSocial, Tabela 19 — Motivos de Desligamento",
+            "admission_types": "eSocial, S-2200 — tipos de admissão"
+          },
+          "notes": {
+            "no_employment_filing": "Só empregados têm admissão no eSocial (S-2200); estagiários, diretores e prestadores não têm vínculo de emprego."
+          }
+        }
+      }
+    }
+  }
+}

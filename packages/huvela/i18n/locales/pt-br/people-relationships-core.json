@@ -1,0 +1,241 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_core": {
+        "tab": "Vínculos",
+        "title": "Vínculos",
+        "description": "Cada vínculo com uma empresa do grupo, atuais e encerrados.",
+        "entity": "Vínculo",
+        "ports": {
+          "relationship": "Vínculos: categorias de trabalhador, tipos de contrato e matrícula"
+        },
+        "catalogs": {
+          "movement_reason": "Motivo da movimentação"
+        },
+        "groups": {
+          "status": "Situação",
+          "contract_terms": "Condições contratuais"
+        },
+        "privacy": {
+          "personnel_record": "Manter o registro funcional: cada vínculo, sua situação e condições contratuais, e as decisões (movimentações) que os alteraram."
+        },
+        "reasons": {
+          "promotion": "Promoção",
+          "lateral": "Movimentação lateral",
+          "demotion": "Rebaixamento",
+          "reorganization": "Reorganização",
+          "merit": "Mérito",
+          "adjustment": "Ajuste",
+          "extension": "Prorrogação",
+          "conversion": "Conversão",
+          "collective_adjustment": "Reajuste coletivo",
+          "equity": "Equiparação salarial",
+          "retention": "Retenção"
+        },
+        "kinds": {
+          "employee": "Empregado",
+          "intern": "Estagiário",
+          "officer": "Diretor estatutário",
+          "contractor": "Prestador de serviços",
+          "external_worker": "Trabalhador terceirizado"
+        },
+        "states": {
+          "active": "Ativo",
+          "pre_hire": "A iniciar",
+          "draft": "Não confirmado",
+          "ended": "Encerrado",
+          "cancelled": "Cancelado"
+        },
+        "words": {
+          "start": {
+            "employee": "Data de admissão",
+            "intern": "Início do estágio",
+            "officer": "Início do mandato",
+            "engagement": "Início da prestação"
+          },
+          "number": {
+            "employee": "Matrícula",
+            "intern": "Matrícula",
+            "officer": "Matrícula",
+            "engagement": "Número de referência"
+          },
+          "relationship": {
+            "employee": "Emprego",
+            "intern": "Estágio",
+            "officer": "Mandato",
+            "engagement": "Prestação de serviços"
+          }
+        },
+        "traits": {
+          "title": "Participa de",
+          "onPayroll": "Folha de pagamento",
+          "countsAsHeadcount": "Quadro de pessoal",
+          "tracksTime": "Controle de ponto",
+          "accruesLeave": "Férias e afastamentos",
+          "mayManage": "Pode gerir pessoas",
+          "performance": "Avaliação de desempenho",
+          "disciplinary": "Processos disciplinares"
+        },
+        "row_kinds": {
+          "change": "Alteração",
+          "correction": "Correção"
+        },
+        "period": {
+          "between": "{from} a {to}",
+          "since": "Desde {from}",
+          "until": "Até {to}"
+        },
+        "switcher": "Vínculo ({count})",
+        "not_recorded": "Não informado",
+        "number_on_confirmation": "Definida na confirmação",
+        "no_employment_class": "Você pode ver que este vínculo existe, mas não os detalhes do contrato.",
+        "cancelled_because": "Cancelado: {reason}",
+        "terms_history": "Histórico das condições contratuais ({count})",
+        "ends_on": "termina em {date}",
+        "hours_per_week": "{hours} h semanais",
+        "custom_fields": "Campos adicionais",
+        "custom_fields_description": "Campos que sua organização registra sobre este vínculo.",
+        "empty": {
+          "title": "Nenhum vínculo ainda",
+          "description": "Registre um vínculo com uma empresa para uma admissão, um estágio ou um mandato.",
+          "description_view": "Não há vínculo desta pessoa que você possa ver."
+        },
+        "draft": {
+          "open": "Novo vínculo",
+          "title": "Novo vínculo",
+          "intro": "Um rascunho ainda não registra nenhum fato. Confirme-o para registrar o início e definir a matrícula.",
+          "submit": "Salvar rascunho",
+          "blocked": "Este rascunho ainda não pode ser confirmado:",
+          "ready": "Este rascunho está pronto para ser confirmado."
+        },
+        "actions": {
+          "confirm_open": "Confirmar",
+          "confirm_title": "Confirmar o vínculo",
+          "confirm_intro": "A confirmação registra o início na data e define a matrícula pela sequência da empresa.",
+          "confirm_submit": "Confirmar",
+          "typed_number_help": "Somente se a matrícula já existir; a sequência continua a partir dela.",
+          "cancel_open": "Cancelar vínculo",
+          "cancel_title": "Cancelar o vínculo",
+          "cancel_intro": "Para um vínculo que ainda não começou, ou cuja pessoa nunca compareceu, dentro dos dias que o país permite após o início. O histórico o mantém como cancelado.",
+          "cancel_submit": "Cancelar vínculo",
+          "correct_open": "Corrigir matrícula",
+          "correct_title": "Corrigir a matrícula",
+          "correct_intro": "Somente para uma matrícula registrada errada. A anterior fica no histórico e nunca é reutilizada.",
+          "correct_submit": "Corrigir",
+          "contact_open": "Editar contato de trabalho",
+          "contact_title": "Contato de trabalho",
+          "contact_intro": "O e-mail e o telefone de trabalho que os colegas veem no diretório.",
+          "contact_submit": "Salvar"
+        },
+        "form": {
+          "optional": "Opcional"
+        },
+        "fields": {
+          "legal_entity": "Empresa",
+          "kind": "Tipo de vínculo",
+          "kind_help": "Prestadores e terceirizados são registrados em “Registrar prestação”.",
+          "start_help": "Pode ser no passado (registro tardio) ou no futuro.",
+          "category": "Categoria do trabalhador",
+          "contract_type": "Tipo de contrato",
+          "planned_end": "Último dia previsto",
+          "planned_end_help": "O último dia do prazo determinado.",
+          "weekly_hours": "Horas contratadas por semana",
+          "work_email": "E-mail de trabalho",
+          "work_phone": "Telefone de trabalho",
+          "last_day": "Último dia",
+          "reason": "Motivo"
+        },
+        "list": {
+          "status_filter": "Situação do vínculo",
+          "legal_entity_filter": "Empresa",
+          "any_status": "Qualquer situação",
+          "any_legal_entity": "Qualquer empresa",
+          "status_column": "Situação",
+          "legal_entity_column": "Empresa",
+          "state_at": "{state} · {entity}",
+          "unconfirmed_starts": "Inícios não confirmados",
+          "terms_ending": "Contratos a vencer"
+        },
+        "settings": {
+          "title": "Vínculos",
+          "description": "Como as matrículas são escritas em cada empresa e com que antecedência os contratos a vencer aparecem na lista de trabalho.",
+          "registration_formats": "Formato da matrícula",
+          "registration_formats_help": "Texto em volta de {token}, ou {padded} para completar com zeros até seis dígitos.",
+          "format_invalid": "Use exatamente um {token}, com no máximo 40 caracteres.",
+          "format_preview": "Exemplo: {number}",
+          "save_formats": "Salvar formatos",
+          "term_ending_lead_days": "Dias de antecedência antes do fim do contrato",
+          "term_ending_lead_days_help": "Vazio: o padrão do país.",
+          "save_lead_days": "Salvar"
+        },
+        "errors": {
+          "already_cancelled": "Este vínculo já está cancelado.",
+          "already_started": "Este vínculo começou em {start}; não pode mais ser cancelado.",
+          "group_not_registered": "Esta alteração não pode ser aplicada aqui.",
+          "hire_has_findings": "Corrija o que o rascunho indica antes de confirmar.",
+          "legal_entity_inactive": "Esta empresa não está mais em uso.",
+          "movement_not_applicable": "Esta alteração não pode mais ser aplicada.",
+          "movement_stale": "Os dados em que esta alteração se baseou mudaram. Revise-a novamente.",
+          "no_registration_for_kind": "Este tipo de vínculo não recebe matrícula.",
+          "no_registration_number": "Só a matrícula de um vínculo confirmado pode ser corrigida.",
+          "not_a_draft": "Só um rascunho pode ser confirmado.",
+          "number_correction_vetoed": "As regras do país não permitem mais corrigir esta matrícula.",
+          "primary_identifier_required": "Inclua o identificador {schemes} da pessoa antes de confirmar.",
+          "reason_required": "Informe um motivo.",
+          "registration_number_format": "Digite uma matrícula de até 40 caracteres.",
+          "registration_number_taken": "A matrícula {number} já existe nesta empresa.",
+          "registration_series_exhausted": "Nenhuma matrícula livre foi encontrada na sequência. Verifique as digitadas manualmente.",
+          "relationship_exists": "Este vínculo já existe.",
+          "same_registration_number": "Essa é a matrícula já registrada.",
+          "unknown_kind": "Escolha um tipo de vínculo.",
+          "unknown_reason": "Escolha um motivo da lista.",
+          "work_email": "Digite um e-mail válido.",
+          "work_phone": "Digite um telefone válido.",
+          "unknown_category": "Escolha uma categoria que o país oferece para este tipo de vínculo.",
+          "no_category": "O país ainda não oferece categoria para este tipo de vínculo.",
+          "contract_type": "Escolha um tipo de contrato que o país oferece.",
+          "group_not_allowed": "Este tipo de alteração não inclui esta informação.",
+          "group_required": "Falta uma informação obrigatória.",
+          "planned_end_before_start": "O último dia previsto é anterior ao início.",
+          "planned_end_indefinite": "Um contrato por prazo indeterminado não tem último dia previsto.",
+          "planned_end_required": "Um prazo determinado precisa do último dia previsto.",
+          "required_by_category": "A categoria do trabalhador exige esta informação.",
+          "status_for_type": "Esta situação não combina com este tipo de alteração.",
+          "term_too_long": "O prazo é maior do que o país permite.",
+          "weekly_hours": "Digite as horas semanais como um número de até 168.",
+          "full_time_equivalent": "Digite uma fração entre 0 e 1.",
+          "cancel_the_successor_first": "Outro vínculo sucede este. Cancele primeiro o vínculo sucessor.",
+          "no_show_window_passed": "Este vínculo começou em {start}. Quem nunca compareceu podia ser cancelado até {until}; agora registre um desligamento.",
+          "cancellation_objected": "Já existem registros deste vínculo em outras áreas, então ele não pode ser cancelado. Registre um desligamento.",
+          "handover_unavailable": "Os processos de admissão e de desligamento não estão disponíveis aqui."
+        },
+        "headcount": {
+          "title": "Vínculos ativos",
+          "description": "Vínculos ativos no último dia de cada mês, nos últimos doze meses.",
+          "latest": "ativos hoje",
+          "change": "{amount} em doze meses",
+          "change_none": "Sem variação em doze meses",
+          "series": "Vínculos ativos",
+          "month": "Mês",
+          "so_far": "{month} (até hoje)",
+          "table_caption": "Vínculos ativos por mês",
+          "info": {
+            "measures": "Vínculos confirmados que já tinham começado e não tinham terminado no último dia de cada mês, incluindo quem está afastado. Uma pessoa com dois vínculos conta duas vezes.",
+            "period": "Os últimos doze meses; o mês atual é contado hoje.",
+            "excludes": "Rascunhos, vínculos cancelados, inícios depois do dia contado e vínculos fora das empresas e unidades que você acompanha."
+          }
+        },
+        "objections": {
+          "movements_applied": "Uma alteração posterior deste vínculo já foi aplicada."
+        },
+        "handover": {
+          "hiring_title": "Admissão",
+          "hiring_description": "O processo de admissão prepara o contrato, os documentos e o primeiro dia.",
+          "hiring_switch": "Iniciar um processo de admissão para esta pessoa",
+          "hiring_submit": "Criar e iniciar admissão",
+          "hiring_failed": "A pessoa foi criada, mas não foi possível abrir o processo de admissão."
+        }
+      }
+    }
+  }
+}

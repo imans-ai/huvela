@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "name": "Brazil",
+        "identifiers": {
+          "cnpj": "Company number (CNPJ)",
+          "cpf": "Individual taxpayer number (CPF)",
+          "caepf": "Individual's economic activity registration (CAEPF)",
+          "cno": "Construction works registration (CNO)"
+        },
+        "notes": {
+          "cno_layout_only": "The construction works registration (CNO) is checked for its layout only, not its check digits."
+        }
+      }
+    }
+  }
+}

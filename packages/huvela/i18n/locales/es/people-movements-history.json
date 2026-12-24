@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "people": {
+      "movements_history": {
+        "tab": "Historial",
+        "title": "Historial profesional",
+        "description": "Cada relación laboral y los cambios decididos en ella, de los más recientes a los más antiguos.",
+        "include_all": "Mostrar correcciones y movimientos cancelados",
+        "corrected": "Corregido",
+        "migrated": "Migrado",
+        "hidden": "detalles no mostrados",
+        "reason": "Motivo: {reason}",
+        "no_entries": "Aún no hay nada registrado en esta relación.",
+        "unknown_group": "Otra información",
+        "period": {
+          "since": "Desde el {from}",
+          "between": "Del {from} al {to}"
+        },
+        "empty": {
+          "title": "Aún no hay historial",
+          "description_hr": "Los cambios decididos para esta persona aparecen aquí.",
+          "description_team": "Los cambios decididos para esta persona aparecen aquí.",
+          "description_self": "Los cambios decididos sobre tu relación laboral aparecen aquí."
+        },
+        "mine_title": "Mi trayectoria",
+        "mine_description": "Los cambios decididos sobre tu relación laboral, de los más recientes a los más antiguos.",
+        "lanes": {
+          "title": "Hechos a lo largo del tiempo",
+          "hidden": "No se muestra",
+          "hidden_reason": "Su acceso no cubre esta información.",
+          "imported": "Importado",
+          "imported_details": "Cargado de los registros del sistema anterior, no decidido por un movimiento.",
+          "corrected": "Corregido",
+          "ahead": "Futuro",
+          "after": "Después del {date}"
+        },
+        "as_of": {
+          "label": "Registro al",
+          "start": "Inicio de la relación laboral",
+          "none_on": "Ninguna relación laboral estaba vigente el {date}.",
+          "tab_today": "Esta pestaña muestra la situación de hoy, no la del {date}.",
+          "banner": {
+            "title": "Registro leído a la fecha {date}",
+            "description": "El encabezado y la pestaña Historial muestran ese día, solo con lo que usted puede ver hoy. Los nombres son los actuales.",
+            "today": "Volver a hoy"
+          }
+        }
+      }
+    }
+  }
+}

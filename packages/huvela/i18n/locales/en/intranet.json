@@ -1,0 +1,66 @@
+{
+  "huvela": {
+    "intranet": {
+      "analytics": {
+        "readership": "Announcement readership checkpoints",
+        "rule": "Only fixed checkpoints are shown. Counts withheld by the original readership rules stay hidden.",
+        "fixedScope": "Readership checkpoints cannot be recalculated for another scope."
+      },
+      "permissions": {
+        "view": "Read the intranet",
+        "post": "Post and comment on the intranet",
+        "attest": "Record that a report was told in person",
+        "events_manage": "Manage company events",
+        "announce": "Publish official announcements",
+        "spaces_manage": "Manage Spaces",
+        "library_manage": "Manage the library",
+        "moderate": "Moderate intranet content",
+        "readership_view": "See readership and the follow-up of confirmations",
+        "configure": "Configure the intranet",
+        "boards_manage": "Manage the Representatives' Boards",
+        "alert": "Send urgent safety alerts",
+        "moderation_access": "Decide Moderation Access"
+      },
+      "nav": {
+        "intranet": "Intranet",
+        "intranet_description": "News, official announcements, Spaces, events and the library.",
+        "my_confirmations": "Confirmations",
+        "my_confirmations_description": "What I was asked to confirm and what I confirmed.",
+        "group": "Intranet",
+        "planning": "Planning",
+        "planning_description": "Scheduled, in review, published and expiring items.",
+        "moderation": "Moderation",
+        "moderation_description": "Reports, cases and publishing restrictions.",
+        "moderation_access": "Moderation Access",
+        "moderation_access_description": "Requests to read content under moderation.",
+        "spaces": "Spaces",
+        "spaces_description": "Every Space, requests and Spaces without an owner.",
+        "boards": "Representatives' Boards",
+        "boards_description": "Boards of the workers' representatives and their appointments.",
+        "library": "Library",
+        "library_description": "Folders, stewards and reviews due.",
+        "settings": "Intranet",
+        "settings_description": "Who posts where, guidelines, report reasons, review rules and retention."
+      },
+      "breadcrumbs": {
+        "publication": "Publication",
+        "spaces": "Spaces",
+        "space": "Space",
+        "events": "Events",
+        "event": "Event",
+        "library": "Library",
+        "library_item": "Library item",
+        "team_confirmations": "Confirmation follow-up",
+        "attest": "Told in person",
+        "new_announcement": "New announcement",
+        "announcement": "Announcement",
+        "readership": "Readership",
+        "case": "Moderation case"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. The intranet will appear here as soon as it is ready."
+      }
+    }
+  }
+}

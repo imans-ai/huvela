@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea to discuss · Dúvida ou ideia
+    url: https://github.com/imans-ai/huvela/discussions
+    about: How do I…? Is it possible to…? Ask here, in English, Portuguese or Spanish.
+  - name: Security vulnerability · Falha de segurança
+    url: https://github.com/imans-ai/huvela/security/advisories/new
+    about: Report it privately. Never open a public issue for it.

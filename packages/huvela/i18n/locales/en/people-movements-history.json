@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "people": {
+      "movements_history": {
+        "tab": "History",
+        "title": "Career history",
+        "description": "Each employment relationship and the changes decided in it, newest first.",
+        "include_all": "Show corrections and cancelled movements",
+        "corrected": "Corrected",
+        "migrated": "Migrated",
+        "hidden": "details not shown",
+        "reason": "Reason: {reason}",
+        "no_entries": "Nothing recorded yet in this relationship.",
+        "unknown_group": "Other information",
+        "period": {
+          "since": "Since {from}",
+          "between": "{from} to {to}"
+        },
+        "empty": {
+          "title": "No history yet",
+          "description_hr": "Changes decided for this person appear here.",
+          "description_team": "Changes decided for this person appear here.",
+          "description_self": "Changes decided about your employment appear here."
+        },
+        "mine_title": "My career history",
+        "mine_description": "The changes decided about your employment, newest first.",
+        "lanes": {
+          "title": "Facts over time",
+          "hidden": "Not shown",
+          "hidden_reason": "Your access does not cover this information.",
+          "imported": "Imported",
+          "imported_details": "Loaded from the previous system's records, not decided by a movement.",
+          "corrected": "Corrected",
+          "ahead": "Ahead",
+          "after": "After {date}"
+        },
+        "as_of": {
+          "label": "Record as of",
+          "start": "Start of the relationship",
+          "none_on": "No employment relationship was in force on {date}.",
+          "tab_today": "This tab is shown as of today, not as of {date}.",
+          "banner": {
+            "title": "Reading this record as of {date}",
+            "description": "The header and the History tab show that day, with only what you may see today. Names are today's.",
+            "today": "Back to today"
+          }
+        }
+      }
+    }
+  }
+}

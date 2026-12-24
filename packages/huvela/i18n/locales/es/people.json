@@ -1,0 +1,67 @@
+{
+  "huvela": {
+    "people": {
+      "permissions": {
+        "directory_view": "Ver el directorio y el organigrama",
+        "movements_request": "Solicitar movimientos para el propio equipo",
+        "people_view": "Ver fichas de personas",
+        "people_manage": "Gestionar fichas de personas",
+        "people_export": "Exportar datos de personas",
+        "movements_manage": "Gestionar movimientos",
+        "protected_read": "Leer registros protegidos (declaraciones legales, elegibilidad para cupos)",
+        "protected_manage": "Registrar registros protegidos (declaraciones legales, elegibilidad para cupos)",
+        "people_configure": "Configurar el área de personas",
+        "people_merge": "Fusionar personas duplicadas",
+        "registration_number_correct": "Corregir un número de legajo (matrícula)",
+        "visibility_restrict": "Restringir la visibilidad de una persona",
+        "classification_review_manage": "Gestionar revisiones de la naturaleza del vínculo",
+        "people_retained_read": "Leer registros conservados de antiguos trabajadores"
+      },
+      "nav": {
+        "directory": "Directorio",
+        "my_record": "Mi ficha",
+        "my_record_description": "Tus datos personales, contratos, historial, dependientes y documentos.",
+        "my_privacy": "Mi privacidad",
+        "my_privacy_description": "Lo que tus colegas ven de ti en el directorio.",
+        "my_requests": "Mis solicitudes",
+        "my_requests_description": "Los cambios que pediste para tu equipo y en qué estado están.",
+        "people": "Personas",
+        "movements": "Movimientos",
+        "batches": "Lotes",
+        "reorganizations": "Reorganizaciones",
+        "change_requests": "Solicitudes de cambio",
+        "external_parties": "Entidades externas",
+        "settings": "Configuración de personas",
+        "settings_description": "Políticas, números de legajo, directorio y valores de reporte predeterminados."
+      },
+      "breadcrumbs": {
+        "person": "Persona",
+        "new_person": "Nueva persona",
+        "movement": "Movimiento",
+        "report": "Miembro del equipo",
+        "colleague": "Colega",
+        "org_chart": "Organigrama"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. La información aparecerá aquí en cuanto esté lista."
+      },
+      "contributions": {
+        "team_summary": {
+          "title": "Resumen del equipo",
+          "description": "Lo que está pendiente en otras áreas para las personas que gestionas hoy. Solo recuentos."
+        },
+        "merge_fields": {
+          "registration_number": "Relación laboral: número de matrícula",
+          "kind": "Relación laboral: tipo de relación",
+          "start_date": "Relación laboral: fecha de inicio",
+          "end_date": "Relación laboral: fecha de fin",
+          "job_title": "Relación laboral: puesto",
+          "unit": "Relación laboral: unidad",
+          "establishment": "Relación laboral: establecimiento",
+          "weekly_hours": "Relación laboral: horas semanales"
+        }
+      }
+    }
+  }
+}

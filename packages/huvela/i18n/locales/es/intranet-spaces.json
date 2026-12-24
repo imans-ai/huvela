@@ -1,0 +1,50 @@
+{
+  "huvela": {
+    "intranet": {
+      "spaces": {
+        "company_name": "Espacio de la empresa",
+        "company_description": "Comunicados oficiales del grupo y sus empresas.",
+        "owned_by": "Responsable: {names}",
+        "mine": {
+          "description": "Los espacios de los que formas parte hoy. Los espacios ligados a tu unidad o establecimiento te siguen cuando cambias.",
+          "empty_title": "Ningún espacio para ti aún",
+          "empty_description": "Los espacios aparecen cuando tu empresa publique para ti."
+        },
+        "admin": {
+          "description": "Todos los espacios, con responsables y estado. Nunca el contenido ni los miembros."
+        },
+        "kinds": {
+          "company": "Espacio de la empresa",
+          "rule_bound": "Automático",
+          "community": "Comunidad",
+          "representatives_board": "Tablón de representantes",
+          "welcome": "Espacio de bienvenida"
+        },
+        "states": {
+          "active": "Activo",
+          "orphaned": "Sin responsable",
+          "archived": "Archivado"
+        },
+        "fields": {
+          "name": "Nombre",
+          "description": "Para qué sirve",
+          "unit": "Responsable: jefe de",
+          "kind": "Tipo",
+          "owners": "Responsables",
+          "state": "Estado"
+        },
+        "form": {
+          "create_title": "Nuevo espacio",
+          "edit_title": "Editar",
+          "create": "Crear",
+          "save": "Guardar",
+          "intro": "Quién participa se calcula en cada acceso: nadie entra ni sale por su cuenta.",
+          "unit_help": "La jefatura de la unidad es responsable del espacio y puede publicar en su nombre.",
+          "by_criteria": "Elegir quién participa por criterios (si no: la unidad y las que dependen de ella)",
+          "change_audience": "Cambiar quién participa",
+          "audience_help": "Un espacio de establecimiento puede incluir personal de agencia o contratistas."
+        }
+      }
+    }
+  }
+}

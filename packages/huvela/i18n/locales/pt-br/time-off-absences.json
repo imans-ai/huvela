@@ -1,0 +1,227 @@
+{
+  "huvela": {
+    "time_off": {
+      "absences": {
+        "ports": {
+          "treatment": "Tratamento das ausências",
+          "collisions": "Ausências sobrepostas"
+        },
+        "privacy": {
+          "administration": "Administração de ausências: ausências, seus trechos e a linha do tempo de ausências de cada vínculo"
+        },
+        "errors": {
+          "end_before_start": "O último dia não pode ser antes do primeiro.",
+          "end_required": "Este tipo precisa de um último dia.",
+          "partial_not_allowed": "Este tipo é tirado apenas em dias inteiros.",
+          "partial_one_day": "Parte de um dia cobre apenas uma data.",
+          "interval_required": "Informe o horário de início e de fim.",
+          "interval_backwards": "O horário de fim deve ser depois do início.",
+          "interval_needs_hours": "Apenas um tipo contado em horas aceita um intervalo de horário.",
+          "outside_relationship": "As datas ficam fora deste vínculo.",
+          "type_inactive": "Este tipo não é mais oferecido.",
+          "overlap": "Outra ausência já cobre essas datas.",
+          "collision_needs_review": "Outra ausência cobre essas datas e as regras precisam de revisão antes de registrar as duas.",
+          "cannot_interrupt_before_start": "A ausência em curso começa nesta data ou depois, então não pode ser interrompida.",
+          "preview_required": "Essas datas estão no passado: confira primeiro o que a alteração afeta.",
+          "preview_stale": "Algo mudou desde a conferência. Confira de novo.",
+          "backdate_required": "A alteração cai em um período fechado: é preciso a permissão para alterar ausências em períodos fechados.",
+          "return_before_start": "O retorno deve ser depois do primeiro dia.",
+          "interrupt_after_start": "Uma ausência só pode ser interrompida depois do primeiro dia.",
+          "interrupt_inside": "A interrupção deve cair dentro da ausência.",
+          "cause_required": "Diga o que interrompe a ausência.",
+          "reason_required": "Informe um motivo.",
+          "absence_closed": "Esta ausência foi cancelada e não pode mais mudar.",
+          "locked_period": "Estas datas estão em um período fechado. Peça a quem pode lançar em período fechado para registrar a ausência."
+        },
+        "day_parts": {
+          "full": "Dia inteiro",
+          "first_half": "Primeira metade do dia",
+          "second_half": "Segunda metade do dia",
+          "interval": "Algumas horas"
+        },
+        "states": {
+          "reported": "Aguardando confirmação",
+          "confirmed": "Confirmada",
+          "cancelled": "Cancelada",
+          "dismissed": "Descartada"
+        },
+        "units": {
+          "calendar_days": "{n} dia corrido | {n} dias corridos",
+          "working_days": "{n} dia útil | {n} dias úteis",
+          "hours": "{n} hora | {n} horas"
+        },
+        "fields": {
+          "relationship": "Vínculo",
+          "type": "Tipo",
+          "day_part": "Parte do dia",
+          "starts_on": "Primeiro dia",
+          "on": "Data",
+          "open_end": "O último dia ainda não é conhecido",
+          "open_end_help": "Registre o último dia ou o retorno quando forem conhecidos.",
+          "ends_on": "Último dia",
+          "ends_on_help": "O último dia de ausência, não o dia do retorno.",
+          "start_time": "Das",
+          "end_time": "Até",
+          "note": "Observação",
+          "note_help": "Só quem pode ver o tipo desta ausência lê a observação. Nunca escreva um diagnóstico.",
+          "optional": "Opcional",
+          "person": "Pessoa",
+          "dates": "Datas",
+          "state": "Situação",
+          "expected_end": "Último dia previsto",
+          "actual_return_on": "Retornou em",
+          "actual_return_on_help": "O primeiro dia de volta ao trabalho. A ausência termina no dia anterior.",
+          "interrupted_on": "Interrompida a partir de",
+          "interrupted_on_help": "O primeiro dia em que a ausência deixa de valer.",
+          "cause": "Causa",
+          "reason": "Motivo",
+          "cancel_reason": "Por que foi cancelada",
+          "occurrence_ref": "Vinculado a",
+          "nexus_recognised_on": "Nexo ocupacional reconhecido em"
+        },
+        "form": {
+          "record_title": "Registrar uma ausência",
+          "record_intro": "Registre o que aconteceu ou vai acontecer. Regras legais nunca impedem registrar uma ausência real; datas sobrepostas, sim.",
+          "record": "Registrar",
+          "confirm": "Confirmar",
+          "records_only": "Apenas registros e políticas próprias: sem verificações legais para este empregador.",
+          "type_placeholder": "Escolha um tipo"
+        },
+        "preview": {
+          "title": "Esta alteração alcança o passado",
+          "blocked_title": "Esta alteração cai em um período fechado",
+          "touched_between": "Altera os dias de {from} até a véspera de {to}.",
+          "touched_from": "Altera os dias a partir de {from}.",
+          "no_locks": "Nenhum período fechado de outra área é afetado.",
+          "lock": "Um período fechado por {owner}, de {from} até a véspera de {to}: ele vai mostrar o que mudou.",
+          "needs_backdate": "Só quem pode alterar ausências em períodos fechados pode confirmar.",
+          "evidence_only": "A ausência em curso continua: esta fica apenas como registro."
+        },
+        "actions": {
+          "change": "Alterar o último dia",
+          "change_submit": "Salvar",
+          "change_intro": "Prolongue ou encurte a ausência, ou deixe o último dia vazio enquanto não for conhecido.",
+          "return": "Registrar o retorno",
+          "return_submit": "Registrar",
+          "return_intro": "A ausência termina no dia anterior ao retorno da pessoa.",
+          "interrupt": "Interromper",
+          "interrupt_submit": "Interromper",
+          "interrupt_intro": "Outra coisa começa e encerra esta ausência no dia anterior.",
+          "correct": "Corrigir",
+          "correct_submit": "Corrigir",
+          "correct_intro": "Use quando as datas foram registradas errado. As áreas que fecharam esses dias verão a correção.",
+          "correct_reason_help": "O que estava errado no registro.",
+          "cancel": "Cancelar a ausência",
+          "cancel_submit": "Cancelar a ausência",
+          "cancel_intro": "A ausência não aconteceu ou não vai acontecer. O registro fica no histórico.",
+          "cancel_reason_help": "Por que está sendo cancelada."
+        },
+        "list": {
+          "away": "Ausente",
+          "interval": "das {from} às {to}",
+          "between": "{from} a {to}",
+          "expected_until": "{from}, previsto até {to}",
+          "since": "Desde {from}",
+          "unnamed": "Pessoa sem nome",
+          "in_progress": "Em andamento",
+          "details": "Detalhes",
+          "intro": "Todas as ausências que você pode ver. O que cada linha mostra do tipo depende do seu acesso e do tipo.",
+          "truncated": "Apenas as primeiras linhas aparecem. Refine os filtros para ver o restante.",
+          "empty": {
+            "title": "Nenhuma ausência aqui",
+            "description": "As ausências registradas na ficha de uma pessoa aparecem aqui."
+          }
+        },
+        "filters": {
+          "when": {
+            "label": "Quando",
+            "all": "Qualquer data",
+            "current": "Em andamento hoje",
+            "upcoming": "Próximas",
+            "past": "Passadas"
+          },
+          "state": {
+            "label": "Situação",
+            "live": "Registradas",
+            "reported": "Aguardando confirmação",
+            "cancelled": "Canceladas",
+            "all": "Todas"
+          }
+        },
+        "tab": {
+          "title": "Férias e ausências",
+          "description": "Ausências desta pessoa, as atuais e as próximas primeiro.",
+          "cancelled": "Canceladas",
+          "empty": {
+            "title": "Nenhuma ausência registrada",
+            "description": "As ausências desta pessoa aparecem aqui quando registradas."
+          }
+        },
+        "detail": {
+          "quantity_open": "Contado quando o último dia for conhecido",
+          "needs_review": "Precisa de revisão",
+          "yes": "Sim",
+          "no": "Não",
+          "not_found": {
+            "title": "Ausência não encontrada",
+            "description": "Ela não existe ou você não pode vê-la.",
+            "action": "Todas as ausências"
+          },
+          "evidence_only": "Mantida apenas como registro",
+          "records_only": "Apenas registros e políticas próprias: este empregador não tem verificações legais.",
+          "dates": "Datas",
+          "estimate": "(estimativa)",
+          "segments": "Trechos",
+          "segments_help": "Cada trecho com um tratamento e quantos dias ou horas ele conta.",
+          "assumed": "Estimado pelo calendário",
+          "status": {
+            "provisional": "Provisório",
+            "final": "Definitivo"
+          },
+          "locks": "Períodos fechados",
+          "locks_help": "Períodos que outras áreas fecharam nessas datas. Uma alteração aparece lá para revisão.",
+          "no_locks": "Nenhuma outra área fechou essas datas.",
+          "history": "Histórico",
+          "history_help": "Todos os trechos já registrados, do mais antigo. Nada é editado: uma alteração acrescenta uma linha.",
+          "removed": "Removido",
+          "occurrence_kinds": {
+            "occurrence": "Uma ocorrência de segurança",
+            "accident_report": "Uma comunicação de acidente de trabalho"
+          }
+        },
+        "treatment": {
+          "contract_effect": "Efeito no contrato",
+          "payer": "Pago por",
+          "service_time": "Conta como tempo de serviço",
+          "vacation_acquisition": "Conta para férias",
+          "annual_bonus": "Conta para o 13º salário",
+          "deposits": "Depósitos do FGTS devidos",
+          "basis": "Por quê",
+          "effects": {
+            "none": "Nenhum",
+            "interruption": "Interrupção (paga, conta como tempo de serviço)",
+            "suspension": "Suspensão"
+          },
+          "payers": {
+            "employer": "O empregador",
+            "social_security": "A previdência social",
+            "employer_reimbursed": "O empregador, reembolsado pela previdência",
+            "none": "Ninguém: não remunerado",
+            "pending": "Aguardando decisão"
+          }
+        }
+      },
+      "overview": {
+        "intro": "Quem está ausente e as ausências que pedem atenção.",
+        "away_today": {
+          "title": "Ausentes hoje",
+          "description": "Ausências em andamento hoje. O tipo aparece só quando o seu acesso e o tipo permitem.",
+          "empty": {
+            "title": "Ninguém está ausente hoje",
+            "description": "As ausências em andamento aparecem aqui."
+          }
+        }
+      }
+    }
+  }
+}

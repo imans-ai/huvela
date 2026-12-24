@@ -1,0 +1,74 @@
+{
+  "huvela": {
+    "recruiting": {
+      "messages": {
+        "kinds": {
+          "receipt": "Receipt",
+          "next_step": "Next step",
+          "interview_invitation": "Interview invitation",
+          "rejection": "Rejection",
+          "offer": "Offer",
+          "pool_invitation": "Talent pool invitation",
+          "privacy_notice": "Privacy notice",
+          "free": "Free message"
+        },
+        "channels": {
+          "email_external": "Own e-mail",
+          "phone": "Phone",
+          "messaging_external": "Messaging app",
+          "in_person": "In person",
+          "letter": "Letter"
+        },
+        "fields": {
+          "template": "Template",
+          "kind": "Kind",
+          "subject": "Subject",
+          "body": "Text",
+          "channel": "Channel"
+        },
+        "composer": {
+          "title": "Message to the candidate",
+          "intro": "Huvela does not send e-mail yet. Prepare the text, send it from your own e-mail or app, and record here that you sent it.",
+          "prepared_intro": "Send the text below through the chosen channel, then record it. The record says you sent it.",
+          "free": "Write without a template",
+          "merge_help": "You may use the fields person_name, opening_title, legal_entity and recruiter_name, each between double braces.",
+          "prepare": "Prepare",
+          "record": "Record as sent",
+          "open_mail": "Open in e-mail",
+          "open_messaging": "Open in the messaging app",
+          "copy": "Copy the text",
+          "copied": "Text copied",
+          "recorded": "Sending recorded"
+        },
+        "section": {
+          "title": "Messages",
+          "description": "Sent outside Huvela and recorded by whoever sent them.",
+          "recorded": "recorded: {at}",
+          "draft": "prepared, not recorded",
+          "empty": "No Messages yet."
+        },
+        "errors": {
+          "channel_required": "Choose the channel.",
+          "template_inactive": "This template is no longer in use.",
+          "kind_required": "Choose the kind of Message.",
+          "subject_required": "Write the subject.",
+          "body_required": "Write the text.",
+          "unknown_merge_field": "There is no field {field}.",
+          "subject_too_long": "The subject is too long.",
+          "body_too_long": "The text is too long.",
+          "message_already_recorded": "This Message was already recorded.",
+          "sent_in_future": "The sending cannot be in the future.",
+          "reason_required": "Say why they could not be informed.",
+          "reason_too_long": "The text is too long.",
+          "candidacy_not_closed": "Only a closed Candidacy can be marked so.",
+          "already_marked": "The Candidacy is already marked.",
+          "messages_recruiters_only": "Only recruiters read the Messages.",
+          "locale_required": "Choose the template’s language.",
+          "name_required": "Name the template.",
+          "name_too_long": "The name is too long.",
+          "template_kind_fixed": "A template’s kind does not change once created."
+        }
+      }
+    }
+  }
+}

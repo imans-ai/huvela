@@ -1,0 +1,397 @@
+{
+  "huvela": {
+    "journeys": {
+      "offboarding": {
+        "hidden": "Hidden",
+        "undisclosed": "Not communicated yet",
+        "disclosed": "Communicated",
+        "states": {
+          "requested": "Requested",
+          "planning": "Planning",
+          "deciding": "Awaiting decision",
+          "decided": "Decided",
+          "communicated": "Communicated",
+          "closed": "Closed",
+          "withdrawn": "Withdrawn",
+          "rejected": "Rejected"
+        },
+        "modalities": {
+          "resignation": "Resignation",
+          "dismissal": "Dismissal without cause",
+          "dismissal_for_cause": "Dismissal for cause",
+          "mutual_agreement": "Mutual agreement",
+          "end_of_term": "End of a fixed term",
+          "early_term_break": "Early end of a fixed term",
+          "death": "Death",
+          "engagement_end": "End of the engagement"
+        },
+        "initiators": {
+          "worker": "Asked by the person",
+          "line_manager": "Asked by the manager",
+          "hr": "Opened by HR",
+          "trial_review": "From a Trial Review",
+          "term_end": "End of the term"
+        },
+        "regimes": {
+          "worked": "Worked notice",
+          "in_lieu": "Notice paid in lieu",
+          "waived": "Notice waived",
+          "none": "No notice"
+        },
+        "regime_help": {
+          "worked": "The person keeps working until the last day.",
+          "in_lieu": "The person stops now; the notice period is paid and still counts as service.",
+          "waived": "The notice is not served or paid.",
+          "none": "This ending has no notice."
+        },
+        "reduced_hours": {
+          "none": "Not chosen",
+          "two_hours_daily": "Two hours less each day",
+          "seven_days": "Seven calendar days off at the end"
+        },
+        "notice_sources": {
+          "law": "law",
+          "agreement": "collective agreement",
+          "contract": "contract",
+          "organization": "Organization rule"
+        },
+        "list": {
+          "page_title": "Offboarding Cases",
+          "page_description": "Endings asked for or opened, from the plan to the closing. A case not communicated yet is seen only by its Need-to-know List.",
+          "filter": "Filter by state",
+          "all": "All cases",
+          "empty_title": "No Offboarding Cases",
+          "empty_description": "A resignation, a manager's request or a case HR opens appears here.",
+          "last_day": "Last day {date}",
+          "confidential": "Confidential employment case",
+          "confidential_help": "Open it to read whom it is about.",
+          "open": "Open the case"
+        },
+        "case": {
+          "stages_title": "Where the case stands",
+          "justification": "Why: {text}",
+          "statutory_open": "One legal step of the Journey is still open. | {count} legal steps of the Journey are still open.",
+          "open": {
+            "title": "Open this case?",
+            "description": "You become responsible for planning it. The person and the team are not told.",
+            "submit": "Open the case"
+          },
+          "assess": {
+            "title": "Run the Dismissal Assessment?",
+            "description": "Every registered source is asked about protected situations in the notice window. A source that cannot answer is marked unknown for you to attest.",
+            "submit": "Run the assessment"
+          },
+          "submit": {
+            "title": "Send for decision?",
+            "description": "The termination goes to its approvers. Nothing is applied and nobody else is told until the Communication is recorded.",
+            "submit": "Send for decision"
+          },
+          "close": {
+            "title": "Close this case?",
+            "description": "The open operational tasks stay with their owners.",
+            "submit": "Close the case"
+          }
+        },
+        "plan": {
+          "title": "Plan the ending",
+          "revise_title": "Revise the plan",
+          "submit": "Save the plan",
+          "revise_submit": "Save the revision",
+          "intro": "The plan records a new revision of the Notice Record and drafts the termination with the same dates.",
+          "modality": "Type of ending",
+          "regime": "Notice",
+          "last_day": "Last day asked for",
+          "last_day_help": "Leave it empty to take the day the notice gives.",
+          "reduced_hours": "Reduced hours during the notice",
+          "announce_from": "The team may be told from",
+          "announce_from_help": "Before this day, only the people already involved see the ending.",
+          "restarts": "A new type of ending or notice sends the termination for decision again."
+        },
+        "warnings": {
+          "last_day_before_notice": "The last day asked for is before the day notice is given.",
+          "worked_notice_short": "The worked notice is {days} days, shorter than the {noticeDays} days due."
+        },
+        "timeline": {
+          "title": "Notice timeline",
+          "table": "Dates of the notice and their source",
+          "empty": "No plan yet. Plan the ending to see its dates and legal deadlines.",
+          "notice_lane": "Notice",
+          "deadlines_lane": "Legal deadlines",
+          "given": "Notice given",
+          "last_day": "Last day worked",
+          "termination": "Termination date",
+          "projected_end": "End of the notice paid in lieu",
+          "deadline": "Deadline: {code}",
+          "days": "Notice days",
+          "days_value": "{base} + {proportional} proportional",
+          "revision": "Notice Record",
+          "revision_value": "Revision {revision}, by {source}",
+          "sources": {
+            "notice": "From the Notice Record",
+            "deadline": "From the country rules",
+            "communication": "From the Communication"
+          }
+        },
+        "assessment": {
+          "title": "Dismissal Assessment",
+          "empty": "Not assessed yet.",
+          "window": "Window {from} to {until}",
+          "not_current": "Out of date: the plan changed",
+          "attested": "Attested: {text}",
+          "attest_title": "Attest",
+          "attest_intro": "This source could not answer. Say what you checked and what you found; your statement is kept with the assessment.",
+          "attest_submit": "Save the statement",
+          "statement": "Statement",
+          "statement_help": "For example: checked the medical records on file, no restriction.",
+          "outcomes": {
+            "none": "No protection found",
+            "clear": "Clear",
+            "warn": "Warning",
+            "review": "Legal review needed",
+            "block": "Protected: cannot be dismissed",
+            "unknown": "Unknown"
+          },
+          "sources": {
+            "time_off_protection_facts": "Time off",
+            "occupational_health_unfit_at_termination": "Occupational health",
+            "rules_protection_clauses": "Collective agreement clauses",
+            "journeys_representation": "Union office and employee representation"
+          },
+          "codes": {
+            "none_found": "Nothing found in the window",
+            "source_unavailable": "This source is not available here",
+            "not_readable": "You may not read this source",
+            "protected": "A protected situation",
+            "pregnancy": "Pregnancy or maternity",
+            "work_accident": "Work accident",
+            "paternity": "Paternity leave"
+          }
+        },
+        "members": {
+          "title": "Need-to-know List",
+          "help": "Until the Communication, only these people see the case.",
+          "added_at": "Added {at}",
+          "add_title": "Add to the Need-to-know List",
+          "add_intro": "They are told that a confidential case waits for them, without a name. They open it only with the permission to see cases not communicated yet.",
+          "add_submit": "Add",
+          "person": "Person"
+        },
+        "communication": {
+          "title": "Record the Communication",
+          "recorded_title": "Communication",
+          "intro": "When and how the person was told. Recording it opens the Journey and tells whoever needs to know.",
+          "intro_applies": "When and how the person was told. Recording it applies the decided termination, opens the Journey and tells whoever needs to know.",
+          "submit": "Record",
+          "communicated_at": "Told at",
+          "mode": "How",
+          "modes": {
+            "in_person": "In person",
+            "remote": "By video or phone",
+            "registered_letter": "Registered letter"
+          },
+          "acknowledgement": "Acknowledgement",
+          "acknowledgements": {
+            "acceptance": "Signed as received",
+            "refused_with_witnesses": "Refused to sign, before witnesses",
+            "not_reached": "Could not be reached"
+          },
+          "witnesses": "Witnesses",
+          "witnesses_help": "One name per line. Needed when the person refused to sign.",
+          "witnessed_by": "Witnesses: {names}"
+        },
+        "withdraw": {
+          "title": "Withdraw the case",
+          "intro": "The ending does not happen: the termination awaiting decision or authorised is withdrawn with it.",
+          "intro_after": "The person was already told. Withdrawing the case does not undo the Communication.",
+          "reason": "Why",
+          "submit": "Withdraw"
+        },
+        "holdings": {
+          "title": "What the person holds",
+          "empty": "Nothing held on the last day.",
+          "due": "by {date}",
+          "unanswered": "Did not answer, so unknown: {sources}"
+        },
+        "handover": {
+          "title": "Work Hand-over",
+          "progress": "{done} of {total} settled",
+          "edit": "Edit the hand-over",
+          "empty": "No topic yet.",
+          "successor_named": "Taken by {name}",
+          "no_successor": "Nobody named yet",
+          "due": "by {date}",
+          "form_title": "Work Hand-over",
+          "form_intro": "The topics the person passes on and who takes each. Nothing here reassigns work in another module.",
+          "item": "Topic {number}",
+          "topic": "Topic",
+          "description": "Details",
+          "successor": "Who takes it",
+          "state": "State",
+          "due_on": "Due by",
+          "add": "Add a topic",
+          "remove": "Remove this topic",
+          "submit": "Save the hand-over",
+          "states": {
+            "open": "Open",
+            "agreed": "Agreed",
+            "done": "Done",
+            "not_needed": "Not needed"
+          }
+        },
+        "exit": {
+          "title": "Exit Conversation",
+          "help": "Voluntary and identified. Nothing depends on it, and the line manager never reads it.",
+          "offer_title": "Offer an Exit Conversation",
+          "offer_description": "The person may accept or decline it.",
+          "offer_submit": "Offer",
+          "record_title": "Record the conversation",
+          "record_intro": "Only readers of exit material see what you write here.",
+          "record_submit": "Save",
+          "outcome": "Outcome",
+          "outcomes": {
+            "held": "Held",
+            "declined": "Declined by the person"
+          },
+          "held_on": "Held on",
+          "held_value": "Held {date}",
+          "departure_factors": "Departure Factors",
+          "notes": "Notes",
+          "hidden": "Its content is seen only by readers of exit material.",
+          "states": {
+            "scheduled": "Offered",
+            "held": "Held",
+            "declined": "Declined",
+            "not_offered": "Not offered"
+          },
+          "factors": {
+            "pay_and_benefits": "Pay and benefits",
+            "career_growth": "Career growth",
+            "management": "Management",
+            "workload": "Workload",
+            "schedule": "Working hours",
+            "commute": "Commute",
+            "work_environment": "Work environment",
+            "personal_reasons": "Personal reasons",
+            "relocation": "Moving away",
+            "studies": "Studies",
+            "other": "Other"
+          }
+        },
+        "rehire": {
+          "section_title": "Rehire Note",
+          "title": "Set a Rehire Note",
+          "intro": "A note for a future rehire, in one of the allowed categories. Another holder must confirm it; it expires.",
+          "category": "Category",
+          "categories": {
+            "open_legal_matter": "Open legal matter",
+            "dismissal_for_cause": "Dismissed for cause",
+            "integrity_finding": "Integrity finding"
+          },
+          "note": "Note",
+          "note_help": "Facts only, up to 1,000 characters.",
+          "submit": "Save the note",
+          "states": {
+            "set": "Awaiting confirmation",
+            "confirmed": "Confirmed"
+          },
+          "expires": "Expires {date}",
+          "confirm_title": "Confirm this Rehire Note?",
+          "confirm_description": "You confirm what another holder wrote. Whoever set it may not confirm it.",
+          "confirm_submit": "Confirm"
+        },
+        "notifications": {
+          "need_to_know": {
+            "label": "Confidential employment case",
+            "description": "When you are added to the Need-to-know List of a case not communicated yet.",
+            "title": "A confidential employment case waits for you",
+            "body": "Open the Offboarding Cases to read it."
+          }
+        },
+        "privacy": {
+          "offboarding_cases": "Offboarding Cases: the request, the plan and Notice Record, the Dismissal Assessment, the Need-to-know List and the Communication of an ending.",
+          "work_handover": "Work Hand-over: the topics a leaver passes on and who takes them.",
+          "exit_conversations": "Exit Conversations: the identified conversation, its notes and Departure Factors.",
+          "rehire_notes": "Rehire Notes: a confirmed note, in an allowed category, that expires."
+        },
+        "ports": {
+          "offboarding": "Offboarding plan and assessment rules"
+        },
+        "guard": {
+          "case_required": "A termination is planned on an Offboarding Case.",
+          "assessment_required": "The Offboarding Case needs a current Dismissal Assessment."
+        },
+        "errors": {
+          "already_communicated": "The case was already communicated.",
+          "already_member": "This person is already on the list.",
+          "assessment_not_current": "The assessment is out of date: run it again.",
+          "protection_changed": "The protection finding changed after the decision. Review the assessment and obtain a new decision before recording the communication.",
+          "movement_not_applied": "The termination could not be applied. Check the movement and its required evidence before recording the communication.",
+          "assessment_required": "Run the Dismissal Assessment first.",
+          "case_closed": "The case is closed.",
+          "case_disclosed": "The case was already communicated.",
+          "case_not_communicated": "The case has not been communicated yet.",
+          "case_not_decided": "The ending has not been decided yet.",
+          "case_not_open": "The case is no longer open.",
+          "case_not_planning": "The case is no longer being planned.",
+          "case_not_requested": "The case was already opened.",
+          "case_open": "This relationship already has an open Offboarding Case.",
+          "communicated_in_future": "The Communication cannot be in the future.",
+          "confirmer_is_setter": "Whoever set the note may not confirm it.",
+          "date": "Enter a valid date.",
+          "departure_factor": "Choose Departure Factors from the list.",
+          "document": "The notice document was not found.",
+          "exit_before_communication": "An Exit Conversation comes after the Communication.",
+          "exit_not_after_death": "There is no Exit Conversation after a death.",
+          "exit_not_for_cause": "There is no Exit Conversation after a dismissal for cause.",
+          "exit_not_offered": "Offer the Exit Conversation first.",
+          "exit_offered": "The Exit Conversation was already offered.",
+          "exit_outcome": "Choose how the conversation went.",
+          "exit_recorded": "The Exit Conversation was already recorded.",
+          "handover_description": "The details are too long.",
+          "handover_item": "A topic of the hand-over was not found.",
+          "handover_state": "Choose a state from the list.",
+          "handover_too_many": "A hand-over takes up to {max} topics.",
+          "handover_topic": "Enter the topic, up to 200 characters.",
+          "held_on": "The day it was held cannot be in the future or before the Communication.",
+          "instant": "Enter a valid date and time.",
+          "interviewer_is_manager": "The line manager may not hold the Exit Conversation.",
+          "justification_required": "Say why.",
+          "justification_too_long": "The reason is too long (up to {max} characters).",
+          "member_is_subject": "The person the case is about cannot be on its list.",
+          "modality_required": "Choose the type of ending.",
+          "notes_too_long": "The notes are too long (up to {max} characters).",
+          "not_yours": "You may ask only for your own ending or a report's.",
+          "person": "The person was not found.",
+          "plan_applied": "The termination was already applied: its plan cannot change.",
+          "plan_communicated": "After the Communication, only the dates can move.",
+          "plan_required": "Plan the ending first.",
+          "reason_code_required": "Enter the reason code.",
+          "reason_code_too_long": "The reason code is too long (up to {max} characters).",
+          "reason_required": "Say why.",
+          "reason_too_long": "The reason is too long (up to {max} characters).",
+          "rehire_before_communication": "A Rehire Note comes after the Communication.",
+          "rehire_category": "Choose a category from the list.",
+          "rehire_confirmed": "The note was already confirmed.",
+          "rehire_expiry": "The expiry must be after today.",
+          "rehire_note": "Enter the note, up to 1,000 characters.",
+          "rehire_note_exists": "This case already has a Rehire Note.",
+          "relationship_ending": "This relationship already has an end.",
+          "relationship_required": "Choose the relationship.",
+          "source_attested": "This source was already attested.",
+          "source_not_unknown": "Only an unknown source is attested.",
+          "statement_required": "Write what you checked.",
+          "statement_too_long": "The statement is too long (up to {max} characters).",
+          "statutory_open": "Legal steps of the Journey are still open.",
+          "unknown_acknowledgement": "Choose an acknowledgement from the list.",
+          "unknown_initiator": "Choose who asked from the list.",
+          "unknown_modality": "Choose a type of ending from the list.",
+          "unknown_mode": "Choose how the person was told.",
+          "unknown_reduced_hours": "Choose a reduced-hours option from the list.",
+          "unknown_regime": "Choose a notice from the list.",
+          "witnesses": "Up to five witnesses, 200 characters each.",
+          "witnesses_required": "Name the witnesses of the refusal."
+        }
+      }
+    }
+  }
+}

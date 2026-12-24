@@ -1,0 +1,36 @@
+{
+  "huvela": { "insights": { "catalogue": {
+    "intro": "Veja como cada métrica é calculada, quais dados usa e como sua definição mudou.",
+    "metric": "Métrica",
+    "formula": "Fórmula",
+    "changelog": "Histórico de alterações",
+    "version": "Versão {version}",
+    "owner": "Responsável",
+    "sources": "Fontes de dados",
+    "tier": "Nível de divulgação",
+    "tiers": { "open": "Aberto", "sensitive": "Sensível" },
+    "initial_definition": "Definição inicial da métrica de força de trabalho.",
+    "separation_class": "Classe de desligamento",
+    "separation_unavailable": "As classes de desligamento exigem acesso a toda a organização.",
+    "span_size": "Número de subordinados diretos",
+    "fte_exclusions": "Contratos sem equivalente registrado ficam de fora; seus valores não são estimados.",
+    "metrics": {
+      "headcount": { "title": "Quadro de pessoal", "formula": "Vínculos ativos que contam no quadro, incluindo pessoas afastadas." },
+      "workforce": { "title": "Força de trabalho", "formula": "Todos os vínculos ativos, por tipo de vínculo." },
+      "persons": { "title": "Pessoas", "formula": "Pessoas distintas com pelo menos um vínculo ativo." },
+      "fte": { "title": "Equivalentes em tempo integral", "formula": "Soma dos equivalentes em tempo integral registrados nos contratos dos vínculos que contam no quadro." },
+      "average_headcount": { "title": "Quadro médio", "formula": "Dias de vínculo que contam no quadro, divididos pelos dias corridos no período." },
+      "hires": { "title": "Admissões", "formula": "Inícios confirmados, incluindo readmissões e excluindo transferências, sucessões e conversões." },
+      "exits": { "title": "Desligamentos", "formula": "Últimos dias ativos dos vínculos que contam no quadro, excluindo transferências, sucessões e conversões." },
+      "turnover_rate": { "title": "Taxa de rotatividade", "formula": "Desligamentos divididos pelo quadro médio no mesmo período, multiplicados por 100." },
+      "transfers_out": { "title": "Transferências de saída", "formula": "Últimos dias ativos dos vínculos encerrados por transferência dentro do grupo." },
+      "transfers_in": { "title": "Transferências de entrada", "formula": "Primeiros dias ativos dos vínculos iniciados por transferência dentro do grupo." },
+      "new_hire_retention_90d": { "title": "Retenção após 90 dias", "formula": "Proporção de admissões com atividade contínua até o 90º dia, inclusive por vínculo sucessor. Grupos ainda em observação ficam de fora." },
+      "new_hire_retention_12m": { "title": "Retenção após 12 meses", "formula": "Proporção de admissões com atividade contínua até o primeiro aniversário, inclusive por vínculo sucessor. Grupos ainda em observação ficam de fora." },
+      "span_of_control": { "title": "Amplitude de gestão", "formula": "Mediana de subordinados diretos ativos entre gestores com pelo menos um, considerando a gestão interina quando aplicável." },
+      "management_layers": { "title": "Níveis de gestão", "formula": "Número de vínculos no caminho hierárquico ativo mais longo dentro do escopo." },
+      "internal_mobility_rate": { "title": "Taxa de mobilidade interna", "formula": "Mudanças de cargo e transferências elegíveis divididas pelo quadro médio, multiplicadas por 100. Transferências dentro do grupo contam no escopo da organização." },
+      "promotion_rate": { "title": "Taxa de promoção", "formula": "Promoções aplicadas divididas pelo quadro médio, multiplicadas por 100." }
+    }
+  } } }
+}

@@ -1,0 +1,136 @@
+{
+  "huvela": {
+    "analytics": {
+      "cell_states": {
+        "suppressed": "Suprimido",
+        "unavailable": "Indisponível",
+        "not_applicable": "Não se aplica",
+        "timeout": "Demorou demais"
+      },
+      "tiers": {
+        "open": "Aberto",
+        "sensitive": "Sensível",
+        "protected": "Protegido"
+      },
+      "tiers_help": {
+        "open": "Nível aberto: todas as linhas estão dentro do seu próprio acesso, então nada é suprimido por privacidade.",
+        "sensitive": "Nível sensível: se você não pode ler os registros de origem, os agregados devem respeitar o tamanho mínimo do grupo. A supressão não impede todas as deduções feitas com dados externos, conhecimento prévio ou comparações entre períodos."
+      },
+      "reasons": {
+        "below_minimum": "Poucas pessoas para mostrar",
+        "dominance": "Uma ou duas pessoas dominariam este número",
+        "membership_change": "Poucas pessoas mudaram desde o último número",
+        "complementary": "Ocultado para proteger outro número",
+        "before_cutover": "Antes de o histórico no Huvela estar completo",
+        "not_closed": "O período ainda não está fechado",
+        "currency_mix": "Valores em moedas diferentes não podem ser somados",
+        "no_coverage": "Nenhuma fonte cobre esta célula",
+        "zero_denominator": "Não há base para a divisão",
+        "timeout": "O cálculo demorou demais"
+      },
+      "errors": {
+        "join_cardinality": "Um fato correspondeu a mais de um registro ({what}) e seria contado duas vezes.",
+        "too_many_cells": "Esta pergunta gera {count} células; o limite é {cap}. Escolha menos dimensões ou um período mais longo por célula.",
+        "finer_than_source": "A fonte {source} registra períodos inteiros maiores que os escolhidos. Escolha uma granularidade maior.",
+        "too_many_dimensions": "Uma pergunta detalha um número por no máximo {max} dimensões.",
+        "dimension_not_allowed": "Este número não pode ser detalhado pela dimensão {dimension}.",
+        "too_many_filters": "Uma pergunta aceita no máximo {max} filtros.",
+        "filter_not_allowed": "Este número não pode ser filtrado pela dimensão {dimension}.",
+        "granularity": "Escolha mês, trimestre, ano ou o período inteiro.",
+        "period": "O período termina antes de começar.",
+        "guarded_metric": "Este número não pode ser combinado com um detalhamento restrito.",
+        "guarded_filter": "Seu nível de acesso atual não permite filtrar este detalhamento restrito.",
+        "freeze_reason": "Informe um motivo de até 500 caracteres para guardar este resultado.",
+        "no_spine": "Os dados do quadro de que este número precisa ainda não estão disponíveis.",
+        "no_source": "A fonte {source} de que este número precisa não está disponível.",
+        "source_version": "A fonte {source} mudou desde que este número foi definido.",
+        "subject_not_joined": "A fonte {source} ainda não pode ser contada contra o quadro.",
+        "no_dimension": "A dimensão {dimension} não está disponível.",
+        "as_known_at_unsupported": "Estas fontes não respondem como num momento passado: {sources}.",
+        "no_released_cells": "Estes números divulgados não estão disponíveis."
+      },
+      "privacy": {
+        "results": "Conservar os números entregues ou guardados, junto com as informações necessárias para explicá-los.",
+        "query_log": "Registrar quem executou ou abriu uma consulta de análise, sem registrar os números nem quem contribuiu para eles."
+      },
+      "dimensions": {
+        "legal_entity": "Empresa",
+        "establishment": "Estabelecimento",
+        "unit": "Unidade"
+      },
+      "granularities": {
+        "month": "Mês",
+        "quarter": "Trimestre",
+        "year": "Ano",
+        "total": "Período inteiro"
+      },
+      "buckets": {
+        "total": "Período inteiro",
+        "quarter": "{quarter}º tri. {year}"
+      },
+      "scope": {
+        "label": "Escopo",
+        "search": "Buscar escopos",
+        "kinds": {
+          "organization": "Organização inteira",
+          "legal_entity": "Empresa",
+          "establishment": "Estabelecimento",
+          "unit": "Unidade e as unidades abaixo dela"
+        },
+        "groups": {
+          "legal_entity": "Empresas",
+          "establishment": "Estabelecimentos",
+          "unit": "Unidades"
+        }
+      },
+      "period": {
+        "from": "Mês inicial",
+        "to": "Mês final",
+        "granularity": "Detalhar por"
+      },
+      "explanation": {
+        "title": "Como este número é calculado",
+        "unknown_value": "Não registrado",
+        "numerator": "Numerador",
+        "denominator": "Denominador",
+        "days": "Dias no período",
+        "scope": "{kind}. Só as pessoas a que você tem acesso são contadas.",
+        "scope_named": "{kind}: {name}. Só as pessoas a que você tem acesso são contadas.",
+        "current_knowledge": "Conhecimento atual, com as correções feitas até agora",
+        "as_known_at": "Como se sabia em {at}",
+        "provisional": "Provisório",
+        "components": "Componentes",
+        "what_was_counted": "O que foi contado",
+        "period": "Período",
+        "period_value": "De {from} a {to}, por {granularity}",
+        "reference_date": "Data de referência",
+        "bucket_end": "Estoques são contados no último dia de cada período",
+        "scope_label": "Escopo",
+        "knowledge": "Dados",
+        "exclusions": {
+          "restricted_records": "{count} registro restrito ficou de fora. | {count} registros restritos ficaram de fora."
+        },
+        "sources": "Fontes",
+        "source": "{code}, versão {version}",
+        "closed_through": "Definitivo até {date}",
+        "not_closed": "Nenhum período é definitivo ainda",
+        "complete_since": "Histórico completo desde {date}",
+        "definition": "Definição",
+        "version": "Versão {version}",
+        "minimum": "Células com menos de {minimum} pessoas não são mostradas.",
+        "calculated_at": "Calculado em {at}",
+        "open_catalogue": "Ver a definição no catálogo"
+      },
+      "tile": {
+        "total": "Total",
+        "period": "De {from} a {to}",
+        "excludes_nothing": "Nada fica de fora além do que a definição diz.",
+        "explain_value": "Como o número é calculado: {metric}",
+        "compared": "Período comparado: {value}",
+        "bucket": "Período",
+        "explain_bucket": "Como o número deste período é calculado: {bucket}",
+        "explain_row": "Como o número desta linha é calculado: {row}"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "collective": {
+            "capability": "Collective vacation (férias coletivas, CLT arts. 139 to 141): reviewed, to be validated by a specialist.",
+            "issues": {
+              "too_many_periods": "{count} collective periods in {year} over this scope: at most {max} a year.",
+              "period_too_short": "Period {period} has {days} calendar days: each must have at least {min}."
+            },
+            "exclusions": {
+              "on_leave": "Already away on these dates: program their vacation individually later.",
+              "not_covered": "Not under the CLT vacation regime (an intern’s recess, an officer): program their time off individually."
+            },
+            "warnings": {
+              "balance_unknown": "The balance is not known (no lot or opening state): nothing goes to paid leave until it is.",
+              "paid_leave_loses_period": "Paid leave (licença remunerada) of more than 30 days loses the acquisition period (período aquisitivo; CLT art. 133, II).",
+              "new_acquisition_period": "Less than twelve months of service: proportional days, and a new acquisition period (período aquisitivo) starts on the return (CLT art. 140)."
+            }
+          },
+          "vacation": {
+            "basis": {
+              "collective_restart": "Closed by the collective vacation of {startsOn} with {avos}/{months} of the days; the next period starts on {returnOn} ({reference})."
+            }
+          }
+        }
+      }
+    }
+  }
+}

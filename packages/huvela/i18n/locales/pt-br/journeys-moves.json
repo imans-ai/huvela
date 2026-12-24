@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "moves": {
+    "title": "Alterações de equipamentos propostas",
+    "description": "Confira as alterações propostas. Esta visualização não entrega nem devolve equipamentos.",
+    "line": "{name} × {quantity}",
+    "held": "Em custódia",
+    "unchanged": "Não há alterações de equipamentos propostas.",
+    "unavailable": "A proposta de equipamentos não está disponível.",
+    "actions": { "keep": "Manter", "return": "Devolver", "add": "Adicionar", "carry_over": "Transferir" }
+  } } }
+}

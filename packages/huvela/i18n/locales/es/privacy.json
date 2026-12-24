@@ -1,0 +1,65 @@
+{
+  "huvela": {
+    "privacy": {
+      "permissions": {
+        "view": "Ver el registro de actividades de tratamiento, los bloqueos legales y los lotes de eliminación",
+        "manage": "Gestionar el registro de actividades de tratamiento y exportar los datos de una persona",
+        "disposal_approve": "Aprobar la eliminación de datos personales",
+        "holds_manage": "Aplicar y levantar bloqueos legales",
+        "restricted_view": "Leer registros conservados con acceso restringido, con un motivo"
+      },
+      "privacy": {
+        "governance": "Gobernanza de la privacidad: conservación, bloqueos legales y eliminación de datos personales, guardados para probar qué se eliminó, cuándo y por qué."
+      },
+      "retention_states": {
+        "active": "Activo",
+        "retained_restricted": "Conservado, acceso restringido",
+        "disposed": "Eliminado"
+      },
+      "disposal_batch_states": {
+        "proposed": "Propuesto",
+        "approved": "Aprobado",
+        "executed": "Ejecutado"
+      },
+      "disposal_outcomes": {
+        "pending": "Pendiente",
+        "disposed": "Eliminado",
+        "held": "Retenido por un bloqueo legal",
+        "deferred": "Aún no vencido",
+        "no_handler": "Nada puede eliminarlo"
+      },
+      "legal_bases": {
+        "consent": "Consentimiento",
+        "contract": "Ejecución de un contrato",
+        "legal_obligation": "Obligación legal o regulatoria",
+        "legitimate_interest": "Interés legítimo",
+        "exercise_of_rights": "Ejercicio de derechos en un proceso",
+        "vital_interest": "Protección de la vida",
+        "health_protection": "Protección de la salud",
+        "credit_protection": "Protección del crédito",
+        "fraud_prevention": "Prevención del fraude y seguridad",
+        "public_interest": "Administración pública",
+        "research": "Investigación"
+      },
+      "errors": {
+        "reason_required": "Indique un motivo.",
+        "unknown_activity": "Ningún módulo declara esta actividad de tratamiento.",
+        "below_minimum": "El plazo de conservación no puede ser menor que el mínimo legal de {minimum} meses.",
+        "not_whole_months": "Indique el plazo de conservación en meses enteros.",
+        "already_disposed": "Este registro ya fue eliminado.",
+        "hold_already_lifted": "Este bloqueo legal ya fue levantado.",
+        "batch_not_proposed": "Solo se puede aprobar un lote propuesto.",
+        "batch_not_approved": "Solo se puede ejecutar un lote aprobado.",
+        "unknown_instance_kind": "Ningún módulo registró este tipo de instancia de registro.",
+        "nothing_to_confirm": "Esta operación no tiene plazo de conservación que confirmar: los registros se conservan sin fin.",
+        "not_counted_in_statistics": "Esta actividad no cuenta sus registros en estadísticas.",
+        "objected_to_statistics": "Esta persona se opuso a ser contada en estadísticas.",
+        "unknown_item_clock": "Ningún módulo registró este plazo de conservación.",
+        "wrong_item_kind": "Este plazo de conservación es de otro tipo de elemento.",
+        "unknown_trigger": "Este plazo de conservación no tiene ese hito.",
+        "item_not_tracked": "Este elemento aún no tiene plazo de conservación.",
+        "item_clock_ended": "La conservación de este elemento ya terminó."
+      }
+    }
+  }
+}

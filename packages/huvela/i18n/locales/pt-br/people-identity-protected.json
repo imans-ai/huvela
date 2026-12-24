@@ -1,0 +1,168 @@
+{
+  "huvela": {
+    "people": {
+      "identity_protected": {
+        "tab": "Declarações e cota",
+        "tab_notice": "Dados protegidos. Gestores nunca os veem, e toda leitura é registrada.",
+        "privacy": {
+          "statutory_declarations": "Manter as características que a lei exige que o empregador declare nas obrigações, como raça/cor e deficiência, com quem declarou e quando.",
+          "quota_eligibility": "Manter se a pessoa conta para uma cota legal de contratação, com fundamento e validade, sem detalhes médicos.",
+          "self_identification": "Manter o que a pessoa escolhe dizer sobre si para fins de diversidade, com consentimento, legível só por ela.",
+          "composition_releases": "Guardar quais pessoas cada detalhamento de diversidade contou, e seus números com supressão, para que um detalhamento posterior não revele ninguém por diferença."
+        },
+        "form": {
+          "save": "Salvar"
+        },
+        "declarations": {
+          "title": "Declarações para fins legais — {entity}",
+          "description": "O que as obrigações do país exigem, a partir das tabelas oficiais.",
+          "no_fields": "Este país ainda não pede declarações para fins legais aqui.",
+          "not_declared": "Não declarado",
+          "answer": "Resposta",
+          "answer_value": "Declarou um valor",
+          "answer_declined": "Prefere não informar",
+          "unknown_value": "Valor fora da tabela atual",
+          "sources": {
+            "self": "Declarado pela pessoa",
+            "transcribed": "Transcrito de documento"
+          },
+          "maps_to": "enviado com o código oficial {code}",
+          "no_official_code": "nenhum código oficial é enviado",
+          "history": "Declarações anteriores ({count}) | Declaração anterior ({count}) | Declarações anteriores ({count})",
+          "change": "Alterar",
+          "record": "Registrar",
+          "record_named": "Registrar {field} — {entity}",
+          "form_title": "Declaração: {field}",
+          "form_intro": "Empresa: {entity}. A nova declaração substitui a atual, que fica no histórico.",
+          "source": "Origem",
+          "declared_on": "Data da declaração",
+          "retired_field": "Campo não mais exigido"
+        },
+        "quota": {
+          "title": "Elegibilidade à cota",
+          "description": "Se a pessoa conta para uma cota legal de contratação. Nenhum detalhe médico fica aqui.",
+          "record": "Registrar avaliação",
+          "none": "Nenhuma avaliação registrada.",
+          "kinds": {
+            "disability": "Cota de pessoas com deficiência"
+          },
+          "statuses": {
+            "pending": "Pendente",
+            "eligible": "Elegível",
+            "not_eligible": "Não elegível",
+            "expired": "Vencida"
+          },
+          "bases": {
+            "certified_disability": "Deficiência atestada",
+            "rehabilitated": "Reabilitado pela Previdência"
+          },
+          "expiring": "Vence em breve",
+          "period": "{from} a {to}",
+          "since": "Desde {from}",
+          "evidence_held": "Comprovação guardada em documento de saúde",
+          "update": "Nova avaliação",
+          "update_named": "Nova avaliação — {entity}",
+          "form_title": "Elegibilidade à cota",
+          "form_intro": "Registre só o resultado. A comprovação clínica fica no documento de saúde.",
+          "legal_entity": "Empresa",
+          "status": "Situação",
+          "basis": "Fundamento",
+          "assessor": "Avaliado por",
+          "assessor_help": "O profissional que fez a avaliação.",
+          "assessed_on": "Data da avaliação",
+          "valid_until": "Válida até (opcional)",
+          "evidence": "Arquivo de comprovação",
+          "evidence_help": "Envie o laudo externo ou o certificado de reabilitação. Você não poderá abrir o arquivo após o envio.",
+          "evidence_required": "Selecione um arquivo de comprovação dentro do limite de envio.",
+          "council": "Conselho profissional",
+          "registration": "Número de registro",
+          "unverified": "Não verificado",
+          "sources": {
+            "transcribed": "Transcrição de documento externo",
+            "quota_assessment": "Avaliação de saúde ocupacional"
+          }
+        },
+        "self": {
+          "title": "Autoidentificação voluntária",
+          "description": "Só para fins de diversidade. Responder é opcional, você pode recusar qualquer pergunta, e ninguém mais lê suas respostas individuais: nem seu gestor, nem o RH.",
+          "withdrawn": "Você retirou seu consentimento e suas respostas foram apagadas. Pode responder de novo quando quiser.",
+          "questions": {
+            "gender_identity": "Identidade de gênero",
+            "sexual_orientation": "Orientação sexual",
+            "race": "Raça/cor",
+            "disability": "Você tem alguma deficiência?"
+          },
+          "options": {
+            "gender_identity": {
+              "woman": "Mulher",
+              "man": "Homem",
+              "non_binary": "Não binária",
+              "another": "Outra identidade"
+            },
+            "sexual_orientation": {
+              "heterosexual": "Heterossexual",
+              "lesbian_or_gay": "Lésbica ou gay",
+              "bisexual": "Bissexual",
+              "another": "Outra orientação"
+            },
+            "race": {
+              "white": "Branca",
+              "black": "Preta",
+              "brown": "Parda",
+              "asian": "Amarela",
+              "indigenous": "Indígena",
+              "another": "Outra"
+            },
+            "disability": {
+              "no": "Não",
+              "yes": "Sim"
+            }
+          },
+          "declined": "Prefiro não informar",
+          "not_answered": "Deixar sem resposta",
+          "save": "Salvar minhas respostas",
+          "saved": "Suas respostas foram salvas.",
+          "withdraw": "Retirar meu consentimento",
+          "withdraw_confirm": "Todas as suas respostas serão apagadas agora. Retirar o consentimento?",
+          "withdraw_submit": "Retirar e apagar",
+          "keep": "Manter minhas respostas"
+        },
+        "errors": {
+          "outside_population": "Você não pode ver esta pessoa.",
+          "class_not_covered": "Seu acesso não inclui dados protegidos desta pessoa.",
+          "no_relationship_in_entity": "A pessoa não tem vínculo com essa empresa.",
+          "declared_on_future": "A data da declaração não pode estar no futuro.",
+          "unknown_source": "Escolha a origem.",
+          "unknown_field": "Este país não pede esse campo.",
+          "unknown_value": "Escolha um valor da tabela oficial.",
+          "unknown_status": "Escolha a situação.",
+          "unknown_basis": "Escolha o fundamento.",
+          "basis_required": "A conclusão precisa de comprovação.",
+          "pending_has_basis": "Um registro pendente não pode incluir uma conclusão.",
+          "assessment_not_found": "Não foi encontrada uma avaliação concluída correspondente.",
+          "qualification_required": "Selecione a condição de enquadramento.",
+          "assessed_on_required": "Informe a data da avaliação.",
+          "assessor_credentials_required": "Informe o nome, o conselho e o registro do profissional.",
+          "assessed_on_future": "A data da avaliação não pode estar no futuro.",
+          "validity_order": "O fim vem antes da avaliação.",
+          "assessor_too_long": "Texto longo demais.",
+          "assessor_required": "Informe quem avaliou.",
+          "evidence_not_found": "Esse documento não está entre os documentos da pessoa.",
+          "evidence_not_health": "A comprovação precisa ser um documento de saúde.",
+          "not_linked": "Seu usuário ainda não está vinculado a uma pessoa.",
+          "unknown_question": "Pergunta desconhecida.",
+          "question_twice": "Uma pergunta foi respondida duas vezes.",
+          "unknown_option": "Escolha uma das opções.",
+          "nothing_answered": "Responda pelo menos uma pergunta.",
+          "unknown_dimension": "Esta característica protegida não pode ser detalhada aqui.",
+          "unknown_open_dimension": "O detalhamento só pode ser cruzado com a empresa ou com o tipo de vínculo.",
+          "unknown_flow": "Escolha admissões ou desligamentos.",
+          "exits_statutory_only": "Desligamentos são detalhados só pelas declarações obrigatórias, nunca pela autoidentificação voluntária.",
+          "unknown_period": "Escolha um trimestre para a composição ou um ano para admissões e desligamentos.",
+          "period_not_closed": "O período ainda não fechou.",
+          "aggregate_only": "Os detalhamentos de diversidade só abrem com um acesso de diversidade sobre todo o escopo."
+        }
+      }
+    }
+  }
+}

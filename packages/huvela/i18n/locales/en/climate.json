@@ -1,0 +1,62 @@
+{
+  "huvela": {
+    "climate": {
+      "analytics": {
+        "results": "Released survey results",
+        "rule": "Results, participation and survey coverage follow the Round’s original release rules.",
+        "fixedScope": "These survey results can only be viewed as released, without choosing another scope."
+      },
+      "permissions": {
+        "view": "View surveys, series and rounds",
+        "manage": "Design surveys, open and close rounds",
+        "configure": "Configure listening settings",
+        "results_team": "See the results of the groups I head",
+        "results_read": "Read released survey results",
+        "results_export": "Export survey results",
+        "plans_team": "Manage action plans for the groups I head",
+        "plans_manage": "Manage every action plan",
+        "comments_review": "Review survey comments"
+      },
+      "engagement": {
+        "title": "Listening settings",
+        "separation": "Strict separation for comment review",
+        "separation_help": "Keep round openers and heads or acting managers of units in the audience from reviewing comments on that round.",
+        "relax": "Turn off strict separation?",
+        "relax_help": "People who were excluded by separation may now review if they are named and have the required access. The change is recorded in the audit log.",
+        "saved": "Listening settings saved",
+        "fatigue": "Invitation limit",
+        "fatigue_help": "After three invitations in 30 days, new mood, pulse and journey invitations are skipped. General climate, eNPS and exit surveys count toward the limit but are never skipped.",
+        "share": "Results sharing date",
+        "share_help": "Set the date promised to respondents when scheduling each round. The design default is 30 days after close."
+      },
+      "nav": {
+        "my_listening": "Listening",
+        "my_listening_description": "Open surveys, shared results, what changed and where to speak up.",
+        "team_listening": "Team listening",
+        "team_listening_description": "My groups' results and their action plans.",
+        "group": "Listening",
+        "surveys": "Surveys and series",
+        "surveys_description": "Surveys, their rounds and journey series.",
+        "plans": "Action plans",
+        "plans_description": "What each group decided to do about its results.",
+        "bank": "Question Bank",
+        "bank_description": "Questions shared across surveys, for comparison.",
+        "settings": "Listening and recognition",
+        "settings_description": "Survey settings, recognition settings and Company Values."
+      },
+      "breadcrumbs": {
+        "suggest": "Suggest something",
+        "survey": "Survey",
+        "series": "Series",
+        "round": "Round",
+        "results": "Results",
+        "comments": "Comments",
+        "plan": "Action plan"
+      },
+      "placeholder": {
+        "title": "Not available yet",
+        "description": "This page is still being built. Listening will appear here as soon as it is ready."
+      }
+    }
+  }
+}

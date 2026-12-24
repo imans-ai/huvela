@@ -1,0 +1,51 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "obligations": {
+          "datasets": {
+            "layout": "Leiaute dos eventos do eSocial",
+            "definitions": "Obrigações legais do empregador: eventos do eSocial, FGTS, tributos e declarações anuais"
+          },
+          "notes": {
+            "fact_notices_only": "O Huvela prepara avisos de fatos para o responsável pelo envio. Não transmite eventos ao eSocial.",
+            "layout_incomplete": "O leiaute e as regras de precedência aguardam revisão especializada.",
+            "definitions_validation": "Os prazos seguem a pesquisa dos documentos de eSocial e obrigações e ficam marcados como não confirmados até a validação por um especialista."
+          },
+          "filing_families": {
+            "tables": "Eventos de tabela",
+            "non_periodic": "Eventos não periódicos",
+            "sst": "Eventos de SST",
+            "periodic": "Eventos periódicos"
+          },
+          "counterparties": {
+            "esocial": "eSocial",
+            "fgts": "FGTS (Caixa)",
+            "receita_federal": "Receita Federal",
+            "worker": "A pessoa trabalhadora"
+          },
+          "definitions": {
+            "admission_filing": "Admissão no eSocial (S-2200)",
+            "preliminary_admission_filing": "Admissão preliminar no eSocial (S-2190)",
+            "tsve_start_filing": "Início de TSVE (S-2300)",
+            "contract_change_filing": "Alteração contratual no eSocial (S-2206)",
+            "tsve_change_filing": "Alteração contratual de TSVE (S-2306)",
+            "personal_data_filing": "Alteração cadastral no eSocial (S-2205)",
+            "leave_filing": "Afastamento no eSocial (S-2230)",
+            "reinstatement_filing": "Reintegração no eSocial (S-2298)",
+            "termination_filing": "Desligamento no eSocial (S-2299)",
+            "tsve_end_filing": "Término de TSVE (S-2399)",
+            "termination_payment": "Pagamento das verbas rescisórias e entrega dos documentos",
+            "fgts_termination": "FGTS rescisório",
+            "periodic_closing": "Fechamento dos eventos periódicos do eSocial (S-1299)",
+            "fgts_monthly": "Recolhimento mensal do FGTS (FGTS Digital)",
+            "contributions_payment": "Pagamento das contribuições previdenciárias (DARF)",
+            "dctfweb": "DCTFWeb",
+            "efd_reinf": "EFD-Reinf",
+            "income_statements": "Informe de rendimentos às pessoas trabalhadoras"
+          }
+        }
+      }
+    }
+  }
+}

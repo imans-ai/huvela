@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "services": {
+      "worklist": {
+        "title": "Central de atención",
+        "search": "Buscar por protocolo, persona o servicio",
+        "views": {
+          "mine": "Míos",
+          "unassigned": "Sin asignar",
+          "waiting": "Esperando a la persona",
+          "on_hold": "En espera",
+          "to_tell": "Por avisar",
+          "routing_gaps": "Brechas de enrutamiento",
+          "all": "Todas mis centrales"
+        },
+        "empty": {
+          "mine": {
+            "title": "Nada asignado a usted",
+            "description": "Tome una solicitud en «Sin asignar» o espere a que el responsable de la central le asigne una."
+          },
+          "unassigned": {
+            "title": "Cada solicitud está asignada",
+            "description": "Las solicitudes nuevas llegan aquí hasta que alguien las tome."
+          },
+          "waiting": {
+            "title": "Nadie a quien esperar",
+            "description": "Aquí aparecen las solicitudes en que la central preguntó algo a la persona."
+          },
+          "on_hold": {
+            "title": "Nada en espera",
+            "description": "Aquí aparecen las solicitudes que esperan a un tercero, una fecha o una aprobación."
+          },
+          "to_tell": {
+            "title": "Nada por avisar",
+            "description": "Las respuestas para quien no entra al sistema esperan aquí hasta que alguien avise a la persona."
+          },
+          "routing_gaps": {
+            "title": "Ninguna brecha de enrutamiento",
+            "description": "Una solicitud que nadie de su central puede leer aparecería aquí, solo con su protocolo."
+          },
+          "all": {
+            "title": "Ninguna solicitud abierta",
+            "description": "Las solicitudes a las centrales que usted atiende aparecen aquí."
+          }
+        },
+        "columns": {
+          "protocol": "Protocolo",
+          "service": "Servicio",
+          "requester": "Persona",
+          "state": "Estado",
+          "assignee": "Atendido por",
+          "desk": "Central",
+          "updated": "Última actividad"
+        },
+        "filters": {
+          "category": "Categoría",
+          "legal_entity": "Empresa",
+          "origin": "Cómo llegó",
+          "anyone": "Cualquiera"
+        },
+        "filters_title": "Filtrar solicitudes",
+        "clear_filters": "Borrar filtros",
+        "unassigned": "Sin asignar",
+        "confidential": "Solicitud confidencial",
+        "gap": "Brecha de enrutamiento",
+        "gap_detail": "Nadie de esta central podía leerla cuando llegó. El responsable de la central puede pedir una concesión de acceso o nombrar un miembro y después asignarla.",
+        "gaps_note": "Solicitudes que nadie de su central puede leer, solo con protocolo, empresa y central. Usted las ve porque es responsable de una central.",
+        "away": "Ausente hoy",
+        "open": "Abrir",
+        "claim": "Tomarla",
+        "claimed": "La solicitud {protocol} ahora es suya",
+        "claim_failed": "No se pudo tomar la solicitud.",
+        "assign": "Asignar",
+        "unassign": "Dejar sin asignar",
+        "assigned_toast": "Guardado",
+        "menu": "Acciones de la solicitud {protocol}",
+        "events": {
+          "assigned": "Asignación cambiada"
+        },
+        "panel": {
+          "title": "Sobre la persona",
+          "person": "Persona",
+          "away": "Ausente hoy",
+          "relationship": "Empresa",
+          "registration": "Legajo {number}",
+          "establishment": "Establecimiento",
+          "job": "Puesto",
+          "manager": "Responsable",
+          "not_covered": "Su acceso no cubre los datos de empleo de esta persona. Usted ve solo lo que está en la solicitud.",
+          "other_requests": "Otras solicitudes que puede abrir",
+          "no_other_requests": "Ninguna."
+        },
+        "templates": {
+          "page": "Respuestas listas",
+          "description": "Textos listos para las respuestas de sus centrales. La respuesta lista completa el nombre de la persona, el protocolo, el servicio y su nombre; usted la lee y ajusta antes de enviar.",
+          "desk": "Central",
+          "add": "Nueva respuesta lista",
+          "edit": "Editar «{title}»",
+          "save": "Guardar respuesta lista",
+          "saved": "Respuesta lista guardada",
+          "empty": "Esta central aún no tiene respuestas listas.",
+          "no_desk": "Usted aún no atiende ninguna central, así que no hay respuestas listas para escribir.",
+          "key": "Clave",
+          "key_hint": "Letras minúsculas, dígitos y guiones bajos; no puede cambiar después.",
+          "locale": "Idioma",
+          "locales": {
+            "pt-br": "Portugués (Brasil)",
+            "en": "Inglés",
+            "es": "Español"
+          },
+          "title_field": "Título",
+          "body": "Texto",
+          "fields": "Campos que puede usar: {fields}",
+          "retired": "Retirada",
+          "retired_hint": "Una respuesta lista retirada queda aquí y deja de ofrecerse.",
+          "retired_badge": "Retirada",
+          "insert": "Insertar respuesta lista",
+          "manage": "Gestionar respuestas listas"
+        },
+        "routing": {
+          "tab": "Enrutamiento",
+          "gaps_title": "Brechas de enrutamiento",
+          "gaps_description": "Reglas cuya central no tiene a nadie que cubra a las personas que recibe. Las solicitudes enviadas allí llegan sin nadie que pueda leerlas. Resuélvalo con una concesión de acceso, un miembro u otra regla.",
+          "no_gaps": {
+            "title": "Ninguna brecha de enrutamiento",
+            "description": "Cada regla tiene a alguien para las personas que recibe."
+          },
+          "gap_line": "{desk}, nadie para: {entity}",
+          "default_desk": "Central predeterminada",
+          "rule_n": "Regla {number}",
+          "rules_title": "Reglas por servicio",
+          "no_services": {
+            "title": "Ningún servicio de central",
+            "description": "Cree primero un servicio de central."
+          },
+          "columns": {
+            "service": "Servicio",
+            "default_desk": "Central predeterminada",
+            "rules": "Reglas, en orden"
+          },
+          "no_rules": "Todo va a la central predeterminada.",
+          "rules_count": "Ninguna regla | {count} regla | {count} reglas",
+          "unknown_place": "(ya no existe)",
+          "edit": "Enrutamiento: {name}",
+          "save": "Guardar reglas",
+          "saved": "Reglas guardadas",
+          "order_hint": "La primera regla que se cumple para el contrato de la persona elige la central; si ninguna se cumple, la solicitud va a la central predeterminada ({desk}).",
+          "restricted_hint": "Este servicio es confidencial: solo puede ir a centrales con lista de miembros.",
+          "condition": "Criterio",
+          "kinds": {
+            "establishment": "Establecimiento",
+            "legal_entity": "Empresa",
+            "country": "País"
+          },
+          "country_placeholder": "Dos letras, como PT",
+          "desk": "Enviar a",
+          "add_rule": "Añadir regla",
+          "move_up": "Subir la regla {number}",
+          "move_down": "Bajar la regla {number}",
+          "remove": "Quitar la regla {number}"
+        },
+        "errors": {
+          "service_retired": "Este servicio fue retirado.",
+          "unknown_desk": "Elija una de las centrales.",
+          "restricted_needs_member_list": "Un servicio confidencial solo va a una central con lista de miembros.",
+          "unknown_legal_entity": "Elija una de las empresas.",
+          "unknown_establishment": "Elija uno de los establecimientos.",
+          "routing_rules": "Las reglas son una lista.",
+          "too_many": "Como máximo {max}.",
+          "desk_key": "Elija una de las centrales.",
+          "routing_condition": "Elija un establecimiento, una empresa o un país.",
+          "routing_country": "Un país son dos letras, como PT o BR.",
+          "routing_condition_required": "Cada regla necesita un criterio; la central predeterminada recibe el resto.",
+          "routing_rule_repeated": "Otra regla ya tiene este criterio.",
+          "not_in_this_state": "No es posible con la solicitud en este estado.",
+          "no_linked_person": "Su usuario no está vinculado a una persona del directorio.",
+          "already_yours": "Esta solicitud ya es suya.",
+          "already_assigned": "Alguien ya atiende esta solicitud; el responsable de la central puede reasignarla.",
+          "lead_only": "Solo el responsable de esta central asigna sus solicitudes.",
+          "assignee_cannot_read": "Esta persona no puede leer la solicitud: elija un agente de la central que pueda.",
+          "no_change": "La solicitud ya está con esta persona.",
+          "template_key": "La clave son letras minúsculas, dígitos y guiones bajos.",
+          "template_locale": "Elija un idioma.",
+          "title_required": "Dé un título a la respuesta lista.",
+          "title_too_long": "El título tiene como máximo {max} caracteres.",
+          "body_required": "Escriba el texto de la respuesta lista.",
+          "body_too_long": "El texto tiene como máximo {max} caracteres.",
+          "unknown_template_field": "{name} no es un campo que la respuesta lista complete.",
+          "retired_flag": "Indique si la respuesta lista está retirada."
+        }
+      }
+    }
+  }
+}

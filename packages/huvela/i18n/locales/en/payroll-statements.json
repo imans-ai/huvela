@@ -1,0 +1,254 @@
+{
+  "huvela": {
+    "payroll": {
+      "permissions": {
+        "view_own": "See my own pay statements",
+        "ask": "Ask a question about my pay statement"
+      },
+      "privacy": {
+        "results": "Results returned by the external processor: statement files and their matching",
+        "statements": "Pay statements published to each person, payment evidence and questions about statements"
+      },
+      "statement_kinds": {
+        "payslip": "Payslip (holerite)",
+        "thirteenth_statement": "13th salary statement",
+        "vacation_receipt": "Vacation receipt",
+        "termination_statement": "Termination statement",
+        "income_statement": "Annual income statement",
+        "payment_receipt": "Payment receipt"
+      },
+      "results": {
+        "title": "Result",
+        "description": "The statements the processor returned, one file per person. Every file is matched to a person by someone before anything is published.",
+        "accept": "Accept the result",
+        "upload_title": "Upload the returned statements",
+        "upload_help": "One PDF per person, with the Registration Number in the file name (for example holerite_000123.pdf). A file that names nobody, or more than one person, goes to quarantine.",
+        "upload_label": "Drop the PDF files here",
+        "upload": "Upload",
+        "empty_title": "No result yet",
+        "empty_description": "When the processor returns the statements, upload them here to match them to each person.",
+        "version": "Result version {number}",
+        "states": {
+          "received": "Being matched",
+          "accepted": "Accepted",
+          "superseded": "Replaced by a later upload"
+        },
+        "received": "Received {at}",
+        "received_from": "Received {at} from {name}",
+        "comparison_unavailable": "Comparison of sent and returned lines: unavailable. The processor returned documents only, without lines or totals.",
+        "blockers_title": "Before the result can be accepted",
+        "queue_title": "Matching queue",
+        "queue_keys": "to move between files",
+        "queue_counts": "{quarantined} in quarantine · {proposed} proposed · {confirmed} confirmed · {dismissed} dismissed",
+        "match_states": {
+          "proposed": "Proposed",
+          "confirmed": "Confirmed",
+          "quarantined": "In quarantine",
+          "dismissed": "Dismissed"
+        },
+        "quarantine_reasons": {
+          "no_match": "No Registration Number of this run was found in the file name.",
+          "ambiguous": "The file name matches more than one person.",
+          "sent_to_quarantine": "Sent to quarantine by a person."
+        },
+        "basis": {
+          "registration_number_in_file_name": "Registration Number in the file name",
+          "assigned_by_person": "Assigned by a person",
+          "none": "No proposal"
+        },
+        "fields": {
+          "legal_entity": "Legal entity",
+          "registration_number": "Registration Number",
+          "cpf": "CPF",
+          "period": "Period",
+          "kind": "Kind of statement",
+          "basis": "Proposal based on"
+        },
+        "cpf_unavailable": "not read from the file at this level",
+        "no_person": "No person yet",
+        "restricted": "Someone outside your access",
+        "preview_title": "Returned file {name}",
+        "preview_tab": "Open in a new tab",
+        "preview_loading": "Opening the file…",
+        "preview_cleared": "The file is no longer held here: it was published as a document or dismissed.",
+        "preview_unavailable": "The file cannot be shown to you.",
+        "confirm": "Confirm the match",
+        "quarantine": "Send to quarantine",
+        "assign_label": "Assign to a person of this run",
+        "assign_placeholder": "Choose a person",
+        "assign": "Assign",
+        "several_people_help": "If this file holds the statements of several people, dismiss it and ask the processor for one file per person.",
+        "dismiss": "Dismiss the file",
+        "dismiss_title": "Dismiss a returned file",
+        "dismiss_intro": "{name} will not be published. Say why; the reason stays with the result.",
+        "variances": "Differences in the population",
+        "variances_help": "People of the run without a statement, and statements for people outside the run.",
+        "variance_kinds": {
+          "missing": "No statement returned",
+          "quantity_differs": "Quantity differs",
+          "amount_differs": "Amount differs",
+          "unexpected": "Statement for someone outside the run"
+        },
+        "resolutions": {
+          "accepted_from_processor": "Accepted as the processor returned it",
+          "sent_back": "Sent back to the processor"
+        },
+        "resolve_accept": "Accept as returned",
+        "resolve_send_back": "Send back",
+        "variance_title": {
+          "accepted_from_processor": "Accept a difference",
+          "sent_back": "Send a difference back"
+        },
+        "variance_intro": "{name}: {kind}. Say why; the reason stays with the result.",
+        "resolve": "Record the decision",
+        "earlier": "Earlier uploads"
+      },
+      "statements": {
+        "title": "Statements",
+        "description": "Publishing is the employer's act: each statement becomes a document of its person, who is told with a generic notice and reads it in For me.",
+        "document_types": {
+          "payslip": "Payslip (holerite)",
+          "thirteenth_statement": "13th salary statement",
+          "vacation_receipt": "Vacation receipt",
+          "termination_statement": "Termination statement",
+          "income_statement": "Annual income statement",
+          "payment_receipt": "Payment receipt"
+        },
+        "publish_ready": "Publish the ready statement | Publish the ready statement | Publish {count} ready statements",
+        "publish_one": "Publish",
+        "publish": "Publish",
+        "publish_title": "Publish statements",
+        "publish_intro": "No statement will be published. | 1 statement will be published and its person told. | {count} statements will be published and their people told.",
+        "supersede_reason": "Why they replace earlier statements",
+        "supersede_reason_help": "Needed only when a statement replaces one already published; the person reads it.",
+        "record_payment": "Record payment",
+        "close_run": "Close the run",
+        "publication": "Publication",
+        "payment": "Payment",
+        "publication_states": {
+          "not_started": "Not published",
+          "partial": "Partly published",
+          "complete": "Published",
+          "waived": "Waived"
+        },
+        "payment_states": {
+          "unknown": "No evidence",
+          "partial": "Partly evidenced",
+          "confirmed": "Confirmed",
+          "waived": "Waived"
+        },
+        "waive_publication": "Waive publication",
+        "waive_payment": "Waive payment evidence",
+        "waive_intro": {
+          "publication": "The run can then close without every statement published. Say why; the reason is kept with the run.",
+          "payment": "The run can then close without payment evidence. Say why; the reason is kept with the run."
+        },
+        "waive": "Waive",
+        "empty_title": "No statements yet",
+        "empty_description": "Statements appear here once the result is accepted.",
+        "caption": "Statements of {period}",
+        "fields": {
+          "person": "Person",
+          "kind": "Kind",
+          "state": "State",
+          "questions": "Questions"
+        },
+        "states": {
+          "ready": "Ready",
+          "published": "Published",
+          "withheld": "Withheld",
+          "superseded": "Replaced"
+        },
+        "supersede_line": "Replaced: {reason}",
+        "open_questions": "No open questions | 1 open question | {count} open questions",
+        "withhold": "Withhold",
+        "withhold_title": "Withhold a statement",
+        "withhold_intro": "{name}: the statement will not be published with the others until you publish it. Say why.",
+        "outside_access": "No statements outside your access. | 1 statement of someone outside your access is not shown. | {count} statements of people outside your access are not shown.",
+        "evidence": "Payment evidence",
+        "evidence_line": {
+          "run": "Paid on {date} for the whole run (recorded {at})",
+          "person": "Paid on {date} for one person (recorded {at})"
+        },
+        "payment_title": "Record payment evidence",
+        "payment_intro": "Record when the pay was paid, from the bank remittance or the processor's confirmation. Huvela moves no money.",
+        "confirms_all": "This evidence covers everyone on the run",
+        "confirms_all_help": "Turn off when it covers only part of the run.",
+        "on_behalf_of": "Recorded on behalf of",
+        "on_behalf_of_help": "The office or bank the evidence came from, if not you.",
+        "receipt": "Receipt",
+        "receipt_help": "Optional: a PDF or an image, kept as a document of the run.",
+        "receipt_drop": "Drop the receipt here",
+        "notifications": {
+          "category": "Pay statements",
+          "published": {
+            "label": "A pay statement was published",
+            "title": "A new pay statement is available",
+            "body": "Open My statements to read it."
+          },
+          "answered": {
+            "label": "Your question about a statement was answered",
+            "title": "Your question was answered",
+            "body": "Open the statement to read the answer."
+          }
+        }
+      },
+      "mine": {
+        "all_relationships": "All employers",
+        "relationship": "Employer",
+        "empty_title": "No statements yet",
+        "empty_description": "Your pay statements appear here when your employer publishes them.",
+        "unlinked_title": "Your account is not linked to a person",
+        "unlinked_description": "Ask HR to link your account to your record to see your pay statements.",
+        "published_on": "published {date}",
+        "superseded": "Replaced",
+        "questions": "No questions | 1 question | {count} questions",
+        "not_found": "Statement not found",
+        "superseded_title": "This statement was replaced by a later one",
+        "replaces_title": "This statement replaces an earlier one",
+        "reason": "Reason: {reason}",
+        "current_version": "Open the current statement",
+        "earlier_version": "Open the earlier statement",
+        "open": "Show the statement",
+        "reload": "Show again",
+        "open_tab": "Open in a new tab",
+        "official": "This is the document your payroll processor issued. Each time you open it, the access is recorded.",
+        "viewer_title": "{kind} of {period}",
+        "questions_title": "Questions about this statement",
+        "no_questions": "You have not asked anything about this statement.",
+        "answer": "Answer",
+        "answered_on": "Answered {date}",
+        "close_question": "Close the question",
+        "ask_label": "Ask payroll a question",
+        "ask_help": "Payroll answers here. Your question does not change the statement.",
+        "ask_short": "Write a little more.",
+        "ask": "Send the question"
+      },
+      "questions": {
+        "title": "Statement questions",
+        "description": "Questions people asked about their statements. The person is told when you answer and reads the answer on the statement.",
+        "state_filter": "Show",
+        "states": {
+          "open": "Open",
+          "answered": "Answered",
+          "closed": "Closed"
+        },
+        "empty_title": {
+          "open": "No open questions",
+          "answered": "No answered questions",
+          "closed": "No closed questions"
+        },
+        "empty_description": "Questions people ask about their statements appear here.",
+        "asked_on": "asked {date}",
+        "answered_on": "Answered {date}",
+        "answer": "Answer",
+        "answer_again": "Answer again",
+        "close": "Close",
+        "open_run": "Open the run",
+        "answer_title": "Answer for {name}",
+        "answer_label": "Answer",
+        "send": "Send the answer"
+      }
+    }
+  }
+}

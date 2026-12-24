@@ -1,0 +1,192 @@
+{
+  "huvela": {
+    "climate": {
+      "profiles": {
+        "listening_owner": "Responsável pela escuta"
+      },
+      "privacy": {
+        "survey_design": "Quem elaborou cada pesquisa, suas revisões e o Banco de Perguntas"
+      },
+      "bank": {
+        "add": "Adicionar pergunta",
+        "view": "Ver pergunta",
+        "correct": "Corrigir pergunta",
+        "empty": "Ainda não há perguntas",
+        "help": "Corrija o texto apenas se o sentido permanecer o mesmo. Adicione uma nova pergunta se mudar o sentido, a escala, as opções ou o período de referência.",
+        "revision": "Revisão {number}",
+        "shipped": "Incluída no Huvela",
+        "organization": "Organização",
+        "inactive": "Inativa",
+        "active": "Disponível para novas pesquisas",
+        "new_theme": "Criar um tema",
+        "theme": "Tema",
+        "scale": "Escala de concordância",
+        "nps": "Recomendação (eNPS)",
+        "single_choice": "Escolha única",
+        "multi_choice": "Escolha múltipla",
+        "negative": "Redação negativa",
+        "question_in": "Pergunta ({language})",
+        "option": "Opção {number}",
+        "add_option": "Adicionar opção"
+      },
+      "surveys": {
+        "new": "Nova pesquisa",
+        "new_intro": "Comece de um modelo e ajuste antes de publicar. Perguntas do Banco de Perguntas podem ser comparadas entre rodadas.",
+        "start_from": "Começar de",
+        "create": "Criar",
+        "empty": {
+          "title": "Nenhuma pesquisa ainda",
+          "description": "Crie uma pesquisa a partir de um modelo: clima geral, pulso ou eNPS."
+        },
+        "not_found": {
+          "title": "Pesquisa não encontrada",
+          "description": "Ela pode ter sido removida, ou o link está errado."
+        },
+        "back": "Voltar às pesquisas",
+        "fields": {
+          "title": "Título",
+          "kind": "Tipo",
+          "state": "Situação",
+          "revision": "Revisão",
+          "minutes": "Tempo para responder",
+          "locales": "Idiomas",
+          "title_in": "Título ({language})",
+          "purpose_in": "Objetivo ({language})"
+        },
+        "kinds": {
+          "climate": "Clima",
+          "pulse": "Pulso",
+          "enps": "eNPS",
+          "journey": "Jornada",
+          "custom": "Formulário personalizado"
+        },
+        "states": {
+          "draft": "Rascunho",
+          "published": "Publicada",
+          "archived": "Arquivada"
+        },
+        "locales": {
+          "pt-br": "Português (Brasil)",
+          "en": "Inglês",
+          "es": "Espanhol"
+        },
+        "elements": {
+          "bank": "Banco de Perguntas",
+          "enps": "eNPS",
+          "heading": "Título de seção",
+          "open": "Pergunta aberta",
+          "own": "Afirmação desta pesquisa"
+        },
+        "themes": {
+          "role_clarity": "Clareza de papel",
+          "enablement": "Ferramentas e autonomia",
+          "workload": "Carga de trabalho e descanso",
+          "manager": "Liderança direta",
+          "teamwork": "Trabalho em equipe",
+          "communication": "Comunicação",
+          "voice_respect": "Voz e respeito",
+          "recognition": "Reconhecimento",
+          "growth": "Desenvolvimento",
+          "fairness_inclusion": "Justiça e inclusão",
+          "leadership_direction": "Liderança e direção",
+          "purpose_pride": "Propósito e orgulho",
+          "enps": "Recomendação (eNPS)"
+        },
+        "templates": {
+          "general_climate": {
+            "name": "Pesquisa de clima geral",
+            "description": "36 perguntas, três para cada um de doze temas, a pergunta de eNPS e duas perguntas abertas."
+          },
+          "pulse": {
+            "name": "Pulso",
+            "description": "A pergunta de eNPS, duas perguntas âncora, quatro de outros temas e uma pergunta aberta."
+          },
+          "enps": {
+            "name": "eNPS",
+            "description": "A pergunta de recomendação e uma pergunta aberta sobre o motivo."
+          },
+          "custom": {
+            "name": "Formulário personalizado",
+            "description": "Um formulário vazio: pode ser anônimo ou, se você escolher ao agendar, identificado."
+          },
+          "not_psychosocial": "Uma pesquisa de clima não é uma avaliação de riscos psicossociais e não a substitui."
+        },
+        "minutes": "{count} minuto | {count} minutos",
+        "unpublished_changes": "Alterações não publicadas",
+        "latest": "Revisão {number}, publicada em {date}",
+        "issues_title": "Antes de publicar",
+        "editor": {
+          "about": "Sobre a pesquisa",
+          "about_help": "Nome, objetivo e idiomas. A promessa mostrada a quem responde é fixa: você escreve o objetivo ao redor dela.",
+          "locales_help": "Todo texto precisa estar escrito em cada idioma escolhido.",
+          "questions": "Perguntas",
+          "questions_help": "Toda pergunta pode ser pulada. Use títulos de seção para dividir uma pesquisa longa no celular. Até três perguntas abertas."
+        },
+        "promise": {
+          "anonymous_title": "Anônima",
+          "anonymous": "As respostas são guardadas sem o nome de quem responde nem nada que as ligue a essa pessoa. Os resultados aparecem só depois do encerramento, e só para grupos que atingem o número mínimo de respostas.",
+          "custom_title": "Formulário anônimo ou identificado",
+          "custom": "Um formulário personalizado é anônimo, a menos que você o agende como identificado; um formulário identificado avisa disso em todas as telas."
+        },
+        "add_from_bank": "Adicionar uma pergunta do Banco de Perguntas",
+        "choose_question": "Escolha uma pergunta",
+        "add": "Adicionar",
+        "add_heading": "Adicionar título de seção",
+        "add_open": "Adicionar pergunta aberta (até {max})",
+        "add_statement": "Adicionar afirmação desta pesquisa",
+        "move_up": "Mover para cima",
+        "move_down": "Mover para baixo",
+        "remove": "Remover",
+        "save": "Salvar",
+        "saved": "Pesquisa salva",
+        "publish": "Publicar",
+        "published": "Revisão {number} publicada",
+        "archive": "Arquivar",
+        "archive_title": "Arquivar {name}?",
+        "archive_description": "Nenhuma nova rodada pode ser agendada para uma pesquisa arquivada. As rodadas passadas e seus resultados continuam.",
+        "ports": {
+          "survey_notes": "Notas das pesquisas"
+        },
+        "pack_br": {
+          "ethics_channel": "Esta pesquisa não é um canal de denúncias. Para relatar assédio, discriminação ou violência, use o canal de denúncias da empresa; empresas com CIPA são obrigadas a mantê-lo.",
+          "cvv": "Se precisar de apoio emocional agora, ligue para o CVV no 188: gratuito, a qualquer hora do dia.",
+          "not_nr1": "No Brasil, a pesquisa de clima não é a avaliação de riscos psicossociais do gerenciamento de riscos ocupacionais (NR-1) e não a substitui.",
+          "awaiting_validation": "Estes textos aguardam validação por um especialista trabalhista."
+        }
+      },
+      "errors": {
+        "survey_invalid": "Algumas perguntas da pesquisa não podem ser salvas.",
+        "survey_not_publishable": "A pesquisa ainda não pode ser publicada.",
+        "survey_archived": "A pesquisa está arquivada.",
+        "survey_has_active_round": "Uma rodada desta pesquisa está agendada ou aberta.",
+        "nothing_to_publish": "Nada mudou desde a última revisão.",
+        "kind_fixed": "O tipo de uma pesquisa não pode mudar.",
+        "kind_required": "Escolha o tipo de pesquisa.",
+        "content_required": "A pesquisa não tem conteúdo.",
+        "template_unknown": "Este modelo não existe.",
+        "bank_item_unknown": "Uma pergunta não está mais no Banco de Perguntas.",
+        "bank_item_inactive": "Uma pergunta do Banco de Perguntas foi desativada.",
+        "element_id_invalid": "Uma pergunta tem um código inválido.",
+        "element_repeated": "Uma pergunta aparece duas vezes.",
+        "locales_required": "Escolha pelo menos um idioma.",
+        "text_every_locale": "Faltam textos em algum dos idiomas escolhidos.",
+        "text_too_long": "Uma pergunta aberta tem mais de 1.000 caracteres.",
+        "no_question": "Adicione pelo menos uma pergunta.",
+        "too_many_items": "Uma pesquisa tem no máximo 60 perguntas.",
+        "too_many_open_questions": "Uma pesquisa tem no máximo três perguntas abertas.",
+        "one_enps_item": "Uma pesquisa tem no máximo uma pergunta de eNPS.",
+        "comment_for_earlier_item": "Uma pergunta de comentário precisa vir depois da pergunta que comenta.",
+        "own_choice_custom_only": "Só um formulário personalizado escreve as próprias perguntas de escolha; pesquisas anônimas as tiram do Banco de Perguntas.",
+        "two_options": "Uma pergunta de escolha precisa de pelo menos duas opções.",
+        "option_ids": "Cada opção precisa de um código próprio.",
+        "options_choice_only": "Só uma pergunta de escolha tem opções.",
+        "nps_positive": "A pergunta de eNPS não pode ter redação negativa.",
+        "theme_code": "O código de um tema usa letras minúsculas, dígitos e sublinhados.",
+        "theme_name_required": "Dê um nome ao novo tema.",
+        "text_required": "Escreva a pergunta.",
+        "shipped_item": "Uma pergunta que vem com o Huvela não pode ser alterada.",
+        "meaning_change_new_key": "Mudar o tipo, o sentido da redação, o tema ou as opções muda o significado: adicione uma nova pergunta."
+      }
+    }
+  }
+}

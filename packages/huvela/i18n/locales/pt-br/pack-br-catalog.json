@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "catalog": {
+          "datasets": {
+            "education_level": "Graus de instrução do cadastro do trabalhador no eSocial"
+          },
+          "education_level": {
+            "level_01": "Analfabeto, inclusive quem, embora tenha recebido instrução, não se alfabetizou",
+            "level_02": "Até o 5º ano incompleto do ensino fundamental (antiga 4ª série), ou alfabetizado sem ter frequentado escola regular",
+            "level_03": "5º ano completo do ensino fundamental",
+            "level_04": "Do 6º ao 9º ano do ensino fundamental incompleto (antiga 5ª a 8ª série)",
+            "level_05": "Ensino fundamental completo",
+            "level_06": "Ensino médio incompleto",
+            "level_07": "Ensino médio completo",
+            "level_08": "Educação superior incompleta",
+            "level_09": "Educação superior completa",
+            "level_10": "Pós-graduação completa",
+            "level_11": "Mestrado completo",
+            "level_12": "Doutorado completo"
+          }
+        }
+      }
+    }
+  }
+}

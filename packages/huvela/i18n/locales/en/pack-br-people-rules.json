@@ -1,0 +1,76 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "rules": {
+            "datasets": {
+              "movement_rules": "Rules for movements, chains and terms (CLT and Lei 6.019/1974)"
+            },
+            "findings": {
+              "term_too_long": "The planned end is beyond the longest term of this contract, counted from its first day ({source}).",
+              "first_term_too_long": "The first term of temporary work is beyond its limit; only an extension may go further ({source}).",
+              "extension_not_allowed": "This contract cannot be extended ({source}).",
+              "too_many_extensions": "This contract was already extended once; a second extension turns it into a contract without a fixed term ({source}).",
+              "indefinite_to_fixed": "A contract without a fixed term becomes a fixed term: check that the change does the person no harm (CLT art. 468).",
+              "pay_reduction": "Pay goes down: pay cannot be reduced except by a collective agreement (Constituição art. 7, VI).",
+              "demotion": "A demotion is a change to the person's detriment and needs their agreement (CLT art. 468).",
+              "trust_differential_unchecked": "Position of trust: its pay must be at least {percent}% above the effective pay (CLT art. 62, II). Pay is not recorded in Huvela yet, so this could not be checked.",
+              "trust_differential_short": "Position of trust: the new pay is less than {percent}% above the effective pay (CLT art. 62, II).",
+              "domicile_unknown": "The municipality of the old or the new place of work is not recorded, so the person's consent to the transfer is asked for (CLT art. 469).",
+              "transfer_exception_trust": "The person holds a Function of trust: the transfer may be made without their consent if the service really needs it (CLT art. 469, § 1). Their consent is still asked for.",
+              "signature_after_start": "The change is already in effect: it is recorded without waiting for the signature, which is still missing.",
+              "substitution_pay": "Substitution pay: unless the cover is merely occasional, the acting manager is owed the pay of the person replaced (TST Súmula 159; CLT art. 450).",
+              "temporary_client_unknown": "Temporary work: the client of one of the two contracts is not recorded, so the {days}-day interval before a return to the same client could not be checked (Lei 6.019/1974 art. 10, § 5).",
+              "temporary_return": "Temporary work: the person can return to the same client only after {days} days from the end of the previous contract (Lei 6.019/1974 art. 10, § 5).",
+              "fixed_term_succession": "A fixed term starting within {months} months of another fixed term with the same employer becomes a contract without a fixed term, unless a legal exception applies (CLT art. 452).",
+              "outsourcing_quarantine": "A former employee may not work for the same employer through a contractor within {months} months of leaving (Lei 6.019/1974 art. 5-D).",
+              "number_transmitted": "The admission carrying this registration number is due before the start date, so it is taken as sent to the eSocial: the number can no longer be corrected here.",
+              "rules_not_in_force": "No Brazilian rules are in force for this date: nothing was checked."
+            },
+            "acceptances": {
+              "amendment": "the contract amendment (aditivo contratual, CLT art. 468)",
+              "transfer_consent": "the consent to the transfer in the contract amendment (anuência, CLT art. 469)"
+            },
+            "deadlines": {
+              "s2206": "eSocial contract change (S-2206)",
+              "s2205": "eSocial personal data change (S-2205)"
+            },
+            "notes": {
+              "review": "Movements, chains and terms are reviewed against the CLT and Lei 6.019/1974.",
+              "pay_rules_wait": "The position-of-trust differential and pay reductions are checked only once a pay fact group is recorded.",
+              "filings_wait": "The S-2206 deadline is returned; the eSocial obligations are created by the payroll area.",
+              "number_presumed": "A registration number is taken as sent to the eSocial from the start date until transmissions are recorded.",
+              "quarantine_settings_wait": "Quarantine controls an Organization sets are not checked yet.",
+              "requirements": "Brazilian document types, forbidden documents (Lei 9.029/1995) and the criminal-record certificate only with a justification. Occupational health documents come later."
+            },
+            "requirements": {
+              "types": {
+                "identity_document": "Identity document (RG, CNH or RNM)",
+                "proof_of_address": "Proof of address (comprovante de residência)",
+                "education_certificate": "Education certificate (comprovante de escolaridade)",
+                "work_permit": "Residence permit or work authorisation (autorização de residência)",
+                "employment_contract": "Employment contract (contrato de trabalho)",
+                "contract_amendment": "Contract amendment (aditivo contratual)",
+                "internship_agreement": "Internship agreement (termo de compromisso de estágio)",
+                "service_contract": "Service contract (contrato de prestação de serviços)",
+                "criminal_record_certificate": "Criminal-record certificate (certidão de antecedentes criminais)",
+                "pregnancy_certificate": "Pregnancy certificate (atestado de gravidez)",
+                "sterilisation_certificate": "Sterilisation certificate (atestado de esterilização)"
+              },
+              "fields": {
+                "legal_name": "Legal name",
+                "start_date": "Start date",
+                "birth_date": "Birth date",
+                "nationality": "Nationality",
+                "cpf": "Individual taxpayer number (CPF)",
+                "work_setting": "Place of work",
+                "assignment": "Job (cargo)"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

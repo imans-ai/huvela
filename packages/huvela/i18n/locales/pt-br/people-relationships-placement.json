@@ -1,0 +1,149 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_placement": {
+        "title": "Onde trabalha",
+        "description": "Local de trabalho, unidade e cargo, rateio de custos e a quem responde neste vínculo.",
+        "groups": {
+          "work_setting": "Local de trabalho",
+          "assignment": "Unidade e cargo",
+          "cost_allocation": "Rateio de custos",
+          "reporting_line": "Linha de reporte"
+        },
+        "titles": {
+          "work_setting": "Onde trabalha",
+          "assignment": "Unidade, cargo e função",
+          "cost_allocation": "Rateio de custos",
+          "reporting_line": "Responde a"
+        },
+        "arrangements": {
+          "on_site": "Presencial",
+          "hybrid": "Híbrido",
+          "remote": "Remoto"
+        },
+        "modes": {
+          "default": "O padrão da organização",
+          "unit_head": "A chefia da unidade",
+          "explicit": "Um gestor indicado"
+        },
+        "fields": {
+          "establishment": "Estabelecimento",
+          "work_location": "Local de trabalho",
+          "no_work_location": "Sem local de trabalho específico",
+          "arrangement": "Modalidade de trabalho",
+          "unit": "Unidade",
+          "job": "Cargo",
+          "function": "Função",
+          "function_help": "Um segundo cargo exercido ao mesmo tempo, como líder de turno.",
+          "no_function": "Sem função",
+          "mode": "Responde a",
+          "mode_help": "A chefia da unidade acompanha a unidade; um gestor indicado permanece até ser alterado.",
+          "manager": "Gestor",
+          "manager_search": "Digite um nome",
+          "manager_unknown": "Alguém que você não pode ver",
+          "dotted_lines": "Gestores funcionais",
+          "dotted_lines_help": "Aparecem no organograma, sem acesso nem direito de aprovação."
+        },
+        "form": {
+          "optional": "Opcional"
+        },
+        "allocation": {
+          "choice": "Centro de custo",
+          "unit_default": "O centro de custo da unidade",
+          "split": "Ratear entre centros de custo",
+          "shares": "Percentuais"
+        },
+        "gone": "Não existe mais",
+        "lines": {
+          "unit": "Unidade: {unit}",
+          "job": "Cargo: {job}",
+          "function": "Função: {job}",
+          "share": "{centre}: {share}",
+          "manager": "Gestor: {name}",
+          "unit_head": "A chefia da unidade",
+          "dotted": "Linha funcional: {names}"
+        },
+        "period": {
+          "between": "{from} – {to}",
+          "since": "Desde {from}"
+        },
+        "from": "A partir de {date}",
+        "row_kinds": {
+          "change": "Alteração",
+          "correction": "Correção"
+        },
+        "draft_note": "Proposto no rascunho. Registrado quando a admissão for confirmada.",
+        "not_proposed": "Ainda não preenchido",
+        "not_recorded": "Não registrado",
+        "upcoming": "Programado",
+        "history": "Histórico ({count})",
+        "nothing_visible": "Você não pode ver a lotação deste vínculo.",
+        "list": {
+          "unit_head": "Chefia da unidade",
+          "any_unit": "Qualquer unidade",
+          "any_job": "Qualquer cargo",
+          "any_cost_centre": "Qualquer centro de custo",
+          "any_establishment": "Qualquer estabelecimento",
+          "unit_filter": "Unidade",
+          "job_filter": "Cargo",
+          "establishment_filter": "Estabelecimento",
+          "cost_centre_filter": "Centro de custo",
+          "unit_column": "Unidade",
+          "job_column": "Cargo",
+          "establishment_column": "Estabelecimento",
+          "manager_column": "Responde a",
+          "unit_itself": "{name} (a própria unidade)"
+        },
+        "usage": {
+          "assignments": "uma pessoa lotada | {count} pessoas lotadas",
+          "cost_allocations": "uma pessoa com custo rateado aqui | {count} pessoas com custo rateado aqui"
+        },
+        "errors": {
+          "arrangement_unknown": "Escolha a modalidade de trabalho.",
+          "establishment_required": "Escolha o estabelecimento onde a pessoa trabalha.",
+          "establishment_unknown": "Esse estabelecimento não existe.",
+          "work_location_unknown": "Esse local de trabalho não existe.",
+          "establishment_ends_during": "O estabelecimento fecha enquanto isto ainda valeria. Escolha outro.",
+          "work_location_ends_during": "O local de trabalho deixa de ser usado enquanto isto ainda valeria. Escolha outro.",
+          "unit_required": "Escolha a unidade.",
+          "job_required": "Escolha o cargo.",
+          "positions_off": "Posições não estão em uso nesta organização.",
+          "function_same_as_job": "A função deve ser um cargo diferente do principal.",
+          "unit_unknown": "Essa unidade não existe.",
+          "unit_not_valid": "A unidade não está aberta na data de vigência.",
+          "unit_other_legal_entity": "A unidade pertence a outra empresa.",
+          "unit_ends_during": "A unidade fecha enquanto isto ainda valeria. Escolha outra.",
+          "job_unknown": "Esse cargo não existe.",
+          "job_not_valid": "O cargo não está disponível na data de vigência.",
+          "job_other_legal_entity": "O cargo pertence a outra empresa.",
+          "job_ends_during": "O cargo deixa de ser oferecido enquanto isto ainda valeria. Escolha outro.",
+          "function_unknown": "Essa função não existe.",
+          "function_not_valid": "A função não está disponível na data de vigência.",
+          "function_other_legal_entity": "A função pertence a outra empresa.",
+          "function_ends_during": "A função deixa de ser oferecida enquanto isto ainda valeria. Escolha outra.",
+          "function_not_usable_as_function": "Esse cargo não pode ser usado como função.",
+          "cost_centre_unknown": "Esse centro de custo não existe.",
+          "cost_centre_not_valid": "O centro de custo não está ativo na data de vigência.",
+          "cost_centre_other_legal_entity": "O centro de custo pertence a outra empresa.",
+          "cost_centre_ends_during": "O centro de custo deixa de estar ativo enquanto isto ainda valeria. Escolha outro.",
+          "allocation_no_default": "A unidade não tem centro de custo próprio: rateie o custo entre centros de custo.",
+          "allocation_empty": "Inclua pelo menos um centro de custo.",
+          "allocation_share_format": "Escreva cada percentual como decimal, por exemplo 0,6.",
+          "allocation_share_range": "Cada percentual deve ser maior que 0% e no máximo 100%.",
+          "allocation_duplicate_centre": "Cada centro de custo pode aparecer só uma vez.",
+          "allocation_sum_not_one": "Os percentuais devem somar 100%.",
+          "mode_unknown": "Escolha a quem a pessoa responde.",
+          "manager_required": "Escolha o gestor.",
+          "manager_not_allowed": "Só se indica um gestor quando a pessoa não responde à chefia da unidade.",
+          "manager_unknown": "Esse gestor não existe.",
+          "manager_is_self": "Uma pessoa não pode ser a própria gestora.",
+          "manager_may_not_manage": "Esse vínculo não permite gerir pessoas.",
+          "manager_not_in_force": "O gestor não está ativo na data de vigência.",
+          "dotted_line_unknown": "Esse gestor funcional não existe.",
+          "dotted_line_is_self": "Uma pessoa não pode ser a própria gestora funcional.",
+          "dotted_line_repeated": "Cada gestor funcional pode aparecer só uma vez."
+        }
+      }
+    }
+  }
+}

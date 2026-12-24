@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "succession": {
+      "settings": { "readinessDescription": "Níveis desativados permanecem nas indicações existentes e não podem ser selecionados em novas indicações.", "inactive": "Inativo", "noLevels": "Nenhum nível de prontidão foi adicionado.", "openCatalog": "Gerenciar prontidão em Catálogos", "periods": "Prazos padrão de revisão", "periodsDescription": "Estes prazos são usados quando não é informada uma data de revisão.", "plan": "Plano de sucessão", "nomination": "Indicação de sucessor", "exitRisk": "Parecer de risco de saída", "months": "{count} mês | {count} meses" },
+      "permissions": {
+        "propose": "Propor sucessores e planos de sucessão",
+        "read": "Ver planos de sucessão, grupos e revisões",
+        "manage": "Gerir planos de sucessão, indicações e grupos",
+        "export": "Exportar dados de sucessão",
+        "configure": "Configurar a sucessão"
+      },
+      "nav": {
+        "team_succession": "Propostas de sucessão",
+        "team_succession_description": "Minhas propostas e a situação de cada uma.",
+        "group": "Sucessão",
+        "overview": "Visão da sucessão",
+        "overview_description": "A cobertura por unidade e os planos que pedem atenção.",
+        "plans": "Planos de sucessão",
+        "plans_description": "Planos para posições e pessoas críticas, com seus sucessores.",
+        "pools": "Grupos de sucessão",
+        "pools_description": "Grupos de pessoas preparadas para uma família de funções.",
+        "reviews": "Revisões de sucessão",
+        "reviews_description": "Revisões planejadas e encerradas da cobertura.",
+        "settings": "Sucessão",
+        "settings_description": "Níveis de prontidão e periodicidade das revisões."
+      },
+      "breadcrumbs": {
+        "plan": "Plano de sucessão",
+        "talent_card": "Ficha de talento"
+      },
+      "profile": "Planejador de sucessão",
+      "profile_description": "Planeja a sucessão de postos críticos e consulta registros confidenciais dentro do escopo concedido.",
+      "privacy": { "planning": "Planejamento e reuniões confidenciais de sucessão", "risk": "Pareceres humanos de risco de saída" },
+      "errors": { "denied": "Você não tem acesso a este registro de sucessão.", "missing": "Este registro de sucessão não foi encontrado.", "refused": "Esta alteração não é permitida no estado atual." },
+      "notice": "Não registre saúde, gravidez, afastamentos, idade, informações familiares ou características protegidas.",
+      "empty": "Nenhum registro de sucessão para exibir",
+      "hidden": "Nome não disponível para você",
+      "stale": "Precisa de revisão",
+      "incumbent": "Titulares",
+      "vacant": "Posto vago",
+      "successors": "Possíveis sucessores",
+      "gap": "Vaga para sucessor",
+      "submit": "Salvar",
+      "placement": "Posição publicada na matriz de talentos",
+      "reminder": "Um registro confidencial de sucessão precisa de revisão.",
+      "intake": { "title": "Revisar propostas de gestores", "acceptProposal": "Aceitar proposta", "declineProposal": "Recusar proposta", "soleAuthority": "Confirmar como único planejador", "export": "Exportar planos", "print": "Imprimir planos", "reason": "Motivo da divulgação", "planId": "ID do plano existente", "poolId": "ID do grupo existente" },
+      "bench": { "noConfirmed": "Sem sucessor confirmado", "nobodyReady": "Sem sucessor pronto agora", "singleSuccessor": "Um sucessor confirmado", "pastReview": "Prazo de revisão vencido" },
+      "proposal": { "plan": "Plano", "successor": "Sucessor", "exit_risk": "Parecer de risco de saída", "membership": "Participação no grupo" },
+      "states": { "proposed": "Proposta", "accepted": "Aceita", "declined": "Recusada", "confirmed": "Confirmada", "withdrawn": "Retirada", "lapsed": "Expirada", "realised": "Posto assumido", "active": "Ativo", "ended": "Encerrada", "planned": "Planejada", "held": "Realizada", "closed": "Encerrada", "retired": "Desativado" },
+      "actions": { "declare": "Adicionar plano", "successor": "Propor sucessor", "nominate": "Indicar sucessor", "confirm": "Confirmar", "withdraw": "Retirar", "retire": "Desativar plano", "exitRisk": "Adicionar parecer de risco de saída", "membership": "Propor participação", "proposeMembership": "Propor participação", "pool": "Adicionar grupo", "review": "Planejar reunião", "closeReview": "Encerrar reunião" },
+      "fields": { "post": "Tipo de posto", "unitId": "ID da unidade", "jobId": "ID do cargo", "positionId": "ID da posição", "criteria": "Códigos de criticidade", "rationale": "Motivo", "relationshipId": "ID do vínculo", "readiness": "Prontidão", "justification": "Justificativa", "level": "Risco de saída", "impact": "Impacto da saída", "reasons": "Códigos dos motivos", "note": "Parecer", "poolName": "Nome do grupo", "name": "Nome", "ownerRelationshipId": "ID do vínculo da pessoa responsável", "purpose": "Finalidade", "reviewBy": "Revisar até", "date": "Data" },
+      "catalog": { "criticality": "Critérios de criticidade", "readiness": "Prontidão", "reasons": "Motivos de risco de saída", "impact": "Impacto", "hard_to_replace": "Difícil de substituir", "vacancy_risk": "Risco de vacância", "named_to_authority": "Designação perante autoridade", "single_holder_of_knowledge": "Conhecimento concentrado em uma pessoa", "ready_now": "Pronto agora", "ready_1_2_years": "Pronto em um a dois anos", "ready_3_plus_years": "Pronto em três anos ou mais", "growth": "Crescimento", "pay": "Remuneração", "manager_relationship": "Relação com a gestão", "workload": "Carga de trabalho", "external_offer": "Proposta externa", "relocation": "Mudança de localidade", "other": "Outro", "job_in_unit": "Cargo na unidade", "position": "Posição", "low": "Baixo", "medium": "Médio", "high": "Alto" },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. A sucessão aparecerá aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

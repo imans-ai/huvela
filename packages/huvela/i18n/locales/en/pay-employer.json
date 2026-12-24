@@ -1,0 +1,25 @@
+{
+  "huvela": {
+    "pay": {
+      "employer": {
+        "privacy": {
+          "overrides": "An employment relationship's own tax allocation",
+          "settings": "Maintain the employer's statutory payroll settings"
+        },
+        "errors": {
+          "allocation_code": "The code has up to 30 letters, digits, points, hyphens or underscores.",
+          "allocation_code_taken": "This legal entity already has an allocation with this code.",
+          "allocation_inactive": "The allocation is not in use on that date.",
+          "allocation_kind": "Allocation type not accepted by the country pack.",
+          "allocation_name": "Enter the name.",
+          "allocation_other_entity": "The allocation belongs to another legal entity.",
+          "default_needs_establishment": "A default allocation names its establishment.",
+          "establishment_other_entity": "The establishment belongs to another legal entity.",
+          "no_override": "There is no own allocation to remove on that date.",
+          "reason_required": "Enter the reason.",
+          "validity": "The end must be after the start."
+        }
+      }
+    }
+  }
+}

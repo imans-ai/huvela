@@ -1,0 +1,378 @@
+{
+  "huvela": {
+    "acceptance": {
+      "permissions": {
+        "templates": "Gestionar plantillas de documentos",
+        "policies": "Publicar políticas y pedir aceptación"
+      },
+      "nav": {
+        "mine": "Políticas y aceptaciones",
+        "policies": "Políticas documentales",
+        "templates": "Plantillas de documentos"
+      },
+      "ports": {
+        "levels": "Nivel mínimo de aceptación por tipo de documento",
+        "br_awaiting_validation": "Niveles mínimos aún sin validación de un especialista; no es asesoría jurídica."
+      },
+      "privacy": {
+        "acceptance": "Prueba de que la persona tomó conocimiento, aceptó o firmó un texto: versión y hash de lo mostrado, declaración, momento, forma de autenticación y origen",
+        "follow_up_reader": "El seguimiento de confirmaciones de la intranet, para un comunicado que enlaza una política, muestra de cada persona destinataria solo si aceptó la versión vigente, si la aceptación está pendiente o si no está en la lista de miembros"
+      },
+      "notifications": {
+        "requested": {
+          "label": "Aceptación pedida a usted",
+          "description": "Cuando un texto, como una política o un término, espera tu aceptación.",
+          "title": "Hay un texto esperando su aceptación",
+          "body": "Ábralo para leerlo y registrar su aceptación."
+        }
+      },
+      "fields": {
+        "person_name": "Nombre de la persona",
+        "legal_entity_name": "Razón social del empleador",
+        "document_date": "Fecha de emisión"
+      },
+      "levels": {
+        "acknowledgement": "Toma de conocimiento (ciência)",
+        "simple_signature": "Firma electrónica simple",
+        "qualified_signature": "Firma cualificada"
+      },
+      "member_states": {
+        "accepted": "Aceptó",
+        "pending": "Pendiente",
+        "not_asked": "Sin pedido"
+      },
+      "errors": {
+        "signature_provider_unavailable": "Este nivel requiere un proveedor de firma y no hay ninguno configurado. No se registró nada.",
+        "version_not_issued": "El documento aún no tiene una versión emitida para aceptar.",
+        "document_of_another_person": "Este documento es de otra persona.",
+        "acceptance_closed": "Este pedido de aceptación ya está cerrado.",
+        "version_superseded": "Se publicó una versión más reciente de este texto. Ábrala para leerla y aceptarla.",
+        "content_changed": "El texto cambió desde que se mostró. Ábralo de nuevo antes de aceptar.",
+        "level_not_available": "Este nivel de firma no se puede registrar aquí.",
+        "confirmation_required": "Marque la declaración para registrar su aceptación.",
+        "acceptance_requires_person": "Solo la propia persona, conectada con su cuenta, puede registrar esta aceptación.",
+        "acceptance_not_yours": "Esta aceptación se pidió a otra persona.",
+        "kiosk_acknowledgement_only": "En el quiosco solo se puede tomar conocimiento de un texto. Firme este en la aplicación.",
+        "detached_signing_unavailable": "Ningún proveedor de firma tiene este certificado. El archivo se genera como borrador sin firma, sin efecto legal.",
+        "signing_holder_unknown": "Elija de quién es el certificado que firma el archivo: del desarrollador o del empleador.",
+        "signing_empty_file": "No hay nada que firmar: el archivo está vacío.",
+        "signing_employer_entity": "Indique el empleador cuyo certificado firma el archivo.",
+        "template_empty": "Escriba el texto de la plantilla.",
+        "merge_expression_refused": "Entre las llaves solo va el nombre de un campo, sin fórmulas. Rechazado: {at}",
+        "merge_field_unknown": "No existe el campo {at}. Use uno de los campos listados.",
+        "merge_braces_unbalanced": "El texto tiene llaves sin pareja.",
+        "merge_field_class": "El campo {at} contiene datos de una clase que esta plantilla no cubre.",
+        "merge_value_missing": "Falta el valor del campo {at}.",
+        "merge_value_not_expected": "El campo {at} no recibe valor de quien genera el documento.",
+        "template_title_required": "Indique el título del documento generado.",
+        "template_code_invalid": "El código usa letras minúsculas, números y guion bajo, empezando por una letra.",
+        "template_name_required": "Indique el nombre de la plantilla.",
+        "template_code_taken": "Ya existe una plantilla con este código.",
+        "policy_title_required": "Indique el título de la política.",
+        "policy_text_required": "Escriba el texto de la política.",
+        "policy_reason_required": "Indique el motivo de la nueva versión.",
+        "member_unknown": "Una de las personas elegidas no se encontró en la lista de miembros de esta política.",
+        "audience_version_mismatch": "Esa versión no pertenece al público elegido.",
+        "policy_members_by_hand": "La lista de miembros de esta política se llena a mano, por eso no puede tomar un público.",
+        "too_many_people": "Consulte como máximo 5.000 personas a la vez.",
+        "signed_copy_required": "Adjunte la copia escaneada que la persona firmó.",
+        "note_required": "Describa qué ocurrió cuando se pidió a la persona que firmara.",
+        "too_many_witnesses": "Indique como máximo cinco testigos.",
+        "bundle_empty": "Elija al menos un texto para confirmar.",
+        "bundle_too_large": "Demasiados textos para una sola confirmación. Confírmelos en grupos más pequeños.",
+        "bundle_repeated": "El mismo texto se eligió dos veces.",
+        "bundle_of_several_people": "Una confirmación abarca los textos de una sola persona.",
+        "signed_copy_not_issued": "La copia firmada indicada no tiene versión emitida.",
+        "signed_copy_of_another_person": "La copia firmada indicada pertenece a otra persona.",
+        "signed_copy_class_required": "Estos textos tienen datos de clases distintas. Indique la clase de la copia firmada.",
+        "signed_on_future": "La fecha del papel no puede ser posterior a hoy.",
+        "on_behalf_of_self": "No puede registrar su propia aceptación en su nombre. Acéptela en la aplicación.",
+        "version_not_in_force": "Solo la versión vigente puede recibir firmantes.",
+        "signers_required": "Indique al menos un firmante.",
+        "too_many_signers": "Una versión admite como máximo veinte firmantes.",
+        "signer_role_invalid": "El rol del firmante es un código de letras minúsculas, dígitos y guiones bajos.",
+        "signer_name_required": "Indique el nombre del firmante externo tal como figura en el papel.",
+        "signer_person_required": "Elija la persona que firma, o indique un firmante externo.",
+        "signer_repeated": "Esta persona ya es firmante de esta versión."
+      },
+      "mine": {
+        "empty": {
+          "title": "Nada que aceptar",
+          "description": "Cuando la empresa le pida tomar conocimiento o firmar una política o un acuerdo, aparecerá aquí."
+        },
+        "unlinked": {
+          "title": "Su cuenta aún no está vinculada a una persona",
+          "description": "Pida a RR. HH. que vincule su cuenta a su registro; luego, las políticas y acuerdos que pidan su aceptación aparecerán aquí."
+        },
+        "pending": "Esperando su aceptación",
+        "accepted": "Aceptados por usted",
+        "nothing_pending": "Nada espera su aceptación.",
+        "nothing_accepted": "Aún no ha aceptado ningún texto.",
+        "asked_on": "Pedido el {date}",
+        "accepted_on": "Aceptado el {date}",
+        "open": {
+          "acknowledgement": "Leer y tomar conocimiento",
+          "simple_signature": "Leer y firmar",
+          "qualified_signature": "Leer y firmar"
+        },
+        "open_named": "Abrir: {name}",
+        "receipt": "Ver el comprobante",
+        "receipt_named": "Ver el comprobante: {name}"
+      },
+      "dialog": {
+        "intro": {
+          "acknowledgement": "Lea el texto siguiente, tal como se publicó. Al confirmar, queda registrado que tomó conocimiento de esta versión.",
+          "simple_signature": "Lea el texto siguiente, tal como se publicó. Al confirmar, firma electrónicamente esta versión.",
+          "qualified_signature": "Este texto pide una firma cualificada, hecha mediante un proveedor de firma."
+        },
+        "submit": {
+          "acknowledgement": "Confirmar toma de conocimiento",
+          "simple_signature": "Firmar",
+          "qualified_signature": "Firmar"
+        },
+        "text_frame": "Texto de {name}",
+        "file_help": "Descargue y lea el archivo antes de confirmar.",
+        "open_file": "Descargar {file}",
+        "agreed_value": "Valor acordado: {value}",
+        "provider_needed": "Este nivel de firma requiere un proveedor de firma, que aún no está disponible.",
+        "confirm_required": "Marque la declaración para continuar.",
+        "evidence_note": "Se registran la versión y el hash del texto mostrado, la declaración, la fecha y hora, su cuenta, el navegador y un código derivado de la dirección de red."
+      },
+      "policies": {
+        "intro": "Textos que la empresa publica para las personas de una lista de miembros. Se pide a cada persona aceptar cada versión publicada; una aceptación anterior no vale para una nueva versión.",
+        "new": "Nueva política",
+        "empty": {
+          "title": "Ninguna política publicada",
+          "description": "Cree una política, elija quién debe aceptarla y siga aquí quién ya la aceptó."
+        },
+        "columns": {
+          "title": "Política",
+          "level": "Nivel de aceptación",
+          "version": "Versión vigente",
+          "accepted": "Aceptaciones"
+        },
+        "version": "Versión {number}",
+        "accepted": "{accepted} de {members} ({share}%)",
+        "details": "Ver aceptaciones",
+        "details_named": "Ver aceptaciones: {name}"
+      },
+      "policy": {
+        "breadcrumb": "Política",
+        "summary": "Versión {number} vigente · Nivel: {level} · Aceptaciones: {accepted} de {members} ({share}%)",
+        "new_version": "Publicar una nueva versión",
+        "add_people": "Añadir personas",
+        "no_members": "Nadie de la lista de miembros de esta política está dentro de su acceso.",
+        "from_audience": "La lista de miembros viene de un público guardado: las personas que forman parte de él el día de cada publicación se añaden y se les pide aceptar.",
+        "caption": "Quién aceptó la versión vigente",
+        "columns": {
+          "person": "Persona",
+          "state": "Situación",
+          "accepted_at": "Aceptado el"
+        },
+        "unnamed": "Persona sin nombre visible",
+        "accepted_earlier": "Aceptó una versión anterior, que no vale para esta.",
+        "not_found": {
+          "title": "Política no encontrada",
+          "description": "Puede haberse eliminado, o el enlace es incorrecto."
+        },
+        "back": "Volver a las políticas"
+      },
+      "policy_form": {
+        "title": {
+          "create": "Nueva política",
+          "version": "Nueva versión de la política",
+          "members": "Añadir personas a la lista de miembros"
+        },
+        "submit": {
+          "create": "Publicar y pedir aceptación",
+          "version": "Publicar nueva versión",
+          "members": "Añadir y pedir aceptación"
+        },
+        "intro": {
+          "create": "El texto se publica tal como está escrito y no se traduce. Se pide a cada persona elegida que lo acepte.",
+          "version": "La nueva versión reemplaza a la actual. Se pide de nuevo a todas las personas de la lista de miembros: las aceptaciones anteriores no valen para el nuevo texto.",
+          "members": "A las personas añadidas se les pide aceptar la versión vigente."
+        },
+        "legal_entity": "Empleador que publica",
+        "level": "Nivel de aceptación",
+        "level_help": "El paquete del país puede exigir un nivel mayor para algunos tipos de documento.",
+        "policy_title": "Título",
+        "text": "Texto",
+        "text_help": "Una línea en blanco separa párrafos.",
+        "reason": "Motivo de la nueva versión",
+        "reason_help": "Queda registrado con la versión.",
+        "members": "Lista de miembros",
+        "members_help": "Escriba al menos dos letras del nombre y añada a cada persona.",
+        "members_required": "Elija al menos una persona.",
+        "source": {
+          "label": "Quién debe aceptarla",
+          "list": "Personas elegidas por su nombre",
+          "audience": "Un público guardado"
+        },
+        "saved_audience": "Público guardado",
+        "saved_audience_help": "Las personas que forman parte de él el día de cada publicación entran en la lista de miembros y se les pide aceptar. Nadie sale de la lista después por su causa.",
+        "saved_audience_placeholder": "Elija un público",
+        "saved_audience_required": "Elija un público guardado.",
+        "search": "Buscar personas",
+        "add": "Añadir",
+        "add_named": "Añadir a {name}",
+        "remove": "Quitar",
+        "remove_named": "Quitar a {name}",
+        "chosen": "Personas elegidas: {count}"
+      },
+      "templates": {
+        "intro": "Textos con campos de combinación a partir de los cuales Huvela genera documentos. Una versión publicada no cambia: un cambio es una nueva versión.",
+        "new": "Nueva plantilla",
+        "empty": {
+          "title": "Ninguna plantilla de documento",
+          "description": "Cree una plantilla para generar cartas y declaraciones con los datos de cada persona."
+        },
+        "columns": {
+          "name": "Plantilla",
+          "code": "Código",
+          "version": "Versión en uso"
+        },
+        "version": "Versión {number}",
+        "details": "Ver versiones",
+        "details_named": "Ver versiones: {name}"
+      },
+      "template": {
+        "breadcrumb": "Plantilla",
+        "summary": "Código {code} · Versiones publicadas: {count}",
+        "new_version": "Publicar una nueva versión",
+        "in_use": "En uso",
+        "fields": "Campos: {fields}",
+        "not_found": {
+          "title": "Plantilla no encontrada",
+          "description": "Puede haberse eliminado, o el enlace es incorrecto."
+        },
+        "back": "Volver a las plantillas"
+      },
+      "template_form": {
+        "title_create": "Nueva plantilla de documento",
+        "title_version": "Nueva versión de la plantilla",
+        "submit": "Publicar",
+        "intro": "Escriba el texto e inserte campos entre llaves dobles. Solo se aceptan los campos listados, sin fórmulas ni condiciones.",
+        "name": "Nombre de la plantilla",
+        "code": "Código",
+        "code_help": "Letras minúsculas, números y guion bajo; no cambia después.",
+        "data_class": "Clase de los datos generados",
+        "data_class_help": "Quien genera un documento necesita acceso a esta clase.",
+        "document_title": "Título del documento generado",
+        "body": "Texto",
+        "body_help": "Una línea en blanco separa párrafos.",
+        "fields": "Campos disponibles"
+      },
+      "request_states": {
+        "pending": "Pendiente",
+        "accepted": "Aceptado",
+        "superseded": "Sustituido",
+        "withdrawn": "Retirado",
+        "refused": "Se negó a firmar",
+        "unable": "Imposibilitado de firmar"
+      },
+      "signer_states": {
+        "pending": "Pendiente de firma",
+        "signed": "Firmado",
+        "refused": "Se negó a firmar",
+        "unable": "Imposibilitado de firmar",
+        "superseded": "Versión sustituida",
+        "withdrawn": "Retirado"
+      },
+      "means": {
+        "in_app": "En la aplicación",
+        "provider": "Mediante un proveedor de firma",
+        "on_behalf": "En papel, registrado en su nombre",
+        "kiosk": "En el quiosco, con el PIN del trabajador"
+      },
+      "ceremony": {
+        "title": "Confirme lo que recibió",
+        "intro": "Lea cada texto a continuación. Una sola confirmación registra su aceptación de todos ellos, cada uno con su propia declaración.",
+        "item": "Texto {index} de {count}: {name}",
+        "confirm": "He leído todos los textos anteriores y hago cada una de las declaraciones mostradas.",
+        "confirm_required": "Marque la confirmación para continuar.",
+        "submit": "Confirmar todo",
+        "evidence_note": "Para cada texto se registran la versión y el hash mostrados, su declaración, la fecha y la hora, su cuenta, el navegador y un código derivado de la dirección de red.",
+        "provider_needed": "Uno de estos textos requiere un proveedor de firma, que aún no está disponible. Confírmelo por separado.",
+        "count": "Ningún texto | Un texto | {count} textos"
+      },
+      "reader": {
+        "subtitle": "{level} · Versión {number}",
+        "back": "Volver a la lista",
+        "gone": "Este texto ya no espera su aceptación. Vuelva a la lista para ver lo que espera.",
+        "bar": {
+          "acknowledgement": "Cuando lo haya leído, registre que tomó conocimiento de esta versión.",
+          "simple_signature": "Cuando lo haya leído, firme electrónicamente esta versión.",
+          "qualified_signature": "Este texto requiere una firma cualificada mediante un proveedor de firma."
+        },
+        "action": {
+          "acknowledgement": "Tomar conocimiento",
+          "simple_signature": "Firmar",
+          "qualified_signature": "Firmar"
+        },
+        "confirm": {
+          "title": {
+            "acknowledgement": "¿Tomar conocimiento de \"{name}\"?",
+            "simple_signature": "¿Firmar \"{name}\"?",
+            "qualified_signature": "¿Firmar \"{name}\"?"
+          },
+          "submit": {
+            "acknowledgement": "Sí, tomo conocimiento",
+            "simple_signature": "Sí, firmo",
+            "qualified_signature": "Sí, firmo"
+          }
+        }
+      },
+      "receipt": {
+        "title": "Comprobante de su aceptación",
+        "version": "Versión",
+        "version_value": "Versión {number}",
+        "accepted_at": "Registrado el",
+        "how": "Cómo",
+        "hash": "Hash del texto mostrado (SHA-256)",
+        "statement": "Declaración hecha",
+        "methods": {
+          "host_session": "en la aplicación, con su cuenta",
+          "signature_provider": "mediante un proveedor de firma",
+          "recorded_on_behalf": "en papel, registrado en su nombre a partir de la copia firmada",
+          "kiosk_pin": "en el quiosco, con su PIN"
+        }
+      },
+      "bundle": {
+        "offer": "Ningún texto le espera | Un texto le espera | {count} textos le esperan: puede leerlos juntos y confirmarlos de una vez.",
+        "open": "Leerlos juntos",
+        "show_text": "Mostrar el texto completo",
+        "hide_text": "Ocultar el texto",
+        "action": "Confirmar ningún texto | Confirmar el texto | Confirmar los {count} textos",
+        "done": "Ningún texto confirmado | Texto confirmado | {count} textos confirmados",
+        "confirm": {
+          "title": "¿Confirmar ningún texto? | ¿Confirmar este texto? | ¿Confirmar estos {count} textos?",
+          "submit": "Sí, confirmo"
+        }
+      },
+      "follow_up": {
+        "title": "Seguimiento por versión",
+        "help": "Cada barra cuenta a todas las personas de la lista de miembros. Elija un segmento para listar a esas personas; solo se nombran las personas dentro de su acceso.",
+        "version_current": "Versión {number}, publicada el {date}",
+        "version_earlier": "Versión {number}, publicada el {date}",
+        "in_force": "Vigente",
+        "superseded": "Sustituida",
+        "bar_label": "Aceptaciones de la versión {number}",
+        "list_all": "Todas las personas de la lista, versión {number}",
+        "list_state": "Versión {number}: {state}",
+        "nobody": "Nadie está en este grupo.",
+        "accepted_at": "Aceptado el {date}",
+        "hidden": "Ninguna persona fuera de su acceso | Una persona fuera de su acceso se cuenta, pero no se nombra | {count} personas fuera de su acceso se cuentan, pero no se nombran",
+        "no_versions": "Esta política aún no tiene una versión publicada.",
+        "states": {
+          "accepted": "Aceptado",
+          "pending": "Pendiente",
+          "not_accepted": "No aceptado",
+          "not_applicable": "No aplica",
+          "no_sign_in": "Sin acceso a la aplicación",
+          "kiosk_only": "Solo en quiosco"
+        }
+      }
+    }
+  }
+}

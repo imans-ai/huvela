@@ -1,0 +1,72 @@
+{
+  "huvela": {
+    "climate": {
+      "profiles": { "results_reader": "Lector de resultados de clima" },
+      "privacy": { "results_sharing": "Quién avanzó las etapas de difusión de una ronda de encuesta" },
+      "errors": {
+        "results_not_readable": "No puedes consultar estos resultados en esta etapa de difusión.",
+        "round_not_released": "Esta ronda aún no tiene resultados publicados.",
+        "stage_unknown": "Elige una etapa de difusión válida.",
+        "stage_reached": "Ya se alcanzó esta etapa de difusión."
+      },
+      "results": {
+        "open": "Ver resultados",
+        "back": "Volver a la ronda",
+        "export": "Descargar CSV",
+        "closed_on": "Cerrada el {date}",
+        "coverage": "Se llegó a {reachable} de {inScope} personas del público",
+        "participation": "{percent}% de participación",
+        "answered_exact": "{count} respuesta | {count} respuestas",
+        "answered_range": "De {from} a menos de {below} respuestas",
+        "answered_open": "Al menos {from} respuestas",
+        "answered_hidden": "Cantidad de respuestas oculta",
+        "compared_with": "Comparación con la ronda cerrada el {date}",
+        "no_previous": "No hay una ronda anterior para comparar",
+        "comparison": { "structure_changed": "Cambió la estructura", "no_comparison": "Sin comparación" },
+        "delta_small": "{points} puntos respecto de la ronda anterior (cambio pequeño)",
+        "delta": "{points} puntos respecto de la ronda anterior",
+        "vs_total": "{points} puntos respecto del total de la organización",
+        "view_insufficient": "No hay suficientes respuestas para mostrar este desglose.",
+        "not_found": { "title": "No se encontraron los resultados", "description": "Revisa el enlace o vuelve a la ronda." },
+        "insufficient": { "title": "Resultados insuficientes", "below_minimum": "Menos de {minimum} respuestas.", "expired": "La ronda terminó sin publicar resultados." },
+        "sharing": {
+          "title": "Etapas de difusión",
+          "description": "Fecha de difusión prometida: {date}",
+          "late": "Los resultados no se difundieron a todo el público antes del {date}.",
+          "reached": "Alcanzada",
+          "stages": { "owners": "Responsables de escucha", "leadership": "Dirección", "managers": "Responsables de equipo", "everyone": "Todo el público" },
+          "confirm_title": "¿Avanzar la difusión a la etapa {stage}?",
+          "confirm": { "leadership": "Los lectores de resultados verán las celdas dentro de su ámbito de acceso.", "managers": "Los responsables de equipo verán los resultados de los grupos que dirigen actualmente.", "everyone": "Las personas del público con una relación laboral activa verán el resumen de la organización." },
+          "share": "Difundir resultados",
+          "shared": "Etapa de difusión alcanzada: {stage}",
+          "share_with": "Difundir resultados: {stage}"
+        },
+        "views": { "label": "Desglose", "total": "Total de la organización" },
+        "mode": { "label": "Visualización de celdas", "value": "Valores publicados", "difference": "Diferencia con el total" },
+        "grid": { "title": "Mapa de calor de resultados", "description": "Aquí solo aparecen los resultados publicados en esta ronda.", "caption": "Resultados de {survey}", "bands_only": "Solo franjas", "no_total": "Sin total comparable", "hidden_short": "— Menos de {minimum} respuestas" },
+        "legend": { "title": "Intervalos de valores", "below": "Por debajo de {value}", "between": "De {from} a {to}", "from": "{value} o más" },
+        "groups": { "total": "Total de la organización", "unknown": "Sin información", "unnamed": "Unidad sin nombre", "residual": "Otros equipos en {unit}", "direct": "{unit} (directo)" },
+        "values": {
+          "tenure_band": { "under_1y": "Menos de 1 año", "y1_3": "De 1 a menos de 3 años", "y3_5": "De 3 a 5 años", "over_5y": "5 años o más" },
+          "work_arrangement": { "on_site": "Presencial", "hybrid": "Híbrido", "remote": "Remoto" },
+          "relationship_kind": { "employee": "Empleado", "intern": "Becario", "apprentice": "Aprendiz", "officer": "Directivo", "contractor": "Contratista", "external_worker": "Trabajador externo" }
+        },
+        "metric": { "value": "{value} puntos", "hidden": "— Menos de {minimum} respuestas", "not_asked": "No se preguntó", "bands": "{bands}" },
+        "bands": { "favourable": "Favorables", "neutral": "Neutras", "unfavourable": "Desfavorables", "promoter": "Promotores", "passive": "Pasivos", "detractor": "Detractores" },
+        "band_share": "{band}: {percent}%",
+        "signals": { "title": "Cambios que vale la pena revisar", "description": "Cambios observados entre rondas comparables.", "worth_reviewing": "Un cambio que vale la pena revisar", "line": "{group} · {metric}: de {previous} a {current}" },
+        "trend": { "title": "Tendencia de la serie", "description": "Compara los resultados publicados a lo largo del tiempo.", "metric": "Indicador", "measures": "Resultados publicados en puntos", "period": "Por fecha de cierre de la ronda", "excludes": "Resultados no publicados o no comparables y recuentos de respuestas", "round": "Ronda", "not_shown": "Resultado no mostrado", "empty_title": "No hay una tendencia que mostrar", "empty_description": "Se necesita un resultado publicado para marcar un punto." },
+        "items": { "title": "Preguntas de la encuesta", "description": "Franjas de respuestas publicadas para el total de la organización." },
+        "team": { "empty_title": "Sin resultados de equipo", "empty_description": "Aquí aparecen los resultados cuando se difunden para un grupo que diriges.", "intro": "Estos resultados corresponden a los grupos que diriges hoy.", "stage": { "managers": "Difundidos a responsables de equipo", "everyone": "Difundidos al público" } },
+        "mine": { "title": "Resultados difundidos", "description": "Consulta los resultados de las rondas a las que se te invitó.", "empty_title": "No hay rondas cerradas", "empty_description": "Aquí aparecerán los resultados y las fechas prometidas.", "not_shared": "Resultados aún no difundidos. Fecha prometida: {date}.", "not_shared_late": "Resultados aún no difundidos (fecha prometida: {date}).", "insufficient": "No hay suficientes respuestas para difundir los resultados.", "reporting_group": "Tu grupo de resultados", "reporting_group_hidden": "No se muestra para proteger el anonimato." },
+        "notifications": {
+          "category": "Resultados de clima",
+          "drop_signal": { "label": "Cambios que vale la pena revisar", "title": "Un cambio que vale la pena revisar", "body": "Abre los resultados para consultar los cambios que puedes ver.", "description": "Un resultado comparable bajó en una nueva ronda." },
+          "drop_signal_team": { "label": "Cambios en el equipo que vale la pena revisar", "description": "Un resultado comparable bajó en un grupo que diriges." },
+          "results_shared": { "label": "Resultados difundidos", "title": "Resultados de la encuesta difundidos", "body": "El resumen de {survey} está disponible.", "description": "Una ronda difundió sus resultados a su público." },
+          "share_date_missed": { "label": "No se cumplió la fecha de difusión", "title": "No se cumplió la fecha de difusión", "body": "Los resultados de {survey} no se difundieron a todo el público antes del {promisedOn}.", "description": "La fecha prometida pasó antes de que la ronda se difundiera a su público." }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "huvela": {
+    "people": {
+      "relationships_placement": {
+        "title": "Where they work",
+        "description": "Workplace, unit and job, cost split and reporting line of this relationship.",
+        "groups": {
+          "work_setting": "Workplace",
+          "assignment": "Unit and job",
+          "cost_allocation": "Cost allocation",
+          "reporting_line": "Reporting line"
+        },
+        "titles": {
+          "work_setting": "Where they work",
+          "assignment": "Unit, job and function",
+          "cost_allocation": "Cost split",
+          "reporting_line": "Reports to"
+        },
+        "arrangements": {
+          "on_site": "On site",
+          "hybrid": "Hybrid",
+          "remote": "Remote"
+        },
+        "modes": {
+          "default": "The organization's default",
+          "unit_head": "The head of the unit",
+          "explicit": "A named manager"
+        },
+        "fields": {
+          "establishment": "Establishment",
+          "work_location": "Work location",
+          "no_work_location": "No specific work location",
+          "arrangement": "Work arrangement",
+          "unit": "Unit",
+          "job": "Job",
+          "function": "Function",
+          "function_help": "A second job held at the same time, such as shift leader.",
+          "no_function": "No function",
+          "mode": "Reports to",
+          "mode_help": "The head of the unit follows the unit; a named manager stays until changed.",
+          "manager": "Manager",
+          "manager_search": "Type a name",
+          "manager_unknown": "Someone you cannot see",
+          "dotted_lines": "Dotted-line managers",
+          "dotted_lines_help": "Shown on the org chart, with no access or approval rights."
+        },
+        "form": {
+          "optional": "Optional"
+        },
+        "allocation": {
+          "choice": "Cost centre",
+          "unit_default": "The unit's cost centre",
+          "split": "Split across cost centres",
+          "shares": "Shares"
+        },
+        "gone": "No longer exists",
+        "lines": {
+          "unit": "Unit: {unit}",
+          "job": "Job: {job}",
+          "function": "Function: {job}",
+          "share": "{centre}: {share}",
+          "manager": "Manager: {name}",
+          "unit_head": "The head of the unit",
+          "dotted": "Dotted line: {names}"
+        },
+        "period": {
+          "between": "{from} – {to}",
+          "since": "Since {from}"
+        },
+        "from": "From {date}",
+        "row_kinds": {
+          "change": "Change",
+          "correction": "Correction"
+        },
+        "draft_note": "Proposed in the draft. Recorded when the hire is confirmed.",
+        "not_proposed": "Not filled in yet",
+        "not_recorded": "Not recorded",
+        "upcoming": "Coming up",
+        "history": "History ({count})",
+        "nothing_visible": "You cannot see where this relationship sits.",
+        "list": {
+          "unit_head": "Head of the unit",
+          "any_unit": "Any unit",
+          "any_job": "Any job",
+          "any_cost_centre": "Any cost centre",
+          "any_establishment": "Any establishment",
+          "unit_filter": "Unit",
+          "job_filter": "Job",
+          "establishment_filter": "Establishment",
+          "cost_centre_filter": "Cost centre",
+          "unit_column": "Unit",
+          "job_column": "Job",
+          "establishment_column": "Establishment",
+          "manager_column": "Reports to",
+          "unit_itself": "{name} (the unit itself)"
+        },
+        "usage": {
+          "assignments": "one person assigned | {count} people assigned",
+          "cost_allocations": "one person whose cost is allocated here | {count} people whose cost is allocated here"
+        },
+        "errors": {
+          "arrangement_unknown": "Choose how the work is arranged.",
+          "establishment_required": "Choose the establishment where the person works.",
+          "establishment_unknown": "That establishment does not exist.",
+          "work_location_unknown": "That work location does not exist.",
+          "establishment_ends_during": "The establishment closes while this would still hold. Choose another one.",
+          "work_location_ends_during": "The work location stops being used while this would still hold. Choose another one.",
+          "unit_required": "Choose the unit.",
+          "job_required": "Choose the job.",
+          "positions_off": "Positions are not in use in this organization.",
+          "function_same_as_job": "The function must be a different job from the main one.",
+          "unit_unknown": "That unit does not exist.",
+          "unit_not_valid": "The unit is not open on the effective date.",
+          "unit_other_legal_entity": "The unit belongs to another legal entity.",
+          "unit_ends_during": "The unit closes while this would still hold. Choose another one.",
+          "job_unknown": "That job does not exist.",
+          "job_not_valid": "The job is not offered on the effective date.",
+          "job_other_legal_entity": "The job belongs to another legal entity.",
+          "job_ends_during": "The job stops being offered while this would still hold. Choose another one.",
+          "function_unknown": "That function does not exist.",
+          "function_not_valid": "The function is not offered on the effective date.",
+          "function_other_legal_entity": "The function belongs to another legal entity.",
+          "function_ends_during": "The function stops being offered while this would still hold. Choose another one.",
+          "function_not_usable_as_function": "That job cannot be used as a function.",
+          "cost_centre_unknown": "That cost centre does not exist.",
+          "cost_centre_not_valid": "The cost centre is not active on the effective date.",
+          "cost_centre_other_legal_entity": "The cost centre belongs to another legal entity.",
+          "cost_centre_ends_during": "The cost centre stops being active while this would still hold. Choose another one.",
+          "allocation_no_default": "The unit has no cost centre of its own: split the cost across cost centres.",
+          "allocation_empty": "Add at least one cost centre.",
+          "allocation_share_format": "Write each share as a decimal such as 0.6.",
+          "allocation_share_range": "Each share must be more than 0% and at most 100%.",
+          "allocation_duplicate_centre": "Each cost centre may appear only once.",
+          "allocation_sum_not_one": "The shares must add up to 100%.",
+          "mode_unknown": "Choose whom the person reports to.",
+          "manager_required": "Choose the manager.",
+          "manager_not_allowed": "A named manager is chosen only when the person does not report to the head of the unit.",
+          "manager_unknown": "That manager does not exist.",
+          "manager_is_self": "A person cannot be their own manager.",
+          "manager_may_not_manage": "That relationship does not allow managing people.",
+          "manager_not_in_force": "The manager is not active on the effective date.",
+          "dotted_line_unknown": "That dotted-line manager does not exist.",
+          "dotted_line_is_self": "A person cannot be their own dotted-line manager.",
+          "dotted_line_repeated": "Each dotted-line manager may appear only once."
+        }
+      }
+    }
+  }
+}

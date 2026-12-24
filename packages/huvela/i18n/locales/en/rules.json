@@ -1,0 +1,191 @@
+{
+  "huvela": {
+    "rules": {
+      "nav": {
+        "policies": "Company policies",
+        "policies_description": "Rules each legal entity sets for itself within what the law allows, such as a higher overtime premium."
+      },
+      "permissions": {
+        "view": "View company policies and where rule values come from",
+        "manage": "Manage company policies"
+      },
+      "privacy": {
+        "company_policy": "Record who set each version of a company policy, so that a calculation that used it can be explained."
+      },
+      "parameters": {
+        "example": "Example"
+      },
+      "sources": {
+        "statutory": "Law",
+        "collective_agreement": "Collective agreement",
+        "company_policy": "Company policy",
+        "individual_agreement": "Individual agreement"
+      },
+      "statuses": {
+        "resolved": "Resolved",
+        "needs_review": "Needs review",
+        "conflict": "Conflict",
+        "unsupported": "Not supported",
+        "stale_dataset": "Update needed"
+      },
+      "reasons": {
+        "no_pack_support": "The country pack has no rules for this parameter, so Huvela cannot tell which value applies.",
+        "stale_dataset": "The legal tables of release {release} only cover dates up to {date}. Update Huvela to resolve this date.",
+        "no_statutory_value": "The legal tables have no value in force on this date.",
+        "no_candidate": "No source sets this parameter. Add a company policy to give it a value.",
+        "untyped_candidate": "A source states this rule only as text. A person must read it and decide.",
+        "floor_violation": "A source sets a value outside the legal limit, so it is not applied. Review it.",
+        "conflict": "Two sources set different values and the law does not rank them. A person must decide.",
+        "no_qualified_row": "A source sets this parameter in rows, and none of them matches this person. A person must decide which value applies.",
+        "overlapping_rows": "More than one row of a source matches this person. A person must decide which one applies.",
+        "unit_mismatch": "The amounts are in different currencies or units, so Huvela cannot compare them with the legal limit. Review them."
+      },
+      "errors": {
+        "value_rate": "Enter a percentage, such as 60.",
+        "value_integer": "Enter a whole number.",
+        "value_duration": "Enter a whole number of seconds.",
+        "value_boolean": "Choose yes or no.",
+        "unknown_parameter": "This rule parameter does not exist.",
+        "reason_required": "Say why the recorded value was wrong.",
+        "nothing_to_withdraw": "There is no policy to withdraw yet.",
+        "below_floor": "This is below the legal minimum ({reference}).",
+        "above_maximum": "This is above what a company policy may set ({reference}).",
+        "unsupported_parameter": "The country pack cannot check this parameter on {date}, so the policy cannot be saved.",
+        "stale_dataset": "The legal tables of release {release} only cover dates up to {coverageUntil}. Update Huvela to set a policy from this date.",
+        "value_money": "Enter an amount, a currency and what the amount is per (month, hour…).",
+        "value_date": "Enter a date.",
+        "value_month_day": "Enter a day and a month.",
+        "qualifiers": "These qualifiers are not valid for this parameter.",
+        "qualifier_unknown": "This parameter is not set by {qualifier}.",
+        "qualifier_value": "This is not a valid value for {qualifier}.",
+        "rows_unqualified": "This parameter takes one value, not rows.",
+        "rows_required": "Add at least one row with a value.",
+        "row_repeated": "Another row already sets a value for the same qualifiers.",
+        "unit_mismatch": "The legal limit is stated in another currency or unit, so this value cannot be checked ({reference})."
+      },
+      "units": {
+        "percent": "{value}%",
+        "month": "{n} month | {n} months",
+        "week": "{n} week | {n} weeks",
+        "day": "{n} day | {n} days",
+        "count": "{n}",
+        "second": "{n} second | {n} seconds",
+        "yes": "Yes",
+        "no": "No"
+      },
+      "fields": {
+        "legal_entity": "Legal entity",
+        "parameter": "Rule parameter",
+        "from": "Effective from",
+        "value": "Value",
+        "note": "Note",
+        "reason": "Reason",
+        "optional": "Optional"
+      },
+      "form": {
+        "create_title": "New company policy",
+        "edit_title": "New version of the policy",
+        "intro": "The value applies from the date you choose. The country pack checks it against the law before it is saved.",
+        "editing": "{parameter} at {entity}",
+        "from_help": "Earlier versions keep applying before this date.",
+        "save": "Save",
+        "withdraw": "Withdraw the policy from this date",
+        "withdraw_help": "From this date the law, or a collective agreement, applies again.",
+        "correction": "This corrects a value recorded wrongly",
+        "correction_help": "The wrong value is kept in the history, and calculations made with it can still be explained.",
+        "value_help": {
+          "fraction": "As a percentage: 60 means 60%.",
+          "month": "In whole months.",
+          "week": "In whole weeks.",
+          "day": "In whole days.",
+          "count": "A whole number.",
+          "second": "In whole seconds.",
+          "none": "Yes or no."
+        }
+      },
+      "list": {
+        "intro": "Rules each legal entity sets for itself within what the law and collective agreements allow. A value outside the legal limit is refused.",
+        "new": "New policy",
+        "today": "Value today",
+        "since": "Since",
+        "none_today": "Not in force today",
+        "details": "Details",
+        "details_named": "Details of {name}",
+        "new_version": "New version",
+        "new_version_named": "New version of {name}",
+        "empty": {
+          "title": "No company policies yet",
+          "description": "Without a policy, each rule takes the value the law or a collective agreement sets. Add one to grant more than the law requires."
+        }
+      },
+      "detail": {
+        "breadcrumb": "Policy",
+        "history": "Versions",
+        "history_help": "Every value the policy has had, newest first. Corrections keep the value they replaced.",
+        "withdrawn": "Withdrawn",
+        "columns": {
+          "period": "In force",
+          "kind": "Kind",
+          "recorded_at": "Recorded"
+        },
+        "kinds": {
+          "change": "Change",
+          "correction": "Correction"
+        },
+        "back": "Back to company policies",
+        "not_found": {
+          "title": "Policy not found",
+          "description": "It may have been in another organization. Open it again from the list."
+        }
+      },
+      "provenance": {
+        "on": "On {date}",
+        "as_known_at": "On {date}, as known at {instant}",
+        "no_value": "No value",
+        "untyped": "Text only",
+        "winner": "Applied: {source}.",
+        "applied": "Applied",
+        "pin": "{dataset}, version {version} (release {release})",
+        "pack": "Decided by the rules of the {pack} pack, release {release}.",
+        "candidates": "Sources considered",
+        "between": "{from} to {until}",
+        "from": "From {from}",
+        "minimum": "At least {limit}",
+        "maximum": "At most {limit}",
+        "columns": {
+          "source": "Source",
+          "value": "Value",
+          "period": "In force",
+          "origin": "Origin",
+          "limits": "Legal limits"
+        }
+      },
+      "ladder": {
+        "title": "Sources, from the statutory floor up",
+        "layers": {
+          "statutory": "Statutory floor",
+          "collective_agreement": "Collective agreement",
+          "company_policy": "Company policy",
+          "individual_agreement": "Individual agreement"
+        },
+        "position": "Layer {position} of {total}",
+        "winner_line": "Winning layer: {layer} ({position} of {total}).",
+        "empty": "No value from this source.",
+        "per_person": "Read for each person; not part of a value for the whole legal entity.",
+        "points": "{value} percentage point | {value} percentage points",
+        "check_passed": "met",
+        "check_failed": "not met",
+        "explain": {
+          "statutory": "The value set by law applies: {value}.",
+          "improves_minimum": "{source}: {value}, {difference} above the legal minimum of {limit} ({reference}).",
+          "improves_maximum": "{source}: {value}, {difference} below the legal maximum of {limit} ({reference}).",
+          "at_minimum": "{source}: {value}, exactly the legal minimum ({reference}).",
+          "at_maximum": "{source}: {value}, exactly the legal maximum ({reference}).",
+          "same_as_law": "{source}: {value}, the same value the law sets.",
+          "differs_from_law": "{source}: {value}; the law sets {statutory}.",
+          "no_law": "{source}: {value}; the law sets no value for this parameter."
+        }
+      }
+    }
+  }
+}

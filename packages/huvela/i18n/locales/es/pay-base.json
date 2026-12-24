@@ -1,0 +1,163 @@
+{
+  "huvela": {
+    "pay": {
+      "permissions": {
+        "view_own": "Ver mi propia remuneración"
+      },
+      "base": {
+        "group": "Salario base",
+        "ports": {
+          "statutory": "Unidades salariales, calendarios y mínimos"
+        },
+        "errors": {
+          "currency": "Indica el importe en la moneda de la entidad legal ({currency}).",
+          "amount_format": "Indica el importe como número, con hasta cuatro decimales.",
+          "amount_positive": "El importe debe ser mayor que cero.",
+          "pay_unit": "Elige la unidad salarial.",
+          "pay_unit_not_allowed": "Esta unidad salarial no se acepta en este país.",
+          "amount_for_variable_only": "La remuneración solo variable no tiene importe base.",
+          "amount_required": "Indica el importe.",
+          "unit_description_required": "Describe qué se paga en esta unidad.",
+          "below_floor": "El importe está por debajo del piso aplicable ({floor} al mes, {source}). Corrija el importe.",
+          "decrease_needs_reason": "El salario base solo puede bajar con un motivo de descenso, ajuste colectivo o ajuste.",
+          "pay_schedule_unknown": "Este calendario de pago no existe.",
+          "pay_schedule_other_entity": "Este calendario de pago pertenece a otra entidad legal.",
+          "pay_schedule_inactive": "Este calendario de pago no está en uso en esa fecha.",
+          "interval": "El final no puede ser anterior al inicio.",
+          "schedule_name": "Da al calendario un nombre de hasta 80 caracteres.",
+          "frequency": "Elige una periodicidad.",
+          "frequency_not_allowed": "Esta periodicidad no se acepta en este país.",
+          "payment_rule": "Elige cuándo vence el pago.",
+          "payment_rule_frequency": "Un día del mes siguiente solo vale para calendarios mensuales y quincenales.",
+          "payment_offset": "Indica un número de días entre 0 y 31.",
+          "cut_off_days": "Indica un número de días entre 0 y 31.",
+          "active_until": "El final debe ser posterior al inicio.",
+          "schedule_legal_entity": "Un calendario conserva su entidad legal."
+        },
+        "units": {
+          "hourly": "Por hora",
+          "daily": "Por día",
+          "weekly": "Por semana",
+          "fortnightly": "Por quincena",
+          "monthly": "Por mes",
+          "annual": "Por año",
+          "per_unit": "Por tarea",
+          "variable_only": "Solo variable"
+        },
+        "per_unit": {
+          "hourly": "{amount} por hora",
+          "daily": "{amount} por día",
+          "weekly": "{amount} por semana",
+          "fortnightly": "{amount} por quincena",
+          "monthly": "{amount} al mes",
+          "annual": "{amount} al año",
+          "per_unit": "{amount} por tarea",
+          "variable_only": "Solo variable"
+        },
+        "fields": {
+          "default_schedule": "Calendario predeterminado de la entidad legal",
+          "pay_unit": "Unidad salarial",
+          "amount": "Importe",
+          "amount_help": "En la moneda de la entidad legal, como figura en el contrato.",
+          "unit_description": "Qué se paga",
+          "unit_description_help": "Por ejemplo: por pieza terminada, o solo comisión.",
+          "pay_schedule": "Calendario de pago",
+          "floor_help": "El sistema compara el importe con el piso aplicable y rechaza uno inferior.",
+          "legal_entity": "Entidad legal"
+        },
+        "frequencies": {
+          "monthly": "Mensual",
+          "semimonthly": "Quincenal",
+          "biweekly": "Cada dos semanas",
+          "weekly": "Semanal"
+        },
+        "payment_rules": {
+          "period_end": "El último día del período",
+          "days_after_period_end": "Unos días después del fin del período",
+          "day_of_next_month": "Un día del mes siguiente"
+        },
+        "schedules": {
+          "default_name": "Calendario predeterminado",
+          "title": "Calendarios de pago",
+          "description": "Cada entidad legal paga en sus propios calendarios. Cada persona pertenece a un calendario, indicado con su salario base.",
+          "add": "Añadir calendario",
+          "edit": "Editar",
+          "empty_title": "Aún no hay calendarios de pago",
+          "empty_description": "La entidad legal recibe un calendario mensual con su primera contratación. Añade uno aquí para elegir las fechas.",
+          "default_badge": "Predeterminado",
+          "current_period": "Período actual: del {from} al {to}",
+          "dates": "Los insumos cierran el {cutOff}; el pago vence el {payment}",
+          "form": {
+            "edit_title": "Editar calendario de pago",
+            "create_title": "Nuevo calendario de pago",
+            "save": "Guardar",
+            "create": "Crear",
+            "intro": "Huvela usa el calendario para definir los períodos y recordar las fechas de insumos y de pago. Nunca calcula la nómina."
+          },
+          "fields": {
+            "name": "Nombre",
+            "frequency": "Periodicidad",
+            "frequency_help": "En Brasil la nómina es mensual (la \"competência\").",
+            "payment_rule": "El pago vence",
+            "payment_day": "Día del mes siguiente",
+            "payment_days_after": "Días después del fin del período",
+            "cut_off_days": "Cierre de insumos (días antes del fin del período)",
+            "cut_off_days_help": "0 cierra los insumos el último día del período.",
+            "active_from": "En uso desde",
+            "is_default": "Calendario predeterminado de la entidad legal",
+            "is_default_help": "El salario base que no indica calendario usa este."
+          }
+        },
+        "history": {
+          "amount_hidden": "Importe no visible para ti",
+          "between": "Del {from} al {to}",
+          "since": "Desde {from}",
+          "current": "Vigente hoy",
+          "schedule": "Calendario de pago: {name}",
+          "nothing_current": "Ningún salario base está vigente hoy para esta relación laboral.",
+          "scheduled": "Programado",
+          "corrected": "Corregido",
+          "origin": {
+            "movement": "Registrado por un movimiento",
+            "import": "Registrado por una importación",
+            "none": "Registrado antes del control de origen"
+          }
+        },
+        "tab": {
+          "label": "Remuneración",
+          "empty_title": "Ningún salario base registrado",
+          "empty_description": "El salario base se registra en la contratación y cambia con un movimiento salarial. Las relaciones fuera de nómina no tienen."
+        },
+        "mine": {
+          "description": "Tu salario base en cada relación laboral, con lo programado y lo anterior.",
+          "empty_title": "Ningún salario base registrado para ti",
+          "empty_description": "Tu salario base aparece aquí cuando RR. HH. lo registre. Tus recibos tendrán su propia página.",
+          "unlinked_title": "Tu usuario no está vinculado a una persona",
+          "unlinked_description": "Pide a RR. HH. que vincule tu usuario a tu ficha para ver tu remuneración aquí."
+        },
+        "sheet": {
+          "label": "Salario base",
+          "columns": {
+            "legal_entity_tax_id": "Identificación fiscal de la entidad legal",
+            "registration_number": "Número de registro",
+            "effective_date": "Fecha de vigencia",
+            "amount": "Importe",
+            "pay_unit": "Unidad salarial",
+            "unit_description": "Qué se paga",
+            "pay_schedule": "Calendario de pago"
+          },
+          "issues": {
+            "legal_entity_unknown": "Ninguna entidad legal tiene esta identificación fiscal.",
+            "relationship_unknown": "Ninguna relación laboral de esta entidad legal tiene este número de registro."
+          }
+        },
+        "privacy": {
+          "base_pay": "Conservar el salario base pactado en cada relación laboral y su historial, para pagarlo y acreditarlo."
+        },
+        "parameters": {
+          "salary_floor": "Piso salarial: el menor salario base permitido por mes de jornada completa, por cargo, función y horas semanales"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "huvela": {
+    "performance": {
+      "privacy": {
+        "template_history": "History of review templates and scales: who published each version"
+      },
+      "template_states": {
+        "draft": "Draft",
+        "published": "Published",
+        "retired": "Retired"
+      },
+      "templates": {
+        "heading": "Templates",
+        "new": "New template",
+        "new_title": "New review template",
+        "new_intro": "Start from a ready-made preset. Then you review the preview of each form and publish.",
+        "create": "Create draft",
+        "name": "Name",
+        "code": "Code",
+        "code_help": "Lower-case letters, digits, hyphen or underscore; it does not change later.",
+        "code_is": "Code: {code}",
+        "preset": "Starting point",
+        "presets": {
+          "leadership_360": "Leadership review 360",
+          "annual_180": "Annual review 180 (self and manager)",
+          "operational_90": "Operational review 90 (manager only)",
+          "development": "Development conversation (no rating)"
+        },
+        "preset_help": {
+          "leadership_360": "Self and manager forms, plus anonymous feedback from peers, direct reports and other raters. No final rating.",
+          "annual_180": "Results, competencies and a final rating; the person and the manager answer.",
+          "operational_90": "For people without access to Huvela: only the manager answers.",
+          "development": "Results and competencies, with no final rating and no computation."
+        },
+        "preset_copy": {
+          "results": "Results of the period",
+          "delivery": "Delivers what was agreed, on time",
+          "quality": "Takes care of the quality of their own work",
+          "highlights": "What stood out in the period?",
+          "competencies": "Competencies",
+          "overall": "Conclusion",
+          "points": {
+            "p1": "Rarely",
+            "p2": "Sometimes",
+            "p3": "Often",
+            "p4": "Almost always",
+            "p5": "Always"
+          }
+        },
+        "rating_scale": "Rating Scale",
+        "version": "Version in force",
+        "version_number": "Version {number}",
+        "never_published": "Never published",
+        "unpublished_changes": "Unpublished changes",
+        "empty": {
+          "title": "No template yet",
+          "description": "Create a template from a ready-made starting point and publish it to launch cycles."
+        },
+        "problems_title": "Nothing keeps it from publication | 1 thing keeps it from publication | {count} things keep it from publication",
+        "publish": "Publish",
+        "publish_confirm_title": "Publish {name}?",
+        "publish_confirm_description": "The draft becomes a new version that no longer changes. Cycles already launched keep the version they used.",
+        "published": "Version {number} published",
+        "options": "Draft options",
+        "development_only": "This template has no final rating: it is a development conversation.",
+        "release_mode": "How results are released",
+        "release_modes": {
+          "manager_within_window": "By the manager, within the release window",
+          "all_at_once": "By HR, all at once"
+        },
+        "conclusion_approval": "The Conclusion needs the approval of the manager's manager",
+        "conclusion_approval_help": "Without it, the review is ready as soon as the manager sends the Conclusion.",
+        "save": "Save draft",
+        "saved": "Draft saved",
+        "versions": "Published versions",
+        "preview": {
+          "heading": "Form preview",
+          "relation": "Form of",
+          "nothing": "This Relation answers nothing on this template.",
+          "free_text": "Free text",
+          "not_applicable": "Takes \"not applicable\"",
+          "comment_at": "Asks a comment at point {point} or below"
+        }
+      },
+      "scales": {
+        "heading": "Rating Scales",
+        "new": "New scale",
+        "new_title": "Publish a Rating Scale",
+        "new_intro": "A published scale never changes. To change it, publish a new version in the same family.",
+        "publish": "Publish scale",
+        "name": "Name",
+        "family": "Family",
+        "family_help": "A code that joins the versions of one scale (lower-case letters, digits and hyphen).",
+        "labels": "Labels, lowest first",
+        "labels_help": "Each label applies from a score between 0 and 100; the first starts at 0.",
+        "label_name": "Label {index}",
+        "label_from": "From",
+        "remove_label": "Remove label {index}",
+        "add_label": "Add a label",
+        "comparable": "Comparable with the previous version",
+        "comparable_help": "Lets history compare results on this version with those on the previous one.",
+        "comparable_short": "comparable with the previous one",
+        "version": "{family}, version {number}",
+        "from": "from {from}",
+        "empty": {
+          "title": "No scale yet",
+          "description": "Publish a Rating Scale for the templates with a final rating."
+        }
+      },
+      "problems": {
+        "comment_options": "A comment has no scale and no \"not applicable\".",
+        "comment_point_outside_scale": "The comment request points to a point outside the scale.",
+        "computable_without_ratings": "A computed section needs at least one rated question.",
+        "item_repeated": "Two questions of one section have the same code.",
+        "manager_relation_required": "The manager must answer the form.",
+        "no_rated_section": "A template with a final rating needs a computed section.",
+        "one_overall": "There can be only one Conclusion section.",
+        "rating_scale_required": "Choose the Rating Scale.",
+        "rating_scale_unknown": "The chosen Rating Scale does not exist.",
+        "rating_scale_without_overall": "A template without a Conclusion section takes no Rating Scale.",
+        "relation_not_in_use": "A section is answered by a Relation the template does not use.",
+        "relations_repeated": "A Relation appears twice.",
+        "anonymous_form_must_match": "All anonymous Relations must answer the same sections.",
+        "nomination_limits": "The peer minimum cannot exceed the peer maximum.",
+        "section_repeated": "Two sections have the same code.",
+        "section_unanswered": "A section is answered by nobody."
+      },
+      "errors": {
+        "template_incomplete": "The template cannot be published yet; see what is missing.",
+        "code_invalid": "The code uses lower-case letters, digits, hyphen or underscore.",
+        "definition_invalid": "The template's definition is not valid.",
+        "family_invalid": "The family uses lower-case letters, digits and hyphen.",
+        "label_count": "A scale has two to seven labels.",
+        "label_invalid": "One of the labels is not valid.",
+        "label_repeated": "Two labels have the same code.",
+        "first_label_from_zero": "The first label starts at 0.",
+        "cut_offs_ascending": "Each label starts above the previous one.",
+        "nothing_to_publish": "There are no changes to publish.",
+        "relation_invalid": "The Relation is not valid.",
+        "text_invalid": "One of the texts is not valid.",
+        "text_required": "Fill in the text.",
+        "opens_after_due": "The review must open on or before the date answers are due.",
+        "offset_invalid": "Enter a whole number of days between -730 and 730.",
+        "anchor_unknown": "Choose an anchor from the list.",
+        "anchor_parameters_invalid": "These settings do not fit the anchor chosen.",
+        "min_days_invalid": "Enter a whole number of days between 0 and 3650.",
+        "preset_unknown": "No Country Pack of your Legal Entities offers this preset.",
+        "preset_outside_pack": "This preset applies only to the Legal Entities whose Country Pack offers it.",
+        "preset_manager_only": "This preset needs a template the manager alone answers.",
+        "programme_retired": "This programme is retired and cannot change.",
+        "template_not_published": "Publish the template before activating the programme.",
+        "programme_state_invalid": "A programme cannot move from this state to that one."
+      },
+      "nav": {
+        "programmes": "Review programmes",
+        "programmes_description": "Standing rules that enrol each person in a review on an anchor: admission, anniversary or the end of a trial term."
+      },
+      "anchors": {
+        "admission": "Admission date",
+        "anniversary": "Work anniversary",
+        "trial_term_end": "End of each trial term"
+      },
+      "ports": {
+        "programme_presets": "Review programme presets"
+      },
+      "pack_br": {
+        "presets": {
+          "early_tenure": {
+            "name": "Early-tenure review (avaliação de início de vínculo)",
+            "description": "Due ten days before each trial term ends, written by the manager alone. It decides nothing: the trial's outcome is the Trial Review's."
+          }
+        }
+      },
+      "programme_states": {
+        "draft": "Draft",
+        "active": "Active",
+        "paused": "Paused",
+        "retired": "Retired"
+      },
+      "programmes": {
+        "name": "Name",
+        "anchor": "Anchor",
+        "template": "Template",
+        "reviews": "Reviews",
+        "actions": "Actions",
+        "new": "New programme",
+        "edit": "Edit",
+        "menu": "Actions for {name}",
+        "from_preset": "From the preset: {preset}",
+        "after_admission": "Admission + {months} months and {days} days",
+        "reviews_count": "Pending: {pending} · Running: {running} · Ended: {ended}",
+        "empty": {
+          "title": "No review programme yet",
+          "description": "A programme enrols each person in a review when they reach an anchor, such as six months after admission. Create one from a published template or from a preset."
+        },
+        "offsets": {
+          "opens": "Opens",
+          "answeringDue": "Answers due",
+          "answeringCutoff": "Answering closes",
+          "conclusionDue": "Conclusion due",
+          "releaseFrom": "Release from",
+          "releaseUntil": "Release until",
+          "on_anchor": "On the anchor date",
+          "before": "{count} day before the anchor | {count} days before the anchor",
+          "after": "{count} day after the anchor | {count} days after the anchor"
+        },
+        "form": {
+          "new_title": "New review programme",
+          "edit_title": "Edit review programme",
+          "intro": "Each person the rule takes in is enrolled when their anchor date is known, in the cycle of the anchor's month. A change applies to later enrolments; reviews already enrolled keep their dates.",
+          "create": "Create programme",
+          "save": "Save programme",
+          "source": "Start from",
+          "source_help": "Your own programme, or a preset of a Country Pack.",
+          "custom": "A programme of my own",
+          "template_help": "Each review pins the version in force when it is enrolled.",
+          "template_unpublished": "{name} (not published yet)",
+          "manager_only": "This preset needs a template the manager alone answers.",
+          "choose": "Choose…",
+          "anchor_help": "When a person reaches it, a review is enrolled with the dates below.",
+          "months": "Months after admission",
+          "days": "Days after that",
+          "offsets": "Stage dates",
+          "offsets_help": "Days from the anchor date: negative before it, positive after it.",
+          "preset_dates": "Stage dates from the {anchor}",
+          "min_days": "Minimum days since admission",
+          "min_days_help": "Counted on the anchor date. 0: no minimum."
+        },
+        "move": {
+          "active": "Activate",
+          "active_title": "Activate {name}?",
+          "active_description": "Everyone the rule takes in is enrolled now, and every day after, when their anchor is known.",
+          "resume": "Resume",
+          "resume_title": "Resume {name}?",
+          "resume_description": "Enrolment starts again, today and every day after.",
+          "paused": "Pause",
+          "paused_title": "Pause {name}?",
+          "paused_description": "Nobody else is enrolled until you resume it. Reviews already enrolled keep their course.",
+          "retired": "Retire",
+          "retired_title": "Retire {name}?",
+          "retired_description": "Nobody else is enrolled, and the reviews that have not opened yet are cancelled. This cannot be undone."
+        },
+        "moved": {
+          "draft": "{name} is a draft",
+          "active": "{name} is active",
+          "paused": "{name} is paused",
+          "retired": "{name} is retired"
+        }
+      }
+    }
+  }
+}

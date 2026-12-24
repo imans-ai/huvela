@@ -1,0 +1,14 @@
+.git
+.github
+.claude
+.agents
+.data
+.env
+.env.*
+!.env.example
+**/node_modules
+**/.nuxt
+**/.output
+*.log
+.DS_Store
+docs

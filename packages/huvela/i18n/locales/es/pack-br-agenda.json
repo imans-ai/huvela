@@ -1,0 +1,59 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "agenda": {
+          "datasets": {
+            "statutory_calendar": "Calendario legal del departamento de personal"
+          },
+          "families": {
+            "payroll": "Nómina (folha de pagamento)",
+            "esocial": "eSocial",
+            "fgts": "FGTS",
+            "taxes": "Impuestos y contribuciones",
+            "thirteenth": "Aguinaldo (13º salário)",
+            "annual_statements": "Declaraciones anuales"
+          },
+          "deadlines": {
+            "salary_payment": {
+              "title": "Pagar los salarios de {period}",
+              "rule": "Hasta el 5.º día hábil del mes siguiente; el sábado cuenta como día hábil."
+            },
+            "esocial_periodic": {
+              "title": "Enviar y cerrar los eventos periódicos del eSocial de {period}",
+              "rule": "S-1200, S-1210 y S-1299 hasta el día 15 del mes siguiente, aplazado al siguiente día hábil si no lo es."
+            },
+            "fgts_monthly": {
+              "title": "Ingresar el FGTS de {period}",
+              "rule": "Hasta el día 20 del mes siguiente por el FGTS Digital, adelantado si no es día bancario."
+            },
+            "contributions_payment": {
+              "title": "Ingresar las contribuciones a la seguridad social y el IRRF de {period}",
+              "rule": "Hasta el día 20 del mes siguiente (DARF de la DCTFWeb), adelantado si no es día bancario."
+            },
+            "dctfweb_filing": {
+              "title": "Presentar la DCTFWeb de {period}",
+              "rule": "Hasta el último día hábil del mes siguiente."
+            },
+            "efd_reinf_monthly": {
+              "title": "Enviar la EFD-Reinf de {period}, cuando aplique",
+              "rule": "Solo si la empresa tiene retenciones u otros hechos de la EFD-Reinf: hasta el día 15 del mes siguiente."
+            },
+            "thirteenth_first_instalment": {
+              "title": "Pagar la 1.ª cuota del aguinaldo (13º salário) ({period})",
+              "rule": "Entre febrero y el 30 de noviembre, o con las vacaciones si se pidió en enero."
+            },
+            "thirteenth_second_instalment": {
+              "title": "Pagar la 2.ª cuota del aguinaldo (13º salário) ({period})",
+              "rule": "Hasta el 20 de diciembre."
+            },
+            "income_statement": {
+              "title": "Entregar el comprobante de ingresos (informe de rendimentos) de {period}",
+              "rule": "Hasta el último día hábil de febrero, según el acto anual de la Receita Federal."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "insights": {
+      "absence": {
+        "initial": "Definición inicial",
+        "all": {
+          "title": "Tasa de ausencia",
+          "formula": "Tiempo de ausencia durante el trabajo previsto, excluidas las vacaciones y la compensación del banco de horas, dividido por el tiempo previsto antes de las ausencias."
+        },
+        "unplanned": {
+          "title": "Tasa de ausencia no planificada",
+          "formula": "Tiempo de ausencia durante el trabajo previsto por enfermedad, accidente laboral o falta injustificada, dividido por el tiempo previsto antes de las ausencias."
+        },
+        "contract_pattern": "Si no hay jornada prevista, las horas contractuales se distribuyen entre los días laborables del calendario de trabajo.",
+        "missing_schedule": "Los días sin jornada prevista ni patrón contractual conocido se excluyen del numerador y del denominador.",
+        "coverage_pattern": "{count} relación laboral usó una jornada estimada. | {count} relaciones laborales usaron una jornada estimada.",
+        "coverage_missing": "{count} relación laboral tuvo días excluidos por falta de jornada. | {count} relaciones laborales tuvieron días excluidos por falta de jornada.",
+        "settings": {
+          "title": "Actualización de los datos de Personas",
+          "days": "Período de gracia (días)",
+          "help": "Días después de fin de mes durante los que los datos de Personas aún son provisionales. Introduce de 0 a 27 días.",
+          "save": "Guardar configuración"
+        }
+      }
+    }
+  }
+}

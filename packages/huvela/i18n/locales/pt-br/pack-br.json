@@ -1,0 +1,18 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "name": "Brasil",
+        "identifiers": {
+          "cnpj": "CNPJ",
+          "cpf": "CPF",
+          "caepf": "CAEPF",
+          "cno": "CNO"
+        },
+        "notes": {
+          "cno_layout_only": "O CNO é conferido apenas pelo formato, não pelos dígitos verificadores."
+        }
+      }
+    }
+  }
+}

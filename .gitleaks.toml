@@ -1,0 +1,44 @@
+# gitleaks config — runs in CI.
+title = "huvela"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Examples and the vendored packages"
+paths = [
+  '''\.env\.example$''',
+  # Compressed tarballs of the vendored packages. Gzip bytes trip the
+  # entropy rules; nothing secret can legitimately live there.
+  '''vendor/.*\.tgz$''',
+]
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Fictional goal and expense identifiers in demo stories"
+condition = "AND"
+paths = [
+  '''^packages/[a-z]+/server/areas/goals/plans/demo\.ts$''',
+  '''^packages/[a-z]+/server/kernel/inbox/demo\.ts$''',
+]
+regexes = ['''^(producao-linha-2|coordenadora-q4-turnos|operator-3-night-taxi|empresa-q4-turnos|producao-q4-turnos)$''']
+
+[[rules.allowlists]]
+description = "Question Bank item identifiers in survey tests"
+condition = "AND"
+paths = ['''^packages/[a-z]+/test/areas/climate/surveys\.test\.ts$''']
+regexes = ['''^bank\.(growth|safety_culture)\.1$''']
+
+[[rules.allowlists]]
+description = "Question Bank item identifier in the exit survey template"
+condition = "AND"
+paths = ['''^packages/[a-z]+/server/areas/climate/journeys/templates\.ts$''']
+regexes = ['''^bank\.growth\.1$''']
+
+[[rules.allowlists]]
+description = "Fictional Pix identifier in the payment account demo"
+condition = "AND"
+paths = ['''^packages/[a-z]+/server/areas/pay/accounts/demo\.ts$''']
+regexes = ['''^0f8e2a3c-6b1d-4e7a-9c5f-1a2b3c4d5e6f$''']

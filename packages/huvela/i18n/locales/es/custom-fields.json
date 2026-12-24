@@ -1,0 +1,141 @@
+{
+  "huvela": {
+    "custom_fields": {
+      "nav": {
+        "custom_fields": "Campos personalizados",
+        "custom_fields_description": "Atributos que su organización agrega a personas, relaciones laborales y otros registros, cada uno con un tipo y una clase de datos."
+      },
+      "permissions": {
+        "view": "Ver campos personalizados",
+        "manage": "Gestionar campos personalizados"
+      },
+      "privacy": {
+        "value": "Conservar los atributos que la organización eligió registrar sobre una persona o su relación laboral."
+      },
+      "entities": {
+        "relationship": "Relación laboral"
+      },
+      "errors": {
+        "unknown_entity": "No se pueden agregar campos personalizados a este tipo de registro.",
+        "unknown_field": "Este campo no existe.",
+        "invalid_key": "Use minúsculas, dígitos y guiones bajos, empezando por letra.",
+        "label_required": "Escriba el nombre en al menos un idioma.",
+        "label_locale": "Un nombre necesita el código del idioma, como es.",
+        "label_length": "Un nombre tiene como máximo 200 caracteres.",
+        "options_required": "Agregue al menos una opción activa.",
+        "options_not_allowed": "Solo los campos de opción tienen opciones.",
+        "invalid_option_code": "El código de una opción usa minúsculas, dígitos, guiones o guiones bajos.",
+        "duplicate_option": "Dos opciones tienen el mismo código.",
+        "too_many_options": "Un campo tiene como máximo 200 opciones.",
+        "option_removed": "Una opción no se puede quitar, porque hay valores que pueden usarla. Desactívela.",
+        "catalog_kind_required": "Elija el catálogo al que se refiere el campo.",
+        "catalog_kind_not_allowed": "Solo una referencia a catálogo tiene catálogo.",
+        "key_taken": "Este tipo de registro ya tiene un campo con la clave {key}.",
+        "field_archived": "El campo {field} está archivado y no recibe nuevos valores.",
+        "not_effective_dated": "El campo {field} tiene un solo valor, no uno por fecha.",
+        "reason_required": "Indique por qué el valor registrado era incorrecto.",
+        "value_text": "Escriba como máximo 2000 caracteres.",
+        "value_number": "Ingrese un número, como 12.5.",
+        "value_date": "Ingrese una fecha.",
+        "value_boolean": "Elija sí o no.",
+        "value_option": "Elija entre las opciones ofrecidas.",
+        "value_person": "Elija una persona de su organización.",
+        "value_catalog": "Elija un ítem que el catálogo ofrece para este registro.",
+        "filter_value_required": "Indique un valor para filtrar."
+      },
+      "types": {
+        "text": "Texto",
+        "number": "Número",
+        "date": "Fecha",
+        "boolean": "Sí o no",
+        "option": "Una opción",
+        "multi_option": "Varias opciones",
+        "person": "Persona",
+        "catalog": "Ítem de catálogo"
+      },
+      "list": {
+        "intro": "Cada campo tiene un tipo y una clase de datos, y sus valores siguen las mismas reglas de acceso que cualquier otro dato. Los campos se archivan, nunca se eliminan.",
+        "example": "Se muestra como ejemplo hasta que se instale el área dueña de este tipo de registro.",
+        "new": "Agregar campo",
+        "new_named": "Agregar campo: {name}",
+        "no_fields": "Aún no hay campos personalizados.",
+        "archived": "Archivado",
+        "code": "Código: {key}",
+        "dating": "Valores",
+        "dated": "Uno por fecha",
+        "undated": "Un valor",
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "archive": "Archivar",
+        "archive_named": "Archivar {name}",
+        "empty": {
+          "title": "Ningún registro admite campos personalizados aún",
+          "description": "Los tipos de registro aparecen aquí a medida que se instalan las áreas dueñas."
+        }
+      },
+      "fields": {
+        "label": "Campo",
+        "labels": "Nombre",
+        "key": "Clave",
+        "type": "Tipo",
+        "data_class": "Clase de datos",
+        "effective_dated": "Los valores cambian con el tiempo",
+        "catalog_kind": "Catálogo",
+        "options": "Opciones"
+      },
+      "form": {
+        "create_title": "Agregar campo",
+        "edit_title": "Editar campo",
+        "save": "Guardar",
+        "intro": "La clave, el tipo, la clase de datos y la vigencia por fecha se eligen una vez, porque los valores se guardan según ellos.",
+        "labels_help": "Escriba el nombre en cada idioma que se usa; uno basta.",
+        "key_help": "Una clave corta que nunca cambia, como talla_camiseta.",
+        "data_class_help": "Quién puede ver los valores depende de ella, como para cualquier otro dato.",
+        "effective_dated_help": "Cada valor rige desde una fecha y se conserva su historial.",
+        "options_help": "Desactive una opción para dejar de ofrecerla; los valores que la usan la conservan.",
+        "option_code": "Código",
+        "option_label": "Nombre",
+        "option_active": "Ofrecida",
+        "add_option": "Agregar opción"
+      },
+      "locales": {
+        "pt_br": "Nombre en portugués",
+        "en": "Nombre en inglés",
+        "es": "Nombre en español"
+      },
+      "archive": {
+        "title": "¿Archivar {name}?",
+        "description": "No recibe nuevos valores. Los valores que ya tiene se conservan y siguen visibles.",
+        "confirm": "Archivar",
+        "done": "{name} se archivó."
+      },
+      "values": {
+        "yes": "Sí",
+        "no": "No",
+        "hidden": "No puede ver este valor",
+        "empty": "Sin completar",
+        "since": "Desde el {date}"
+      },
+      "panel": {
+        "edit": "Editar",
+        "edit_named": "Editar {name}",
+        "empty": {
+          "title": "Sin campos personalizados",
+          "description": "Su organización no agregó campos a este tipo de registro."
+        }
+      },
+      "value_form": {
+        "title": "Editar: {field}",
+        "save": "Guardar",
+        "intro": "Déjelo vacío para borrar el valor. El valor anterior queda en el historial.",
+        "intro_dated": "El valor rige desde la fecha indicada hasta el próximo cambio.",
+        "person_help": "El identificador de la persona en Huvela.",
+        "from": "Rige desde",
+        "from_help": "Déjelo vacío para hoy.",
+        "correction": "Corregir lo registrado",
+        "correction_help": "Reemplaza el valor registrado desde esta fecha en lugar de registrar un cambio.",
+        "reason": "Motivo"
+      }
+    }
+  }
+}

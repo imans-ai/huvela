@@ -1,0 +1,62 @@
+{
+  "huvela": {
+    "climate": {
+      "analytics": {
+        "results": "Resultados divulgados das pesquisas",
+        "rule": "Os resultados, a participação e a cobertura seguem as regras de divulgação da rodada.",
+        "fixedScope": "Os resultados só podem ser vistos como foram divulgados, sem escolher outro escopo."
+      },
+      "permissions": {
+        "view": "Ver pesquisas, séries e rodadas",
+        "manage": "Desenhar pesquisas, abrir e encerrar rodadas",
+        "configure": "Configurar a escuta",
+        "results_team": "Ver os resultados dos grupos que lidero",
+        "results_read": "Ler resultados liberados das pesquisas",
+        "results_export": "Exportar resultados das pesquisas",
+        "plans_team": "Gerir planos de ação dos grupos que lidero",
+        "plans_manage": "Gerir todos os planos de ação",
+        "comments_review": "Revisar comentários das pesquisas"
+      },
+      "engagement": {
+        "title": "Configurações de escuta",
+        "separation": "Separação estrita na revisão de comentários",
+        "separation_help": "Quem abriu a rodada e quem é chefe ou gestor em exercício de uma unidade do público não pode revisar seus comentários.",
+        "relax": "Desativar a separação estrita?",
+        "relax_help": "Pessoas impedidas pela separação poderão revisar se forem nomeadas e tiverem o acesso necessário. A mudança fica no registro de auditoria.",
+        "saved": "Configurações de escuta salvas",
+        "fatigue": "Limite de convites",
+        "fatigue_help": "Após três convites em 30 dias, novos convites de humor, pulso e jornada não são enviados. Clima geral, eNPS e desligamento contam para o limite, mas sempre são enviados.",
+        "share": "Data de compartilhamento dos resultados",
+        "share_help": "Defina a data prometida aos respondentes ao programar cada rodada. O padrão previsto é 30 dias após o encerramento."
+      },
+      "nav": {
+        "my_listening": "Escuta",
+        "my_listening_description": "Pesquisas abertas, resultados compartilhados, o que mudou e onde se manifestar.",
+        "team_listening": "Escuta da equipe",
+        "team_listening_description": "Resultados dos meus grupos e seus planos de ação.",
+        "group": "Escuta",
+        "surveys": "Pesquisas e séries",
+        "surveys_description": "Pesquisas, suas rodadas e séries de jornada.",
+        "plans": "Planos de ação",
+        "plans_description": "O que cada grupo decidiu fazer com seus resultados.",
+        "bank": "Banco de perguntas",
+        "bank_description": "Perguntas compartilhadas entre pesquisas, para comparação.",
+        "settings": "Escuta e reconhecimento",
+        "settings_description": "Configurações de pesquisas, de reconhecimento e valores da empresa."
+      },
+      "breadcrumbs": {
+        "suggest": "Enviar sugestão",
+        "survey": "Pesquisa",
+        "series": "Série",
+        "round": "Rodada",
+        "results": "Resultados",
+        "comments": "Comentários",
+        "plan": "Plano de ação"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. As pesquisas de escuta aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

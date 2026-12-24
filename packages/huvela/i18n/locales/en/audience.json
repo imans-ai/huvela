@@ -1,0 +1,118 @@
+{
+  "huvela": {
+    "audience": {
+      "permissions": {
+        "use": "Define Audiences and preview who they address"
+      },
+      "privacy": {
+        "addressing": "Addressing communication and other content to the Persons an Audience names by name, or leaves out"
+      },
+      "errors": {
+        "forbidden_criterion": "An Audience cannot use this criterion. Protected, health, pay, performance and disciplinary data, age, sex, nationality, union or representative facts and custom fields are never allowed.",
+        "unknown_criterion": "This criterion is not one an Audience offers.",
+        "invalid_criterion": "Complete this criterion: choose at least one value.",
+        "invalid_definition": "The Audience could not be read. Check its groups and Persons.",
+        "empty_audience": "Add at least one group or one Person: this Audience addresses nobody.",
+        "unknown_person": "One of the Persons chosen no longer exists.",
+        "archived": "This Audience is archived and cannot be changed.",
+        "name_required": "Give the Audience a name.",
+        "name_too_long": "Use at most 120 characters for the name.",
+        "name_taken": "Another saved Audience is already called \"{name}\".",
+        "nothing_to_save": "Nothing changed.",
+        "version_or_definition": "Preview either a saved version or a definition, not both."
+      },
+      "criteria": {
+        "legal_entity": "Legal Entity",
+        "establishment": "Establishment",
+        "work_location": "Work Location",
+        "unit": "Unit",
+        "job": "Job",
+        "relationship_kind": "Relationship kind",
+        "worker_category": "Worker Category",
+        "work_arrangement": "Work arrangement",
+        "tenure": "Time with the company",
+        "manages_people": "Heads a unit or has reports"
+      },
+      "values": {
+        "relationship_kind": {
+          "employee": "Employee",
+          "intern": "Intern",
+          "officer": "Officer",
+          "contractor": "Contractor",
+          "external_worker": "External worker"
+        },
+        "work_arrangement": {
+          "on_site": "On site",
+          "hybrid": "Hybrid",
+          "remote": "Remote"
+        },
+        "tenure": {
+          "under_3_months": "Under 3 months",
+          "months_3_to_12": "3 to 12 months",
+          "years_1_to_3": "1 to 3 years",
+          "years_3_to_5": "3 to 5 years",
+          "over_5_years": "5 years or more"
+        }
+      },
+      "picker": {
+        "addresses_only": "An Audience says who something is addressed to. It gives nobody access to anything.",
+        "start_from": "Start from a saved Audience",
+        "start_from_placeholder": "Choose a saved Audience",
+        "start_failed": "The saved Audience could not be read. Try again.",
+        "include": "Who is included",
+        "include_help": "Someone is included when one of their current employment relationships meets every criterion of a group. Groups add up.",
+        "exclude": "Who is left out",
+        "exclude_help": "Someone who matches an exclusion is left out, whatever includes them.",
+        "listed": "People added by name",
+        "listed_help": "Included while they have a current employment relationship.",
+        "excluded": "People left out by name",
+        "excluded_help": "Never included, whatever their criteria.",
+        "or": "or",
+        "and": "and",
+        "group": "Group {number}",
+        "remove_group": "Remove group",
+        "everyone": "Everyone with a current employment relationship",
+        "criterion": "Criterion",
+        "values": "Values",
+        "codes": "Type a code and press Enter",
+        "choose": "Choose one or more",
+        "remove_criterion": "Remove criterion",
+        "descendants": "Include the units below",
+        "add_criterion": "Add criterion",
+        "add_group": "Add group",
+        "add_exclusion_group": "Add exclusion",
+        "search_people": "Search by name",
+        "remove_person": "Remove person"
+      },
+      "preview": {
+        "title": "Preview",
+        "nobody_yet": "Add a group or a person to see who this Audience addresses.",
+        "total": "Nobody addressed | 1 person addressed | {count} people addressed",
+        "breakdown": "Break down by",
+        "by_none": "No breakdown",
+        "by": {
+          "legal_entity": "Legal Entity",
+          "establishment": "Establishment",
+          "unit": "Unit"
+        },
+        "unknown": "Not known",
+        "fewer_than": "fewer than {minimum}",
+        "hidden": "hidden",
+        "names": "People you have access to",
+        "more_names": "and nobody else | and 1 more person | and {count} more people",
+        "outside_cover": "Nobody outside your access | 1 person outside your access, not named | {count} people outside your access, not named"
+      },
+      "summary": {
+        "version": "Version {number}",
+        "superseded": "A newer version exists",
+        "everyone": "everyone with a current employment relationship",
+        "criterion": "{kind}: {values}",
+        "unknown_value": "a record you cannot see",
+        "listed": "Also: {names}",
+        "excluded_groups": "Except: {groups}",
+        "excluded_persons": "Never: {names}",
+        "outside_cover": "someone outside your access"
+      }
+    }
+  }
+}

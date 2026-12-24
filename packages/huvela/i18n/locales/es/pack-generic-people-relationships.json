@@ -1,0 +1,24 @@
+{
+  "huvela": {
+    "pack": {
+      "generic": {
+        "people": {
+          "notes": {
+            "relationship_records_only": "Solo registro: las categorías y los tipos de contrato son genéricos y nada se comprueba con las reglas laborales del país."
+          },
+          "categories": {
+            "employee": "Empleado",
+            "intern": "Pasante",
+            "officer": "Directivo estatutario",
+            "contractor": "Contratista",
+            "external_worker": "Trabajador externo"
+          },
+          "contract_types": {
+            "indefinite": "Tiempo indefinido",
+            "fixed_term": "Plazo fijo"
+          }
+        }
+      }
+    }
+  }
+}

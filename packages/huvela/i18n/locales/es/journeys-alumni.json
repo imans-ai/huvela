@@ -1,0 +1,11 @@
+{
+  "huvela": { "journeys": { "alumni": {
+    "title": "Membresías de antiguos empleados", "mine": "Mi membresía de antiguos empleados", "permission": "Gestionar mi membresía de antiguos empleados",
+    "description": "Mantenga el contacto tras el fin de la relación laboral con su consentimiento.", "terms": "Términos de la membresía",
+    "interest": "Intereses", "all": "Todos los intereses", "email": "Correo electrónico", "phone": "Teléfono", "reason": "Motivo de la exportación",
+    "export": "Exportar membresías", "empty": "No hay membresías que coincidan", "withdraw": "Retirar la membresía", "enrol": "Inscribirme con {title}",
+    "instructions": "Solicite a RR. HH. los términos de la membresía y acéptelos antes de inscribirse.", "receipts": "Recibos de devolución", "receipt": "Recibo de devolución", "no_receipts": "No hay recibos de devolución disponibles.",
+    "interests": { "news": "Noticias", "openings": "Vacantes", "rehire_contact": "Contacto para recontratación" },
+    "errors": { "former_only": "Esta página es para antiguos empleados con cuenta vinculada.", "former_expired": "El periodo de acceso para antiguos empleados ha terminado.", "contact_required": "Indique un correo o teléfono válido y seleccione al menos un interés.", "terms_required": "Acepte los términos antes de inscribirse.", "fresh_terms_required": "Solicite a RR. HH. una nueva copia de los términos para aceptarlos.", "membership_missing": "No hay una membresía para retirar." }
+  } } }
+}

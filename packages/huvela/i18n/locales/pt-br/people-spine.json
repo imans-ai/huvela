@@ -1,0 +1,44 @@
+{
+  "huvela": {
+    "people": {
+      "spine": {
+        "privacy": {
+          "workforce_statistics": "Estatísticas do quadro: as coordenadas codificadas de cada vínculo ao longo do tempo (empresa, estabelecimento, unidade, cargo, tipo, categoria, tipo de contrato, equivalente a tempo integral, datas, forma de desligamento), pseudonimizadas e usadas só em estatísticas agregadas"
+        },
+        "settings": {
+          "statistics": "Estatísticas do quadro e fechamento dos dados de pessoas"
+        },
+        "errors": {
+          "settings": "O prazo de carência é um número inteiro de dias, de 0 a 27."
+        },
+        "coverage": {
+          "history_truncated": "Histórico interrompido 180 dias após o desligamento: a organização desativou as estatísticas do quadro, e os ex-colaboradores deixam de contar quando o registro é restringido."
+        },
+        "ports": {
+          "separation_class": "Classe de desligamento de uma rescisão"
+        },
+        "dimensions": {
+          "kind": "Tipo de vínculo",
+          "worker_category": "Categoria do trabalhador",
+          "contract_type": "Tipo de contrato",
+          "arrangement": "Regime de trabalho",
+          "counts_as_headcount": "Conta no quadro",
+          "tracks_time": "Registra ponto",
+          "succession_kind": "Sucessão",
+          "job": "Cargo",
+          "work_location": "Local de trabalho"
+        },
+        "separation_classes": {
+          "voluntary": "Voluntário",
+          "involuntary": "Involuntário",
+          "mutual": "Acordo entre as partes",
+          "end_of_term": "Fim de contrato",
+          "retirement": "Aposentadoria",
+          "death": "Falecimento",
+          "other": "Outro",
+          "unknown": "Desconhecido"
+        }
+      }
+    }
+  }
+}

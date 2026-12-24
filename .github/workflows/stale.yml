@@ -1,0 +1,29 @@
+name: Stale
+
+# Closes what waits for its author: an issue labelled `needs-info` for 30 days, and a pull request
+# labelled `needs-info` or `needs-cla` for 14. Nothing else is ever closed for being old.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          only-issue-labels: needs-info
+          days-before-issue-stale: 23
+          days-before-issue-close: 7
+          stale-issue-message: We are still missing the information asked for above. We will close this in 7 days, and reopen it whenever you answer.
+          any-of-pr-labels: needs-info,needs-cla
+          days-before-pr-stale: 10
+          days-before-pr-close: 4
+          stale-pr-message: This pull request is waiting for you. We will close it in 4 days; if so, we may solve the problem with our own code.
+          stale-issue-label: stale
+          stale-pr-label: stale

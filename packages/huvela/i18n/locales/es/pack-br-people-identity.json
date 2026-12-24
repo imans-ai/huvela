@@ -1,0 +1,68 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "people": {
+          "schemes": {
+            "cpf": "Número de contribuyente individual (CPF)",
+            "pis": "Número de integración social (PIS/PASEP (NIS))",
+            "rg": "Documento de identidad (RG)",
+            "cnh": "Licencia de conducir (CNH)",
+            "rnm": "Registro nacional migratorio (RNM)",
+            "passport": "Pasaporte"
+          },
+          "fields": {
+            "birth_municipality": "Municipio de nacimiento, código IBGE",
+            "cep": "Código postal (CEP)",
+            "municipality": "Municipio, código IBGE",
+            "uf": "Estado (UF)"
+          },
+          "errors": {
+            "field_unknown": "El paquete de Brasil no tiene este campo.",
+            "birthMunicipality_invalid": "Indique el código IBGE del municipio, de siete dígitos.",
+            "cep_invalid": "Indique el código postal (CEP) de ocho dígitos.",
+            "municipality_invalid": "Indique el código IBGE del municipio, de siete dígitos.",
+            "uf_invalid": "Indique la sigla de un estado brasileño."
+          },
+          "relations": {
+            "relation_01": "Cónyuge (Cônjuge)",
+            "relation_02": "Pareja con hijo, más de cinco años de convivencia o unión estable declarada (Companheiro(a) com o(a) qual tenha filho ou viva há mais de 5 (cinco) anos ou possua declaração de união estável)",
+            "relation_03": "Hijo o hijastro (Filho(a) ou enteado(a))",
+            "relation_04": "Hijo o hijastro universitario o en escuela técnica (Filho(a) ou enteado(a), universitário(a) ou cursando escola técnica de 2º grau)",
+            "relation_06": "Hermano, nieto o bisnieto bajo guarda judicial (Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, do(a) qual detenha a guarda judicial)",
+            "relation_07": "Hermano, nieto o bisnieto bajo guarda judicial, universitario o en escuela técnica (Irmão(ã), neto(a) ou bisneto(a) sem arrimo dos pais, universitário(a) ou cursando escola técnica de 2° grau, do(a) qual detenha a guarda judicial)",
+            "relation_09": "Padre, abuelo o bisabuelo (Pais, avós e bisavós)",
+            "relation_10": "Menor necesitado bajo guarda judicial (Menor pobre do qual detenha a guarda judicial)",
+            "relation_11": "Persona incapaz bajo tutela o curatela (A pessoa absolutamente incapaz, da qual seja tutor ou curador)",
+            "relation_12": "Excónyuge (Ex-cônjuge)",
+            "relation_99": "Otro dependiente (Agregado/Outros)"
+          },
+          "declarations": {
+            "racaCor": "Raza (Raça/cor)",
+            "race_1": "Blanca (Branca)",
+            "race_2": "Negra (Preta)",
+            "race_3": "Parda (Parda)",
+            "race_4": "Amarilla (Amarela)",
+            "race_5": "Indígena (Indígena)",
+            "race_6": "No informado (Não informado)",
+            "defFisica": "Discapacidad física (Deficiência física)",
+            "defVisual": "Discapacidad visual (Deficiência visual)",
+            "defAuditiva": "Discapacidad auditiva (Deficiência auditiva)",
+            "defMental": "Discapacidad mental (Deficiência mental)",
+            "defIntelectual": "Discapacidad intelectual (Deficiência intelectual)",
+            "reabReadap": "Rehabilitado o readaptado (Reabilitado ou readaptado)",
+            "answer_S": "Sí",
+            "answer_N": "No"
+          },
+          "datasets": {
+            "dependant_relations": "eSocial, tabla 07, tipos de dependiente (eSocial, Tabela 07 — Tipos de Dependente)",
+            "declaration_codes": "eSocial S-2200, códigos de raza y discapacidad (eSocial, S-2200 — raça/cor e deficiência)"
+          },
+          "notes": {
+            "identity_layout_only": "Se verifican los dígitos de control del CPF y del PIS/PASEP; del RG, la CNH, el RNM y el pasaporte, solo el formato."
+          }
+        }
+      }
+    }
+  }
+}

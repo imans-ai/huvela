@@ -1,0 +1,54 @@
+{
+  "huvela": {
+    "services": {
+      "analytics": {
+        "board": "Relatórios de serviços",
+        "volume": "Volume de solicitações",
+        "backlog": "Solicitações em aberto",
+        "backlog_age": "Tempo em aberto (dias)",
+        "first_answer": "Tempo até a primeira resposta (dias úteis)",
+        "time_to_resolve": "Tempo até a resolução (dias úteis)",
+        "first_answer_on_time": "Proporção de primeiras respostas no prazo",
+        "resolution_on_time": "Proporção de resoluções no prazo",
+        "reopen_rate": "Proporção de reaberturas",
+        "resolution_codes": "Resultados das resoluções",
+        "ratings": "Proporção de avaliações satisfeitas",
+        "rule": "O relatório abrange solicitações enviadas em um mês completo. Solicitações restritas e grupos pequenos ficam ocultos.",
+        "backlogRule": "Mostra as solicitações enviadas em um mês completo que continuam abertas hoje. Solicitações restritas e grupos pequenos ficam ocultos.",
+        "fixedScope": "Os relatórios de serviços não podem ser recalculados para outro escopo."
+      },
+      "permissions": {
+        "handle": "Atender solicitações como agente de uma Central",
+        "knowledge_write": "Escrever artigos da base de conhecimento",
+        "configure": "Configurar Centrais, serviços, roteamento e tipos de atendimento",
+        "report": "Ver indicadores de atendimento de todas as Centrais"
+      },
+      "nav": {
+        "my_services": "Serviços e ajuda",
+        "my_services_description": "O que posso pedir ao RH, com busca, avisos e artigos.",
+        "my_requests": "Minhas solicitações",
+        "my_requests_description": "Todas as minhas solicitações em uma lista, com protocolo e situação.",
+        "desk": "Central de atendimento",
+        "desk_description": "Solicitações a atender, agendamentos, artigos e relatórios.",
+        "settings": "Serviços",
+        "settings_description": "Centrais, serviços, roteamento, avisos, tipos de atendimento e prazos."
+      },
+      "breadcrumbs": {
+        "service": "Serviço",
+        "request": "Solicitação",
+        "help": "Ajuda",
+        "article": "Artigo",
+        "appointments": "Agendamentos",
+        "new_request": "Nova solicitação",
+        "desk_appointments": "Agenda da Central",
+        "articles": "Artigos",
+        "reports": "Relatórios",
+        "accessibility": "Acessibilidade"
+      },
+      "placeholder": {
+        "title": "Ainda não disponível",
+        "description": "Esta página ainda está sendo construída. Os serviços e a ajuda aparecerão aqui assim que ela estiver pronta."
+      }
+    }
+  }
+}

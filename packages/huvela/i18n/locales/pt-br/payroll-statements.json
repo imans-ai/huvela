@@ -1,0 +1,254 @@
+{
+  "huvela": {
+    "payroll": {
+      "permissions": {
+        "view_own": "Ver meus próprios demonstrativos de pagamento",
+        "ask": "Enviar dúvida sobre meu demonstrativo de pagamento"
+      },
+      "privacy": {
+        "results": "Resultados devolvidos pelo processador externo: arquivos de demonstrativos e sua conferência",
+        "statements": "Demonstrativos de pagamento publicados para cada pessoa, comprovantes de pagamento e dúvidas sobre demonstrativos"
+      },
+      "statement_kinds": {
+        "payslip": "Holerite",
+        "thirteenth_statement": "Demonstrativo do 13º salário",
+        "vacation_receipt": "Recibo de férias",
+        "termination_statement": "Demonstrativo de rescisão",
+        "income_statement": "Informe de rendimentos",
+        "payment_receipt": "Comprovante de pagamento"
+      },
+      "results": {
+        "title": "Resultado",
+        "description": "Os demonstrativos que o processador devolveu, um arquivo por pessoa. Cada arquivo é associado a uma pessoa por alguém antes de qualquer publicação.",
+        "accept": "Aceitar o resultado",
+        "upload_title": "Enviar os demonstrativos devolvidos",
+        "upload_help": "Um PDF por pessoa, com a matrícula no nome do arquivo (por exemplo holerite_000123.pdf). Um arquivo que não indica ninguém, ou indica mais de uma pessoa, vai para a quarentena.",
+        "upload_label": "Solte os arquivos PDF aqui",
+        "upload": "Enviar",
+        "empty_title": "Ainda não há resultado",
+        "empty_description": "Quando o processador devolver os demonstrativos, envie-os aqui para associá-los a cada pessoa.",
+        "version": "Versão do resultado {number}",
+        "states": {
+          "received": "Em conferência",
+          "accepted": "Aceita",
+          "superseded": "Substituída por um envio posterior"
+        },
+        "received": "Recebida em {at}",
+        "received_from": "Recebida em {at}, enviada por {name}",
+        "comparison_unavailable": "Comparação entre linhas enviadas e devolvidas: indisponível. O processador devolveu apenas documentos, sem linhas nem totais.",
+        "blockers_title": "Antes de aceitar o resultado",
+        "queue_title": "Fila de conferência",
+        "queue_keys": "para passar de um arquivo a outro",
+        "queue_counts": "Em quarentena: {quarantined} · propostos: {proposed} · confirmados: {confirmed} · descartados: {dismissed}",
+        "match_states": {
+          "proposed": "Proposto",
+          "confirmed": "Confirmado",
+          "quarantined": "Em quarentena",
+          "dismissed": "Descartado"
+        },
+        "quarantine_reasons": {
+          "no_match": "Nenhuma matrícula desta folha aparece no nome do arquivo.",
+          "ambiguous": "O nome do arquivo corresponde a mais de uma pessoa.",
+          "sent_to_quarantine": "Enviado para a quarentena por uma pessoa."
+        },
+        "basis": {
+          "registration_number_in_file_name": "Matrícula no nome do arquivo",
+          "assigned_by_person": "Associado por uma pessoa",
+          "none": "Sem proposta"
+        },
+        "fields": {
+          "legal_entity": "Empresa",
+          "registration_number": "Matrícula",
+          "cpf": "CPF",
+          "period": "Competência",
+          "kind": "Tipo de demonstrativo",
+          "basis": "Proposta baseada em"
+        },
+        "cpf_unavailable": "não é lido do arquivo neste nível",
+        "no_person": "Ainda sem pessoa",
+        "restricted": "Alguém fora do seu acesso",
+        "preview_title": "Arquivo devolvido: {name}",
+        "preview_tab": "Abrir em nova aba",
+        "preview_loading": "Abrindo o arquivo…",
+        "preview_cleared": "O arquivo não fica mais guardado aqui: foi publicado como documento ou descartado.",
+        "preview_unavailable": "Este arquivo não pode ser exibido para você.",
+        "confirm": "Confirmar a associação",
+        "quarantine": "Enviar para a quarentena",
+        "assign_label": "Associar a uma pessoa desta folha",
+        "assign_placeholder": "Escolha uma pessoa",
+        "assign": "Associar",
+        "several_people_help": "Se este arquivo contém demonstrativos de várias pessoas, descarte-o e peça ao processador um arquivo por pessoa.",
+        "dismiss": "Descartar o arquivo",
+        "dismiss_title": "Descartar um arquivo devolvido",
+        "dismiss_intro": "O arquivo {name} não será publicado. Diga por quê; o motivo fica registrado no resultado.",
+        "variances": "Divergências na população",
+        "variances_help": "Pessoas da folha sem demonstrativo e demonstrativos de pessoas fora da folha.",
+        "variance_kinds": {
+          "missing": "Nenhum demonstrativo devolvido",
+          "quantity_differs": "Quantidade diferente",
+          "amount_differs": "Valor diferente",
+          "unexpected": "Demonstrativo de alguém fora da folha"
+        },
+        "resolutions": {
+          "accepted_from_processor": "Aceita como o processador devolveu",
+          "sent_back": "Devolvida ao processador"
+        },
+        "resolve_accept": "Aceitar como veio",
+        "resolve_send_back": "Devolver",
+        "variance_title": {
+          "accepted_from_processor": "Aceitar uma divergência",
+          "sent_back": "Devolver uma divergência"
+        },
+        "variance_intro": "{name}: {kind}. Diga por quê; o motivo fica registrado no resultado.",
+        "resolve": "Registrar a decisão",
+        "earlier": "Envios anteriores"
+      },
+      "statements": {
+        "title": "Demonstrativos",
+        "description": "Publicar é um ato do empregador: cada demonstrativo vira um documento da pessoa, que recebe um aviso genérico e o lê em Para mim.",
+        "document_types": {
+          "payslip": "Holerite",
+          "thirteenth_statement": "Demonstrativo do 13º salário",
+          "vacation_receipt": "Recibo de férias",
+          "termination_statement": "Demonstrativo de rescisão",
+          "income_statement": "Informe de rendimentos",
+          "payment_receipt": "Comprovante de pagamento"
+        },
+        "publish_ready": "Publicar o demonstrativo pronto | Publicar o demonstrativo pronto | Publicar {count} demonstrativos prontos",
+        "publish_one": "Publicar",
+        "publish": "Publicar",
+        "publish_title": "Publicar demonstrativos",
+        "publish_intro": "Nenhum demonstrativo será publicado. | 1 demonstrativo será publicado e a pessoa, avisada. | {count} demonstrativos serão publicados e as pessoas, avisadas.",
+        "supersede_reason": "Por que substituem demonstrativos anteriores",
+        "supersede_reason_help": "Necessário só quando um demonstrativo substitui outro já publicado; a pessoa lê o motivo.",
+        "record_payment": "Registrar pagamento",
+        "close_run": "Fechar a folha",
+        "publication": "Publicação",
+        "payment": "Pagamento",
+        "publication_states": {
+          "not_started": "Não publicada",
+          "partial": "Publicada em parte",
+          "complete": "Publicada",
+          "waived": "Dispensada"
+        },
+        "payment_states": {
+          "unknown": "Sem comprovante",
+          "partial": "Comprovado em parte",
+          "confirmed": "Confirmado",
+          "waived": "Dispensado"
+        },
+        "waive_publication": "Dispensar a publicação",
+        "waive_payment": "Dispensar o comprovante de pagamento",
+        "waive_intro": {
+          "publication": "A folha poderá ser fechada sem todos os demonstrativos publicados. Diga por quê; o motivo fica registrado na folha.",
+          "payment": "A folha poderá ser fechada sem comprovante de pagamento. Diga por quê; o motivo fica registrado na folha."
+        },
+        "waive": "Dispensar",
+        "empty_title": "Ainda não há demonstrativos",
+        "empty_description": "Os demonstrativos aparecem aqui depois que o resultado é aceito.",
+        "caption": "Demonstrativos da competência {period}",
+        "fields": {
+          "person": "Pessoa",
+          "kind": "Tipo",
+          "state": "Situação",
+          "questions": "Dúvidas"
+        },
+        "states": {
+          "ready": "Pronto",
+          "published": "Publicado",
+          "withheld": "Retido",
+          "superseded": "Substituído"
+        },
+        "supersede_line": "Substituído: {reason}",
+        "open_questions": "Nenhuma dúvida em aberto | 1 dúvida em aberto | {count} dúvidas em aberto",
+        "withhold": "Reter",
+        "withhold_title": "Reter um demonstrativo",
+        "withhold_intro": "{name}: o demonstrativo não será publicado com os demais até que você o publique. Diga por quê.",
+        "outside_access": "Nenhum demonstrativo fora do seu acesso. | 1 demonstrativo de alguém fora do seu acesso não aparece. | {count} demonstrativos de pessoas fora do seu acesso não aparecem.",
+        "evidence": "Comprovantes de pagamento",
+        "evidence_line": {
+          "run": "Pago em {date} para toda a folha (registrado em {at})",
+          "person": "Pago em {date} para uma pessoa (registrado em {at})"
+        },
+        "payment_title": "Registrar comprovante de pagamento",
+        "payment_intro": "Registre quando o pagamento foi feito, a partir da remessa bancária ou da confirmação do processador. O Huvela não movimenta dinheiro.",
+        "confirms_all": "Este comprovante cobre todas as pessoas da folha",
+        "confirms_all_help": "Desligue quando cobrir só parte da folha.",
+        "on_behalf_of": "Registrado em nome de",
+        "on_behalf_of_help": "O escritório ou banco de onde veio o comprovante, se não foi você.",
+        "receipt": "Comprovante",
+        "receipt_help": "Opcional: um PDF ou uma imagem, guardado como documento da folha.",
+        "receipt_drop": "Solte o comprovante aqui",
+        "notifications": {
+          "category": "Demonstrativos de pagamento",
+          "published": {
+            "label": "Um demonstrativo de pagamento foi publicado",
+            "title": "Há um novo demonstrativo de pagamento",
+            "body": "Abra Meus demonstrativos para lê-lo."
+          },
+          "answered": {
+            "label": "Sua dúvida sobre um demonstrativo foi respondida",
+            "title": "Sua dúvida foi respondida",
+            "body": "Abra o demonstrativo para ler a resposta."
+          }
+        }
+      },
+      "mine": {
+        "all_relationships": "Todos os empregadores",
+        "relationship": "Empregador",
+        "empty_title": "Ainda não há demonstrativos",
+        "empty_description": "Seus demonstrativos de pagamento aparecem aqui quando o empregador os publica.",
+        "unlinked_title": "Sua conta não está vinculada a uma pessoa",
+        "unlinked_description": "Peça ao RH para vincular sua conta ao seu cadastro para ver seus demonstrativos.",
+        "published_on": "publicado em {date}",
+        "superseded": "Substituído",
+        "questions": "Nenhuma dúvida | 1 dúvida | {count} dúvidas",
+        "not_found": "Demonstrativo não encontrado",
+        "superseded_title": "Este demonstrativo foi substituído por outro mais recente",
+        "replaces_title": "Este demonstrativo substitui um anterior",
+        "reason": "Motivo: {reason}",
+        "current_version": "Abrir o demonstrativo atual",
+        "earlier_version": "Abrir o demonstrativo anterior",
+        "open": "Mostrar o demonstrativo",
+        "reload": "Mostrar de novo",
+        "open_tab": "Abrir em nova aba",
+        "official": "Este é o documento emitido pelo processador da folha. Cada vez que você o abre, o acesso é registrado.",
+        "viewer_title": "{kind} da competência {period}",
+        "questions_title": "Dúvidas sobre este demonstrativo",
+        "no_questions": "Você ainda não perguntou nada sobre este demonstrativo.",
+        "answer": "Resposta",
+        "answered_on": "Respondida em {date}",
+        "close_question": "Encerrar a dúvida",
+        "ask_label": "Pergunte ao DP",
+        "ask_help": "O DP responde aqui. Sua dúvida não altera o demonstrativo.",
+        "ask_short": "Escreva um pouco mais.",
+        "ask": "Enviar a dúvida"
+      },
+      "questions": {
+        "title": "Dúvidas sobre demonstrativos",
+        "description": "Dúvidas que as pessoas enviaram sobre seus demonstrativos. A pessoa é avisada quando você responde e lê a resposta no demonstrativo.",
+        "state_filter": "Mostrar",
+        "states": {
+          "open": "Em aberto",
+          "answered": "Respondida",
+          "closed": "Encerrada"
+        },
+        "empty_title": {
+          "open": "Nenhuma dúvida em aberto",
+          "answered": "Nenhuma dúvida respondida",
+          "closed": "Nenhuma dúvida encerrada"
+        },
+        "empty_description": "As dúvidas que as pessoas enviam sobre seus demonstrativos aparecem aqui.",
+        "asked_on": "enviada em {date}",
+        "answered_on": "Respondida em {date}",
+        "answer": "Responder",
+        "answer_again": "Responder de novo",
+        "close": "Encerrar",
+        "open_run": "Abrir a folha",
+        "answer_title": "Resposta para {name}",
+        "answer_label": "Resposta",
+        "send": "Enviar a resposta"
+      }
+    }
+  }
+}

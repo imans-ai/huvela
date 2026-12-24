@@ -1,0 +1,24 @@
+{
+  "name": "huvela-standalone",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Huvela standalone: the OSS Host mounting the Huvela app. `pnpm dev` from the repo root.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 127.0.0.1 --port 18780",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt prepare && vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@imans/huvela": "workspace:*",
+    "@imans/host": "0.0.1",
+    "nuxt": "catalog:",
+    "vue": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "vue-tsc": "catalog:"
+  }
+}

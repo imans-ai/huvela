@@ -1,0 +1,11 @@
+{
+  "huvela": { "benefits": { "analytics": {
+    "label": "Costo patronal estimado de beneficios",
+    "formula": "Suma de las aportaciones patronales estimadas en los cálculos de beneficios, por mes y moneda.",
+    "initial": "Definición inicial del costo patronal estimado de beneficios.",
+    "currency": "Moneda",
+    "coverage": "Cubre aportaciones patronales calculables para meses completos. Son estimaciones, no importes facturados ni pagados.",
+    "exclusions": "Excluye aportaciones de empleados, facturas, datos de dependientes, registros restringidos y beneficios que no pueden valorarse.",
+    "noCoverage": "No hay un costo patronal estimado de beneficios para esta selección."
+  } } }
+}

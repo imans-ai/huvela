@@ -1,0 +1,31 @@
+{
+  "huvela": {
+    "pack": {
+      "br": {
+        "time_off": {
+          "collective": {
+            "capability": "Férias coletivas (CLT arts. 139 a 141): revisadas, a validar com especialista.",
+            "issues": {
+              "too_many_periods": "{count} períodos coletivos em {year} neste escopo: no máximo {max} por ano.",
+              "period_too_short": "O período {period} tem {days} dias corridos: cada um deve ter ao menos {min}."
+            },
+            "exclusions": {
+              "on_leave": "Já está afastada nessas datas: programe as férias individualmente depois.",
+              "not_covered": "Fora do regime de férias da CLT (recesso de estagiário, diretor): programe a ausência individualmente."
+            },
+            "warnings": {
+              "balance_unknown": "O saldo não é conhecido (sem lote ou estado inicial): nada vai para licença remunerada até ser conhecido.",
+              "paid_leave_loses_period": "Licença remunerada de mais de 30 dias faz perder o período aquisitivo (CLT art. 133, II).",
+              "new_acquisition_period": "Menos de doze meses de serviço: dias proporcionais, e um novo período aquisitivo começa no retorno (CLT art. 140)."
+            }
+          },
+          "vacation": {
+            "basis": {
+              "collective_restart": "Encerrado pelas férias coletivas de {startsOn} com {avos}/{months} dos dias; o próximo período começa em {returnOn} ({reference})."
+            }
+          }
+        }
+      }
+    }
+  }
+}

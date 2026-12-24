@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "issuance": {
+      "permissions": {
+        "perform": "Entregar elementos en el mostrador",
+        "pending_view": "Ver entregas que esperan confirmación",
+        "confirm_on_behalf": "Confirmar una entrega en nombre del trabajador a partir de una copia firmada"
+      },
+      "nav": {
+        "my_received": "Lo que recibí",
+        "my_received_description": "Equipos y elementos a mi cargo, y entregas que esperan mi confirmación.",
+        "team_received": "Elementos recibidos",
+        "team_received_description": "Entregas que mis colaboradores aún no confirmaron.",
+        "group": "Mostrador de entregas",
+        "counter": "Mostrador",
+        "counter_description": "Elija un trabajador, vea lo pendiente y entréguelo.",
+        "pending": "Entregas pendientes",
+        "pending_description": "Entregas sin confirmar, a la espera de un acceso o impugnadas."
+      },
+      "storeroom": "Encargado de almacén",
+      "counter": {
+        "worker": "Persona que recibe", "change": "Cambiar persona", "search_hint": "Escribe al menos dos letras del nombre", "no_workers": "No hay coincidencias en este mostrador",
+        "due": "Artículos por entregar", "due_help": "Selecciona los artículos que se entregarán en este momento.", "item": "Artículo", "reason": "Motivo", "pick": "Preparar entrega", "include": "Entregar este artículo", "no_options": "No hay artículos de este tipo en el catálogo.",
+        "model": "Modelo del artículo", "size": "Talla", "quantity": "Cantidad", "guidance": "Instrucciones dadas a la persona", "exception": "Motivo de la excepción del certificado", "exception_help": "Es obligatorio si el certificado se desconoce o no es válido.",
+        "place": "Lugar de entrega", "review": "Revisar {count} artículo | Revisar {count} artículos", "review_help": "Revisa los artículos entregados en este lugar: {place}. La persona confirmará la entrega en un solo paso.", "record": "Registrar entrega", "saved": "{count} artículo entregado | {count} artículos entregados", "saved_help": "La entrega está pendiente de confirmación.", "nothing_due": "No hay artículos por entregar en este mostrador", "elsewhere": "{count} artículo espera en otro mostrador | {count} artículos esperan en otro mostrador"
+      },
+      "reason": { "rule": "Requisito de seguridad", "kit": "Kit", "replacement": "Reposición", "requested": "Artículo solicitado" },
+      "kind": { "ppe": "Equipo de protección", "asset": "Equipo", "uniform": "Uniforme", "other": "Otros artículos" },
+      "ppe": { "safety_boots": "Botas de seguridad", "protective_gloves": "Guantes de protección", "hearing_protection": "Protección auditiva", "safety_glasses": "Gafas de seguridad", "harness": "Arnés de seguridad", "hard_hat": "Casco de seguridad", "respiratory_protection": "Protección respiratoria", "flame_resistant_clothing": "Ropa resistente a las llamas" },
+      "state": { "awaiting": "Pendiente de confirmación", "confirmed": "Confirmado", "disputed": "No recibido", "withdrawn": "Retirado por el área responsable", "signed": "Firmado", "refused": "Se negó a firmar", "unable": "No pudo firmar" },
+      "received": {
+        "intro": "Revisa cada artículo. Puedes confirmar todo lo que recibiste en un solo paso.", "empty": "Todavía no hay entregas", "history": "Artículos ya registrados", "owner_ack": "Abrir la confirmación original", "got_it": "Recibí este artículo: {item}", "account": "¿Qué no recibiste?", "owner_queue": "Tu explicación llegará al área responsable de la entrega.", "shared_term": "Este documento incluye otro artículo marcado como no recibido. El área responsable debe revisarlo antes de que puedas confirmar.", "statement": "Leer el documento de este artículo", "confirm": "Confirmar la recepción", "consequence": "Cada artículo marcado conserva su propio documento. | La explicación de {count} artículo llega al área que lo entregó. | Las explicaciones de {count} artículos llegan a las áreas que los entregaron.", "saved": "Se registró tu respuesta", "saved_counts": "Artículos confirmados: {confirmed}. Artículos señalados como no recibidos: {disputed}."
+      },
+      "pending": { "overdue_after": "Marcar como atrasada después de estos días", "empty": "Ninguna entrega requiere atención", "hidden": "Nombre no disponible", "age": "{count} día pendiente | {count} días pendientes", "no_login": "La persona no tiene acceso a la aplicación", "overdue": "Atrasada", "remind": "Enviar recordatorio", "sent_worker": "Recordatorio enviado a la persona", "sent_counter": "Recordatorio enviado al almacén", "sent_paper": "Resultado en papel registrado" },
+      "paper": { "title": "Confirmación en papel", "intro": "Imprime la entrega con sus documentos. Adjunta la copia firmada o explica por qué no se firmó.", "reference": "Entrega {id} · Versión {version}", "attachment": "Imprime y adjunta este documento antes de firmar: {name}", "signature": "Firma de quien recibe: ____________________  Fecha: _______________", "print": "Imprimir entrega", "save": "Registrar resultado", "outcome": "Qué ocurrió", "scan": "Copia firmada", "note": "Describe qué ocurrió", "invalid_file": "Selecciona un archivo legible de menos de 10 MB." },
+      "reminders": { "worker": "Confirma los artículos que recibiste", "worker_body": "Revisa y confirma los artículos en Lo que recibí.", "counter": "Una entrega necesita confirmación en papel", "counter_body": "Una persona sin acceso a la aplicación está pendiente de confirmación en el mostrador." }
+    }
+  }
+}

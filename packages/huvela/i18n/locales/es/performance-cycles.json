@@ -1,0 +1,116 @@
+{
+  "huvela": {
+    "performance": {
+      "cycle_states": {
+        "draft": "Borrador",
+        "scheduled": "Programado",
+        "running": "En curso",
+        "closed": "Cerrado",
+        "cancelled": "Cancelado"
+      },
+      "cycles": {
+        "new": "Nuevo ciclo",
+        "name": "Nombre",
+        "template": "Plantilla",
+        "period": "Período evaluado",
+        "state": "Estado",
+        "progress": "Avance",
+        "released_of": "{released} de {total} divulgadas",
+        "empty": {
+          "title": "Ningún ciclo de evaluación aún",
+          "description": "Cree un ciclo a partir de una plantilla publicada: elija el período, las fechas y quién participa, vea la vista previa y lance."
+        },
+        "new_heading": "Nuevo ciclo de evaluación",
+        "new_description": "La plantilla, las fechas y quién participa. La vista previa muestra quién entra y por qué antes del lanzamiento.",
+        "step_template": "Plantilla y período",
+        "step_dates": "Fechas de las etapas",
+        "step_population": "Quién participa",
+        "period_from": "Período desde",
+        "period_to": "Período hasta",
+        "answering_due": "Plazo de respuestas",
+        "answering_due_help": "Las respuestas se aceptan hasta siete días después.",
+        "cutoff": "Plazo final de respuestas",
+        "conclusion_due": "Plazo de conclusiones",
+        "release_from": "Divulgación desde",
+        "release_until": "Divulgación hasta",
+        "release_window": "Ventana de divulgación",
+        "legal_entity": "Empresa",
+        "any_legal_entity": "Todas las empresas",
+        "unit": "Unidad",
+        "descendants": "Incluir las unidades inferiores",
+        "reference_date": "Fecha de referencia",
+        "reference_date_help": "Quién participa se decide en esta fecha.",
+        "admitted_on_or_before": "Admitidos hasta",
+        "preview": "Ver quién participa",
+        "launch": "Lanzar ciclo",
+        "save_draft": "Guardar como borrador",
+        "launch_confirm_title": "¿Lanzar {name}?",
+        "launch_confirm_description": "Nadie recibe evaluación | 1 persona recibe una evaluación y los formularios se abren ahora. | {count} personas reciben una evaluación y los formularios se abren ahora.",
+        "cancel": "Cancelar ciclo",
+        "cancel_confirm_title": "¿Cancelar {name}?",
+        "cancel_confirm_description": "El borrador se cancela y ya no se puede lanzar.",
+        "cancel_reason": "Cancelado en la página del ciclo",
+        "reviews_heading": "Evaluaciones",
+        "reviewee": "Persona evaluada",
+        "reviewing_manager": "Gestor evaluador",
+        "forms": "Formularios",
+        "count_in_state": "{state}: {count}",
+        "release_ready": "Nada que divulgar | Divulgar 1 resultado listo | Divulgar {count} resultados listos",
+        "release_confirm_title": "Nada que divulgar | ¿Divulgar 1 resultado? | ¿Divulgar {count} resultados?",
+        "release_confirm_description": "Cada persona recibe el documento de resultado y puede acusar recibo. Los resultados ya no cambian.",
+        "released_count": "Ningún resultado divulgado | 1 resultado divulgado | {count} resultados divulgados",
+        "no_reviews": {
+          "title": "Ninguna evaluación a su alcance",
+          "description": "Las evaluaciones de este ciclo se muestran a quien tiene un acceso que cubre a las personas evaluadas."
+        },
+        "anchor_date": "Fecha del hito",
+        "anchor_on": "{date} · se abre el {opens}"
+      },
+      "population": {
+        "summary": "Nadie participa el {date} | 1 persona participa el {date} | {count} personas participan el {date}",
+        "included": "Nadie incluido | 1 persona incluida | {count} personas incluidas",
+        "excluded": "Nadie fuera | 1 persona fuera | {count} personas fuera",
+        "no_user_account": "Todos tienen acceso | 1 sin acceso a Huvela (sin autoevaluación) | {count} sin acceso a Huvela (sin autoevaluación)",
+        "no_reviewing_manager": "Todos tienen gestor | 1 sin gestor evaluador | {count} sin gestor evaluador",
+        "warnings": {
+          "no_user_account": "Sin acceso a Huvela",
+          "no_reviewing_manager": "Sin gestor evaluador"
+        },
+        "reasons": {
+          "excluded": "excluida por RR. HH.",
+          "admitted_after": "admitida después de la fecha límite",
+          "not_in_force": "vínculo no vigente en la fecha de referencia"
+        }
+      },
+      "overview": {
+        "empty": {
+          "title": "Ningún ciclo aún",
+          "description": "Publique una plantilla y lance el primer ciclo de evaluación."
+        },
+        "none_running": "Ningún ciclo en curso ahora.",
+        "answering_due": "respuestas hasta el {date}",
+        "collecting": "Ninguna respondiendo | 1 respondiendo | {count} respondiendo",
+        "concluding": "Ninguna pendiente de conclusión | 1 pendiente de conclusión | {count} pendientes de conclusión",
+        "ready": "Ninguna lista | 1 lista para divulgar | {count} listas para divulgar"
+      },
+      "errors": {
+        "code_taken": "Este código ya está en uso.",
+        "conclusion_before_answering": "El plazo de conclusiones es anterior al de respuestas.",
+        "cutoff_before_due": "El plazo final es anterior al plazo de respuestas.",
+        "cycle_not_draft": "El ciclo ya se lanzó o canceló.",
+        "date_invalid": "Indique una fecha válida.",
+        "included_and_excluded": "Una persona no puede incluirse y excluirse a la vez.",
+        "name_required": "Indique el nombre.",
+        "period_reversed": "El período termina antes de empezar.",
+        "population_changed": "Quién participa cambió desde la vista previa; véala de nuevo.",
+        "population_empty": "Nadie participa en este ciclo.",
+        "predicates_invalid": "El criterio de participación no es válido.",
+        "relationship_unknown": "Uno de los vínculos incluidos no existe.",
+        "release_before_answering": "La divulgación termina antes del plazo de respuestas.",
+        "release_window_reversed": "La ventana de divulgación termina antes de empezar.",
+        "template_retired": "Esta plantilla fue retirada.",
+        "time_zone_invalid": "La zona horaria no es válida."
+      }
+    }
+  }
+}

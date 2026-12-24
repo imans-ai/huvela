@@ -1,0 +1,34 @@
+{
+  "huvela": { "climate": { "errors": { "open_channel_fixed": "El buzón de sugerencias tiene un formato fijo y sus períodos se abren automáticamente." }, "listening": {
+    "title": "Hable con nosotros",
+    "doors": {
+      "hr": { "title": "Pregunte a RR. HH.", "description": "Haga una pregunta o pida ayuda. RR. HH. sabrá quién es y podrá responderle.", "fallback": "Póngase en contacto con su equipo local de RR. HH." },
+      "suggestion": { "title": "Envíe una sugerencia anónima", "description": "Sugiera una mejora en nuestra forma de trabajar. Las sugerencias se revisan en conjunto al cierre del período." },
+      "ethics": { "title": "Denuncie una conducta indebida", "description": "Use el canal de ética para denunciar acoso, discriminación u otras conductas indebidas.", "fallback": "Consulte la dirección del canal de ética publicada por su organización." }
+    },
+    "mood": { "name": "¿Cómo está?", "description": "Una pregunta anónima sobre cómo se siente en el trabajo." },
+    "privacy": "Huvela registra que envió una sugerencia en este período, pero no guarda su nombre junto al texto.",
+    "warning": "Este espacio no es para denuncias de acoso, discriminación o conductas indebidas. Las sugerencias no reciben respuestas individuales. Evite nombres y detalles que puedan identificar a alguien.",
+    "accepted": "Su sugerencia se ha enviado.",
+    "question": "¿Qué mejoraría?",
+    "topic": "Tema (opcional)",
+    "no_topic": "Sin tema",
+    "send": "Enviar sugerencia",
+    "start": "Abrir el buzón de sugerencias",
+    "start_intro": "Abra el primer período mensual. Indique los contactos públicos que se pueden usar si no hay enlaces para las demás opciones.",
+    "hr_contact": "Contacto público de RR. HH.",
+    "ethics_address": "Dirección pública del canal de ética",
+    "topic_distribution": "Temas de las sugerencias",
+    "topics_hidden": "No hubo suficientes respuestas para mostrar la distribución por tema.",
+    "topics": { "work_environment": "Entorno de trabajo", "processes": "Procesos", "benefits": "Beneficios", "facilities": "Instalaciones", "other": "Otro" },
+    "errors": {
+      "already_configured": "El buzón de sugerencias ya está abierto.",
+      "contact_too_long": "Use un máximo de 300 caracteres por contacto.",
+      "suggestion_length": "Escriba una sugerencia de 1 a 1.000 caracteres.",
+      "suggestion_topic": "Elija un tema de la lista o déjelo en blanco.",
+      "worker_required": "Inicie sesión con una cuenta vinculada a una relación laboral activa para enviar sugerencias.",
+      "box_not_configured": "El buzón de sugerencias aún no está abierto.",
+      "already_submitted": "Ya envió una sugerencia en este período."
+    }
+  } } }
+}

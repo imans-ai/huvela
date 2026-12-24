@@ -1,0 +1,39 @@
+{
+  "huvela": {
+    "issuance": {
+      "permissions": {
+        "perform": "Hand items over at the counter",
+        "pending_view": "View hand-overs waiting for confirmation",
+        "confirm_on_behalf": "Confirm a hand-over on a worker's behalf from a signed copy"
+      },
+      "nav": {
+        "my_received": "What I received",
+        "my_received_description": "Equipment and items I hold, and hand-overs waiting for my confirmation.",
+        "team_received": "Items received",
+        "team_received_description": "Hand-overs my reports have not confirmed yet.",
+        "group": "Hand-over counter",
+        "counter": "Counter",
+        "counter_description": "Pick a worker, see what is due and hand it over.",
+        "pending": "Pending hand-overs",
+        "pending_description": "Hand-overs unconfirmed, awaiting a login or disputed."
+      },
+      "storeroom": "Storeroom clerk",
+      "counter": {
+        "worker": "Worker", "change": "Change worker", "search_hint": "Enter at least two letters of the worker’s name", "no_workers": "No matching workers at this counter",
+        "due": "Items to hand over", "due_help": "Select the items going across the counter today.", "item": "Item", "reason": "Why it’s due", "pick": "Prepare hand-over", "include": "Hand over this item", "no_options": "No item of this type is in the catalogue.",
+        "model": "Item model", "size": "Size", "quantity": "Quantity", "guidance": "Guidance given to the worker", "exception": "Certificate exception reason", "exception_help": "Required when the certificate is unknown or invalid.",
+        "place": "Where the items were handed over", "review": "Review {count} item | Review {count} items", "review_help": "Review the items handed over at {place}. The worker will receive one confirmation for this sitting.", "record": "Record hand-over", "saved": "{count} item handed over | {count} items handed over", "saved_help": "The hand-over is waiting for the worker’s confirmation.", "nothing_due": "Nothing is due at this counter", "elsewhere": "{count} item waits at another counter | {count} items wait at another counter"
+      },
+      "reason": { "rule": "Safety requirement", "kit": "Kit", "replacement": "Replacement", "requested": "Requested item" },
+      "kind": { "ppe": "Protective equipment", "asset": "Equipment", "uniform": "Uniform", "other": "Other items" },
+      "ppe": { "safety_boots": "Safety boots", "protective_gloves": "Protective gloves", "hearing_protection": "Hearing protection", "safety_glasses": "Safety glasses", "harness": "Safety harness", "hard_hat": "Hard hat", "respiratory_protection": "Respiratory protection", "flame_resistant_clothing": "Flame-resistant clothing" },
+      "state": { "awaiting": "Awaiting confirmation", "confirmed": "Confirmed", "disputed": "Not received", "withdrawn": "Withdrawn by the issuing area", "signed": "Signed", "refused": "Refused to sign", "unable": "Unable to sign" },
+      "received": {
+        "intro": "Check each item below. You can confirm everything you received in one step.", "empty": "No hand-overs yet", "history": "Items already recorded", "owner_ack": "Open the original acknowledgement", "got_it": "I received this item: {item}", "account": "What did you not receive?", "owner_queue": "Your explanation goes to the area that handed it over.", "shared_term": "This statement covers another item you marked as not received. The issuing area must review it before you can confirm.", "statement": "Read the item statement", "confirm": "Confirm my hand-over", "consequence": "Each checked item keeps its own statement. | Your explanation for {count} item goes to its issuing area. | Your explanations for {count} items go to their issuing areas.", "saved": "Your response was recorded", "saved_counts": "Items confirmed: {confirmed}. Items reported as not received: {disputed}."
+      },
+      "pending": { "overdue_after": "Mark overdue after this many days", "empty": "No hand-overs need attention", "hidden": "Worker name unavailable", "age": "{count} day open | {count} days open", "no_login": "Worker has no login", "overdue": "Overdue", "remind": "Send reminder", "sent_worker": "Reminder sent to the worker", "sent_counter": "Reminder routed to the storeroom", "sent_paper": "Paper outcome recorded" },
+      "paper": { "title": "Paper confirmation", "intro": "Print the hand-over with its statements. Upload the signed copy or record why the worker could not sign.", "reference": "Hand-over {id} · Version {version}", "attachment": "Print and attach this document before signing: {name}", "signature": "Worker signature: ____________________  Date: _______________", "print": "Print hand-over", "save": "Record paper outcome", "outcome": "What happened", "scan": "Signed copy", "note": "Describe what happened", "invalid_file": "Choose a readable file under 10 MB." },
+      "reminders": { "worker": "Confirm your hand-over", "worker_body": "Review the items you received and confirm them in What I received.", "counter": "A hand-over needs paper confirmation", "counter_body": "A worker without a login is waiting for confirmation at the counter." }
+    }
+  }
+}

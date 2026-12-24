@@ -1,0 +1,194 @@
+{
+  "huvela": {
+    "services": {
+      "worklist": {
+        "title": "Service desk",
+        "search": "Search by protocol, person or service",
+        "views": {
+          "mine": "Mine",
+          "unassigned": "Unassigned",
+          "waiting": "Waiting on the person",
+          "on_hold": "On hold",
+          "to_tell": "To tell",
+          "routing_gaps": "Routing gaps",
+          "all": "All my desks"
+        },
+        "empty": {
+          "mine": {
+            "title": "Nothing assigned to you",
+            "description": "Take a request from Unassigned, or wait for a desk lead to give you one."
+          },
+          "unassigned": {
+            "title": "Every request has someone",
+            "description": "New requests arrive here until an agent takes them."
+          },
+          "waiting": {
+            "title": "Nobody to wait for",
+            "description": "Requests where the desk asked the person something show here."
+          },
+          "on_hold": {
+            "title": "Nothing on hold",
+            "description": "Requests waiting for a third party, a date or an approval show here."
+          },
+          "to_tell": {
+            "title": "Nothing to tell",
+            "description": "Replies to people who cannot sign in wait here until someone tells them."
+          },
+          "routing_gaps": {
+            "title": "No routing gaps",
+            "description": "A request nobody on its desk could read would show here, with its protocol only."
+          },
+          "all": {
+            "title": "No open requests",
+            "description": "Requests to the desks you answer show here."
+          }
+        },
+        "columns": {
+          "protocol": "Protocol",
+          "service": "Service",
+          "requester": "Person",
+          "state": "State",
+          "assignee": "Handled by",
+          "desk": "Desk",
+          "updated": "Last activity"
+        },
+        "filters": {
+          "category": "Category",
+          "legal_entity": "Company",
+          "origin": "How it came",
+          "anyone": "Anyone"
+        },
+        "filters_title": "Filter requests",
+        "clear_filters": "Clear filters",
+        "unassigned": "Unassigned",
+        "confidential": "Confidential request",
+        "gap": "Routing gap",
+        "gap_detail": "Nobody on this desk could read it when it arrived. A lead can ask for a Grant or name a member, then assign it.",
+        "gaps_note": "Requests nobody on their desk can read, as protocol, company and desk only. You see them because you lead a desk.",
+        "away": "Away today",
+        "open": "Open",
+        "claim": "Take it",
+        "claimed": "{protocol} is yours now",
+        "claim_failed": "The request could not be taken.",
+        "assign": "Assign",
+        "unassign": "Leave unassigned",
+        "assigned_toast": "Saved",
+        "menu": "Actions for {protocol}",
+        "events": {
+          "assigned": "Assignment changed"
+        },
+        "panel": {
+          "title": "About the person",
+          "person": "Person",
+          "away": "Away today",
+          "relationship": "Company",
+          "registration": "Registration {number}",
+          "establishment": "Establishment",
+          "job": "Job",
+          "manager": "Manager",
+          "not_covered": "Your access does not cover this person’s employment details. You see only what is in the request.",
+          "other_requests": "Other requests you can open",
+          "no_other_requests": "None."
+        },
+        "templates": {
+          "page": "Reply templates",
+          "description": "Ready texts for your desks’ replies. A template fills in the person’s name, the protocol, the service and your name; you read and edit it before sending.",
+          "desk": "Desk",
+          "add": "New template",
+          "edit": "Edit “{title}”",
+          "save": "Save template",
+          "saved": "Template saved",
+          "empty": "This desk has no templates yet.",
+          "no_desk": "You do not answer any desk yet, so there are no templates to write.",
+          "key": "Key",
+          "key_hint": "Lowercase letters, digits and underscores; it cannot change later.",
+          "locale": "Language",
+          "locales": {
+            "pt-br": "Portuguese (Brazil)",
+            "en": "English",
+            "es": "Spanish"
+          },
+          "title_field": "Title",
+          "body": "Text",
+          "fields": "Fields you may use: {fields}",
+          "retired": "Retired",
+          "retired_hint": "A retired template stays here and is no longer offered in replies.",
+          "retired_badge": "Retired",
+          "insert": "Insert a template",
+          "manage": "Manage templates"
+        },
+        "routing": {
+          "tab": "Routing",
+          "gaps_title": "Routing gaps",
+          "gaps_description": "Rules whose desk has nobody covering the people they receive. Requests routed there arrive with nobody able to read them. Fix it with a Grant, a member or another rule.",
+          "no_gaps": {
+            "title": "No routing gaps",
+            "description": "Every rule has someone for the people it receives."
+          },
+          "gap_line": "{desk}, nobody for: {entity}",
+          "default_desk": "Default desk",
+          "rule_n": "Rule {number}",
+          "rules_title": "Rules per service",
+          "no_services": {
+            "title": "No desk services",
+            "description": "Create a desk service first."
+          },
+          "columns": {
+            "service": "Service",
+            "default_desk": "Default desk",
+            "rules": "Rules, in order"
+          },
+          "no_rules": "Everything goes to the default desk.",
+          "rules_count": "No rules | {count} rule | {count} rules",
+          "unknown_place": "(no longer exists)",
+          "edit": "Routing: {name}",
+          "save": "Save rules",
+          "saved": "Rules saved",
+          "order_hint": "The first rule that holds for the person’s contract chooses the desk; when none holds, the request goes to the default desk ({desk}).",
+          "restricted_hint": "This service is confidential: it can only go to desks with a member list.",
+          "condition": "Condition",
+          "kinds": {
+            "establishment": "Establishment",
+            "legal_entity": "Company",
+            "country": "Country"
+          },
+          "country_placeholder": "Two letters, such as PT",
+          "desk": "Send to",
+          "add_rule": "Add a rule",
+          "move_up": "Move rule {number} up",
+          "move_down": "Move rule {number} down",
+          "remove": "Remove rule {number}"
+        },
+        "errors": {
+          "service_retired": "This service was retired.",
+          "unknown_desk": "Choose one of the desks.",
+          "restricted_needs_member_list": "A confidential service goes only to a desk with a member list.",
+          "unknown_legal_entity": "Choose one of the companies.",
+          "unknown_establishment": "Choose one of the establishments.",
+          "routing_rules": "The rules are a list.",
+          "too_many": "At most {max}.",
+          "desk_key": "Choose one of the desks.",
+          "routing_condition": "Choose an establishment, a company or a country.",
+          "routing_country": "A country is two letters, such as PT or BR.",
+          "routing_condition_required": "Each rule needs a condition; the default desk takes the rest.",
+          "routing_rule_repeated": "Another rule already has this condition.",
+          "not_in_this_state": "Not possible while the request is in this state.",
+          "no_linked_person": "Your user is not linked to a person in the directory.",
+          "already_yours": "This request is already yours.",
+          "already_assigned": "Someone already handles this request; a desk lead can reassign it.",
+          "lead_only": "Only a lead of this desk assigns its requests.",
+          "assignee_cannot_read": "This person cannot read the request: choose an agent of the desk who can.",
+          "no_change": "The request is already with this person.",
+          "template_key": "A key is lowercase letters, digits and underscores.",
+          "template_locale": "Choose a language.",
+          "title_required": "Give the template a title.",
+          "title_too_long": "A title has at most {max} characters.",
+          "body_required": "Write the template’s text.",
+          "body_too_long": "The text has at most {max} characters.",
+          "unknown_template_field": "{name} is not a field a template can fill.",
+          "retired_flag": "Say whether the template is retired."
+        }
+      }
+    }
+  }
+}

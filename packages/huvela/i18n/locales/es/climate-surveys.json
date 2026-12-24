@@ -1,0 +1,192 @@
+{
+  "huvela": {
+    "climate": {
+      "profiles": {
+        "listening_owner": "Responsable de la escucha"
+      },
+      "privacy": {
+        "survey_design": "Quién elaboró cada encuesta, sus revisiones y el Banco de Preguntas"
+      },
+      "bank": {
+        "add": "Añadir pregunta",
+        "view": "Ver pregunta",
+        "correct": "Corregir pregunta",
+        "empty": "Todavía no hay preguntas",
+        "help": "Corrige el texto solo si el significado no cambia. Añade una pregunta nueva si cambia el significado, la escala, las opciones o el período de referencia.",
+        "revision": "Revisión {number}",
+        "shipped": "Incluida en Huvela",
+        "organization": "Organización",
+        "inactive": "Inactiva",
+        "active": "Disponible para nuevas encuestas",
+        "new_theme": "Crear un tema",
+        "theme": "Tema",
+        "scale": "Escala de acuerdo",
+        "nps": "Recomendación (eNPS)",
+        "single_choice": "Opción única",
+        "multi_choice": "Opción múltiple",
+        "negative": "Redacción negativa",
+        "question_in": "Pregunta ({language})",
+        "option": "Opción {number}",
+        "add_option": "Añadir opción"
+      },
+      "surveys": {
+        "new": "Nueva encuesta",
+        "new_intro": "Empiece con una plantilla y ajústela antes de publicar. Las preguntas del Banco de Preguntas se pueden comparar entre rondas.",
+        "start_from": "Empezar con",
+        "create": "Crear",
+        "empty": {
+          "title": "Todavía no hay encuestas",
+          "description": "Cree una encuesta a partir de una plantilla: clima general, pulso o eNPS."
+        },
+        "not_found": {
+          "title": "Encuesta no encontrada",
+          "description": "Puede haber sido eliminada, o el enlace es incorrecto."
+        },
+        "back": "Volver a las encuestas",
+        "fields": {
+          "title": "Título",
+          "kind": "Tipo",
+          "state": "Estado",
+          "revision": "Revisión",
+          "minutes": "Tiempo para responder",
+          "locales": "Idiomas",
+          "title_in": "Título ({language})",
+          "purpose_in": "Objetivo ({language})"
+        },
+        "kinds": {
+          "climate": "Clima",
+          "pulse": "Pulso",
+          "enps": "eNPS",
+          "journey": "Trayectoria",
+          "custom": "Formulario personalizado"
+        },
+        "states": {
+          "draft": "Borrador",
+          "published": "Publicada",
+          "archived": "Archivada"
+        },
+        "locales": {
+          "pt-br": "Portugués (Brasil)",
+          "en": "Inglés",
+          "es": "Español"
+        },
+        "elements": {
+          "bank": "Banco de Preguntas",
+          "enps": "eNPS",
+          "heading": "Título de sección",
+          "open": "Pregunta abierta",
+          "own": "Afirmación de esta encuesta"
+        },
+        "themes": {
+          "role_clarity": "Claridad del puesto",
+          "enablement": "Herramientas y autonomía",
+          "workload": "Carga de trabajo y descanso",
+          "manager": "Responsable directo",
+          "teamwork": "Trabajo en equipo",
+          "communication": "Comunicación",
+          "voice_respect": "Voz y respeto",
+          "recognition": "Reconocimiento",
+          "growth": "Desarrollo",
+          "fairness_inclusion": "Equidad e inclusión",
+          "leadership_direction": "Dirección y rumbo",
+          "purpose_pride": "Propósito y orgullo",
+          "enps": "Recomendación (eNPS)"
+        },
+        "templates": {
+          "general_climate": {
+            "name": "Encuesta de clima general",
+            "description": "36 preguntas, tres para cada uno de doce temas, la pregunta de eNPS y dos preguntas abiertas."
+          },
+          "pulse": {
+            "name": "Pulso",
+            "description": "La pregunta de eNPS, dos preguntas ancla, cuatro de otros temas y una pregunta abierta."
+          },
+          "enps": {
+            "name": "eNPS",
+            "description": "La pregunta de recomendación y una pregunta abierta sobre el motivo."
+          },
+          "custom": {
+            "name": "Formulario personalizado",
+            "description": "Un formulario vacío: puede ser anónimo o, si así lo elige al programarlo, identificado."
+          },
+          "not_psychosocial": "Una encuesta de clima no es una evaluación de riesgos psicosociales y no la sustituye."
+        },
+        "minutes": "{count} minuto | {count} minutos",
+        "unpublished_changes": "Cambios sin publicar",
+        "latest": "Revisión {number}, publicada el {date}",
+        "issues_title": "Antes de publicar",
+        "editor": {
+          "about": "Sobre la encuesta",
+          "about_help": "Nombre, objetivo e idiomas. La promesa que se muestra a quien responde es fija: usted escribe el objetivo a su alrededor.",
+          "locales_help": "Cada texto debe estar escrito en cada idioma elegido.",
+          "questions": "Preguntas",
+          "questions_help": "Cualquier pregunta se puede saltar. Use títulos de sección para dividir una encuesta larga en el móvil. Hasta tres preguntas abiertas."
+        },
+        "promise": {
+          "anonymous_title": "Anónima",
+          "anonymous": "Las respuestas se guardan sin el nombre de quien responde ni nada que las vincule a esa persona. Los resultados aparecen solo después del cierre, y solo para grupos que alcanzan el número mínimo de respuestas.",
+          "custom_title": "Formulario anónimo o identificado",
+          "custom": "Un formulario personalizado es anónimo, salvo que lo programe como identificado; un formulario identificado lo indica en todas las pantallas."
+        },
+        "add_from_bank": "Añadir una pregunta del Banco de Preguntas",
+        "choose_question": "Elija una pregunta",
+        "add": "Añadir",
+        "add_heading": "Añadir título de sección",
+        "add_open": "Añadir pregunta abierta (hasta {max})",
+        "add_statement": "Añadir afirmación de esta encuesta",
+        "move_up": "Subir",
+        "move_down": "Bajar",
+        "remove": "Quitar",
+        "save": "Guardar",
+        "saved": "Encuesta guardada",
+        "publish": "Publicar",
+        "published": "Revisión {number} publicada",
+        "archive": "Archivar",
+        "archive_title": "¿Archivar {name}?",
+        "archive_description": "No se puede programar ninguna ronda nueva para una encuesta archivada. Las rondas pasadas y sus resultados se mantienen.",
+        "ports": {
+          "survey_notes": "Notas de las encuestas"
+        },
+        "pack_br": {
+          "ethics_channel": "Esta encuesta no es un canal de denuncias. Para denunciar acoso, discriminación o violencia, use el canal de denuncias de la empresa; las empresas con comisión interna de prevención de accidentes (CIPA) deben mantenerlo.",
+          "cvv": "Si necesita apoyo emocional ahora, llame al CVV al 188: gratuito, a cualquier hora del día.",
+          "not_nr1": "En Brasil, una encuesta de clima no es la evaluación de riesgos psicosociales de la gestión de riesgos laborales (NR-1) y no la sustituye.",
+          "awaiting_validation": "Estos textos esperan la validación de un especialista laboral."
+        }
+      },
+      "errors": {
+        "survey_invalid": "Algunas preguntas de la encuesta no se pueden guardar.",
+        "survey_not_publishable": "La encuesta todavía no se puede publicar.",
+        "survey_archived": "La encuesta está archivada.",
+        "survey_has_active_round": "Una ronda de esta encuesta está programada o abierta.",
+        "nothing_to_publish": "Nada cambió desde la última revisión.",
+        "kind_fixed": "El tipo de una encuesta no puede cambiar.",
+        "kind_required": "Elija el tipo de encuesta.",
+        "content_required": "La encuesta no tiene contenido.",
+        "template_unknown": "Esta plantilla no existe.",
+        "bank_item_unknown": "Una pregunta ya no está en el Banco de Preguntas.",
+        "bank_item_inactive": "Se desactivó una pregunta del Banco de Preguntas.",
+        "element_id_invalid": "Una pregunta tiene un código no válido.",
+        "element_repeated": "Una pregunta aparece dos veces.",
+        "locales_required": "Elija al menos un idioma.",
+        "text_every_locale": "Faltan textos en alguno de los idiomas elegidos.",
+        "text_too_long": "Una pregunta abierta tiene más de 1.000 caracteres.",
+        "no_question": "Añada al menos una pregunta.",
+        "too_many_items": "Una encuesta tiene como máximo 60 preguntas.",
+        "too_many_open_questions": "Una encuesta tiene como máximo tres preguntas abiertas.",
+        "one_enps_item": "Una encuesta tiene como máximo una pregunta de eNPS.",
+        "comment_for_earlier_item": "Una pregunta de comentario debe ir después de la pregunta que comenta.",
+        "own_choice_custom_only": "Solo un formulario personalizado escribe sus propias preguntas de elección; las encuestas anónimas las toman del Banco de Preguntas.",
+        "two_options": "Una pregunta de elección necesita al menos dos opciones.",
+        "option_ids": "Cada opción necesita su propio código.",
+        "options_choice_only": "Solo una pregunta de elección tiene opciones.",
+        "nps_positive": "La pregunta de eNPS no puede tener redacción negativa.",
+        "theme_code": "El código de un tema usa minúsculas, dígitos y guiones bajos.",
+        "theme_name_required": "Ponga un nombre al nuevo tema.",
+        "text_required": "Escriba la pregunta.",
+        "shipped_item": "Una pregunta que viene con Huvela no se puede cambiar.",
+        "meaning_change_new_key": "Cambiar el tipo, el sentido de la redacción, el tema o las opciones cambia el significado: añada una pregunta nueva."
+      }
+    }
+  }
+}

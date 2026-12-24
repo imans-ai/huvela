@@ -1,0 +1,132 @@
+{
+  "huvela": {
+    "assets": {
+      "work_access": {
+        "profiles": { "access_custodian": "Access custodian" },
+        "resources": { "title": "Work resources", "empty": "No work resources" },
+        "catalogs": {
+          "resource_kind": "Work resource kind"
+        },
+        "resource_kinds": {
+          "email": "E-mail",
+          "application": "Application",
+          "vpn": "VPN",
+          "drive": "Shared drive",
+          "door_group": "Door group",
+          "card": "Card",
+          "other": "Other"
+        },
+        "approvals": {
+          "none": "No approval",
+          "line_manager": "Line manager approves",
+          "resource_owner": "Resource owner approves",
+          "both": "Manager and resource owner"
+        },
+        "states": {
+          "requested": "Requested",
+          "approved": "Approved, to grant",
+          "active": "Active",
+          "removal_requested": "Removal requested",
+          "removed": "Removal confirmed",
+          "removal_failed": "Removal failed",
+          "rejected": "Not approved",
+          "cancelled": "Cancelled"
+        },
+        "request_type": "Access request",
+        "stages": {
+          "manager": "Line manager"
+        },
+        "privacy": {
+          "work_access": "Record which systems and places each person was given access to, and when it was removed. No password is ever kept."
+        },
+        "notifications": {
+          "queue_item": {
+            "label": "Access queue",
+            "title": "Something new in your access queue",
+            "body": "Open the queue to grant, remove or follow up."
+          },
+          "review_due": {
+            "label": "Access reviews",
+            "title": "An access review waits on you (due {dueOn})"
+          },
+          "owner_approval": {
+            "label": "Access approvals",
+            "title": "An access request waits for your approval"
+          },
+          "active": {
+            "label": "Access granted",
+            "title": "One of your accesses is active"
+          }
+        },
+        "fields": {
+          "owner": "Resource owner",
+          "custodian": "Named custodian",
+          "account_identifier": "Account identifier",
+          "approval": "Who approves",
+          "kind": "Kind",
+          "level": "Level",
+          "levels": "Levels",
+          "remove_at": "Remove at",
+          "resource": "Resource",
+          "review_interval": "Review every (days)"
+        },
+        "form": {
+          "hourly_precision": "Removals are followed up hourly; the queue shows anything late.",
+          "no_credentials": "A login or address only. Never type a password, token or card number.",
+          "standard_level": "Standard"
+        },
+        "list": {
+          "level": "Level: {level}",
+          "account": "Account: {account}",
+          "remove_at": "Removal requested for {at}",
+          "shared_account": "This account also serves another employment; only this entitlement is removed."
+        },
+        "empty": {
+          "title": "No access recorded",
+          "description": "Access to systems and places appears here once granted."
+        },
+        "queue": {
+          "description": "Access to grant, removals to confirm or follow up, and overdue reviews. Nothing is removed until someone confirms it.",
+          "empty_title": "Nothing waiting",
+          "empty_description": "Requests and removals appear here.",
+          "confirm_removal": "Confirm removed",
+          "toGrant": "To grant | To grant (1) | To grant ({count})",
+          "awaitingApproval": "Waiting for approval | Waiting for approval (1) | Waiting for approval ({count})",
+          "removalsDue": "Removals due | Removals due (1) | Removals due ({count})",
+          "removalsScheduled": "Removals scheduled | Removals scheduled (1) | Removals scheduled ({count})",
+          "removalsFailed": "Removals that failed | Removals that failed (1) | Removals that failed ({count})",
+          "reviewsOverdue": "Overdue reviews | Overdue reviews (1) | Overdue reviews ({count})"
+        },
+        "reviews": {
+          "empty": "Nothing to decide here right now.",
+          "approve": "Approve",
+          "reject": "Reject",
+          "title": "Access reviews waiting on you",
+          "keep": "Keep",
+          "remove": "Remove",
+          "overdue_since": "Due since {date}"
+        },
+        "resource_form": {
+          "create_title": "New work resource",
+          "edit_title": "Edit work resource",
+          "intro": "A system or place a person may be given access to. Huvela records it; it does not grant it.",
+          "levels_help": "One per line, lowest first."
+        },
+        "actions": {
+          "request_title": "Ask for access",
+          "request_submit": "Send request",
+          "request_intro": "Some resources need an approval first.",
+          "activate_title": "Confirm granted",
+          "activate_submit": "Confirm",
+          "activate_intro": "Confirm that the access exists. It cannot be activated before the person is cleared to start.",
+          "remove_title": "Request removal",
+          "remove_submit": "Request removal",
+          "remove_intro": "The access stays until someone confirms its removal.",
+          "failed_title": "Removal failed",
+          "failed_submit": "Record failure",
+          "failed_intro": "The line stays open and visible until resolved."
+        }
+      }
+    }
+  }
+}

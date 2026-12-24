@@ -1,0 +1,27 @@
+{
+  "huvela": {
+    "insights": {
+      "absence": {
+        "initial": "Definição inicial",
+        "all": {
+          "title": "Taxa de ausência",
+          "formula": "Tempo de ausência durante o trabalho previsto, excluindo férias e compensação de banco de horas, dividido pelo tempo previsto antes das ausências."
+        },
+        "unplanned": {
+          "title": "Taxa de ausência não planejada",
+          "formula": "Tempo de ausência durante o trabalho previsto por doença, acidente de trabalho ou falta injustificada, dividido pelo tempo previsto antes das ausências."
+        },
+        "contract_pattern": "Sem jornada prevista, as horas contratuais são distribuídas entre os dias úteis do calendário de trabalho.",
+        "missing_schedule": "Dias sem jornada prevista ou escala contratual conhecida são excluídos do numerador e do denominador.",
+        "coverage_pattern": "{count} vínculo usou jornada estimada. | {count} vínculos usaram jornada estimada.",
+        "coverage_missing": "{count} vínculo teve dias excluídos por falta de jornada. | {count} vínculos tiveram dias excluídos por falta de jornada.",
+        "settings": {
+          "title": "Atualização dos dados de Pessoas",
+          "days": "Prazo de tolerância (dias)",
+          "help": "Dias após o fim do mês em que os dados de Pessoas ainda são provisórios. Informe de 0 a 27 dias.",
+          "save": "Salvar configurações"
+        }
+      }
+    }
+  }
+}

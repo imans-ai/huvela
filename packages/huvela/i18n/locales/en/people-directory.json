@@ -1,0 +1,187 @@
+{
+  "huvela": {
+    "people": {
+      "directory": {
+        "kinds": {
+          "employee": "Employee",
+          "intern": "Intern",
+          "officer": "Officer",
+          "contractor": "Contractor",
+          "external_worker": "External worker"
+        },
+        "list": {
+          "search": "Search by name, job or unit",
+          "kind": "Kind of relationship",
+          "every_kind": "Every kind",
+          "org_chart": "Org chart",
+          "count": "No colleagues match | One colleague matches | {count} colleagues match",
+          "more_relationships": "no other roles | one more role | {count} more roles",
+          "empty": {
+            "title": "Nobody in the directory yet",
+            "description": "Colleagues appear here once their employment starts."
+          },
+          "no_results": {
+            "title": "No colleague matches",
+            "description": "Try another name, job or unit, or clear the filters."
+          }
+        },
+        "card": {
+          "no_job": "Job not recorded",
+          "legal_entity": "Company",
+          "unit": "Unit",
+          "manager": "Manager",
+          "no_manager": "No manager shown",
+          "work_city": "Works in",
+          "work_email": "Work e-mail",
+          "work_phone": "Work phone",
+          "in_chart": "See in the org chart",
+          "about_title": "About",
+          "about_description": "What this colleague chose to share.",
+          "birthday": "Birthday",
+          "personal_phone": "Personal phone",
+          "languages": "Languages",
+          "links": "Links",
+          "not_found": {
+            "title": "This colleague is not in the directory",
+            "description": "They may not have started yet, may have left, or may not be listed for you.",
+            "action": "Back to the directory"
+          }
+        },
+        "restricted": {
+          "name": "Restricted profile"
+        },
+        "picker": {
+          "placeholder": "Choose a colleague",
+          "search": "Type a name",
+          "no_match": "No colleague with that name",
+          "type_to_search": "Type a name to search"
+        },
+        "chart": {
+          "title": "Org chart",
+          "path": "Units above",
+          "up": "Up to {unit}",
+          "top": "Top of the chart",
+          "open": "Centre here",
+          "find": "Find a colleague",
+          "head": "Head",
+          "vacant": "Head position vacant",
+          "away": "Head away",
+          "acting": "Acting",
+          "managed_by": "Managed by",
+          "people_count": "no people | one person | {count} people",
+          "units_count": "no units | one unit | {count} units",
+          "show_people": "Show nobody | Show one person | Show {count} people",
+          "hide_people": "Hide people",
+          "members_of": "People in {unit}",
+          "dotted_toggle": "Show dotted lines",
+          "dotted_title": "Dotted lines",
+          "dotted_description": "Who also works with another manager. A dotted line gives no approval or access rights.",
+          "dotted_to": "has a dotted line to",
+          "no_dotted": "No dotted lines among these units.",
+          "load_failed": "The units below could not be loaded. Try again.",
+          "empty": {
+            "title": "No units yet",
+            "description": "The org chart appears once the organisation's units are set up."
+          },
+          "view": {
+            "label": "Chart of",
+            "units": "Units",
+            "people": "People"
+          },
+          "as_of": "Showing the chart as of {date}.",
+          "as_of_today": "Showing the chart as of today, {date}.",
+          "tick": "no units change | one unit changes | {count} units change",
+          "reports_count": "no direct reports | one direct report | {count} direct reports",
+          "restricted_reason": "Not shown: the profile is restricted.",
+          "focus": {
+            "parent": "Above",
+            "children": "Below",
+            "no_children": "Nothing below.",
+            "up": "Up to {name}",
+            "show_card": "Focus card",
+            "show_list": "List",
+            "view_label": "Show as"
+          },
+          "people_empty": {
+            "title": "Nobody to show",
+            "description": "No colleague is listed on this date."
+          }
+        },
+        "incoming": {
+          "title": "Joining your team",
+          "description": "Only their name, job and start date are shown until they start.",
+          "hire": "Starts on {date}",
+          "transfer": "Joins your team on {date}"
+        },
+        "settings": {
+          "title": "Directory",
+          "description": "Who colleagues see in the directory and the org chart.",
+          "scope": "Who appears to each person",
+          "scopes": {
+            "organization": "Everyone in the organisation",
+            "organization_help": "Colleagues see people of every company in the group.",
+            "legal_entity": "Only their own company",
+            "legal_entity_help": "Colleagues see only people of the companies they work for."
+          },
+          "listed_kinds": "Who is listed besides employees, interns and officers",
+          "listed_kinds_help": "People on leave stay listed and no reason is ever shown.",
+          "list_external_workers": "List external workers",
+          "list_contractors": "List contractors"
+        },
+        "restriction": {
+          "tab": "Visibility",
+          "title": "Visibility in the directory",
+          "description": "A visibility restriction hides this person from the directory, search, pickers, birthdays and exports; the org chart shows a placeholder where they sit.",
+          "badge": "Hidden from the directory",
+          "set_action": "Restrict visibility",
+          "lift_action": "Lift restriction",
+          "states": {
+            "scheduled": "Scheduled",
+            "in_force": "In force",
+            "ended": "Ended",
+            "lifted": "Lifted"
+          },
+          "period_open": "From {from}, until lifted",
+          "period_until": "From {from} to {to}",
+          "period_lifted": "From {from}, lifted on {on}",
+          "reason": "Reason",
+          "reason_hidden": "Not shown to you",
+          "lift_reason": "Why it was lifted",
+          "set_title": "Restrict visibility",
+          "set_intro": "Use this to protect someone, for example at their request. Colleagues will not find them, and the org chart will show a placeholder.",
+          "set_submit": "Restrict",
+          "set_reason_help": "Kept with the decision. Only people who can restrict visibility see it.",
+          "lift_title": "Lift the restriction",
+          "lift_intro": "From this day the person appears in the directory again.",
+          "lift_submit": "Lift",
+          "lift_reason_help": "Kept with the decision.",
+          "valid_from": "From",
+          "valid_to": "Until",
+          "valid_to_help": "Leave empty to keep it until it is lifted.",
+          "lift_on": "Visible again from",
+          "optional": "Optional",
+          "empty": {
+            "title": "This person is visible in the directory",
+            "description": "Restrict their visibility to hide them from colleagues for a period."
+          }
+        },
+        "errors": {
+          "reason_required": "Give a reason.",
+          "starts_in_past": "The restriction starts today or later.",
+          "period_invalid": "The last day is on or after the first.",
+          "restriction_overlaps": "This person already has a restriction for part of that period.",
+          "already_lifted": "This restriction was already lifted.",
+          "already_ended": "This restriction has already ended.",
+          "lift_in_past": "Lift it from today or a later day."
+        },
+        "privacy": {
+          "directory_publication": "Show colleagues to each other in the directory and the org chart, and record the visibility restrictions that hide someone for their protection."
+        },
+        "unlinked": {
+          "title": "Nobody to show you",
+          "description": "Your account is not linked to a person in this organization, so the directory and the org chart show only the people an access grant gives you. Ask an administrator if you need one."
+        }
+      }
+    }
+  }
+}

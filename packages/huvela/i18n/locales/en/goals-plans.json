@@ -1,0 +1,286 @@
+{
+  "huvela": {
+    "goals": {
+      "plans": {
+        "approval_label": "Goal plan",
+        "lifecycle": {
+          "open": "Open for planning",
+          "submitted": "Awaiting a decision",
+          "approved": "Approved",
+          "returned": "Returned for changes",
+          "submit": "Submit plan",
+          "withdraw": "Withdraw plan",
+          "plan_notice": "This action applies to the whole plan. Goal results inform human decisions.",
+          "revision_kind": "Kind of revision",
+          "change": "Change",
+          "correction": "Correction",
+          "reason": "Reason for the revision",
+          "baseline": "Baseline · {date}",
+          "acknowledgement": "Acknowledgement",
+          "acknowledge": "Mark goal as seen",
+          "acknowledged": "Seen by the owner",
+          "acknowledgement_notice": "Marking this goal as seen does not mean you agree with it.",
+          "disagreement": "Disagreement (optional)",
+          "assigned": "A manager assigned you a goal",
+          "assignment_reminder": "A goal is still waiting for your acknowledgement"
+        },
+        "new": "New goal",
+        "edit": "Edit",
+        "progress": "Progress",
+        "progress_line": "{percent} % · {coverage} % of the weight measured",
+        "progress_hidden": "Progress is no longer shown to colleagues once the cycle is closing.",
+        "line_progress": "Progress: {title}",
+        "line_not_measured": "Not measured yet: no update has a value for it.",
+        "not_measured": "Not measured: this goal has no Key Results and is followed by its declared status.",
+        "not_measured_yet": "Not measured yet: progress appears with the first update.",
+        "current": "Current value: {value}",
+        "due_on": "Due: {date}",
+        "reporter": "Reported by: {name}",
+        "facts": "Details",
+        "added_after_lock": "Added after the plan lock",
+        "colleague_view": "You see this goal as a colleague: its definition and progress, not who takes part in it.",
+        "cancelled_on": "Cancelled: {date}",
+        "not_found": {
+          "title": "Goal not found",
+          "description": "It does not exist, or it is not visible to you."
+        },
+        "owner": {
+          "organization": "The Organization",
+          "unit": "A unit",
+          "mine": "Me",
+          "hidden": "Not shown"
+        },
+        "states": {
+          "draft": "Draft",
+          "proposed": "Proposed",
+          "active": "Active",
+          "closed": "Closed",
+          "cancelled": "Cancelled"
+        },
+        "statuses": {
+          "not_reported": "No update yet",
+          "on_track": "On track",
+          "at_risk": "At risk",
+          "off_track": "Off track"
+        },
+        "visibility": {
+          "organization": "Everyone in the Organization",
+          "organization_help": "Anyone with access to goals can read it.",
+          "restricted": "Restricted",
+          "restricted_help": "The owner, their managers, the people taking part and the Goals Stewards who cover them.",
+          "confidential": "Confidential"
+        },
+        "ambition": {
+          "committed": "Committed",
+          "aspirational": "Aspirational"
+        },
+        "kinds": {
+          "number": "Number",
+          "percentage": "Percentage",
+          "currency": "Amount",
+          "milestone": "Milestones",
+          "binary": "Done or not"
+        },
+        "directions": {
+          "increase": "Increase",
+          "decrease": "Decrease",
+          "maintain": "Keep within a limit"
+        },
+        "bounds": {
+          "at_least": "At least",
+          "at_most": "At most",
+          "within": "Between two values"
+        },
+        "pace": {
+          "ahead": "Ahead of the straight line",
+          "on_pace": "On the straight line",
+          "behind": "Behind the straight line"
+        },
+        "set_by": {
+          "owner": "The owner",
+          "manager": "The manager",
+          "steward": "A Goals Steward"
+        },
+        "target": {
+          "from_to": "From {from} to {to}",
+          "at_least": "At least {value}",
+          "at_most": "At most {value}",
+          "within": "Between {lower} and {upper}",
+          "binary": "Done or not",
+          "milestones": "{count} milestone | {count} milestones"
+        },
+        "fields": {
+          "cycle": "Cycle",
+          "owner": "Whose goal",
+          "relationship": "Employment",
+          "unit": "Unit",
+          "accountable": "Accountable",
+          "accountable_help": "The person who answers for the goal; the Unit Head when left empty.",
+          "title": "Title",
+          "description": "Description",
+          "description_help": "Write about the work. Do not write about health, family or other personal matters.",
+          "ambition": "Ambition",
+          "ambition_help": "An aspirational goal is a stretch: reaching part of it is expected.",
+          "visibility": "Who sees it",
+          "key_result_title": "Key Result",
+          "kind": "Measured as",
+          "direction": "Direction",
+          "currency": "Currency",
+          "currency_help": "Three letters, such as BRL or EUR.",
+          "unit_label": "Unit of measure",
+          "start_value": "Start value",
+          "target_value": "Target",
+          "bound": "Limit",
+          "lower_value": "Lower limit",
+          "upper_value": "Upper limit",
+          "observation_cadence": "Checked",
+          "milestone_n": "Milestone {n}",
+          "period": "Period",
+          "set_by": "Set by",
+          "activated_on": "Active since"
+        },
+        "form": {
+          "create_title": "New goal",
+          "edit_title": "Edit goal",
+          "intro": "A goal starts as a draft. Its Key Results say how progress is measured; their values come from updates.",
+          "create": "Save draft",
+          "save": "Save",
+          "key_results": "Key Results",
+          "key_results_help": "Optional. A goal without Key Results is followed by its declared status.",
+          "key_result_n": "Key Result {n}",
+          "add_key_result": "Add a Key Result",
+          "remove_key_result": "Remove this Key Result",
+          "add_milestone": "Add a milestone",
+          "remove_milestone": "Remove milestone {n}",
+          "notice": "A goal result is an input to a decision made by people, never the decision. The owner may disagree and contest it."
+        },
+        "activate": {
+          "title": "Activate this goal?",
+          "description": "\"{title}\" becomes active and is followed by updates from now on.",
+          "submit": "Activate",
+          "done": "Goal activated"
+        },
+        "cancel": {
+          "title": "Cancel the goal",
+          "intro": "\"{title}\" stops being followed. The reason is kept with the goal.",
+          "reason": "Reason",
+          "submit": "Cancel goal"
+        },
+        "audience": {
+          "title": "Who sees and takes part",
+          "intro": "Contributors read this goal and nothing else of the owner.",
+          "contributors": "Contributors",
+          "contributors_help": "Colleagues or units that work on this goal.",
+          "none": "No contributors",
+          "add_person": "Add a colleague",
+          "add_unit": "Add a unit",
+          "add": "Add",
+          "remove": "Remove {name}",
+          "unit_added": "Unit (saved with the goal)"
+        },
+        "mine": {
+          "all_cycles": "Every open cycle",
+          "owned": "My goals",
+          "owned_help": "My own goals and the collective goals I am Accountable for.",
+          "involved": "Goals I take part in",
+          "involved_help": "Goals I contribute to or report a Key Result for.",
+          "no_goals": "No goals in this cycle.",
+          "no_goals_draft": "No goals yet. Draft the first one.",
+          "nothing": {
+            "title": "No goals for you",
+            "description": "Goals appear here when a cycle covers you, or when you are named as a Contributor or Accountable."
+          }
+        },
+        "collective": {
+          "all_units": "Every unit",
+          "no_cycles": "Company and unit goals appear here once a cycle exists.",
+          "empty": {
+            "title": "No company or unit goals",
+            "description": "A Goals Steward drafts the Organization's and the units' goals of this cycle."
+          }
+        },
+        "tab": {
+          "label": "Goals",
+          "empty": {
+            "title": "No goals",
+            "description": "Goals of this person that you may see appear here."
+          }
+        }
+      },
+      "privacy": {
+        "person_goals": "Personal goals, their Key Results and who takes part in them"
+      },
+      "errors": {
+        "invalid_definition": "The goal is not valid.",
+        "approval_required": "This cycle approves plans: the goal becomes active once its plan is approved.",
+        "confidential_not_available": "Confidential goals are not available yet.",
+        "cycle_closed": "The cycle is closed.",
+        "goal_not_cancellable": "This goal can no longer be cancelled.",
+        "goal_not_draft": "Only a draft can be activated.",
+        "goal_not_editable": "This goal can no longer be changed.",
+        "goals_outside_cycle": "Some goals fall outside the new dates of the cycle.",
+        "late_goals_steward_only": "After the plan lock only a Goals Steward adds goals to this cycle.",
+        "named_viewers_confidential_only": "Named viewers are only for confidential goals.",
+        "no_performance_trait": "Individual goals are not kept for this kind of employment.",
+        "revision_needed": "This change requires a revision.",
+        "revision_date": "Choose an effective date on or after activation and no later than today. A change takes effect today.",
+        "plan_under_review": "Withdraw the submitted plan before making this change.",
+        "plan_weights_total": "The plan needs a weight on every goal, adding up to 100%.",
+        "plan_not_coverable": "No approval route covers this plan.",
+        "plan_empty": "The plan has no goals to submit.",
+        "plan_not_submitted": "The plan is not awaiting a decision.",
+        "submit_whole_plan": "Submit the whole weighted plan together.",
+        "acknowledgement_owner_only": "Only the owner can mark this goal as seen.",
+        "goal_not_acknowledgeable": "This goal is not waiting for acknowledgement.",
+        "disagreement_length": "Use at most 1,000 characters for the disagreement.",
+        "accountable_for_person_goal": "A personal goal has no Accountable: its owner answers for it.",
+        "accountable_not_in_force": "The Accountable person is not employed on these dates.",
+        "accountable_required": "Choose who is Accountable: the unit has no head.",
+        "cycle_code_taken": "Another cycle already uses this code.",
+        "nothing_to_reassign": "Choose another owner or Accountable.",
+        "owner_is_contributor": "The owner cannot also be a Contributor.",
+        "owner_outside_scope": "This owner is outside the cycle's scope.",
+        "parent_cycle_loop": "A cycle cannot be its own ancestor.",
+        "parent_does_not_contain": "The parent cycle must contain these dates.",
+        "reason_required": "Give a reason.",
+        "relationship_not_in_force": "This employment is not in force on these dates.",
+        "unit_not_open": "This unit is not open on these dates.",
+        "unknown_key_result": "This Key Result does not belong to the goal.",
+        "unknown_legal_entity": "Unknown Legal Entity.",
+        "unknown_parent_cycle": "Unknown parent cycle.",
+        "unknown_unit": "Unknown unit.",
+        "not_your_goal": "You cannot change this goal.",
+        "widen_owner_only": "Only the owner may make their goal visible to more people.",
+        "ambition": "Choose an ambition.",
+        "closing_before_lock": "Closing must open between the plan lock and the end of the cycle.",
+        "currency": "Give a three-letter currency code.",
+        "cycle_code": "Use lower-case letters, digits, hyphens and underscores (up to 40).",
+        "cycle_ends_before_start": "The cycle must end after it starts.",
+        "cycle_name": "Give a name of up to 120 characters.",
+        "date": "Give a valid date.",
+        "decimal": "Give a number.",
+        "goal_description": "The description is too long.",
+        "goal_due_before_start": "The goal must be due after it starts.",
+        "goal_outside_cycle": "The goal's dates must fall inside the cycle.",
+        "goal_title": "Give a title of up to 200 characters.",
+        "grace_days": "The grace period goes from 0 to 30 days.",
+        "key_result_bound": "Choose a limit.",
+        "key_result_count": "A goal has at most 10 Key Results.",
+        "key_result_direction": "Choose a direction.",
+        "key_result_duplicate": "This Key Result appears twice.",
+        "key_result_kind": "Choose how it is measured.",
+        "key_result_title": "Give the Key Result a title of up to 200 characters.",
+        "limits_reversed": "The upper limit must be above the lower one.",
+        "milestone_count": "Give between 1 and 20 milestones.",
+        "milestone_duplicate": "This milestone appears twice.",
+        "milestone_title": "Give the milestone a title.",
+        "observation_cadence": "Choose how often it is checked.",
+        "plan_lock_outside_cycle": "The plan lock must fall inside the cycle.",
+        "source_not_available": "Values from an Indicator or another goal are not available yet.",
+        "target_against_direction": "The target goes against the direction.",
+        "target_equals_start": "The target must differ from the start value.",
+        "weight": "Give a weight between 0 and 1."
+      }
+    }
+  }
+}

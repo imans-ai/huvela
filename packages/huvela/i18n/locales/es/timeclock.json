@@ -1,0 +1,49 @@
+{
+  "huvela": {
+    "timeclock": {
+      "permissions": {
+        "punch": "Registrar fichajes",
+        "manage": "Gestionar registradores de fichaje",
+        "inspect": "Exportar registros de fichaje para una inspección",
+        "register": "Gestionar el registro del programa de fichaje"
+      },
+      "nav": {
+        "my_time": "Fichaje",
+        "my_time_description": "Ficha la entrada y la salida y consulta los fichajes de hoy y sus confirmaciones."
+      },
+      "inspection": {
+        "title": "Inspección del registro horario",
+        "establishment": "Establecimiento",
+        "period": "Período de registro horario",
+        "generate": "Preparar paquete de inspección",
+        "download": "Descargar paquete",
+        "draft": "Solo un borrador. Este AEJ no tiene efecto legal.",
+        "warnings": {
+          "establishment_without_formal_recorder": "No hay un registrador formal activo en Huvela. Los registros pueden mantenerse fuera de Huvela.",
+          "control_basis_missing": "Una excepción o exención no tiene documentación de respaldo.",
+          "program_registration_missing": "El programa de tratamiento no está registrado."
+        },
+        "exclusions": {
+          "managerial_recorder": "Registrador gerencial",
+          "exempt": "Exención del registro horario",
+          "no_arrangement": "Sin régimen de jornada",
+          "sheet_not_closed": "Hoja de tiempo sin cerrar",
+          "no_formal_marks": "Sin marcaciones formales",
+          "identity_missing": "Identificación del trabajador no disponible",
+          "recording_incomplete": "Registro incompleto"
+        }
+      },
+      "breadcrumbs": {
+        "recorders": "Registradores",
+        "recorder": "Registrador",
+        "attribution": "Fichajes sin asignar",
+        "inspection": "Inspección",
+        "receipts": "Confirmaciones de fichaje"
+      },
+      "placeholder": {
+        "title": "Aún no disponible",
+        "description": "Esta página todavía está en construcción. Los registros de fichaje aparecerán aquí en cuanto esté lista."
+      }
+    }
+  }
+}

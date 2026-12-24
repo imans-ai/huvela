@@ -1,0 +1,40 @@
+{
+  "huvela": {
+    "goals": {
+      "errors": {
+        "batch_owners": "Selecciona entre 1 y 100 titulares diferentes.",
+        "import_code_taken": "Este código de meta ya está en uso.",
+        "import_goal_unavailable": "Esta meta no puede modificarse mediante una importación.",
+        "import_plan_locked": "No se pueden importar definiciones después del bloqueo del plan.",
+        "invalid_template_ids": "Selecciona hasta diez plantillas de metas.",
+        "unknown_template": "No se encontró una de las plantillas de metas seleccionadas."
+      }
+    },
+    "goals_templates": {
+      "import": {
+        "goals": "Metas",
+        "key_results": "Resultados clave de metas",
+        "columns": {
+          "code": "Código de la meta", "cycle_code": "Código del ciclo", "owner_kind": "Tipo de titular", "owner_key": "Identificador del titular",
+          "accountable": "Relación laboral responsable", "title": "Título", "description": "Descripción", "ambition": "Ambición",
+          "starts_on": "Fecha de inicio", "due_on": "Fecha límite", "weight": "Peso", "visibility": "Visibilidad",
+          "primary_goal_code": "Código de la meta de contribución principal", "goal_code": "Código de la meta", "line_code": "Código del resultado clave",
+          "kind": "Tipo de medición", "direction": "Dirección", "unit": "Unidad", "currency": "Moneda",
+          "start_value": "Valor inicial", "target": "Objetivo", "bound": "Tipo de límite", "lower": "Límite inferior", "upper": "Límite superior",
+          "observation_cadence": "Frecuencia de observación", "source": "Fuente", "indicator_code": "Código del indicador", "binding_mode": "Modo de vinculación",
+          "source_goal_code": "Código de la meta fuente de medición", "reporter": "Relación laboral informante", "milestones": "Hitos (separados por |)"
+        },
+        "issues": {
+          "cycle_unknown": "Ningún ciclo coincide con este código.",
+          "owner_unknown": "No se encontró al titular o no cumple los requisitos.",
+          "accountable_invalid": "Indica una relación laboral responsable activa solo para una meta colectiva.",
+          "confidential_unavailable": "Aún no se pueden importar metas confidenciales.",
+          "target_unknown": "No se encontró el registro de referencia o no está disponible.",
+          "owner_immutable": "Esta importación no puede cambiar el titular, el ciclo, el responsable ni la visibilidad de la meta.",
+          "goal_unknown": "Ninguna meta coincide con este código.",
+          "goal_unavailable": "No se pueden modificar los resultados clave de esta meta."
+        }
+      }
+    }
+  }
+}
